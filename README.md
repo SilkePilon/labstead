@@ -1,7 +1,9 @@
 <h1 align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/media/header-dark.png">
-    <img src=".github/media/header-light.png" alt="Labstead" width="100%">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset=".github/media/header-dark.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset=".github/media/header-light.png">
+    <source media="(prefers-color-scheme: dark)" srcset=".github/media/header-dark.webp">
+    <img src=".github/media/header-light.webp" alt="Labstead" width="100%">
   </picture>
 </h1>
 
