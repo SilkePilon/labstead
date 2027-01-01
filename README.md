@@ -9,8 +9,8 @@
 
 <p align="center">
   <a href="https://github.com/SilkePilon/labstead/actions/workflows/check.yml"><img alt="Check" src="https://github.com/SilkePilon/labstead/actions/workflows/check.yml/badge.svg"></a>
-  <img alt="GitHub License" src="https://img.shields.io/github/license/SilkePilon/labstead">
-  <img alt="GitHub Last Commit" src="https://img.shields.io/github/last-commit/SilkePilon/labstead">
+  <img alt="GitHub License" src="https://img.shields.io/github/license/SilkePilon/labstead?color=4f86e8">
+  <img alt="GitHub Last Commit" src="https://img.shields.io/github/last-commit/SilkePilon/labstead?color=4f86e8">
   <img alt="Processors" src="https://img.shields.io/badge/processors-amd64%20%7C%20arm64-4f86e8">
   <img alt="Node.js" src="https://img.shields.io/badge/node-26-4f86e8?logo=nodedotjs&logoColor=white">
 </p>
