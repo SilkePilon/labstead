@@ -1,0 +1,15 @@
+name: FlareSolverr
+what: Helps Prowlarr and Jackett with pages behind a browser check
+group: Media
+link: https://github.com/FlareSolverr/FlareSolverr
+docs: [https://github.com/FlareSolverr/FlareSolverr#installation]
+memory: 1 GB
+processors: [amd64, arm64, arm]
+services:
+  app:
+    image: ghcr.io/flaresolverr/flaresolverr:v3.5.2
+    web: 8191
+    variables: { LOG_LEVEL: info, TZ: "{zone}" }
+    health: { path: /health }
+notes:
+  - Add its address in Prowlarr under Settings, Indexers

@@ -1,0 +1,22 @@
+title: Alex's home
+instanceName: internal
+theme: dark
+color: blue
+statusStyle: dot
+target: _blank
+layout:
+  - Media:
+      tab: Home
+      style: row
+      columns: 3
+      icon: mdi-movie
+      Downloads:
+        style: row
+        columns: 2
+  - Network:
+      tab: Servers
+      style: column
+  - Developer:
+      tab: Servers
+providers:
+  openweathermap: demo-openweathermap-key

@@ -1,0 +1,43 @@
+{
+  "about": "wg-easy, recorded 2027-01-01",
+  "calls": {
+    "GET /api/session": {
+      "$status": 200,
+      "$headers": {
+        "content-type": "application/json"
+      },
+      "$body": {
+        "$chunks": [
+          "{\"requiresPassword\":true,\"authenticated\":false}"
+        ]
+      }
+    },
+    "GET /api/wireguard/client": [
+      {
+        "id": "6fa4f489-df05-4273-8c2c-a46175400134",
+        "name": "tablet",
+        "enabled": true,
+        "address": "192.0.2.1",
+        "publicKey": "6BP2oSd4RWLJuBJqqmOdV4HBSbO6sVf0PTXNbhGD+DU=",
+        "createdAt": "2027-01-01T07:29:40.841Z",
+        "updatedAt": "2027-01-01T07:29:40.841Z",
+        "downloadableConfig": true,
+        "persistentKeepalive": "off",
+        "latestHandshakeAt": "2027-01-01T07:30:49.000Z",
+        "transferRx": 436,
+        "transferTx": 348
+      }
+    ],
+    "GET /api/release": {
+      "$status": 200,
+      "$headers": {
+        "content-type": "application/json"
+      },
+      "$body": {
+        "$chunks": [
+          "14"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,97 @@
+services:
+  uptime-kuma:
+    image: louislam/uptime-kuma:2.5.13
+    container_name: uptime-kuma
+    restart: unless-stopped
+    environment:
+      UPTIME_KUMA_DB_TYPE: sqlite
+    ports:
+      - 3001:3001
+    volumes:
+      - /opt/appdata/uptime-kuma:/app/data
+
+  grafana:
+    image: grafana/grafana:13.3.4
+    container_name: grafana
+    restart: unless-stopped
+    environment:
+      GF_SECURITY_ADMIN_USER: alex
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_PASSWORD}
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      GF_ANALYTICS_CHECK_FOR_UPDATES: "false"
+      GF_ANALYTICS_CHECK_FOR_PLUGIN_UPDATES: "false"
+      GF_PLUGINS_PREINSTALL_DISABLED: "true"
+    ports:
+      - 3000:3000
+    volumes:
+      - grafana-data:/var/lib/grafana
+      - /opt/appdata/grafana/provisioning:/etc/grafana/provisioning:ro
+      - /opt/appdata/grafana/dashboards:/etc/grafana/dashboards:ro
+    networks:
+      - default
+      - proxy
+    labels:
+      traefik.enable: "true"
+      traefik.http.routers.grafana.rule: Host(`grafana.home.example`)
+
+  prometheus:
+    image: prom/prometheus:v3.16.0
+    container_name: prometheus
+    restart: unless-stopped
+    command:
+      - --config.file=/etc/prometheus/prometheus.yml
+      - --storage.tsdb.path=/prometheus
+      - --storage.tsdb.retention.time=7d
+      - --web.enable-lifecycle
+    ports:
+      - 9090:9090
+    volumes:
+      - /opt/appdata/prometheus:/etc/prometheus:ro
+      - prometheus-data:/prometheus
+    networks:
+      - default
+      - proxy
+
+  node-exporter:
+    image: prom/node-exporter:v1.13.1
+    container_name: node-exporter
+    restart: unless-stopped
+    command: --path.rootfs=/host
+    pid: host
+    ports:
+      - 9100:9100
+    volumes:
+      - /:/host:ro
+
+  cadvisor:
+    image: ghcr.io/google/cadvisor:0.61.1
+    container_name: cadvisor
+    restart: unless-stopped
+    command:
+      - --docker_only=true
+      - --housekeeping_interval=30s
+      - --store_container_labels=false
+    privileged: true
+    ports:
+      - 8088:8080
+    volumes:
+      - /:/rootfs:ro
+      - /var/run:/var/run:ro
+      - /sys:/sys:ro
+      - /var/lib/docker:/var/lib/docker:ro
+
+  telegraf:
+    image: telegraf:1.40.4-alpine
+    container_name: telegraf
+    restart: unless-stopped
+    volumes:
+      - /opt/appdata/telegraf/telegraf.conf:/etc/telegraf/telegraf.conf:ro
+
+volumes:
+  grafana-data:
+  prometheus-data:
+
+networks:
+  proxy:
+    name: proxy
+    external: true

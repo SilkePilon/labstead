@@ -1,0 +1,37 @@
+db:
+  path: /data/diun.db
+
+watch:
+  workers: 10
+  schedule: "0 */6 * * *"
+  jitter: 30s
+  firstCheckNotif: false
+
+defaults:
+  watchRepo: true
+  notifyOn:
+    - new
+    - update
+  maxTags: 10
+  sortTags: semver
+
+notif:
+  ntfy:
+    endpoint: https://ntfy.home.example
+    topic: demo-topic
+    priority: 3
+  discord:
+    webhookURL: https://discord.com/api/webhooks/000000000000000000/demo-webhook-token
+
+regopts:
+  - name: git.home.example
+    selector: image
+    username: alex
+    password: demo-password
+
+providers:
+  docker:
+    watchStopped: true
+    watchByDefault: false
+  file:
+    filename: /images.yml

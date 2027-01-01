@@ -1,0 +1,35 @@
+{
+  "about": "LLDAP, recorded 2027-01-01",
+  "calls": {
+    "POST /api/graphql": {
+      "data": {
+        "users": [
+          {
+            "id": "admin"
+          },
+          {
+            "id": "alex"
+          },
+          {
+            "id": "labstead"
+          }
+        ],
+        "groups": [
+          {
+            "id": 1
+          },
+          {
+            "id": 2
+          },
+          {
+            "id": 3
+          }
+        ]
+      }
+    },
+    "POST /auth/simple/login": {
+      "token": "secret",
+      "refreshToken": "secret"
+    }
+  }
+}

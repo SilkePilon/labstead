@@ -1,0 +1,17 @@
+name: AdGuard Home
+what: Blocks ads and trackers for the whole network
+group: Network
+link: https://adguard.com/adguard-home.html
+docs: [https://github.com/AdguardTeam/AdGuardHome/wiki/Docker]
+memory: 256 MB
+processors: [amd64, arm64]
+services:
+  app:
+    image: docker.io/adguard/adguardhome:v1.0.3
+    web: 3000
+    open: { dns: { port: 53, protocol: both, label: DNS, fixed: true } }
+    data: { work: /opt/adguardhome/work, config: /opt/adguardhome/conf }
+offers: [dns]
+notes:
+  - Keep port 3000 for the page in the first setup, or it will not open afterwards
+  - Enter the address of the machine as DNS server in the router

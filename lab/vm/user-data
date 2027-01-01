@@ -1,0 +1,64 @@
+#cloud-config
+hostname: lab
+ssh_authorized_keys:
+  - "@PUBLIC_KEY@"
+disable_root: false
+users:
+  - name: root
+    ssh_authorized_keys:
+      - "@PUBLIC_KEY@"
+write_files:
+  - path: /etc/docker/daemon.json
+    content: |
+      {
+        "hosts": ["unix:///var/run/docker.sock", "tcp://0.0.0.0:2375"],
+        "tls": false,
+        "registry-mirrors": ["http://10.77.0.5:5000"],
+        "insecure-registries": ["10.77.0.5:5000"],
+        "dns": ["1.1.1.1", "9.9.9.9"]
+      }
+  - path: /etc/systemd/system/docker.service.d/lab.conf
+    content: |
+      [Service]
+      ExecStart=
+      ExecStart=/usr/bin/dockerd --containerd=/run/containerd/containerd.sock
+  - path: /etc/sysctl.d/90-lab.conf
+    content: |
+      fs.inotify.max_user_instances = 8192
+      fs.inotify.max_user_watches = 1048576
+      vm.swappiness = 10
+  - path: /etc/systemd/system/lab-free-memory.service
+    content: |
+      [Service]
+      Type=oneshot
+      ExecStart=/bin/sh -c "sync; echo 1 > /proc/sys/vm/drop_caches"
+  - path: /etc/systemd/system/lab-free-memory.timer
+    content: |
+      [Timer]
+      OnBootSec=5min
+      OnUnitActiveSec=10min
+      [Install]
+      WantedBy=timers.target
+  - path: /etc/modules-load.d/lab.conf
+    content: |
+      br_netfilter
+      overlay
+      vxlan
+  - path: /etc/default/grub.d/90-lab.cfg
+    content: |
+      GRUB_TIMEOUT=0
+runcmd:
+  - set -e
+  - echo "127.0.0.1 @HUB_HOSTS@" >> /etc/hosts
+  - curl -fsSL -o /usr/share/keyrings/docker.asc https://download.docker.com/linux/debian/gpg
+  - echo "deb [signed-by=/usr/share/keyrings/docker.asc] https://download.docker.com/linux/debian trixie stable" > /etc/apt/sources.list.d/docker.list
+  - apt-get update
+  - DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends docker-ce docker-ce-cli containerd.io iptables
+  - systemctl disable --now unattended-upgrades apt-daily.timer apt-daily-upgrade.timer || true
+  - systemctl enable lab-free-memory.timer
+  - update-grub
+  - apt-get clean
+  - touch /etc/cloud/cloud-init.disabled /root/lab-ready
+power_state:
+  mode: poweroff
+  condition: test -e /root/lab-ready

@@ -1,0 +1,44 @@
+{
+  "about": "File Browser, recorded 2027-01-01",
+  "calls": {
+    "GET /": "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\" />\n    <meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" />\n    <meta\n      name=\"viewport\"\n      content=\"width=device-width, initial-scale=1\"\n    />\n\n    \n\n    <title>\n      File Browser\n    </title>\n\n    <meta name=\"robots\" content=\"noindex,nofollow\" />\n\n    <link\n      rel=\"icon\"\n      type=\"image/svg+xml\"\n      href=\"/static/img/icons/favicon.svg\"\n    />\n    <link rel=\"shortcut icon\" href=\"/static/img/icons/favicon.ico\" />\n    <link\n      rel=\"apple-touch-icon\"\n      sizes=\"180x180\"\n      href=\"/static/img/icons/apple-touch-icon.png\"\n    />\n    <meta name=\"apple-mobile-web-app-title\" content=\"File Browser\" />\n\n    \n    <link\n      rel=\"manifest\"\n      id=\"manifestPlaceholder\"\n      crossorigin=\"use-credentials\"\n    />\n    <meta\n      name=\"theme-color\"\n      content=\"#2979ff\"\n    />\n\n    \n    <script>\n      \n      window.FileBrowser = {\"AuthMethod\":\"json\",\"BaseURL\":\"\",\"CSS\":false,\"Color\":\"\",\"DisableExternal\":false,\"DisableUsedPercentage\":false,\"EnableExec\":false,\"EnableThumbs\":true,\"HideLoginButton\":true,\"LoginPage\":true,\"LogoutPage\":\"/login\",\"Name\":\"\",\"NoAuth\":false,\"ReCaptcha\":false,\"ResizePreview\":true,\"Signup\":false,\"StaticURL\":\"/static\",\"Theme\":\"\",\"TusSettings\":{\"chunkSize\":10485760,\"retryCount\":5},\"Version\":\"2.63.23\"};\n      \n      window.__prependStaticUrl = (url) => {\n        return `${window.FileBrowser.StaticURL}/${url.replace(/^\\/+/, \"\")}`;\n      };\n      var dynamicManifest = {\n        name: window.FileBrowser.Name || \"File Browser\",\n        short_name: window.FileBrowser.Name || \"File Browser\",\n        icons: [\n          {\n            src:\n              window.location.origin +\n              window.__prependStaticUrl(\"/img/icons/android-chrome-192x192.png\"),\n            sizes: \"192x192\",\n            type: \"image/png\",\n          },\n          {\n            src:\n              window.location.origin +\n              window.__prependStaticUrl(\"/img/icons/android-chrome-512x512.png\"),\n            sizes: \"512x512\",\n            type: \"image/png\",\n          },\n        ],\n        start_url: window.location.origin + window.FileBrowser.BaseURL,\n        display: \"standalone\",\n        background_color: \"#ffffff\",\n        theme_color: window.FileBrowser.Color || \"#455a64\",\n      };\n\n      const stringManifest = JSON.stringify(dynamicManifest);\n      const blob = new Blob([stringManifest], { type: \"application/json\" });\n      const manifestURL = URL.createObjectURL(blob);\n      document\n        .querySelector(\"#manifestPlaceholder\")\n        .setAttribute(\"href\", manifestURL);\n    </script>\n\n    <style>\n      #loading {\n        position: fixed;\n        top: 0;\n        left: 0;\n        width: 100%;\n        height: 100%;\n        background: #fff;\n        z-index: 9999;\n        transition: 0.1s ease opacity;\n        -webkit-transition: 0.1s ease opacity;\n      }\n\n      #loading.done {\n        opacity: 0;\n      }\n\n      #loading .spinner {\n        width: 70px;\n        text-align: center;\n        position: fixed;\n        top: 50%;\n        left: 50%;\n        transform: translate(-50%, -50%);\n      }\n\n      #loading .spinner > div {\n        width: 18px;\n        height: 18px;\n        background-color: #333;\n        border-radius: 100%;\n        display: inline-block;\n        animation: sk-bouncedelay 1.4s infinite ease-in-out both;\n      }\n\n      #loading .spinner .bounce1 {\n        animation-delay: -0.32s;\n      }\n\n      #loading .spinner .bounce2 {\n        animation-delay: -0.16s;\n      }\n\n      @keyframes sk-bouncedelay {\n        0%,\n        80%,\n        100% {\n          transform: scale(0);\n        }\n        40% {\n          transform: scale(1);\n        }\n      }\n    </style>\n    <script type=\"module\" crossorigin src=\"/static/assets/index-BqkXVoMb.js\"></script>\n    <link rel=\"modulepreload\" crossorigin href=\"/static/assets/rolldown-runtime-BM3Ffeng.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/static/assets/dayjs-CzkqPyy2.js\">\n    <link rel=\"modulepreload\" crossorigin href=\"/static/assets/i18n-C0UlxgXD.js\">\n    <link rel=\"stylesheet\" crossorigin href=\"/static/assets/index-BOEsmRAc.css\">\n    <script type=\"module\">import'data:text/javascript,if(!import.meta.resolve)throw Error(\"import.meta.resolve not supported\")';import.meta.url;import(\"_\").catch(()=>1);(async function*(){})().next();window.__vite_is_modern_browser=true</script>\n    <script type=\"module\">!function(){if(window.__vite_is_modern_browser)return;console.warn(\"vite: loading legacy chunks, syntax error above and the same error below should be ignored\");var e=document.getElementById(\"vite-legacy-polyfill\"),n=document.createElement(\"script\");n.src=e.src,n.onload=function(){System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))},document.body.appendChild(n)}();</script>\n  </head>\n  <body>\n    <div id=\"app\"></div>\n\n    <div id=\"loading\">\n      <div class=\"spinner\">\n        <div class=\"bounce1\"></div>\n        <div class=\"bounce2\"></div>\n        <div class=\"bounce3\"></div>\n      </div>\n    </div>\n\n\n    \n    <script nomodule>!function(){var e=document,t=e.createElement(\"script\");if(!(\"noModule\"in t)&&\"onbeforeload\"in t){var n=!1;e.addEventListener(\"beforeload\",(function(e){if(e.target===t)n=!0;else if(!e.target.hasAttribute(\"nomodule\")||!n)return;e.preventDefault()}),!0),t.type=\"module\",t.src=\".\",e.head.appendChild(t),t.remove()}}();</script>\n    <script nomodule crossorigin id=\"vite-legacy-polyfill\" src=\"/static/assets/polyfills-legacy-RfepiOmM.js\"></script>\n    <script nomodule crossorigin id=\"vite-legacy-entry\" data-src=\"/static/assets/index-legacy-CsZ4BlSC.js\">System.import(document.getElementById('vite-legacy-entry').getAttribute('data-src'))</script>\n  </body>\n</html>\n",
+    "POST /api/login": "secret",
+    "GET /api/usage/": {
+      "total": 1021431513088,
+      "used": 748115234816
+    },
+    "GET /api/users": [
+      {
+        "id": 1,
+        "username": "Alex",
+        "password": "",
+        "scope": ".",
+        "locale": "en",
+        "lockPassword": false,
+        "viewMode": "mosaic",
+        "singleClick": false,
+        "redirectAfterCopyMove": true,
+        "perm": {
+          "admin": true,
+          "execute": true,
+          "create": true,
+          "rename": true,
+          "modify": true,
+          "delete": true,
+          "share": true,
+          "download": true
+        },
+        "commands": [],
+        "sorting": {
+          "by": "name",
+          "asc": false
+        },
+        "rules": [],
+        "hideDotfiles": false,
+        "dateFormat": false,
+        "aceEditorTheme": ""
+      }
+    ],
+    "GET /api/shares": []
+  }
+}

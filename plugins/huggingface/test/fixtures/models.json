@@ -1,0 +1,319 @@
+{
+ "object": "list",
+ "data": [
+  {
+   "id": "Qwen/Qwen4-35B-A3B",
+   "created": 1796265946,
+   "providers": [
+    {
+     "provider": "coreweave",
+     "status": "live",
+     "supports_tools": true,
+     "pricing": {
+      "input": 0.06,
+      "output": 0.36,
+      "input_cache_read": 0.003
+     }
+    },
+    {
+     "provider": "dekallm",
+     "status": "live",
+     "supports_tools": true,
+     "pricing": {
+      "input": 0.03,
+      "output": 0.18,
+      "input_cache_read": 0.0015
+     }
+    },
+    {
+     "provider": "featherless-ai",
+     "status": "live",
+     "supports_tools": true,
+     "pricing": {
+      "input": 0.045,
+      "output": 0.27,
+      "input_cache_read": 0.00225
+     }
+    },
+    {
+     "provider": "io-net",
+     "status": "live",
+     "supports_tools": true,
+     "pricing": {
+      "input": 0.06,
+      "output": 0.1,
+      "input_cache_read": 0.0015
+     }
+    }
+   ]
+  },
+  {
+   "id": "moonshotai/Kimi-K3.1-Pro",
+   "created": 1793592831,
+   "providers": [
+    {
+     "provider": "amazon-bedrock",
+     "status": "live",
+     "supports_tools": true,
+     "pricing": {
+      "input": 4,
+      "output": 20,
+      "input_cache_read": 0.2,
+      "input_cache_write": 5
+     }
+    },
+    {
+     "provider": "azure",
+     "status": "live",
+     "supports_tools": true,
+     "pricing": {
+      "input": 2.3,
+      "output": 11.5,
+      "input_cache_read": 0.23
+     }
+    },
+    {
+     "provider": "baseten",
+     "status": "live",
+     "supports_tools": true,
+     "pricing": {
+      "input": 2,
+      "output": 10,
+      "input_cache_read": 0.2
+     }
+    },
+    {
+     "provider": "deepinfra",
+     "status": "live",
+     "supports_tools": true,
+     "pricing": {
+      "input": 1.9,
+      "output": 9.5,
+      "input_cache_read": 0.19
+     }
+    }
+   ]
+  },
+  {
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+   "created": 1789006678,
+   "providers": [
+    {
+     "provider": "baseten",
+     "status": "live",
+     "supports_tools": true,
+     "pricing": {
+      "input": 0.3,
+      "output": 1.2,
+      "input_cache_read": 0.007
+     }
+    },
+    {
+     "provider": "cohere",
+     "status": "live",
+     "supports_tools": true,
+     "pricing": {
+      "input": 0.195,
+      "output": 0.66,
+      "input_cache_read": 0.003
+     }
+    },
+    {
+     "provider": "coreweave",
+     "status": "live",
+     "supports_tools": true,
+     "pricing": {
+      "input": 0.13,
+      "output": 0.59,
+      "input_cache_read": 0.002
+     }
+    },
+    {
+     "provider": "crusoe",
+     "status": "live",
+     "supports_tools": true,
+     "pricing": {
+      "input": 0.2117,
+      "output": 0.876,
+      "input_cache_read": 0.00511
+     }
+    }
+   ]
+  },
+  {
+   "id": "zai-org/GLM-5.3-Flash",
+   "created": 1787640194,
+   "providers": [
+    {
+     "provider": "baseten",
+     "status": "live",
+     "supports_tools": true,
+     "pricing": {
+      "input": 0.1155,
+      "output": 0.385,
+      "input_cache_read": 0.0231
+     }
+    },
+    {
+     "provider": "cohere",
+     "status": "live",
+     "supports_tools": true,
+     "pricing": {
+      "input": 0.074,
+      "output": 0.24,
+      "input_cache_read": 0.02
+     }
+    },
+    {
+     "provider": "coreweave",
+     "status": "live",
+     "supports_tools": true,
+     "pricing": {
+      "input": 0.12,
+      "output": 0.38,
+      "input_cache_read": 0.02
+     }
+    },
+    {
+     "provider": "crusoe",
+     "status": "live",
+     "supports_tools": true,
+     "pricing": {
+      "input": 0.12,
+      "output": 0.4,
+      "input_cache_read": 0.024
+     }
+    }
+   ]
+  },
+  {
+   "id": "meta-llama/Llama-3.2-3B-Instruct",
+   "created": 1726672760,
+   "providers": [
+    {
+     "provider": "parasail",
+     "status": "live",
+     "supports_tools": false,
+     "pricing": {
+      "input": 0.05,
+      "output": 0.33
+     }
+    }
+   ]
+  },
+  {
+   "id": "openai/gpt-oss-20b",
+   "created": 1754346809,
+   "providers": [
+    {
+     "provider": "amazon-bedrock",
+     "status": "live",
+     "supports_tools": true,
+     "pricing": {
+      "input": 0.07,
+      "output": 0.3
+     }
+    },
+    {
+     "provider": "coreweave",
+     "status": "live",
+     "supports_tools": true,
+     "pricing": {
+      "input": 0.03,
+      "output": 0.13,
+      "input_cache_read": 0.03
+     }
+    },
+    {
+     "provider": "deepinfra",
+     "status": "live",
+     "supports_tools": true,
+     "pricing": {
+      "input": 0.03,
+      "output": 0.14,
+      "input_cache_read": 0.015
+     }
+    },
+    {
+     "provider": "groq",
+     "status": "live",
+     "supports_tools": true,
+     "pricing": {
+      "input": 0.17,
+      "output": 0.36,
+      "input_cache_read": 0.09
+     }
+    }
+   ]
+  },
+  {
+   "id": "google/gemma-3-4b-it",
+   "created": 1740086407,
+   "providers": [
+    {
+     "provider": "deepinfra",
+     "status": "live",
+     "supports_tools": false,
+     "pricing": {
+      "input": 0.05,
+      "output": 0.1
+     }
+    },
+    {
+     "provider": "parasail",
+     "status": "live",
+     "supports_tools": false,
+     "pricing": {
+      "input": 0.04,
+      "output": 0.05,
+      "input_cache_read": 0.02
+     }
+    }
+   ]
+  },
+  {
+   "id": "openai/gpt-oss-120b",
+   "created": 1754346786,
+   "providers": [
+    {
+     "provider": "amazon-bedrock",
+     "status": "live",
+     "supports_tools": true,
+     "pricing": {
+      "input": 0.15,
+      "output": 0.6
+     }
+    },
+    {
+     "provider": "baseten",
+     "status": "live",
+     "supports_tools": true,
+     "pricing": {
+      "input": 0.13,
+      "output": 0.65,
+      "input_cache_read": 0.13
+     }
+    },
+    {
+     "provider": "cerebras",
+     "status": "live",
+     "supports_tools": true,
+     "pricing": {
+      "input": 0.35,
+      "output": 0.75
+     }
+    },
+    {
+     "provider": "coreweave",
+     "status": "live",
+     "supports_tools": true,
+     "pricing": {
+      "input": 0.03,
+      "output": 0.17,
+      "input_cache_read": 0.03
+     }
+    }
+   ]
+  }
+ ]
+}

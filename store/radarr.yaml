@@ -1,0 +1,22 @@
+name: Radarr
+what: Finds, downloads and sorts movies
+group: Media
+link: https://radarr.video
+docs: [https://github.com/linuxserver/docker-radarr]
+memory: 512 MB
+processors: [amd64, arm64]
+services:
+  app:
+    use: linuxserver
+    image: lscr.io/linuxserver/radarr:7.1.2
+    web: 7878
+    data: { config: /config }
+    folders: { movies: /movies, downloads: /downloads }
+    health: { path: /ping }
+folders:
+  movies: { label: Movie folder, like: movies }
+  downloads: { label: Download folder, like: downloads, what: The same folder as in the download client }
+offers: [release-manager]
+wants:
+  download-client: { what: Radarr sends releases to a download client, must: true }
+  indexer-manager: { what: Keeps the indexers of Radarr up to date }

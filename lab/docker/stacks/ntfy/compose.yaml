@@ -1,0 +1,11 @@
+services:
+  ntfy:
+    image: binwiederhier/ntfy:v2.40.0
+    container_name: ntfy
+    restart: unless-stopped
+    command: serve
+    ports:
+      - 8084:80
+    volumes:
+      - /opt/appdata/ntfy/server.yml:/etc/ntfy/server.yml:ro
+      - /opt/appdata/ntfy/data:/var/lib/ntfy

@@ -1,0 +1,236 @@
+{
+  "about": "Speedtest Tracker, recorded 2027-01-01",
+  "calls": {
+    "GET /api/v1/results?filter[status]=completed&page[number]=1&page[size]=1&sort=-created_at": {
+      "data": [
+        {
+          "id": 30,
+          "service": "ookla",
+          "ping": 9,
+          "download": 115100000,
+          "upload": 12010000,
+          "download_bits": 920800000,
+          "upload_bits": 96080000,
+          "download_bits_human": "920.80 Mbps",
+          "upload_bits_human": "96.08 Mbps",
+          "download_bytes": null,
+          "upload_bytes": null,
+          "benchmarks": null,
+          "healthy": null,
+          "status": "completed",
+          "scheduled": true,
+          "dispatched_by": null,
+          "comments": null,
+          "data": {
+            "type": "result",
+            "isp": "Example Fiber",
+            "ping": {
+              "latency": 8,
+              "jitter": 0.4
+            },
+            "interface": {
+              "externalIp": "203.0.113.7",
+              "internalIp": "192.0.2.10"
+            },
+            "server": {
+              "id": 1,
+              "name": "Example",
+              "location": "Amsterdam",
+              "host": "speed.example.com"
+            }
+          },
+          "created_at": "2027-01-01 10:44:03",
+          "updated_at": "2027-01-01 11:44:03"
+        }
+      ],
+      "links": {
+        "first": "http://service.example/api/v1/results?page%5Bsize%5D=1&filter%5Bstatus%5D=completed&sort=-created_at&page%5Bnumber%5D=1",
+        "last": "http://service.example/api/v1/results?page%5Bsize%5D=1&filter%5Bstatus%5D=completed&sort=-created_at&page%5Bnumber%5D=27",
+        "prev": null,
+        "next": "http://service.example/api/v1/results?page%5Bsize%5D=1&filter%5Bstatus%5D=completed&sort=-created_at&page%5Bnumber%5D=2"
+      },
+      "meta": {
+        "current_page": 1,
+        "from": 1,
+        "last_page": 27,
+        "links": [
+          {
+            "url": null,
+            "label": "&laquo; Previous",
+            "page": null,
+            "active": false
+          },
+          {
+            "url": "http://service.example/api/v1/results?page%5Bsize%5D=1&filter%5Bstatus%5D=completed&sort=-created_at&page%5Bnumber%5D=1",
+            "label": "1",
+            "page": 1,
+            "active": true
+          },
+          {
+            "url": "http://service.example/api/v1/results?page%5Bsize%5D=1&filter%5Bstatus%5D=completed&sort=-created_at&page%5Bnumber%5D=2",
+            "label": "2",
+            "page": 2,
+            "active": false
+          },
+          {
+            "url": "http://service.example/api/v1/results?page%5Bsize%5D=1&filter%5Bstatus%5D=completed&sort=-created_at&page%5Bnumber%5D=3",
+            "label": "3",
+            "page": 3,
+            "active": false
+          },
+          {
+            "url": "http://service.example/api/v1/results?page%5Bsize%5D=1&filter%5Bstatus%5D=completed&sort=-created_at&page%5Bnumber%5D=4",
+            "label": "4",
+            "page": 4,
+            "active": false
+          },
+          {
+            "url": "http://service.example/api/v1/results?page%5Bsize%5D=1&filter%5Bstatus%5D=completed&sort=-created_at&page%5Bnumber%5D=5",
+            "label": "5",
+            "page": 5,
+            "active": false
+          },
+          {
+            "url": "http://service.example/api/v1/results?page%5Bsize%5D=1&filter%5Bstatus%5D=completed&sort=-created_at&page%5Bnumber%5D=6",
+            "label": "6",
+            "page": 6,
+            "active": false
+          },
+          {
+            "url": "http://service.example/api/v1/results?page%5Bsize%5D=1&filter%5Bstatus%5D=completed&sort=-created_at&page%5Bnumber%5D=7",
+            "label": "7",
+            "page": 7,
+            "active": false
+          },
+          {
+            "url": "http://service.example/api/v1/results?page%5Bsize%5D=1&filter%5Bstatus%5D=completed&sort=-created_at&page%5Bnumber%5D=8",
+            "label": "8",
+            "page": 8,
+            "active": false
+          },
+          {
+            "url": "http://service.example/api/v1/results?page%5Bsize%5D=1&filter%5Bstatus%5D=completed&sort=-created_at&page%5Bnumber%5D=9",
+            "label": "9",
+            "page": 9,
+            "active": false
+          },
+          {
+            "url": "http://service.example/api/v1/results?page%5Bsize%5D=1&filter%5Bstatus%5D=completed&sort=-created_at&page%5Bnumber%5D=10",
+            "label": "10",
+            "page": 10,
+            "active": false
+          },
+          {
+            "url": null,
+            "label": "...",
+            "active": false
+          },
+          {
+            "url": "http://service.example/api/v1/results?page%5Bsize%5D=1&filter%5Bstatus%5D=completed&sort=-created_at&page%5Bnumber%5D=26",
+            "label": "26",
+            "page": 26,
+            "active": false
+          },
+          {
+            "url": "http://service.example/api/v1/results?page%5Bsize%5D=1&filter%5Bstatus%5D=completed&sort=-created_at&page%5Bnumber%5D=27",
+            "label": "27",
+            "page": 27,
+            "active": false
+          },
+          {
+            "url": "http://service.example/api/v1/results?page%5Bsize%5D=1&filter%5Bstatus%5D=completed&sort=-created_at&page%5Bnumber%5D=2",
+            "label": "Next &raquo;",
+            "page": 2,
+            "active": false
+          }
+        ],
+        "path": "http://service.example/api/v1/results",
+        "per_page": 1,
+        "to": 1,
+        "total": 27
+      }
+    },
+    "GET /api/v1/results?filter[status]=failed&page[number]=1&page[size]=1&sort=-created_at": {
+      "data": [
+        {
+          "id": 31,
+          "service": "ookla",
+          "ping": null,
+          "download": null,
+          "upload": null,
+          "download_bytes": null,
+          "upload_bytes": null,
+          "benchmarks": null,
+          "healthy": null,
+          "status": "failed",
+          "scheduled": true,
+          "dispatched_by": 1,
+          "comments": null,
+          "data": {
+            "server": {
+              "id": null
+            },
+            "type": "log",
+            "level": "error",
+            "message": "Failed to connect to hostname \"icanhazip.com\". Error received \"unknownError\". HTTP fallback also failed."
+          },
+          "created_at": "2027-01-01 11:44:12",
+          "updated_at": "2027-01-01 11:44:19"
+        }
+      ],
+      "links": {
+        "first": "http://service.example/api/v1/results?page%5Bsize%5D=1&filter%5Bstatus%5D=failed&sort=-created_at&page%5Bnumber%5D=1",
+        "last": "http://service.example/api/v1/results?page%5Bsize%5D=1&filter%5Bstatus%5D=failed&sort=-created_at&page%5Bnumber%5D=4",
+        "prev": null,
+        "next": "http://service.example/api/v1/results?page%5Bsize%5D=1&filter%5Bstatus%5D=failed&sort=-created_at&page%5Bnumber%5D=2"
+      },
+      "meta": {
+        "current_page": 1,
+        "from": 1,
+        "last_page": 4,
+        "links": [
+          {
+            "url": null,
+            "label": "&laquo; Previous",
+            "page": null,
+            "active": false
+          },
+          {
+            "url": "http://service.example/api/v1/results?page%5Bsize%5D=1&filter%5Bstatus%5D=failed&sort=-created_at&page%5Bnumber%5D=1",
+            "label": "1",
+            "page": 1,
+            "active": true
+          },
+          {
+            "url": "http://service.example/api/v1/results?page%5Bsize%5D=1&filter%5Bstatus%5D=failed&sort=-created_at&page%5Bnumber%5D=2",
+            "label": "2",
+            "page": 2,
+            "active": false
+          },
+          {
+            "url": "http://service.example/api/v1/results?page%5Bsize%5D=1&filter%5Bstatus%5D=failed&sort=-created_at&page%5Bnumber%5D=3",
+            "label": "3",
+            "page": 3,
+            "active": false
+          },
+          {
+            "url": "http://service.example/api/v1/results?page%5Bsize%5D=1&filter%5Bstatus%5D=failed&sort=-created_at&page%5Bnumber%5D=4",
+            "label": "4",
+            "page": 4,
+            "active": false
+          },
+          {
+            "url": "http://service.example/api/v1/results?page%5Bsize%5D=1&filter%5Bstatus%5D=failed&sort=-created_at&page%5Bnumber%5D=2",
+            "label": "Next &raquo;",
+            "page": 2,
+            "active": false
+          }
+        ],
+        "path": "http://service.example/api/v1/results",
+        "per_page": 1,
+        "to": 1,
+        "total": 4
+      }
+    }
+  }
+}

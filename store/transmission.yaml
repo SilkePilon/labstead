@@ -1,0 +1,21 @@
+name: Transmission
+what: Small download client for torrents
+group: Media
+link: https://transmissionbt.com
+docs: [https://github.com/linuxserver/docker-transmission]
+memory: 256 MB
+processors: [amd64, arm64]
+services:
+  app:
+    use: linuxserver
+    image: lscr.io/linuxserver/transmission:4.1.5
+    web: 9091
+    open: { torrents: { port: 51413, protocol: both, label: Torrent port, fixed: true } }
+    data: { config: /config }
+    folders: { downloads: /downloads }
+    variables: { USER: admin, PASS: "{secret.admin}" }
+secrets:
+  admin: { label: Password, length: 20, what: The name to sign in with is admin }
+folders:
+  downloads: { label: Download folder, like: downloads }
+offers: [download-client]

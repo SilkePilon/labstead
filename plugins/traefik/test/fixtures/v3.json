@@ -1,0 +1,618 @@
+{
+  "about": "Traefik, recorded 2027-01-01",
+  "calls": {
+    "GET /api/version": {
+      "Version": "3.8.3",
+      "Codename": "salers",
+      "startDate": "2027-01-01T09:06:56.557918214Z"
+    },
+    "GET /api/rawdata": {
+      "routers": {
+        "api@internal": {
+          "entryPoints": [
+            "traefik"
+          ],
+          "service": "api@internal",
+          "rule": "PathPrefix(`/api`)",
+          "ruleSyntax": "default",
+          "priority": 9223372036854776000,
+          "observability": {
+            "accessLogs": true,
+            "metrics": true,
+            "tracing": true,
+            "traceVerbosity": "minimal"
+          },
+          "status": "enabled",
+          "using": [
+            "traefik"
+          ]
+        },
+        "broken@file": {
+          "entryPoints": [
+            "web"
+          ],
+          "service": "nowhere",
+          "rule": "Host(`broken.home.example`)",
+          "priority": 27,
+          "observability": {
+            "accessLogs": true,
+            "metrics": true,
+            "tracing": true,
+            "traceVerbosity": "minimal"
+          },
+          "error": [
+            "the service \"nowhere@file\" does not exist"
+          ],
+          "status": "disabled",
+          "using": [
+            "web"
+          ]
+        },
+        "dashboard@internal": {
+          "entryPoints": [
+            "traefik"
+          ],
+          "middlewares": [
+            "dashboard_redirect@internal",
+            "dashboard_stripprefix@internal"
+          ],
+          "service": "dashboard@internal",
+          "rule": "PathPrefix(`/`)",
+          "ruleSyntax": "default",
+          "priority": 9223372036854776000,
+          "observability": {
+            "accessLogs": true,
+            "metrics": true,
+            "tracing": true,
+            "traceVerbosity": "minimal"
+          },
+          "status": "enabled",
+          "using": [
+            "traefik"
+          ]
+        },
+        "dead@file": {
+          "entryPoints": [
+            "web"
+          ],
+          "service": "dead",
+          "rule": "Host(`dead.home.example`)",
+          "priority": 25,
+          "observability": {
+            "accessLogs": true,
+            "metrics": true,
+            "tracing": true,
+            "traceVerbosity": "minimal"
+          },
+          "status": "enabled",
+          "using": [
+            "web"
+          ]
+        },
+        "guarded@file": {
+          "entryPoints": [
+            "web"
+          ],
+          "middlewares": [
+            "login@file"
+          ],
+          "service": "api@internal",
+          "rule": "PathPrefix(`/api`)",
+          "priority": 18,
+          "observability": {
+            "accessLogs": true,
+            "metrics": true,
+            "tracing": true,
+            "traceVerbosity": "minimal"
+          },
+          "status": "enabled",
+          "using": [
+            "web"
+          ]
+        },
+        "photos@file": {
+          "entryPoints": [
+            "websecure"
+          ],
+          "middlewares": [
+            "login@file"
+          ],
+          "service": "web",
+          "rule": "Host(`photos.home.example`)",
+          "priority": 27,
+          "tls": {},
+          "observability": {
+            "accessLogs": true,
+            "metrics": true,
+            "tracing": true,
+            "traceVerbosity": "minimal"
+          },
+          "status": "enabled",
+          "using": [
+            "websecure"
+          ]
+        },
+        "ping@internal": {
+          "entryPoints": [
+            "traefik"
+          ],
+          "service": "ping@internal",
+          "rule": "PathPrefix(`/ping`)",
+          "ruleSyntax": "default",
+          "priority": 9223372036854776000,
+          "observability": {
+            "accessLogs": true,
+            "metrics": true,
+            "tracing": true,
+            "traceVerbosity": "minimal"
+          },
+          "status": "enabled",
+          "using": [
+            "traefik"
+          ]
+        },
+        "prometheus@internal": {
+          "entryPoints": [
+            "traefik"
+          ],
+          "service": "prometheus@internal",
+          "rule": "PathPrefix(`/metrics`)",
+          "ruleSyntax": "default",
+          "priority": 9223372036854776000,
+          "observability": {
+            "accessLogs": true,
+            "metrics": true,
+            "tracing": true,
+            "traceVerbosity": "minimal"
+          },
+          "status": "enabled",
+          "using": [
+            "traefik"
+          ]
+        },
+        "secured@file": {
+          "entryPoints": [
+            "web"
+          ],
+          "middlewares": [
+            "login@file"
+          ],
+          "service": "api@internal",
+          "rule": "Host(`api.home.example`)",
+          "priority": 24,
+          "observability": {
+            "accessLogs": true,
+            "metrics": true,
+            "tracing": true,
+            "traceVerbosity": "minimal"
+          },
+          "status": "enabled",
+          "using": [
+            "web"
+          ]
+        },
+        "shop@file": {
+          "entryPoints": [
+            "web"
+          ],
+          "middlewares": [
+            "safe@file"
+          ],
+          "service": "half",
+          "rule": "Host(`shop.home.example`) && PathPrefix(`/api`)",
+          "priority": 47,
+          "observability": {
+            "accessLogs": true,
+            "metrics": true,
+            "tracing": true,
+            "traceVerbosity": "minimal"
+          },
+          "status": "enabled",
+          "using": [
+            "web"
+          ]
+        },
+        "websecure-shop@file": {
+          "entryPoints": [
+            "websecure"
+          ],
+          "middlewares": [
+            "safe@file"
+          ],
+          "service": "half",
+          "rule": "Host(`shop.home.example`) && PathPrefix(`/api`)",
+          "priority": 47,
+          "tls": {},
+          "observability": {
+            "accessLogs": true,
+            "metrics": true,
+            "tracing": true,
+            "traceVerbosity": "minimal"
+          },
+          "status": "enabled",
+          "using": [
+            "websecure"
+          ]
+        },
+        "wiki@file": {
+          "entryPoints": [
+            "web"
+          ],
+          "middlewares": [
+            "sso@file"
+          ],
+          "service": "web",
+          "rule": "Host(`wiki.home.example`) || Host(`docs.home.example`)",
+          "priority": 54,
+          "observability": {
+            "accessLogs": true,
+            "metrics": true,
+            "tracing": true,
+            "traceVerbosity": "minimal"
+          },
+          "status": "enabled",
+          "using": [
+            "web"
+          ]
+        }
+      },
+      "middlewares": {
+        "dashboard_redirect@internal": {
+          "redirectRegex": {
+            "regex": "^(http:\\/\\/(\\[[\\w:.]+\\]|[\\w\\._-]+)(:\\d+)?)\\/$",
+            "replacement": "${1}/dashboard/",
+            "permanent": true
+          },
+          "status": "enabled",
+          "usedBy": [
+            "dashboard@internal"
+          ]
+        },
+        "dashboard_stripprefix@internal": {
+          "stripPrefix": {
+            "prefixes": [
+              "/dashboard/",
+              "/dashboard"
+            ]
+          },
+          "status": "enabled",
+          "usedBy": [
+            "dashboard@internal"
+          ]
+        },
+        "headers@file": {
+          "headers": {
+            "frameDeny": true
+          },
+          "status": "enabled"
+        },
+        "login@file": {
+          "basicAuth": {
+            "users": [
+              "alex:removed"
+            ]
+          },
+          "status": "enabled",
+          "usedBy": [
+            "guarded@file",
+            "photos@file",
+            "secured@file"
+          ]
+        },
+        "safe@file": {
+          "chain": {
+            "middlewares": [
+              "headers@file",
+              "login@file"
+            ]
+          },
+          "status": "enabled",
+          "usedBy": [
+            "shop@file",
+            "websecure-shop@file"
+          ]
+        },
+        "sso@file": {
+          "forwardAuth": {
+            "address": "http://auth.home.example/",
+            "maxResponseBodySize": -1,
+            "maxBodySize": -1
+          },
+          "status": "enabled",
+          "usedBy": [
+            "wiki@file"
+          ]
+        }
+      },
+      "services": {
+        "api@internal": {
+          "status": "enabled",
+          "usedBy": [
+            "api@internal",
+            "guarded@file",
+            "secured@file"
+          ]
+        },
+        "dashboard@internal": {
+          "status": "enabled",
+          "usedBy": [
+            "dashboard@internal"
+          ]
+        },
+        "dead@file": {
+          "loadBalancer": {
+            "servers": [
+              {
+                "url": "http://gone.home.example:80"
+              }
+            ],
+            "strategy": "wrr",
+            "healthCheck": {
+              "mode": "http",
+              "path": "/",
+              "interval": "5s",
+              "timeout": "2s",
+              "followRedirects": true
+            },
+            "passHostHeader": true,
+            "responseForwarding": {
+              "flushInterval": "100ms"
+            }
+          },
+          "status": "enabled",
+          "usedBy": [
+            "dead@file"
+          ],
+          "serverStatus": {
+            "http://gone.home.example:80": "DOWN"
+          }
+        },
+        "half@file": {
+          "loadBalancer": {
+            "servers": [
+              {
+                "url": "http://web.home.example:80"
+              },
+              {
+                "url": "http://gone.home.example:80"
+              }
+            ],
+            "strategy": "wrr",
+            "healthCheck": {
+              "mode": "http",
+              "path": "/",
+              "interval": "5s",
+              "timeout": "2s",
+              "followRedirects": true
+            },
+            "passHostHeader": true,
+            "responseForwarding": {
+              "flushInterval": "100ms"
+            }
+          },
+          "status": "enabled",
+          "usedBy": [
+            "shop@file",
+            "websecure-shop@file"
+          ],
+          "serverStatus": {
+            "http://gone.home.example:80": "DOWN",
+            "http://web.home.example:80": "UP"
+          }
+        },
+        "noop@internal": {
+          "status": "enabled"
+        },
+        "ping@internal": {
+          "status": "enabled",
+          "usedBy": [
+            "ping@internal"
+          ]
+        },
+        "prometheus@internal": {
+          "status": "enabled",
+          "usedBy": [
+            "prometheus@internal"
+          ]
+        },
+        "web@file": {
+          "loadBalancer": {
+            "servers": [
+              {
+                "url": "http://web.home.example:80"
+              }
+            ],
+            "strategy": "wrr",
+            "passHostHeader": true,
+            "responseForwarding": {
+              "flushInterval": "100ms"
+            }
+          },
+          "status": "enabled",
+          "usedBy": [
+            "photos@file",
+            "wiki@file"
+          ],
+          "serverStatus": {
+            "http://web.home.example:80": "UP"
+          }
+        }
+      },
+      "tcpRouters": {
+        "db@file": {
+          "entryPoints": [
+            "postgres"
+          ],
+          "service": "db",
+          "rule": "HostSNI(`*`)",
+          "priority": -1,
+          "status": "enabled",
+          "using": [
+            "postgres"
+          ]
+        }
+      },
+      "tcpServices": {
+        "db@file": {
+          "loadBalancer": {
+            "servers": [
+              {
+                "address": "web.home.example:80"
+              }
+            ]
+          },
+          "status": "enabled",
+          "usedBy": [
+            "db@file"
+          ],
+          "serverStatus": {
+            "web.home.example:80": "UP"
+          }
+        }
+      }
+    },
+    "GET /api/entrypoints?per_page=100": [
+      {
+        "address": ":5432",
+        "transport": {
+          "lifeCycle": {
+            "graceTimeOut": "10s"
+          },
+          "respondingTimeouts": {
+            "readTimeout": "1m0s",
+            "idleTimeout": "3m0s"
+          }
+        },
+        "forwardedHeaders": {},
+        "http": {
+          "sanitizePath": true,
+          "maxHeaderBytes": 1048576,
+          "maxHeaderValueCount": 500
+        },
+        "http2": {
+          "maxConcurrentStreams": 250,
+          "maxDecoderHeaderTableSize": 4096,
+          "maxEncoderHeaderTableSize": 4096
+        },
+        "udp": {
+          "timeout": "3s"
+        },
+        "name": "postgres"
+      },
+      {
+        "address": ":8080",
+        "transport": {
+          "lifeCycle": {
+            "graceTimeOut": "10s"
+          },
+          "respondingTimeouts": {
+            "readTimeout": "1m0s",
+            "idleTimeout": "3m0s"
+          }
+        },
+        "forwardedHeaders": {},
+        "http": {
+          "sanitizePath": true,
+          "maxHeaderBytes": 1048576,
+          "maxHeaderValueCount": 500
+        },
+        "http2": {
+          "maxConcurrentStreams": 250,
+          "maxDecoderHeaderTableSize": 4096,
+          "maxEncoderHeaderTableSize": 4096
+        },
+        "udp": {
+          "timeout": "3s"
+        },
+        "name": "traefik"
+      },
+      {
+        "address": ":80",
+        "transport": {
+          "lifeCycle": {
+            "graceTimeOut": "10s"
+          },
+          "respondingTimeouts": {
+            "readTimeout": "1m0s",
+            "idleTimeout": "3m0s"
+          }
+        },
+        "forwardedHeaders": {},
+        "http": {
+          "sanitizePath": true,
+          "maxHeaderBytes": 1048576,
+          "maxHeaderValueCount": 500
+        },
+        "http2": {
+          "maxConcurrentStreams": 250,
+          "maxDecoderHeaderTableSize": 4096,
+          "maxEncoderHeaderTableSize": 4096
+        },
+        "udp": {
+          "timeout": "3s"
+        },
+        "name": "web"
+      },
+      {
+        "address": ":443",
+        "transport": {
+          "lifeCycle": {
+            "graceTimeOut": "10s"
+          },
+          "respondingTimeouts": {
+            "readTimeout": "1m0s",
+            "idleTimeout": "3m0s"
+          }
+        },
+        "forwardedHeaders": {},
+        "http": {
+          "tls": {},
+          "sanitizePath": true,
+          "maxHeaderBytes": 1048576,
+          "maxHeaderValueCount": 500
+        },
+        "http2": {
+          "maxConcurrentStreams": 250,
+          "maxDecoderHeaderTableSize": 4096,
+          "maxEncoderHeaderTableSize": 4096
+        },
+        "udp": {
+          "timeout": "3s"
+        },
+        "name": "websecure"
+      }
+    ],
+    "GET /metrics": {
+      "$status": 200,
+      "$headers": {
+        "content-type": "text/plain; version=0.0.4; charset=utf-8; escaping=underscores"
+      },
+      "$body": {
+        "$chunks": [
+          "# TYPE traefik_router_requests_total counter\ntraefik_router_requests_total{code=\"401\",method=\"GET\",protocol=\"http\",router=\"shop@file\",service=\"half@file\"} 1\ntraefik_router_requests_total{code=\"502\",method=\"GET\",protocol=\"http\",router=\"dead@file\",service=\"dead@file\"} 1\n# TYPE traefik_service_requests_total counter\ntraefik_service_requests_total{code=\"502\",method=\"GET\",protocol=\"http\",service=\"dead@file\"} 1\n"
+        ]
+      }
+    },
+    "GET /api/certificates?per_page=1000": [
+      {
+        "name": "0b9d7d9cc52e5850bfafc28e582ec2ad2f6cef4f2a7fef63d7229829d6bd8a05",
+        "sans": [
+          "*.home.example",
+          "photos.home.example"
+        ],
+        "notAfter": "2027-03-02T09:05:23Z",
+        "notBefore": "2027-01-01T09:05:23Z",
+        "serialNumber": "74158553523181452834381494889546963707757453036",
+        "commonName": "photos.home.example",
+        "issuerCN": "photos.home.example",
+        "version": "v3",
+        "keyType": "RSA",
+        "keySize": 2048,
+        "signatureAlgorithm": "SHA256-RSA",
+        "certFingerprint": "3e8b9c6ff13f5519dcacb98c667bb3cb5a0dbe8b7b5bfb31f6201108a8dd1f85",
+        "publicKeyFingerprint": "1250e480a5e1d86eefabdd2414422b033a7286e26f233e804903f7ac366e4725",
+        "status": "enabled"
+      }
+    ]
+  }
+}

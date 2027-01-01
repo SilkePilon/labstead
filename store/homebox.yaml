@@ -1,0 +1,18 @@
+name: Homebox
+what: List of everything in the house, with places and warranties
+group: Home
+link: https://homebox.software
+docs: [https://homebox.software/en/installation, https://github.com/sysadminsmedia/homebox]
+memory: 128 MB
+processors: [amd64, arm64]
+port: 3100
+services:
+  app:
+    image: ghcr.io/sysadminsmedia/homebox:0.27.1
+    web: 7745
+    data: { data: /data }
+    variables: { TZ: "{zone}", HBOX_AUTH_API_KEY_PEPPER: "{secret.keys}" }
+    health: { path: /api/v1/status }
+secrets: { keys: { length: 48 } }
+notes:
+  - The first page lets people register

@@ -1,0 +1,8 @@
+<Config>
+  <Port>8989</Port>
+  <ApiKey>@SONARR_API_KEY@</ApiKey>
+  <AuthenticationMethod>Forms</AuthenticationMethod>
+  <AuthenticationRequired>Enabled</AuthenticationRequired>
+  <AnalyticsEnabled>False</AnalyticsEnabled>
+  <LogLevel>info</LogLevel>
+</Config>

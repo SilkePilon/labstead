@@ -1,0 +1,27 @@
+- Media:
+    - Jellyfin:
+        href: http://media.home.example
+        icon: jellyfin.png
+        server: mini
+        container: jellyfin
+    - Sonarr:
+        href: http://mini:8989
+        icon: sonarr.png
+        server: mini
+        container: sonarr
+    - Radarr:
+        href: http://mini:7878
+        icon: radarr.png
+        server: mini
+        container: radarr
+- Network:
+    - Pi-hole:
+        href: http://mini:8081/admin
+        icon: pi-hole.png
+        server: mini
+        container: pihole
+    - Traefik:
+        href: http://mini:8080
+        icon: traefik.png
+        server: mini
+        container: traefik

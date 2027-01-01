@@ -1,0 +1,25 @@
+name: Mosquitto
+what: Messages between smart devices over MQTT
+group: Home
+link: https://mosquitto.org
+docs: [https://hub.docker.com/_/eclipse-mosquitto, https://mosquitto.org/man/mosquitto-conf-5.html]
+memory: 64 MB
+processors: [amd64, arm64, arm]
+services:
+  app:
+    image: public.ecr.aws/docker/library/eclipse-mosquitto:2.1.4-alpine
+    open: { messages: { port: 1883, label: Port } }
+    data: { config: /mosquitto/config, data: /mosquitto/data }
+    command:
+      - sh
+      - -c
+      - |
+        cd /mosquitto/config
+        [ -f mosquitto.conf ] || printf 'listener 1883\npersistence true\npersistence_location /mosquitto/data/\npassword_file /mosquitto/config/passwords\n' > mosquitto.conf
+        [ -f passwords ] || { mosquitto_passwd -b -c passwords home "$FIRST_PASSWORD" && chown mosquitto:mosquitto passwords; }
+        exec /usr/sbin/mosquitto -c mosquitto.conf
+    variables: { FIRST_PASSWORD: "{secret.home}" }
+    health: { port: 1883 }
+secrets:
+  home: { label: Password, length: 20, what: Devices sign in with the name home and this password }
+offers: [mqtt-broker]

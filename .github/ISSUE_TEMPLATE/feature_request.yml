@@ -1,0 +1,54 @@
+name: Feature request
+description: Suggest something new, or an improvement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: checkboxes
+    id: existing-request
+    attributes:
+      label: Before you start
+      options:
+        - label: I searched the [existing requests](https://github.com/SilkePilon/labstead/issues?q=label%3Aenhancement) and this is not there yet.
+          required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      multiple: true
+      options:
+        - Plugin for a new service
+        - Existing plugin
+        - Widgets and pages
+        - Updates
+        - Alerts
+        - Accounts and rights
+        - Assistant and MCP
+        - Installing Labstead
+        - Writing plugins
+        - Something else
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What you want to do
+      description: The problem, not the solution.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: How it could work
+    validations:
+      required: true
+
+  - type: textarea
+    id: api
+    attributes:
+      label: Documentation of the service
+      description: For a plugin, a link to the official API documentation.
+    validations:
+      required: false

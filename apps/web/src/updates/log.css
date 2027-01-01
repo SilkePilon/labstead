@@ -1,0 +1,84 @@
+.trail {
+  --trail-tall: min(300px, 46vh);
+}
+.trailed[data-small] .trail {
+  --trail-tall: 168px;
+}
+.trail-lines {
+  position: relative;
+  max-height: var(--trail-tall);
+  padding: 2px 0 6px;
+  overflow: hidden auto;
+  scrollbar-width: thin;
+  overflow-anchor: none;
+  --focus-outline-offset: -2px;
+}
+.trail-block {
+  padding: 0 16px;
+  content-visibility: auto;
+}
+.trail-lines p.trail-left.trail-wait {
+  padding: 9px 16px 3px;
+}
+.trail-lines p {
+  padding: 1px 0;
+  font-family: var(--mono);
+  font-size: 12px;
+  line-height: 17px;
+  color: var(--w75);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.trail-lines p:is(.warn, .error) {
+  margin: 0 -16px;
+  padding: 1px 16px;
+  color: var(--w90);
+}
+.trail-lines p.warn {
+  background: var(--slim-warn) -2px 0 / 18px 16px repeat-y;
+}
+.trail-lines p.error {
+  background: var(--slim-error) -2px 0 / 18px 16px repeat-y;
+}
+.trail-lines p[data-why] {
+  margin: 2px -16px;
+  padding: 3px 16px;
+  background-color: rgb(255 255 255 / 0.05);
+}
+.trail-lines p:is(.trail-part, .trail-left) {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0 3px;
+  font-family: inherit;
+  font-size: 12.5px;
+  color: var(--w55);
+}
+.trail-block:first-child > .trail-part:first-child {
+  padding-top: 3px;
+}
+.trail-foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 2px 8px 6px;
+}
+.trail-foot button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  height: 32px;
+  padding: 0 8px;
+  border-radius: 10px;
+  font-size: 12.5px;
+  color: var(--w55);
+  transition: color 0.16s var(--ease);
+}
+.trail-foot button:hover {
+  color: #fff;
+}
+@media (max-width: 760px) {
+  .trail-foot button {
+    height: 40px;
+  }
+}

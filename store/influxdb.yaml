@@ -1,0 +1,24 @@
+name: InfluxDB
+what: Database for numbers over time
+group: Metrics
+link: https://www.influxdata.com
+docs: [https://docs.influxdata.com/influxdb/v2/install/use-docker-compose/]
+memory: 512 MB
+processors: [amd64, arm64]
+services:
+  app:
+    image: public.ecr.aws/docker/library/influxdb:2.10.3-alpine
+    web: 8086
+    data: { data: { path: /var/lib/influxdb2, size: 20 GB }, config: /etc/influxdb2 }
+    variables:
+      DOCKER_INFLUXDB_INIT_MODE: setup
+      DOCKER_INFLUXDB_INIT_USERNAME: admin
+      DOCKER_INFLUXDB_INIT_PASSWORD: "{secret.admin}"
+      DOCKER_INFLUXDB_INIT_ADMIN_TOKEN: "{secret.token}"
+      DOCKER_INFLUXDB_INIT_ORG: home
+      DOCKER_INFLUXDB_INIT_BUCKET: home
+    health: { path: /health }
+secrets:
+  admin: { label: Password, length: 20, what: The name to sign in with is admin }
+  token: { length: 48 }
+offers: [metrics]

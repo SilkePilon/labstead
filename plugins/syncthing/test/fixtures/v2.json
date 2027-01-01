@@ -1,0 +1,590 @@
+{
+  "about": "Syncthing, recorded 2027-01-01",
+  "calls": {
+    "GET /rest/system/version": {
+      "arch": "amd64",
+      "codename": "Hafnium Hornet",
+      "container": true,
+      "date": "2026-12-26T06:32:02Z",
+      "extra": "",
+      "isBeta": false,
+      "isCandidate": false,
+      "isRelease": true,
+      "longVersion": "syncthing v2.2.0 \"Hafnium Hornet\" (go1.27.5 linux-amd64) root@buildkitsandbox 2026-12-26 06:32:02 UTC [modernc-sqlite, noupgrade]",
+      "os": "linux",
+      "stamp": "1798266722",
+      "tags": [
+        "modernc-sqlite",
+        "noupgrade"
+      ],
+      "user": "root",
+      "version": "v2.2.0"
+    },
+    "GET /rest/system/status": {
+      "alloc": 9828336,
+      "connectionServiceStatus": {
+        "quic://0.0.0.0:22000": {
+          "error": null,
+          "lanAddresses": [
+            "quic://0.0.0.0:22000",
+            "quic://service.example:22000"
+          ],
+          "wanAddresses": [
+            "quic://0.0.0.0:22000"
+          ]
+        },
+        "tcp://0.0.0.0:22000": {
+          "error": null,
+          "lanAddresses": [
+            "tcp://0.0.0.0:22000",
+            "tcp://service.example:22000"
+          ],
+          "wanAddresses": [
+            "tcp://0.0.0.0:0",
+            "tcp://0.0.0.0:22000"
+          ]
+        }
+      },
+      "cpuPercent": 0,
+      "goroutines": 85,
+      "guiAddressOverridden": true,
+      "guiAddressUsed": "[::]:8384",
+      "lastDialStatus": {
+        "tcp://192.0.2.1:22000": {
+          "when": "2027-01-01T09:05:52Z",
+          "error": null
+        }
+      },
+      "myID": "UVMNSLX-D5ZXWLX-XYLDNCU-PYBKNEC-JZ4XTIL-RVUJWDR-2HW2BJQ-FTNXOAA",
+      "pathSeparator": "/",
+      "startTime": "2027-01-01T09:04:35Z",
+      "sys": 28870936,
+      "tilde": "/config",
+      "uptime": 151,
+      "urVersionMax": 3
+    },
+    "GET /rest/config/devices/UVMNSLX-D5ZXWLX-XYLDNCU-PYBKNEC-JZ4XTIL-RVUJWDR-2HW2BJQ-FTNXOAA": {
+      "deviceID": "UVMNSLX-D5ZXWLX-XYLDNCU-PYBKNEC-JZ4XTIL-RVUJWDR-2HW2BJQ-FTNXOAA",
+      "name": "sync-a",
+      "addresses": [
+        "dynamic"
+      ],
+      "compression": "metadata",
+      "certName": "",
+      "introducer": false,
+      "skipIntroductionRemovals": false,
+      "introducedBy": "",
+      "paused": false,
+      "allowedNetworks": [],
+      "autoAcceptFolders": false,
+      "maxSendKbps": 0,
+      "maxRecvKbps": 0,
+      "ignoredFolders": [],
+      "maxRequestKiB": 0,
+      "untrusted": false,
+      "remoteGUIPort": 0,
+      "numConnections": 0,
+      "group": ""
+    },
+    "GET /rest/config/folders": [
+      {
+        "id": "documents",
+        "label": "documents",
+        "filesystemType": "basic",
+        "path": "/config/documents",
+        "type": "sendreceive",
+        "devices": [
+          {
+            "deviceID": "UVMNSLX-D5ZXWLX-XYLDNCU-PYBKNEC-JZ4XTIL-RVUJWDR-2HW2BJQ-FTNXOAA",
+            "introducedBy": "",
+            "encryptionPassword": ""
+          },
+          {
+            "deviceID": "7HOMFS6-L5IWZJQ-L4QKHEF-ERZI3AZ-IZTRVEC-7LZJWNQ-UAHKYZF-YB3N3QE",
+            "introducedBy": "",
+            "encryptionPassword": ""
+          }
+        ],
+        "group": "",
+        "rescanIntervalS": 3600,
+        "fsWatcherEnabled": true,
+        "fsWatcherDelayS": 10,
+        "fsWatcherTimeoutS": 0,
+        "ignorePerms": false,
+        "autoNormalize": true,
+        "minDiskFree": {
+          "value": 1,
+          "unit": "%"
+        },
+        "versioning": {
+          "type": "",
+          "params": {},
+          "cleanupIntervalS": 3600,
+          "fsPath": "",
+          "fsType": "basic"
+        },
+        "copiers": 0,
+        "pullerMaxPendingKiB": 0,
+        "hashers": 0,
+        "order": "random",
+        "ignoreDelete": false,
+        "scanProgressIntervalS": 0,
+        "pullerPauseS": 0,
+        "pullerDelayS": 1,
+        "maxConflicts": 10,
+        "disableSparseFiles": false,
+        "paused": false,
+        "markerName": ".stfolder",
+        "copyOwnershipFromParent": false,
+        "modTimeWindowS": 0,
+        "maxConcurrentWrites": 16,
+        "disableFsync": false,
+        "blockPullOrder": "standard",
+        "copyRangeMethod": "standard",
+        "caseSensitiveFS": false,
+        "junctionsAsDirs": false,
+        "syncOwnership": false,
+        "sendOwnership": false,
+        "syncXattrs": false,
+        "sendXattrs": false,
+        "blockIndexing": true,
+        "xattrFilter": {
+          "entries": [],
+          "maxSingleEntrySize": 1024,
+          "maxTotalSize": 4096
+        }
+      },
+      {
+        "id": "pictures",
+        "label": "pictures",
+        "filesystemType": "basic",
+        "path": "/config/pictures",
+        "type": "sendreceive",
+        "devices": [
+          {
+            "deviceID": "UVMNSLX-D5ZXWLX-XYLDNCU-PYBKNEC-JZ4XTIL-RVUJWDR-2HW2BJQ-FTNXOAA",
+            "introducedBy": "",
+            "encryptionPassword": ""
+          },
+          {
+            "deviceID": "7HOMFS6-L5IWZJQ-L4QKHEF-ERZI3AZ-IZTRVEC-7LZJWNQ-UAHKYZF-YB3N3QE",
+            "introducedBy": "",
+            "encryptionPassword": ""
+          }
+        ],
+        "group": "",
+        "rescanIntervalS": 3600,
+        "fsWatcherEnabled": true,
+        "fsWatcherDelayS": 10,
+        "fsWatcherTimeoutS": 0,
+        "ignorePerms": false,
+        "autoNormalize": true,
+        "minDiskFree": {
+          "value": 1,
+          "unit": "%"
+        },
+        "versioning": {
+          "type": "",
+          "params": {},
+          "cleanupIntervalS": 3600,
+          "fsPath": "",
+          "fsType": "basic"
+        },
+        "copiers": 0,
+        "pullerMaxPendingKiB": 0,
+        "hashers": 0,
+        "order": "random",
+        "ignoreDelete": false,
+        "scanProgressIntervalS": 0,
+        "pullerPauseS": 0,
+        "pullerDelayS": 1,
+        "maxConflicts": 10,
+        "disableSparseFiles": false,
+        "paused": false,
+        "markerName": ".stfolder",
+        "copyOwnershipFromParent": false,
+        "modTimeWindowS": 0,
+        "maxConcurrentWrites": 16,
+        "disableFsync": false,
+        "blockPullOrder": "standard",
+        "copyRangeMethod": "standard",
+        "caseSensitiveFS": false,
+        "junctionsAsDirs": false,
+        "syncOwnership": false,
+        "sendOwnership": false,
+        "syncXattrs": false,
+        "sendXattrs": false,
+        "blockIndexing": true,
+        "xattrFilter": {
+          "entries": [],
+          "maxSingleEntrySize": 1024,
+          "maxTotalSize": 4096
+        }
+      }
+    ],
+    "GET /rest/system/connections": {
+      "connections": {
+        "7HOMFS6-L5IWZJQ-L4QKHEF-ERZI3AZ-IZTRVEC-7LZJWNQ-UAHKYZF-YB3N3QE": {
+          "at": "2027-01-01T09:07:06Z",
+          "inBytesTotal": 30013279,
+          "outBytesTotal": 27653,
+          "startedAt": "2027-01-01T09:05:33Z",
+          "connected": true,
+          "paused": false,
+          "clientVersion": "v2.2.0",
+          "address": "192.0.2.1:22000",
+          "type": "tcp-client",
+          "isLocal": true,
+          "crypto": "TLS1.3-TLS_AES_128_GCM_SHA256",
+          "primary": {
+            "at": "2027-01-01T09:07:06Z",
+            "inBytesTotal": 9930,
+            "outBytesTotal": 10530,
+            "startedAt": "2027-01-01T09:05:33Z",
+            "address": "192.0.2.1:22000",
+            "type": "tcp-client",
+            "isLocal": true,
+            "crypto": "TLS1.3-TLS_AES_128_GCM_SHA256"
+          },
+          "secondary": [
+            {
+              "at": "2027-01-01T09:07:06Z",
+              "inBytesTotal": 15861543,
+              "outBytesTotal": 9090,
+              "startedAt": "2027-01-01T09:05:33Z",
+              "address": "192.0.2.1:35840",
+              "type": "tcp-server",
+              "isLocal": true,
+              "crypto": "TLS1.3-TLS_AES_128_GCM_SHA256"
+            },
+            {
+              "at": "2027-01-01T09:07:06Z",
+              "inBytesTotal": 14141806,
+              "outBytesTotal": 8033,
+              "startedAt": "2027-01-01T09:05:53Z",
+              "address": "192.0.2.1:22000",
+              "type": "tcp-client",
+              "isLocal": true,
+              "crypto": "TLS1.3-TLS_AES_128_GCM_SHA256"
+            }
+          ]
+        }
+      },
+      "total": {
+        "at": "2027-01-01T09:07:06Z",
+        "inBytesTotal": 30015181,
+        "outBytesTotal": 1028880
+      }
+    },
+    "GET /rest/stats/folder": {
+      "documents": {
+        "lastFile": {
+          "at": "2027-01-01T09:05:34Z",
+          "filename": "shared.txt",
+          "deleted": false
+        },
+        "lastScan": "2027-01-01T09:05:44Z"
+      },
+      "pictures": {
+        "lastFile": {
+          "at": "2027-01-01T09:06:26Z",
+          "filename": "big.bin",
+          "deleted": false
+        },
+        "lastScan": "2027-01-01T09:06:23Z"
+      }
+    },
+    "GET /rest/config/devices": [
+      {
+        "deviceID": "UVMNSLX-D5ZXWLX-XYLDNCU-PYBKNEC-JZ4XTIL-RVUJWDR-2HW2BJQ-FTNXOAA",
+        "name": "sync-a",
+        "addresses": [
+          "dynamic"
+        ],
+        "compression": "metadata",
+        "certName": "",
+        "introducer": false,
+        "skipIntroductionRemovals": false,
+        "introducedBy": "",
+        "paused": false,
+        "allowedNetworks": [],
+        "autoAcceptFolders": false,
+        "maxSendKbps": 0,
+        "maxRecvKbps": 0,
+        "ignoredFolders": [],
+        "maxRequestKiB": 0,
+        "untrusted": false,
+        "remoteGUIPort": 0,
+        "numConnections": 0,
+        "group": ""
+      },
+      {
+        "deviceID": "7HOMFS6-L5IWZJQ-L4QKHEF-ERZI3AZ-IZTRVEC-7LZJWNQ-UAHKYZF-YB3N3QE",
+        "name": "nas",
+        "addresses": [
+          "tcp://192.0.2.1:22000"
+        ],
+        "compression": "metadata",
+        "certName": "",
+        "introducer": false,
+        "skipIntroductionRemovals": false,
+        "introducedBy": "",
+        "paused": false,
+        "allowedNetworks": [],
+        "autoAcceptFolders": false,
+        "maxSendKbps": 0,
+        "maxRecvKbps": 0,
+        "ignoredFolders": [],
+        "maxRequestKiB": 0,
+        "untrusted": false,
+        "remoteGUIPort": 0,
+        "numConnections": 0,
+        "group": ""
+      }
+    ],
+    "GET /rest/stats/device": {
+      "7HOMFS6-L5IWZJQ-L4QKHEF-ERZI3AZ-IZTRVEC-7LZJWNQ-UAHKYZF-YB3N3QE": {
+        "lastSeen": "2027-01-01T09:07:06Z",
+        "lastConnectionDurationS": 12.213664117
+      },
+      "UVMNSLX-D5ZXWLX-XYLDNCU-PYBKNEC-JZ4XTIL-RVUJWDR-2HW2BJQ-FTNXOAA": {
+        "lastSeen": "1970-01-01T00:00:00Z",
+        "lastConnectionDurationS": 0
+      }
+    },
+    "GET /rest/events/disk?since=0&timeout=1": [
+      {
+        "id": 1,
+        "globalID": 29,
+        "time": "2027-01-01T09:04:37.347082083Z",
+        "type": "LocalChangeDetected",
+        "data": {
+          "action": "modified",
+          "folder": "documents",
+          "folderID": "documents",
+          "label": "documents",
+          "modifiedBy": "UVMNSLX",
+          "path": "1.bin",
+          "type": "file"
+        }
+      },
+      {
+        "id": 2,
+        "globalID": 30,
+        "time": "2027-01-01T09:04:37.347083131Z",
+        "type": "LocalChangeDetected",
+        "data": {
+          "action": "modified",
+          "folder": "documents",
+          "folderID": "documents",
+          "label": "documents",
+          "modifiedBy": "UVMNSLX",
+          "path": "2.bin",
+          "type": "file"
+        }
+      },
+      {
+        "id": 3,
+        "globalID": 31,
+        "time": "2027-01-01T09:04:37.347083418Z",
+        "type": "LocalChangeDetected",
+        "data": {
+          "action": "modified",
+          "folder": "documents",
+          "folderID": "documents",
+          "label": "documents",
+          "modifiedBy": "UVMNSLX",
+          "path": "3.bin",
+          "type": "file"
+        }
+      },
+      {
+        "id": 4,
+        "globalID": 32,
+        "time": "2027-01-01T09:04:37.347083651Z",
+        "type": "LocalChangeDetected",
+        "data": {
+          "action": "modified",
+          "folder": "documents",
+          "folderID": "documents",
+          "label": "documents",
+          "modifiedBy": "UVMNSLX",
+          "path": "4.bin",
+          "type": "file"
+        }
+      },
+      {
+        "id": 5,
+        "globalID": 33,
+        "time": "2027-01-01T09:04:37.347083876Z",
+        "type": "LocalChangeDetected",
+        "data": {
+          "action": "modified",
+          "folder": "documents",
+          "folderID": "documents",
+          "label": "documents",
+          "modifiedBy": "UVMNSLX",
+          "path": "5.bin",
+          "type": "file"
+        }
+      },
+      {
+        "id": 6,
+        "globalID": 34,
+        "time": "2027-01-01T09:04:37.347084059Z",
+        "type": "LocalChangeDetected",
+        "data": {
+          "action": "modified",
+          "folder": "documents",
+          "folderID": "documents",
+          "label": "documents",
+          "modifiedBy": "UVMNSLX",
+          "path": "notes.sync-conflict-20270101-090000-ABCDEFG.txt",
+          "type": "file"
+        }
+      },
+      {
+        "id": 7,
+        "globalID": 65,
+        "time": "2027-01-01T09:05:12.35512274Z",
+        "type": "LocalChangeDetected",
+        "data": {
+          "action": "modified",
+          "folder": "documents",
+          "folderID": "documents",
+          "label": "documents",
+          "modifiedBy": "UVMNSLX",
+          "path": "shared.txt",
+          "type": "file"
+        }
+      },
+      {
+        "id": 8,
+        "globalID": 87,
+        "time": "2027-01-01T09:05:34.42329427Z",
+        "type": "RemoteChangeDetected",
+        "data": {
+          "action": "modified",
+          "folder": "documents",
+          "folderID": "documents",
+          "label": "documents",
+          "modifiedBy": "7HOMFS6",
+          "path": "shared.txt",
+          "type": "file"
+        }
+      },
+      {
+        "id": 9,
+        "globalID": 96,
+        "time": "2027-01-01T09:05:34.425932728Z",
+        "type": "LocalChangeDetected",
+        "data": {
+          "action": "modified",
+          "folder": "documents",
+          "folderID": "documents",
+          "label": "documents",
+          "modifiedBy": "UVMNSLX",
+          "path": "shared.sync-conflict-20270101-090534-7HOMFS6.txt",
+          "type": "file"
+        }
+      },
+      {
+        "id": 10,
+        "globalID": 133,
+        "time": "2027-01-01T09:06:26.1694693Z",
+        "type": "RemoteChangeDetected",
+        "data": {
+          "action": "modified",
+          "folder": "pictures",
+          "folderID": "pictures",
+          "label": "pictures",
+          "modifiedBy": "7HOMFS6",
+          "path": "big.bin",
+          "type": "file"
+        }
+      }
+    ],
+    "GET /rest/db/status?folder=documents": {
+      "errors": 0,
+      "pullErrors": 0,
+      "invalid": "",
+      "globalFiles": 8,
+      "globalDirectories": 0,
+      "globalSymlinks": 0,
+      "globalDeleted": 0,
+      "globalBytes": 1000023,
+      "globalTotalItems": 8,
+      "localFiles": 8,
+      "localDirectories": 0,
+      "localSymlinks": 0,
+      "localDeleted": 0,
+      "localBytes": 1000023,
+      "localTotalItems": 8,
+      "needFiles": 0,
+      "needDirectories": 0,
+      "needSymlinks": 0,
+      "needDeletes": 0,
+      "needBytes": 0,
+      "needTotalItems": 0,
+      "receiveOnlyChangedFiles": 0,
+      "receiveOnlyChangedDirectories": 0,
+      "receiveOnlyChangedSymlinks": 0,
+      "receiveOnlyChangedDeletes": 0,
+      "receiveOnlyChangedBytes": 0,
+      "receiveOnlyTotalItems": 0,
+      "inSyncFiles": 8,
+      "inSyncBytes": 1000023,
+      "state": "idle",
+      "stateChanged": "2027-01-01T09:05:44Z",
+      "error": "",
+      "version": 16,
+      "sequence": 16,
+      "remoteSequence": {
+        "7HOMFS6-L5IWZJQ-L4QKHEF-ERZI3AZ-IZTRVEC-7LZJWNQ-UAHKYZF-YB3N3QE": 17
+      },
+      "ignorePatterns": false,
+      "watchError": ""
+    },
+    "GET /rest/db/status?folder=pictures": {
+      "errors": 0,
+      "pullErrors": 0,
+      "invalid": "",
+      "globalFiles": 1,
+      "globalDirectories": 0,
+      "globalSymlinks": 0,
+      "globalDeleted": 0,
+      "globalBytes": 30000000,
+      "globalTotalItems": 1,
+      "localFiles": 1,
+      "localDirectories": 0,
+      "localSymlinks": 0,
+      "localDeleted": 0,
+      "localBytes": 30000000,
+      "localTotalItems": 1,
+      "needFiles": 0,
+      "needDirectories": 0,
+      "needSymlinks": 0,
+      "needDeletes": 0,
+      "needBytes": 0,
+      "needTotalItems": 0,
+      "receiveOnlyChangedFiles": 0,
+      "receiveOnlyChangedDirectories": 0,
+      "receiveOnlyChangedSymlinks": 0,
+      "receiveOnlyChangedDeletes": 0,
+      "receiveOnlyChangedBytes": 0,
+      "receiveOnlyTotalItems": 0,
+      "inSyncFiles": 1,
+      "inSyncBytes": 30000000,
+      "state": "idle",
+      "stateChanged": "2027-01-01T09:06:26Z",
+      "error": "",
+      "version": 2,
+      "sequence": 2,
+      "remoteSequence": {
+        "7HOMFS6-L5IWZJQ-L4QKHEF-ERZI3AZ-IZTRVEC-7LZJWNQ-UAHKYZF-YB3N3QE": 1
+      },
+      "ignorePatterns": false,
+      "watchError": ""
+    }
+  }
+}

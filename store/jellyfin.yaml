@@ -1,0 +1,25 @@
+name: Jellyfin
+what: Films, series and music on every screen
+group: Media
+link: https://jellyfin.org
+docs: [https://jellyfin.org/docs/general/installation/container/]
+memory: 1 GB
+processors: [amd64, arm64]
+also: [lscr.io/linuxserver/jellyfin]
+services:
+  app:
+    image: ghcr.io/jellyfin/jellyfin:12.4
+    web: 8096
+    data: { config: /config, cache: { path: /cache, size: 20 GB } }
+    folders: { movies: { path: /media/movies, readOnly: true }, series: { path: /media/series, readOnly: true } }
+    devices: { gpu: /dev/dri }
+    variables: { TZ: "{zone}" }
+    health: { path: /health }
+folders:
+  movies: { label: Movie folder, like: movies }
+  series: { label: Series folder, like: series }
+devices:
+  gpu: { label: Video card, path: /dev/dri, optional: true, what: Converts video with the Intel or AMD graphics of the machine }
+offers: [media-server]
+notes:
+  - The first page asks for an account and the libraries. The folders are /media/movies and /media/series

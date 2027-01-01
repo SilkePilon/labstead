@@ -1,0 +1,171 @@
+{
+  "about": "Blocky, recorded 2027-01-01",
+  "calls": {
+    "GET /api/blocking/status": {
+      "enabled": true
+    },
+    "GET /api/stats": {
+      "$list": [
+        {
+          "byQueryType": {
+            "A": 5,
+            "AAAA": 4
+          },
+          "byResponseCode": {
+            "NOERROR": 9
+          },
+          "byResponseType": {
+            "BLOCKED": 7,
+            "CUSTOMDNS": 2
+          },
+          "cache": {
+            "entries": 0
+          },
+          "end": "2027-01-01T07:20:16.119920582Z",
+          "lists": {
+            "allowlist": {},
+            "denylist": {
+              "ads": 2
+            }
+          },
+          "perHour": [
+            {
+              "blocked": 7,
+              "cached": 0,
+              "filtered": 0,
+              "hour": "2027-01-01T07:00:00Z",
+              "queries": 9
+            }
+          ],
+          "start": "2027-01-01T07:16:22.277499943Z",
+          "summary": {
+            "avgResponseMs": 0,
+            "blocked": 7,
+            "cacheHitRate": 0,
+            "cached": 0,
+            "dropped": 0,
+            "errors": 0,
+            "filtered": 0,
+            "forwarded": 0,
+            "local": 2,
+            "queries": 9
+          },
+          "topBlockedDomains": [
+            {
+              "count": 5,
+              "name": "ads.example.com"
+            },
+            {
+              "count": 2,
+              "name": "tracker.example.net"
+            }
+          ],
+          "topClients": [
+            {
+              "count": 8,
+              "name": "service.example"
+            },
+            {
+              "count": 1,
+              "name": "192.0.2.1"
+            }
+          ],
+          "topDomains": [
+            {
+              "count": 5,
+              "name": "ads.example.com"
+            },
+            {
+              "count": 2,
+              "name": "home.example.com"
+            },
+            {
+              "count": 2,
+              "name": "tracker.example.net"
+            }
+          ]
+        },
+        {
+          "byQueryType": {
+            "A": 5,
+            "AAAA": 4
+          },
+          "byResponseCode": {
+            "NOERROR": 9
+          },
+          "byResponseType": {
+            "BLOCKED": 7,
+            "CUSTOMDNS": 2
+          },
+          "cache": {
+            "entries": 0
+          },
+          "end": "2027-01-01T07:20:16.125062546Z",
+          "lists": {
+            "allowlist": {},
+            "denylist": {
+              "ads": 2
+            }
+          },
+          "perHour": [
+            {
+              "blocked": 7,
+              "cached": 0,
+              "filtered": 0,
+              "hour": "2027-01-01T07:00:00Z",
+              "queries": 9
+            }
+          ],
+          "start": "2027-01-01T07:16:22.277499943Z",
+          "summary": {
+            "avgResponseMs": 0,
+            "blocked": 7,
+            "cacheHitRate": 0,
+            "cached": 0,
+            "dropped": 0,
+            "errors": 0,
+            "filtered": 0,
+            "forwarded": 0,
+            "local": 2,
+            "queries": 9
+          },
+          "topBlockedDomains": [
+            {
+              "count": 5,
+              "name": "ads.example.com"
+            },
+            {
+              "count": 2,
+              "name": "tracker.example.net"
+            }
+          ],
+          "topClients": [
+            {
+              "count": 8,
+              "name": "service.example"
+            },
+            {
+              "count": 1,
+              "name": "192.0.2.1"
+            }
+          ],
+          "topDomains": [
+            {
+              "count": 5,
+              "name": "ads.example.com"
+            },
+            {
+              "count": 2,
+              "name": "home.example.com"
+            },
+            {
+              "count": 2,
+              "name": "tracker.example.net"
+            }
+          ]
+        }
+      ]
+    },
+    "GET /": "<!DOCTYPE html>\n<html>\n<head>\n    <title>blocky</title>\n</head>\n<body>\n    <h1>blocky</h1>\n    <ul>\n    \n        <li><a href=\"/docs/openapi.yaml\">Rest API Documentation (OpenAPI)</a></li>\n    \n        <li><a href=\"/static/rapidoc.html\">Interactive Rest API Documentation (RapiDoc)</a></li>\n    \n        <li><a href=\"/docs/config.schema.json\">Configuration JSON Schema</a></li>\n    \n        <li><a href=\"/debug/\">Go Profiler</a></li>\n    \n        <li><a href=\"/metrics\">Prometheus endpoint</a></li>\n    \n    </ul>\n\n    <p><span class=\"small\">Version v0.39.0   Build time 20261223-123806</span></p>\n\n    <footer>\n        <p>Blocky is free and open source, built in spare time &mdash; if it's useful to you, please consider\n        <a href=\"https://0xERR0R.github.io/blocky/#support-blocky\" target=\"_blank\" rel=\"noopener noreferrer\">supporting its development</a> &#10084;</p>\n    </footer>\n    </body>\n</html>"
+  }
+}

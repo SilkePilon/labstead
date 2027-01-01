@@ -1,0 +1,24 @@
+name: Tdarr
+what: Converts a video library to save space
+group: Media
+link: https://tdarr.io
+docs: [https://docs.tdarr.io/docs/installation/docker/run-compose]
+memory: 2 GB
+processors: [amd64, arm64]
+services:
+  app:
+    use: linuxserver
+    image: ghcr.io/haveagitgat/tdarr:3.14.00
+    web: 8265
+    open: { nodes: { port: 8266, label: Port for other nodes } }
+    data: { server: /app/server, configs: /app/configs, logs: /app/logs, work: { path: /temp, size: 50 GB } }
+    folders: { movies: /media/movies, series: /media/series }
+    devices: { gpu: /dev/dri }
+    variables: { serverIP: 0.0.0.0, serverPort: 8266, webUIPort: 8265, internalNode: true, inContainer: true, nodeName: internal, auth: true }
+folders:
+  movies: { label: Movie folder, like: movies }
+  series: { label: Series folder, like: series }
+devices:
+  gpu: { label: Video card, path: /dev/dri, optional: true, what: Converts video with the Intel or AMD graphics of the machine }
+notes:
+  - Tdarr replaces files. Try it on a few files first

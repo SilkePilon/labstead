@@ -1,0 +1,56 @@
+{
+  "about": "Vaultwarden, recorded 2027-01-01",
+  "calls": {
+    "GET /api/config": {
+      "communication": null,
+      "environment": {
+        "api": "http://vault.home.example/api",
+        "cloudRegion": null,
+        "fillAssistRules": "https://fillassist.bitwarden.com",
+        "identity": "http://vault.home.example/identity",
+        "notifications": "http://vault.home.example/notifications",
+        "sso": "",
+        "vault": "http://vault.home.example"
+      },
+      "featureStates": {
+        "pm-19148-innovation-archive": true
+      },
+      "gitHash": "6ed6921c",
+      "object": "config",
+      "push": {
+        "pushTechnology": 0,
+        "vapidPublicKey": null
+      },
+      "server": {
+        "name": "Vaultwarden",
+        "url": "https://github.com/dani-garcia/vaultwarden"
+      },
+      "settings": {
+        "disableUserRegistration": false,
+        "suppressOnboardingInterstitials": false
+      },
+      "version": "2026.6.0"
+    },
+    "POST /admin": "<!DOCTYPE html><title>Vaultwarden Admin Panel</title>",
+    "GET /api/version": "1.37.5",
+    "GET /alive": "2027-01-01T09:08:37.712963Z",
+    "GET /admin/users": [
+      {
+        "_status": 1,
+        "userEnabled": true,
+        "twoFactorEnabled": false,
+        "lastActive": null,
+        "createdAt": "2027-01-01 03:43:20 +00:00",
+        "object": "profile"
+      },
+      {
+        "_status": 1,
+        "userEnabled": true,
+        "twoFactorEnabled": false,
+        "lastActive": null,
+        "createdAt": "2027-01-01 03:43:20 +00:00",
+        "object": "profile"
+      }
+    ]
+  }
+}

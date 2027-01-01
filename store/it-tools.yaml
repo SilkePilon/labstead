@@ -1,0 +1,12 @@
+name: IT Tools
+what: Small tools for developers, such as converters
+group: Other
+link: https://it-tools.tech
+docs: [https://github.com/CorentinTh/it-tools#self-host]
+memory: 64 MB
+processors: [amd64, arm64]
+port: 8091
+services:
+  app:
+    image: ghcr.io/corentinth/it-tools:2024.10.22-7ca5933
+    web: 80

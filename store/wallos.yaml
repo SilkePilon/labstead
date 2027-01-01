@@ -1,0 +1,18 @@
+name: Wallos
+what: Keeps track of subscriptions and what they cost
+group: Other
+link: https://wallosapp.com
+docs: [https://github.com/ellite/Wallos#docker-compose]
+memory: 128 MB
+processors: [amd64, arm64, arm]
+port: 8282
+also: [docker.io/bellamy/wallos]
+services:
+  app:
+    image: ghcr.io/ellite/wallos:6.2.1
+    web: 80
+    data: { database: /var/www/html/db, logos: /var/www/html/images/uploads/logos }
+    variables: { TZ: "{zone}" }
+    health: { path: /health.php }
+notes:
+  - The first page makes the account

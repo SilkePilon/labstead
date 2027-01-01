@@ -1,0 +1,62 @@
+{
+  "about": "Homebox, recorded 2027-01-01",
+  "calls": {
+    "GET /api/v1/status": {
+      "health": true,
+      "versions": null,
+      "title": "Homebox",
+      "message": "Track, Manage, and Organize your Things",
+      "build": {
+        "version": "v0.27.1",
+        "commit": "1fd28822634a3d5935c002d569559ef46530d4a0",
+        "buildTime": ""
+      },
+      "latest": {
+        "version": "",
+        "date": ""
+      },
+      "demo": false,
+      "allowRegistration": true,
+      "labelPrinting": false,
+      "oidc": {
+        "buttonText": "Sign in with OIDC",
+        "enabled": false,
+        "allowLocal": true
+      },
+      "telemetry": {
+        "enabled": false
+      }
+    },
+    "GET /api/v1/groups/statistics": {
+      "totalUsers": 1,
+      "totalItems": 2,
+      "totalLocations": 8,
+      "totalTags": 6,
+      "totalItemPrice": 0,
+      "totalWithWarranty": 1
+    },
+    "GET /api/v1/maintenance?status=scheduled": [
+      {
+        "id": "28de2d13-d412-4015-a027-29f66ba0bb02",
+        "completedDate": "",
+        "scheduledDate": "2026-12-30",
+        "name": "Clean the filter",
+        "description": "",
+        "cost": "0",
+        "itemName": "Washing machine",
+        "itemID": "32712885-f0ab-496e-a881-1b6e92fa3533"
+      },
+      {
+        "id": "ce8215ed-e60c-44f0-8b37-e7c747b1e8dd",
+        "completedDate": "",
+        "scheduledDate": "2027-01-06",
+        "name": "Descale",
+        "description": "",
+        "cost": "0",
+        "itemName": "Coffee machine",
+        "itemID": "8942e784-1020-4e87-83fc-a25f74748ea6"
+      }
+    ],
+    "GET /api/v1/entities/export": "HB.purchase_date,HB.warranty_expires,HB.sold_date,HB.import_ref,HB.parent_import_ref,HB.url,HB.name,HB.description,HB.notes,HB.purchase_from,HB.manufacturer,HB.model_number,HB.serial_number,HB.warranty_details,HB.sold_to,HB.sold_notes,HB.location,HB.tags,HB.asset_id,HB.quantity,HB.purchase_price,HB.sold_price,HB.archived,HB.insured,HB.lifetime_warranty\n,,,,,/location/075f76ec-b555-4e9e-a849-74b9eb1283ad,Living Room,,,,,,,,,,,,,1,0,0,false,false,false\n,,,,,/location/6f94097a-9d36-44c0-b476-4a5217141b71,Garage,,,,,,,,,,,,,1,0,0,false,false,false\n,,,,,/location/d7d90369-91e5-4390-ba21-aaa9d92aca0e,Kitchen,,,,,,,,,,,,,1,0,0,false,false,false\n,,,,,/location/78d24a85-c494-46d9-80d3-8802a2bec80c,Bedroom,,,,,,,,,,,,,1,0,0,false,false,false\n,,,,,/location/8d5f61a1-4d56-4853-9917-e3fe3a50e3e3,Bathroom,,,,,,,,,,,,,1,0,0,false,false,false\n,,,,,/location/5949fd03-77cb-4a12-8c63-c2432509c625,Office,,,,,,,,,,,,,1,0,0,false,false,false\n,,,,,/location/e5856ad7-26ab-449c-bdc7-c45c332312f9,Attic,,,,,,,,,,,,,1,0,0,false,false,false\n,,,,,/location/9b6ba326-b6c9-41f5-9a20-8778b1949de5,Basement,,,,,,,,,,,,,1,0,0,false,false,false\n,2027-01-21,,,,/item/32712885-f0ab-496e-a881-1b6e92fa3533,Washing machine,,,,,,,,,,Attic,,000-001,1,0,0,false,false,false\n,,,,,/item/8942e784-1020-4e87-83fc-a25f74748ea6,Coffee machine,,,,,,,,,,Attic,,000-002,1,0,0,false,false,false\n"
+  }
+}

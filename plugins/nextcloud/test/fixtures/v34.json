@@ -1,0 +1,1175 @@
+{
+  "about": "Nextcloud, recorded 2027-01-01",
+  "calls": {
+    "GET /status.php": {
+      "installed": true,
+      "maintenance": false,
+      "needsDbUpgrade": false,
+      "version": "192.0.2.1",
+      "versionstring": "34.0.6",
+      "edition": "",
+      "productname": "Nextcloud",
+      "extendedSupport": false
+    },
+    "GET /ocs/v2.php/cloud/user?format=json": {
+      "ocs": {
+        "meta": {
+          "status": "ok",
+          "statuscode": 200,
+          "message": "OK"
+        },
+        "data": {
+          "enabled": true,
+          "storageLocation": "/var/www/html/data/alex",
+          "id": "alex",
+          "firstLoginTimestamp": 1798793909,
+          "lastLoginTimestamp": 1798794055,
+          "lastLogin": 1798794055000,
+          "backend": "Database",
+          "subadmin": [],
+          "quota": {
+            "free": -3,
+            "used": 65574540,
+            "total": -3,
+            "relative": 0,
+            "quota": -3
+          },
+          "manager": "",
+          "avatarScope": "v2-federated",
+          "email": null,
+          "emailScope": "v2-federated",
+          "additional_mail": [],
+          "additional_mailScope": [],
+          "displayname": "Alex",
+          "display-name": "alex",
+          "displaynameScope": "v2-federated",
+          "phone": "",
+          "phoneScope": "v2-local",
+          "address": "",
+          "addressScope": "v2-local",
+          "website": "",
+          "websiteScope": "v2-local",
+          "twitter": "",
+          "twitterScope": "v2-local",
+          "bluesky": "",
+          "blueskyScope": "v2-local",
+          "fediverse": "",
+          "fediverseScope": "v2-local",
+          "organisation": "",
+          "organisationScope": "v2-local",
+          "role": "",
+          "roleScope": "v2-local",
+          "headline": "",
+          "headlineScope": "v2-local",
+          "biography": "",
+          "biographyScope": "v2-local",
+          "profile_enabled": "1",
+          "profile_enabledScope": "v2-local",
+          "pronouns": "",
+          "pronounsScope": "v2-federated",
+          "groups": [
+            "admin"
+          ],
+          "language": "en",
+          "locale": "",
+          "timezone": "",
+          "notify_email": null,
+          "backendCapabilities": {
+            "setDisplayName": true,
+            "setPassword": true
+          }
+        }
+      }
+    },
+    "GET /ocs/v2.php/apps/serverinfo/api/v1/info?format=json&skipApps=true&skipUpdate=true": {
+      "$list": [
+        {
+          "ocs": {
+            "meta": {
+              "status": "ok",
+              "statuscode": 200,
+              "message": "OK"
+            },
+            "data": {
+              "nextcloud": {
+                "system": {
+                  "version": "192.0.2.1",
+                  "theme": "none",
+                  "enable_avatars": "yes",
+                  "enable_previews": "yes",
+                  "memcache.local": "\\OC\\Memcache\\APCu",
+                  "memcache.distributed": "none",
+                  "filelocking.enabled": "yes",
+                  "memcache.locking": "none",
+                  "debug": "no",
+                  "freespace": 274027692032,
+                  "cpuload": [
+                    3.3720703125,
+                    2.775390625,
+                    2.8544921875
+                  ],
+                  "cpunum": 32,
+                  "mem_total": 32533504,
+                  "mem_free": 15442944,
+                  "swap_total": 18873344,
+                  "swap_free": 11111424
+                },
+                "storage": {
+                  "num_users": 1,
+                  "num_disabled_users": 0,
+                  "num_files": 80,
+                  "num_storages": 2,
+                  "num_storages_local": 1,
+                  "num_storages_home": 1,
+                  "num_storages_other": 0,
+                  "size_appdata_storage": 0,
+                  "num_files_appdata": 9
+                },
+                "shares": {
+                  "num_shares": 0,
+                  "num_shares_user": 0,
+                  "num_shares_groups": 0,
+                  "num_shares_link": 0,
+                  "num_shares_mail": 0,
+                  "num_shares_room": 0,
+                  "num_shares_link_no_password": 0,
+                  "num_fed_shares_sent": 0,
+                  "num_fed_shares_received": 0
+                }
+              },
+              "server": {
+                "webserver": "Apache/2.4.71 (Debian)",
+                "php": {
+                  "version": "8.5.13",
+                  "memory_limit": 536870912,
+                  "max_execution_time": 3600,
+                  "upload_max_filesize": 536870912,
+                  "opcache_revalidate_freq": 60,
+                  "opcache": {
+                    "opcache_enabled": true,
+                    "cache_full": false,
+                    "restart_pending": false,
+                    "restart_in_progress": false,
+                    "memory_usage": {
+                      "used_memory": 86235176,
+                      "free_memory": 47980624,
+                      "wasted_memory": 1928,
+                      "current_wasted_percentage": 0.001436471939086914
+                    },
+                    "interned_strings_usage": {
+                      "buffer_size": 33554432,
+                      "used_memory": 14171856,
+                      "free_memory": 19382576,
+                      "number_of_strings": 88807
+                    },
+                    "opcache_statistics": {
+                      "num_cached_scripts": 1807,
+                      "num_cached_keys": 3445,
+                      "max_cached_keys": 16229,
+                      "hits": 34496,
+                      "start_time": 1798793918,
+                      "last_restart_time": 0,
+                      "oom_restarts": 0,
+                      "hash_restarts": 0,
+                      "manual_restarts": 0,
+                      "misses": 1810,
+                      "blacklist_misses": 0,
+                      "blacklist_miss_ratio": 0,
+                      "opcache_hit_rate": 95.01459813804881
+                    },
+                    "jit": {
+                      "enabled": true,
+                      "on": true,
+                      "kind": 5,
+                      "opt_level": 5,
+                      "opt_flags": 6,
+                      "buffer_size": 8388592,
+                      "buffer_free": 7500294
+                    }
+                  },
+                  "apcu": {
+                    "cache": {
+                      "num_slots": 16411,
+                      "ttl": 0,
+                      "num_hits": 2667,
+                      "num_misses": 240,
+                      "num_inserts": 267,
+                      "num_entries": 184,
+                      "cleanups": 0,
+                      "defragmentations": 0,
+                      "expunges": 0,
+                      "start_time": 1798793918,
+                      "mem_size": 399232,
+                      "memory_type": "mmap"
+                    },
+                    "sma": {
+                      "num_seg": 1,
+                      "seg_size": 33554312,
+                      "avail_mem": 33017544
+                    }
+                  },
+                  "extensions": {
+                    "0": "core",
+                    "1": "date",
+                    "2": "lexbor",
+                    "3": "openssl",
+                    "4": "pcre",
+                    "5": "sqlite3",
+                    "6": "zlib",
+                    "7": "ctype",
+                    "8": "curl",
+                    "9": "uri",
+                    "10": "json",
+                    "11": "fileinfo",
+                    "12": "filter",
+                    "13": "hash",
+                    "14": "iconv",
+                    "15": "spl",
+                    "16": "mbstring",
+                    "17": "zend opcache",
+                    "18": "session",
+                    "19": "standard",
+                    "20": "pdo",
+                    "21": "pdo_sqlite",
+                    "22": "phar",
+                    "23": "posix",
+                    "24": "random",
+                    "25": "reflection",
+                    "26": "libxml",
+                    "27": "simplexml",
+                    "28": "tokenizer",
+                    "29": "dom",
+                    "30": "xml",
+                    "31": "xmlreader",
+                    "32": "xmlwriter",
+                    "33": "mysqlnd",
+                    "34": "apache2handler",
+                    "35": "apcu",
+                    "36": "bcmath",
+                    "37": "exif",
+                    "38": "ftp",
+                    "39": "gd",
+                    "40": "gmp",
+                    "41": "igbinary",
+                    "42": "imagick",
+                    "43": "intl",
+                    "44": "ldap",
+                    "45": "memcached",
+                    "46": "pcntl",
+                    "47": "pdo_mysql",
+                    "48": "pdo_pgsql",
+                    "49": "redis",
+                    "50": "sodium",
+                    "51": "sysvsem",
+                    "52": "zip"
+                  }
+                },
+                "fpm": false,
+                "database": {
+                  "type": "sqlite3",
+                  "version": "3.46.1",
+                  "size": "2162688"
+                }
+              },
+              "activeUsers": {
+                "last5minutes": 1,
+                "last1hour": 1,
+                "last24hours": 1,
+                "last7days": 1,
+                "last1month": 1,
+                "last3months": 1,
+                "last6months": 1,
+                "lastyear": 1,
+                "total": 1
+              }
+            }
+          }
+        },
+        {
+          "ocs": {
+            "meta": {
+              "status": "ok",
+              "statuscode": 200,
+              "message": "OK"
+            },
+            "data": {
+              "nextcloud": {
+                "system": {
+                  "version": "192.0.2.1",
+                  "theme": "none",
+                  "enable_avatars": "yes",
+                  "enable_previews": "yes",
+                  "memcache.local": "\\OC\\Memcache\\APCu",
+                  "memcache.distributed": "none",
+                  "filelocking.enabled": "yes",
+                  "memcache.locking": "none",
+                  "debug": "no",
+                  "freespace": 274027692032,
+                  "cpuload": [
+                    3.3720703125,
+                    2.775390625,
+                    2.8544921875
+                  ],
+                  "cpunum": 32,
+                  "mem_total": 32533504,
+                  "mem_free": 15388672,
+                  "swap_total": 18873344,
+                  "swap_free": 11111424
+                },
+                "storage": {
+                  "num_users": 1,
+                  "num_disabled_users": 0,
+                  "num_files": 80,
+                  "num_storages": 2,
+                  "num_storages_local": 1,
+                  "num_storages_home": 1,
+                  "num_storages_other": 0,
+                  "size_appdata_storage": 0,
+                  "num_files_appdata": 9
+                },
+                "shares": {
+                  "num_shares": 0,
+                  "num_shares_user": 0,
+                  "num_shares_groups": 0,
+                  "num_shares_link": 0,
+                  "num_shares_mail": 0,
+                  "num_shares_room": 0,
+                  "num_shares_link_no_password": 0,
+                  "num_fed_shares_sent": 0,
+                  "num_fed_shares_received": 0
+                }
+              },
+              "server": {
+                "webserver": "Apache/2.4.71 (Debian)",
+                "php": {
+                  "version": "8.5.13",
+                  "memory_limit": 536870912,
+                  "max_execution_time": 3600,
+                  "upload_max_filesize": 536870912,
+                  "opcache_revalidate_freq": 60,
+                  "opcache": {
+                    "opcache_enabled": true,
+                    "cache_full": false,
+                    "restart_pending": false,
+                    "restart_in_progress": false,
+                    "memory_usage": {
+                      "used_memory": 86235176,
+                      "free_memory": 47980624,
+                      "wasted_memory": 1928,
+                      "current_wasted_percentage": 0.001436471939086914
+                    },
+                    "interned_strings_usage": {
+                      "buffer_size": 33554432,
+                      "used_memory": 14171856,
+                      "free_memory": 19382576,
+                      "number_of_strings": 88807
+                    },
+                    "opcache_statistics": {
+                      "num_cached_scripts": 1807,
+                      "num_cached_keys": 3445,
+                      "max_cached_keys": 16229,
+                      "hits": 37413,
+                      "start_time": 1798793918,
+                      "last_restart_time": 0,
+                      "oom_restarts": 0,
+                      "hash_restarts": 0,
+                      "manual_restarts": 0,
+                      "misses": 1810,
+                      "blacklist_misses": 0,
+                      "blacklist_miss_ratio": 0,
+                      "opcache_hit_rate": 95.38536063024246
+                    },
+                    "jit": {
+                      "enabled": true,
+                      "on": true,
+                      "kind": 5,
+                      "opt_level": 5,
+                      "opt_flags": 6,
+                      "buffer_size": 8388592,
+                      "buffer_free": 7498326
+                    }
+                  },
+                  "apcu": {
+                    "cache": {
+                      "num_slots": 16411,
+                      "ttl": 0,
+                      "num_hits": 2895,
+                      "num_misses": 240,
+                      "num_inserts": 271,
+                      "num_entries": 184,
+                      "cleanups": 0,
+                      "defragmentations": 0,
+                      "expunges": 0,
+                      "start_time": 1798793918,
+                      "mem_size": 399232,
+                      "memory_type": "mmap"
+                    },
+                    "sma": {
+                      "num_seg": 1,
+                      "seg_size": 33554312,
+                      "avail_mem": 33017544
+                    }
+                  },
+                  "extensions": {
+                    "0": "core",
+                    "1": "date",
+                    "2": "lexbor",
+                    "3": "openssl",
+                    "4": "pcre",
+                    "5": "sqlite3",
+                    "6": "zlib",
+                    "7": "ctype",
+                    "8": "curl",
+                    "9": "uri",
+                    "10": "json",
+                    "11": "fileinfo",
+                    "12": "filter",
+                    "13": "hash",
+                    "14": "iconv",
+                    "15": "spl",
+                    "16": "mbstring",
+                    "17": "zend opcache",
+                    "18": "session",
+                    "19": "standard",
+                    "20": "pdo",
+                    "21": "pdo_sqlite",
+                    "22": "phar",
+                    "23": "posix",
+                    "24": "random",
+                    "25": "reflection",
+                    "26": "libxml",
+                    "27": "simplexml",
+                    "28": "tokenizer",
+                    "29": "dom",
+                    "30": "xml",
+                    "31": "xmlreader",
+                    "32": "xmlwriter",
+                    "33": "mysqlnd",
+                    "34": "apache2handler",
+                    "35": "apcu",
+                    "36": "bcmath",
+                    "37": "exif",
+                    "38": "ftp",
+                    "39": "gd",
+                    "40": "gmp",
+                    "41": "igbinary",
+                    "42": "imagick",
+                    "43": "intl",
+                    "44": "ldap",
+                    "45": "memcached",
+                    "46": "pcntl",
+                    "47": "pdo_mysql",
+                    "48": "pdo_pgsql",
+                    "49": "redis",
+                    "50": "sodium",
+                    "51": "sysvsem",
+                    "52": "zip"
+                  }
+                },
+                "fpm": false,
+                "database": {
+                  "type": "sqlite3",
+                  "version": "3.46.1",
+                  "size": "2162688"
+                }
+              },
+              "activeUsers": {
+                "last5minutes": 1,
+                "last1hour": 1,
+                "last24hours": 1,
+                "last7days": 1,
+                "last1month": 1,
+                "last3months": 1,
+                "last6months": 1,
+                "lastyear": 1,
+                "total": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "GET /ocs/v2.php/apps/serverinfo/api/v1/info?format=json&skipApps=false&skipUpdate=true": {
+      "ocs": {
+        "meta": {
+          "status": "ok",
+          "statuscode": 200,
+          "message": "OK"
+        },
+        "data": {
+          "nextcloud": {
+            "system": {
+              "version": "192.0.2.1",
+              "theme": "none",
+              "enable_avatars": "yes",
+              "enable_previews": "yes",
+              "memcache.local": "\\OC\\Memcache\\APCu",
+              "memcache.distributed": "none",
+              "filelocking.enabled": "yes",
+              "memcache.locking": "none",
+              "debug": "no",
+              "freespace": 274027692032,
+              "cpuload": [
+                3.3720703125,
+                2.775390625,
+                2.8544921875
+              ],
+              "cpunum": 32,
+              "mem_total": 32533504,
+              "mem_free": 15388672,
+              "swap_total": 18873344,
+              "swap_free": 11111424,
+              "apps": {
+                "num_installed": 50,
+                "num_updates_available": 0,
+                "app_updates": []
+              }
+            },
+            "storage": {
+              "num_users": 1,
+              "num_disabled_users": 0,
+              "num_files": 80,
+              "num_storages": 2,
+              "num_storages_local": 1,
+              "num_storages_home": 1,
+              "num_storages_other": 0,
+              "size_appdata_storage": 0,
+              "num_files_appdata": 9
+            },
+            "shares": {
+              "num_shares": 0,
+              "num_shares_user": 0,
+              "num_shares_groups": 0,
+              "num_shares_link": 0,
+              "num_shares_mail": 0,
+              "num_shares_room": 0,
+              "num_shares_link_no_password": 0,
+              "num_fed_shares_sent": 0,
+              "num_fed_shares_received": 0
+            }
+          },
+          "server": {
+            "webserver": "Apache/2.4.71 (Debian)",
+            "php": {
+              "version": "8.5.13",
+              "memory_limit": 536870912,
+              "max_execution_time": 3600,
+              "upload_max_filesize": 536870912,
+              "opcache_revalidate_freq": 60,
+              "opcache": {
+                "opcache_enabled": true,
+                "cache_full": false,
+                "restart_pending": false,
+                "restart_in_progress": false,
+                "memory_usage": {
+                  "used_memory": 86235176,
+                  "free_memory": 47980624,
+                  "wasted_memory": 1928,
+                  "current_wasted_percentage": 0.001436471939086914
+                },
+                "interned_strings_usage": {
+                  "buffer_size": 33554432,
+                  "used_memory": 14171856,
+                  "free_memory": 19382576,
+                  "number_of_strings": 88807
+                },
+                "opcache_statistics": {
+                  "num_cached_scripts": 1807,
+                  "num_cached_keys": 3445,
+                  "max_cached_keys": 16229,
+                  "hits": 37492,
+                  "start_time": 1798793918,
+                  "last_restart_time": 0,
+                  "oom_restarts": 0,
+                  "hash_restarts": 0,
+                  "manual_restarts": 0,
+                  "misses": 1810,
+                  "blacklist_misses": 0,
+                  "blacklist_miss_ratio": 0,
+                  "opcache_hit_rate": 95.394636405272
+                },
+                "jit": {
+                  "enabled": true,
+                  "on": true,
+                  "kind": 5,
+                  "opt_level": 5,
+                  "opt_flags": 6,
+                  "buffer_size": 8388592,
+                  "buffer_free": 7498326
+                }
+              },
+              "apcu": {
+                "cache": {
+                  "num_slots": 16411,
+                  "ttl": 0,
+                  "num_hits": 2895,
+                  "num_misses": 243,
+                  "num_inserts": 271,
+                  "num_entries": 184,
+                  "cleanups": 0,
+                  "defragmentations": 0,
+                  "expunges": 0,
+                  "start_time": 1798793918,
+                  "mem_size": 399232,
+                  "memory_type": "mmap"
+                },
+                "sma": {
+                  "num_seg": 1,
+                  "seg_size": 33554312,
+                  "avail_mem": 33017544
+                }
+              },
+              "extensions": {
+                "0": "core",
+                "1": "date",
+                "2": "lexbor",
+                "3": "openssl",
+                "4": "pcre",
+                "5": "sqlite3",
+                "6": "zlib",
+                "7": "ctype",
+                "8": "curl",
+                "9": "uri",
+                "10": "json",
+                "11": "fileinfo",
+                "12": "filter",
+                "13": "hash",
+                "14": "iconv",
+                "15": "spl",
+                "16": "mbstring",
+                "17": "zend opcache",
+                "18": "session",
+                "19": "standard",
+                "20": "pdo",
+                "21": "pdo_sqlite",
+                "22": "phar",
+                "23": "posix",
+                "24": "random",
+                "25": "reflection",
+                "26": "libxml",
+                "27": "simplexml",
+                "28": "tokenizer",
+                "29": "dom",
+                "30": "xml",
+                "31": "xmlreader",
+                "32": "xmlwriter",
+                "33": "mysqlnd",
+                "34": "apache2handler",
+                "35": "apcu",
+                "36": "bcmath",
+                "37": "exif",
+                "38": "ftp",
+                "39": "gd",
+                "40": "gmp",
+                "41": "igbinary",
+                "42": "imagick",
+                "43": "intl",
+                "44": "ldap",
+                "45": "memcached",
+                "46": "pcntl",
+                "47": "pdo_mysql",
+                "48": "pdo_pgsql",
+                "49": "redis",
+                "50": "sodium",
+                "51": "sysvsem",
+                "52": "zip"
+              }
+            },
+            "fpm": false,
+            "database": {
+              "type": "sqlite3",
+              "version": "3.46.1",
+              "size": "2162688"
+            }
+          },
+          "activeUsers": {
+            "last5minutes": 1,
+            "last1hour": 1,
+            "last24hours": 1,
+            "last7days": 1,
+            "last1month": 1,
+            "last3months": 1,
+            "last6months": 1,
+            "lastyear": 1,
+            "total": 1
+          }
+        }
+      }
+    },
+    "GET /settings/ajax/checksetup": {
+      "system": {
+        "OCA\\AppAPI\\SetupChecks\\DaemonCheck": {
+          "name": "AppAPI deploy daemon",
+          "severity": "info",
+          "description": "AppAPI default deploy daemon is not set. Please register a default deploy daemon in the settings to install External Apps (Ex-Apps).",
+          "descriptionParameters": null,
+          "linkToDoc": "https://docs.nextcloud.com/server/34/admin_manual/exapps_management/AppAPIAndExternalApps.html#setup-deploy-daemon"
+        },
+        "OCA\\AppAPI\\SetupChecks\\HarpVersionCheck": {
+          "name": "AppAPI HaRP version check",
+          "severity": "success",
+          "description": null,
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\FilesReminders\\SetupChecks\\NeedNotificationsApp": {
+          "name": "Files reminder",
+          "severity": "success",
+          "description": "The \"files_reminders\" app can work properly.",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\LogReader\\SetupChecks\\LogErrors": {
+          "name": "Errors in the log",
+          "severity": "warning",
+          "description": "9 errors in the logs since December 25, 2026, 9:01:45 AM",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\AllowedAdminRanges": {
+          "name": "Allowed admin IP ranges",
+          "severity": "success",
+          "description": "Admin IP filtering isn't applied.",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\BruteForceThrottler": {
+          "name": "Brute-force Throttle",
+          "severity": "success",
+          "description": "Your remote address \"192.0.2.2\" is not brute-force throttled.",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\CronErrors": {
+          "name": "Cron errors",
+          "severity": "success",
+          "description": "The last cron job ran without errors.",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\CronInfo": {
+          "name": "Cron last run",
+          "severity": "success",
+          "description": "Last background job execution ran seconds ago.",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\DebugMode": {
+          "name": "Debug mode",
+          "severity": "success",
+          "description": "Debug mode is disabled.",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\FileLocking": {
+          "name": "Transactional File Locking",
+          "severity": "info",
+          "description": "The database is used for transactional file locking. To enhance performance, please configure memcache, if available.",
+          "descriptionParameters": null,
+          "linkToDoc": "https://docs.nextcloud.com/server/34/go.php?to=admin-transactional-locking"
+        },
+        "OCA\\Settings\\SetupChecks\\MaintenanceWindowStart": {
+          "name": "Maintenance window start",
+          "severity": "warning",
+          "description": "Server has no maintenance window start time configured. This means resource intensive daily background jobs will also be executed during your main usage time. We recommend to set it to a time of low usage, so users are less impacted by the load caused from these heavy tasks.",
+          "descriptionParameters": null,
+          "linkToDoc": "https://docs.nextcloud.com/server/34/go.php?to=admin-background-jobs"
+        },
+        "OCA\\Settings\\SetupChecks\\MemcacheConfigured": {
+          "name": "Memcache",
+          "severity": "success",
+          "description": "Configured",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\MimeTypeMigrationAvailable": {
+          "name": "Mimetype migrations available",
+          "severity": "warning",
+          "description": "One or more mimetype migrations are available. Occasionally new mimetypes are added to better handle certain file types. Migrating the mimetypes take a long time on larger instances so this is not done automatically during upgrades. Use the command `occ maintenance:repair --include-expensive` to perform the migrations.",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\RepairSanitizeSystemTagsAvailable": {
+          "name": "Sanitize and merge duplicate system tags available",
+          "severity": "success",
+          "description": "None",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\SystemIs64bit": {
+          "name": "Architecture",
+          "severity": "success",
+          "description": "64-bit",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\TempSpaceAvailable": {
+          "name": "Temporary space available",
+          "severity": "success",
+          "description": "Temporary directory is correctly configured:\n- 255.2 GiB available in /tmp (PHP temporary directory)",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\PushService": {
+          "name": "Push service",
+          "severity": "success",
+          "description": "Free push service",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        }
+      },
+      "dav": {
+        "OCA\\DAV\\SetupChecks\\NeedsSystemAddressBookSync": {
+          "name": "DAV system address book",
+          "severity": "success",
+          "description": "No outstanding DAV system address book sync.",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\DAV\\SetupChecks\\SystemAddressBookSize": {
+          "name": "DAV system address book size",
+          "severity": "success",
+          "description": "The system address book is enabled and contains less than the configured limit of 5000 contacts",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        }
+      },
+      "network": {
+        "OCA\\DAV\\SetupChecks\\WebdavEndpoint": {
+          "name": "WebDAV endpoint",
+          "severity": "success",
+          "description": "Your web server is properly set up to allow file synchronization over WebDAV.",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\DataDirectoryProtected": {
+          "name": "Data directory protected",
+          "severity": "success",
+          "description": null,
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\InternetConnectivity": {
+          "name": "Internet connectivity",
+          "severity": "warning",
+          "description": "This server has no working internet connection: Multiple endpoints could not be reached. This means that some of the features like mounting external storage, notifications about updates or installation of third-party apps will not work. Accessing files remotely and sending of notification emails might not work, either. Establish a connection from this server to the internet to enjoy all features.",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\JavaScriptSourceMaps": {
+          "name": "JavaScript source map support",
+          "severity": "success",
+          "description": null,
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\JavaScriptModules": {
+          "name": "JavaScript modules support",
+          "severity": "success",
+          "description": null,
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\OcxProviders": {
+          "name": "OCS provider resolving",
+          "severity": "success",
+          "description": null,
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\WellKnownUrls": {
+          "name": ".well-known URLs",
+          "severity": "success",
+          "description": "Your server is correctly configured to serve `.well-known` URLs.",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\Woff2Loading": {
+          "name": "Font file loading",
+          "severity": "success",
+          "description": null,
+          "descriptionParameters": null,
+          "linkToDoc": null
+        }
+      },
+      "notifications": {
+        "OCA\\Notifications\\Settings\\SetupWarningOnRateLimitReached": {
+          "name": "Push notifications - Fair use policy",
+          "severity": "success",
+          "description": null,
+          "descriptionParameters": null,
+          "linkToDoc": null
+        }
+      },
+      "security": {
+        "OCA\\Settings\\SetupChecks\\AppDirsWithDifferentOwner": {
+          "name": "App directories owner",
+          "severity": "success",
+          "description": "App directories have the correct owner \"www-data\"",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\CheckUserCertificates": {
+          "name": "Old administration imported certificates",
+          "severity": "success",
+          "description": null,
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\CodeIntegrity": {
+          "name": "Code integrity",
+          "severity": "success",
+          "description": "No altered files",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\ForwardedForHeaders": {
+          "name": "Forwarded for headers",
+          "severity": "success",
+          "description": null,
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\HttpsUrlGeneration": {
+          "name": "HTTPS access and URLs",
+          "severity": "error",
+          "description": "Accessing site insecurely via HTTP. You are strongly advised to set up your server to require HTTPS instead. Without it some important web functionality like \"copy to clipboard\" or \"service workers\" will not work!",
+          "descriptionParameters": null,
+          "linkToDoc": "https://docs.nextcloud.com/server/34/go.php?to=admin-security"
+        },
+        "OCA\\Settings\\SetupChecks\\LegacySSEKeyFormat": {
+          "name": "Old server-side-encryption",
+          "severity": "success",
+          "description": "Disabled",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\PhpOutdated": {
+          "name": "PHP version",
+          "severity": "success",
+          "description": "You are currently running PHP 8.5.13.",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\RandomnessSecure": {
+          "name": "Random generator",
+          "severity": "success",
+          "description": "Secure",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\SecurityHeaders": {
+          "name": "HTTP headers",
+          "severity": "warning",
+          "description": "Some headers are not set correctly on your instance\n- The `Strict-Transport-Security` HTTP header is not set (should be at least `15552000` seconds). For enhanced security, it is recommended to enable HSTS.\n",
+          "descriptionParameters": [],
+          "linkToDoc": "https://docs.nextcloud.com/server/34/go.php?to=admin-security"
+        },
+        "OCA\\Settings\\SetupChecks\\TwoFactorConfiguration": {
+          "name": "Second factor configuration",
+          "severity": "info",
+          "description": "Second factor providers are available but two-factor authentication is not enforced.",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        }
+      },
+      "database": {
+        "OCA\\Settings\\SetupChecks\\DatabaseHasMissingColumns": {
+          "name": "Database missing columns",
+          "severity": "success",
+          "description": "None",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\DatabaseHasMissingIndices": {
+          "name": "Database missing indices",
+          "severity": "warning",
+          "description": "Detected some missing optional indices. Occasionally new indices are added (by Nextcloud or installed applications) to improve database performance. Adding indices can sometimes take awhile and temporarily hurt performance so this is not done automatically during upgrades. Once the indices are added, queries to those tables should be faster. Use the command `occ db:add-missing-indices` to add them.\nMissing indices:\n \"text_steps_doc_id_id_index\" in table \"text_steps\"",
+          "descriptionParameters": null,
+          "linkToDoc": "https://docs.nextcloud.com/server/34/go.php?to=admin-long-running-migration-steps"
+        },
+        "OCA\\Settings\\SetupChecks\\DatabaseHasMissingPrimaryKeys": {
+          "name": "Database missing primary keys",
+          "severity": "success",
+          "description": "None",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\DatabasePendingBigIntConversions": {
+          "name": "Database pending bigint migrations",
+          "severity": "success",
+          "description": "None",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\MysqlRowFormat": {
+          "name": "MySQL row format",
+          "severity": "success",
+          "description": "You are not using MySQL",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\MysqlUnicodeSupport": {
+          "name": "MySQL Unicode support",
+          "severity": "success",
+          "description": "You are not using MySQL",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\SchedulingTableSize": {
+          "name": "Scheduling objects table size",
+          "severity": "success",
+          "description": "Scheduling objects table size is within acceptable range.",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\SupportedDatabase": {
+          "name": "Database version",
+          "severity": "warning",
+          "description": "SQLite is currently being used as the backend database. For larger installations we recommend that you switch to a different database backend. This is particularly recommended when using the desktop client for file synchronisation. To migrate to another database use the command line tool: \"occ db:convert-type\".",
+          "descriptionParameters": null,
+          "linkToDoc": "https://docs.nextcloud.com/server/34/go.php?to=admin-db-conversion"
+        },
+        "OCA\\Settings\\SetupChecks\\TransactionIsolation": {
+          "name": "Database transaction isolation level",
+          "severity": "success",
+          "description": null,
+          "descriptionParameters": null,
+          "linkToDoc": null
+        }
+      },
+      "config": {
+        "OCA\\Settings\\SetupChecks\\DefaultPhoneRegionSet": {
+          "name": "Default phone region",
+          "severity": "info",
+          "description": "Your installation has no default phone region set. This is required to validate phone numbers in the profile settings without a country code. To allow numbers without a country code, please add \"default_phone_region\" with the respective ISO 3166-1 code of the region to your config file.",
+          "descriptionParameters": null,
+          "linkToDoc": "https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2#Officially_assigned_code_elements"
+        },
+        "OCA\\Settings\\SetupChecks\\EmailTestSuccessful": {
+          "name": "Email test",
+          "severity": "info",
+          "description": "You have not set or verified your email server configuration, yet. Please head over to the \"Basic settings\" in order to set them. Afterwards, use the \"Send email\" button below the form to verify your settings.",
+          "descriptionParameters": null,
+          "linkToDoc": "https://docs.nextcloud.com/server/34/go.php?to=admin-email"
+        },
+        "OCA\\Settings\\SetupChecks\\OverwriteCliUrl": {
+          "name": "Overwrite CLI URL",
+          "severity": "success",
+          "description": "The \"overwrite.cli.url\" option in your config.php is set to \"http://localhost\" which is a correct URL. Suggested URL is \"http://service.example\".",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\ReadOnlyConfig": {
+          "name": "Configuration file access rights",
+          "severity": "success",
+          "description": "Nextcloud configuration file is writable",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\ServerIdConfig": {
+          "name": "Configuration server ID",
+          "severity": "info",
+          "description": "Server identifier isn’t configured. It is recommended if your Nextcloud instance is running on several PHP servers. Add a server ID in your configuration.",
+          "descriptionParameters": null,
+          "linkToDoc": "https://docs.nextcloud.com/server/34/go.php?to=admin-update"
+        }
+      },
+      "php": {
+        "OCA\\Settings\\SetupChecks\\PhpDefaultCharset": {
+          "name": "PHP default charset",
+          "severity": "success",
+          "description": "UTF-8",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\PhpDisabledFunctions": {
+          "name": "PHP set_time_limit",
+          "severity": "success",
+          "description": "The function is available.",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\PhpFreetypeSupport": {
+          "name": "Freetype",
+          "severity": "success",
+          "description": "Supported",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\PhpApcuConfig": {
+          "name": "PHP APCu configuration",
+          "severity": "success",
+          "description": null,
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\PhpGetEnv": {
+          "name": "PHP getenv",
+          "severity": "success",
+          "description": null,
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\PhpMemoryLimit": {
+          "name": "PHP memory limit",
+          "severity": "success",
+          "description": "512 MB",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\PhpModules": {
+          "name": "PHP modules",
+          "severity": "success",
+          "description": null,
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\PhpOpcacheSetup": {
+          "name": "PHP opcache",
+          "severity": "success",
+          "description": "Correctly configured",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\PhpOutputBuffering": {
+          "name": "PHP \"output_buffering\" option",
+          "severity": "success",
+          "description": "Disabled",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Theming\\SetupChecks\\PhpImagickModule": {
+          "name": "PHP Imagick module",
+          "severity": "success",
+          "description": null,
+          "descriptionParameters": null,
+          "linkToDoc": null
+        }
+      },
+      "ai": {
+        "OCA\\Settings\\SetupChecks\\TaskProcessingPickupSpeed": {
+          "name": "Task Processing pickup speed",
+          "severity": "success",
+          "description": "No scheduled tasks in the last 14 days.",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\TaskProcessingSuccessRate": {
+          "name": "Task Processing success rate",
+          "severity": "success",
+          "description": "No scheduled tasks in the last 14 days.",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        },
+        "OCA\\Settings\\SetupChecks\\TaskProcessingWorkerIsRunning": {
+          "name": "Task Processing worker status",
+          "severity": "success",
+          "description": "No scheduled tasks in the last 7 days.",
+          "descriptionParameters": null,
+          "linkToDoc": null
+        }
+      }
+    }
+  }
+}

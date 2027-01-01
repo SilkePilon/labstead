@@ -1,0 +1,13 @@
+name: BentoPDF
+what: PDF tools that work in the browser only
+group: Files
+link: https://bentopdf.com
+docs: [https://github.com/alam00000/bentopdf#readme]
+memory: 64 MB
+processors: [amd64, arm64]
+port: 8086
+services:
+  app:
+    image: ghcr.io/alam00000/bentopdf-simple:2.8.12
+    web: 8080
+also: [ghcr.io/alam00000/bentopdf, docker.io/bentopdfteam/bentopdf, docker.io/bentopdfteam/bentopdf-simple]

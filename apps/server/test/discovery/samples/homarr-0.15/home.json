@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 2,
+  "configProperties": { "name": "home" },
+  "categories": [{ "id": "cat-media", "position": 1, "name": "Media" }],
+  "wrappers": [{ "id": "default", "position": 0 }, { "id": "wrap-end", "position": 2 }],
+  "apps": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "name": "Jellyfin",
+      "url": "http://jellyfin:8096",
+      "behaviour": {
+        "externalUrl": "https://jellyfin.home.example",
+        "isOpeningNewTab": true,
+        "tooltipDescription": "Movies and series"
+      },
+      "network": { "enabledStatusChecker": true, "statusCodes": ["200", "301", "302"] },
+      "appearance": {
+        "iconUrl": "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons@master/png/jellyfin.png",
+        "appNameStatus": "normal",
+        "positionAppName": "column",
+        "lineClampAppName": 1,
+        "appNameFontSize": 16
+      },
+      "integration": {
+        "type": "jellyfin",
+        "properties": [
+          { "type": "private", "field": "username", "value": "alex", "isDefined": true },
+          { "type": "private", "field": "password", "value": "demo-password", "isDefined": true }
+        ]
+      },
+      "area": { "type": "category", "properties": { "id": "cat-media" } },
+      "shape": {
+        "lg": { "location": { "x": 0, "y": 0 }, "size": { "width": 2, "height": 2 } },
+        "md": { "location": { "x": 0, "y": 0 }, "size": { "width": 2, "height": 2 } },
+        "sm": { "location": { "x": 0, "y": 0 }, "size": { "width": 1, "height": 1 } }
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000002",
+      "name": "Sonarr",
+      "url": "http://sonarr:8989",
+      "behaviour": { "externalUrl": "https://sonarr.home.example", "isOpeningNewTab": true },
+      "network": { "enabledStatusChecker": false, "statusCodes": ["200"] },
+      "appearance": {
+        "iconUrl": "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons@master/png/sonarr.png",
+        "appNameStatus": "normal",
+        "positionAppName": "column",
+        "lineClampAppName": 1,
+        "appNameFontSize": 16
+      },
+      "integration": {
+        "type": "sonarr",
+        "properties": [
+          { "type": "private", "field": "apiKey", "value": "demo0000000000000000000000sonarr", "isDefined": true }
+        ]
+      },
+      "area": { "type": "category", "properties": { "id": "cat-media" } },
+      "shape": {
+        "lg": { "location": { "x": 2, "y": 0 }, "size": { "width": 2, "height": 2 } },
+        "md": { "location": { "x": 2, "y": 0 }, "size": { "width": 2, "height": 2 } },
+        "sm": { "location": { "x": 1, "y": 0 }, "size": { "width": 1, "height": 1 } }
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "name": "Router",
+      "url": "http://192.0.2.1",
+      "behaviour": { "externalUrl": "", "isOpeningNewTab": true },
+      "network": { "enabledStatusChecker": false, "statusCodes": ["200"] },
+      "appearance": {
+        "iconUrl": "/icons/router.png",
+        "appNameStatus": "hover",
+        "positionAppName": "column",
+        "lineClampAppName": 1,
+        "appNameFontSize": 16
+      },
+      "integration": { "type": null, "properties": [] },
+      "area": { "type": "wrapper", "properties": { "id": "wrap-end" } },
+      "shape": {
+        "lg": { "location": { "x": 0, "y": 0 }, "size": { "width": 1, "height": 1 } },
+        "md": { "location": { "x": 0, "y": 0 }, "size": { "width": 1, "height": 1 } },
+        "sm": { "location": { "x": 0, "y": 0 }, "size": { "width": 1, "height": 1 } }
+      }
+    }
+  ],
+  "widgets": [
+    {
+      "id": "00000000-0000-4000-8000-000000000010",
+      "type": "date",
+      "properties": {
+        "timezone": "Etc/UTC",
+        "customTitle": "",
+        "display24HourFormat": true,
+        "dateFormat": "dddd, MMMM D",
+        "titleState": "none"
+      },
+      "area": { "type": "wrapper", "properties": { "id": "default" } },
+      "shape": {
+        "lg": { "location": { "x": 0, "y": 0 }, "size": { "width": 2, "height": 1 } },
+        "md": { "location": { "x": 0, "y": 0 }, "size": { "width": 2, "height": 1 } },
+        "sm": { "location": { "x": 0, "y": 0 }, "size": { "width": 2, "height": 1 } }
+      }
+    },
+    {
+      "id": "00000000-0000-4000-8000-000000000011",
+      "type": "media-server",
+      "properties": {},
+      "area": { "type": "category", "properties": { "id": "cat-media" } },
+      "shape": {
+        "lg": { "location": { "x": 4, "y": 0 }, "size": { "width": 4, "height": 2 } },
+        "md": { "location": { "x": 0, "y": 2 }, "size": { "width": 4, "height": 2 } },
+        "sm": { "location": { "x": 0, "y": 1 }, "size": { "width": 3, "height": 2 } }
+      }
+    }
+  ],
+  "settings": {
+    "common": {
+      "searchEngine": { "type": "duckDuckGo", "properties": { "openInNewTab": true, "enabled": true } }
+    },
+    "customization": {
+      "layout": {
+        "enabledLeftSidebar": false,
+        "enabledRightSidebar": false,
+        "enabledDocker": false,
+        "enabledPing": true,
+        "enabledSearchbar": true
+      },
+      "pageTitle": "Alex's home",
+      "colors": { "primary": "blue", "secondary": "cyan", "shade": 7 },
+      "appOpacity": 100,
+      "gridstack": { "columnCountSmall": 3, "columnCountMedium": 6, "columnCountLarge": 12 }
+    },
+    "access": { "allowGuests": true }
+  }
+}

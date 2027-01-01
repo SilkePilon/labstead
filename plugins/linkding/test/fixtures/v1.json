@@ -1,0 +1,75 @@
+{
+  "about": "linkding, recorded 2027-01-01",
+  "calls": {
+    "GET /api/user/profile/": {
+      "theme": "auto",
+      "bookmark_date_display": "relative",
+      "bookmark_link_target": "_blank",
+      "web_archive_integration": "disabled",
+      "tag_search": "strict",
+      "enable_sharing": false,
+      "enable_public_sharing": false,
+      "enable_favicons": false,
+      "display_url": false,
+      "permanent_notes": false,
+      "search_preferences": {},
+      "version": "1.47.0"
+    },
+    "GET /api/bookmarks/?limit=1&q=!unread": {
+      "count": 2,
+      "next": "http://service.example:9090/api/bookmarks/?limit=1&offset=1&q=%21unread",
+      "previous": null,
+      "results": [
+        {
+          "id": 2,
+          "url": "http://192.0.2.1/news.html?2",
+          "title": "Link 2",
+          "description": "",
+          "notes": "",
+          "web_archive_snapshot_url": "https://web.archive.org/web/20270101115009/http://192.0.2.1/news.html?2",
+          "favicon_url": null,
+          "preview_image_url": null,
+          "is_archived": false,
+          "unread": true,
+          "shared": false,
+          "tag_names": [],
+          "date_added": "2027-01-01T11:50:09.975441Z",
+          "date_modified": "2027-01-01T11:50:09.975450Z",
+          "website_title": null,
+          "website_description": null
+        }
+      ]
+    },
+    "GET /api/bookmarks/?limit=1": {
+      "count": 3,
+      "next": "http://service.example:9090/api/bookmarks/?limit=1&offset=1",
+      "previous": null,
+      "results": [
+        {
+          "id": 3,
+          "url": "http://192.0.2.1/news.html?3",
+          "title": "Link 3",
+          "description": "",
+          "notes": "",
+          "web_archive_snapshot_url": "https://web.archive.org/web/20270101115010/http://192.0.2.1/news.html?3",
+          "favicon_url": null,
+          "preview_image_url": null,
+          "is_archived": false,
+          "unread": false,
+          "shared": false,
+          "tag_names": [],
+          "date_added": "2027-01-01T11:50:10.016985Z",
+          "date_modified": "2027-01-01T11:50:10.016991Z",
+          "website_title": null,
+          "website_description": null
+        }
+      ]
+    },
+    "GET /api/bookmarks/archived/?limit=1": {
+      "count": 0,
+      "next": null,
+      "previous": null,
+      "results": []
+    }
+  }
+}

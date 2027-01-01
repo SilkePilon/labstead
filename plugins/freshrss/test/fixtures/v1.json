@@ -1,0 +1,43 @@
+{
+  "about": "FreshRSS, recorded 2027-01-01",
+  "calls": {
+    "GET /api/greader.php/reader/api/0/user-info?output=json": {
+      "userId": "alex",
+      "userName": "Alex",
+      "userProfileId": "alex",
+      "userEmail": ""
+    },
+    "POST /api/greader.php/accounts/ClientLogin": "SID=alex/17fb3b606b821c7a9d357089ac30da023de9ba36\nLSID=null\nAuth=alex/17fb3b606b821c7a9d357089ac30da023de9ba36\n",
+    "GET /i/?a=actualize&ajax=1&c=feed&id=-1&token=PLSECRET0072006500660072006500730068TERCESLP&user=alex": "OK\n",
+    "GET /api/greader.php/reader/api/0/unread-count?output=json": {
+      "max": 6,
+      "unreadcounts": [
+        {
+          "id": "feed/2",
+          "count": 3,
+          "newestItemTimestampUsec": "1798803377490123"
+        },
+        {
+          "id": "feed/3",
+          "count": 3,
+          "newestItemTimestampUsec": "1798803377664366"
+        },
+        {
+          "id": "feed/1",
+          "count": 0,
+          "newestItemTimestampUsec": "0"
+        },
+        {
+          "id": "user/-/label/Uncategorized",
+          "count": 6,
+          "newestItemTimestampUsec": "1798803377664366"
+        },
+        {
+          "id": "user/-/state/com.google/reading-list",
+          "count": 6,
+          "newestItemTimestampUsec": "1798803377664366"
+        }
+      ]
+    }
+  }
+}

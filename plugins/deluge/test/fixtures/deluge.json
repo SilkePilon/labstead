@@ -1,0 +1,173 @@
+{
+  "about": "Deluge 2.2.0, answers by method, recorded 2027-01-01",
+  "answers": {
+    "web.connected": {
+      "result": true,
+      "error": null,
+      "id": 1
+    },
+    "web.get_hosts": {
+      "result": [
+        [
+          "30dea45f3f3c40d9b0d1007bbf71654f",
+          "127.0.0.1",
+          58846,
+          "localclient"
+        ]
+      ],
+      "error": null,
+      "id": 1
+    },
+    "web.update_ui": {
+      "result": {
+        "connected": true,
+        "torrents": {
+          "627c9582a78197b97f35164d6fb490bcb7627969": {
+            "state": "Downloading",
+            "download_payload_rate": 0,
+            "message": "OK",
+            "num_seeds": 0,
+            "progress": 0,
+            "save_path": "/downloads/deluge",
+            "time_added": 1798787960,
+            "total_done": 0,
+            "total_wanted": 3000000,
+            "eta": 0,
+            "ratio": -1,
+            "completed_time": 0,
+            "name": "Cosmos.Laundromat.2015.480p.DVD.x264-LAB",
+            "time_since_transfer": -1
+          },
+          "53aeb9a30825c717598c9f7ad62740b7f462b880": {
+            "state": "Seeding",
+            "download_payload_rate": 3215676,
+            "message": "OK",
+            "num_seeds": 0,
+            "progress": 100,
+            "save_path": "/downloads/deluge2",
+            "time_added": 1798787997,
+            "total_done": 300000000,
+            "total_wanted": 300000000,
+            "eta": 0,
+            "ratio": 0.028005683794617653,
+            "completed_time": 1798788005,
+            "name": "Open.Film.2026.1080p.WEB-DL.x264-LAB",
+            "time_since_transfer": 1
+          }
+        },
+        "filters": {
+          "state": [
+            [
+              "All",
+              2
+            ],
+            [
+              "Active",
+              1
+            ],
+            [
+              "Allocating",
+              0
+            ],
+            [
+              "Checking",
+              0
+            ],
+            [
+              "Downloading",
+              1
+            ],
+            [
+              "Seeding",
+              1
+            ],
+            [
+              "Paused",
+              0
+            ],
+            [
+              "Error",
+              0
+            ],
+            [
+              "Queued",
+              0
+            ],
+            [
+              "Moving",
+              0
+            ]
+          ],
+          "tracker_host": [
+            [
+              "192.0.2.1",
+              2
+            ],
+            [
+              "All",
+              2
+            ],
+            [
+              "Error",
+              0
+            ]
+          ],
+          "owner": [
+            [
+              "",
+              0
+            ],
+            [
+              "localclient",
+              2
+            ]
+          ]
+        },
+        "stats": {
+          "max_download": 900,
+          "max_upload": -1,
+          "max_num_connections": 200,
+          "num_connections": 2,
+          "upload_rate": 773725.5,
+          "download_rate": 0,
+          "download_protocol_rate": 589.5,
+          "upload_protocol_rate": 617.5,
+          "dht_nodes": 76,
+          "has_incoming_connections": 1,
+          "free_space": 322130067456
+        }
+      },
+      "error": null,
+      "id": 1
+    },
+    "core.get_config_values": {
+      "result": {
+        "download_location": "/downloads",
+        "max_download_speed": 900
+      },
+      "error": null,
+      "id": 1
+    },
+    "daemon.get_version": {
+      "result": "2.2.0",
+      "error": null,
+      "id": 1
+    },
+    "core.get_session_state": {
+      "result": [
+        "627c9582a78197b97f35164d6fb490bcb7627969",
+        "53aeb9a30825c717598c9f7ad62740b7f462b880"
+      ],
+      "error": null,
+      "id": 1
+    },
+    "nothing.here": {
+      "result": null,
+      "error": {
+        "message": "Unknown method",
+        "code": 2
+      },
+      "id": 1
+    }
+  }
+}

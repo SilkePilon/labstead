@@ -1,0 +1,200 @@
+{{- if .Values.rbac.create }}
+{{- $name := printf "%s-%s" .Release.Namespace (include "labstead.fullname" .) | trunc 63 | trimSuffix "-" }}
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: {{ $name }}
+  labels:
+    {{- include "labstead.labels" . | nindent 4 }}
+rules:
+  - apiGroups: [""]
+    resources: [nodes, namespaces, pods, services, endpoints, events, configmaps, serviceaccounts, persistentvolumes, persistentvolumeclaims, replicationcontrollers, resourcequotas, limitranges]
+    verbs: [get, list, watch]
+  - apiGroups: [""]
+    resources: [pods/log, nodes/metrics, nodes/stats]
+    verbs: [get]
+  - apiGroups: [apps]
+    resources: [deployments, statefulsets, daemonsets, replicasets, controllerrevisions]
+    verbs: [get, list, watch]
+  - apiGroups: [batch]
+    resources: [jobs, cronjobs]
+    verbs: [get, list, watch]
+  - apiGroups: [autoscaling]
+    resources: [horizontalpodautoscalers]
+    verbs: [get, list, watch]
+  - apiGroups: [policy]
+    resources: [poddisruptionbudgets]
+    verbs: [get, list, watch]
+  - apiGroups: [networking.k8s.io]
+    resources: [ingresses, ingressclasses, networkpolicies]
+    verbs: [get, list, watch]
+  - apiGroups: [discovery.k8s.io]
+    resources: [endpointslices]
+    verbs: [get, list, watch]
+  - apiGroups: [events.k8s.io]
+    resources: [events]
+    verbs: [get, list, watch]
+  - apiGroups: [storage.k8s.io]
+    resources: [storageclasses, volumeattachments]
+    verbs: [get, list, watch]
+  - apiGroups: [apiextensions.k8s.io]
+    resources: [customresourcedefinitions]
+    verbs: [get, list, watch]
+  - apiGroups: [metrics.k8s.io]
+    resources: [nodes, pods]
+    verbs: [get, list]
+  - apiGroups:
+      - argoproj.io
+      - cert-manager.io
+      - gateway.networking.k8s.io
+      - helm.cattle.io
+      - helm.toolkit.fluxcd.io
+      - image.toolkit.fluxcd.io
+      - k3s.cattle.io
+      - kubevirt.io
+      - kustomize.toolkit.fluxcd.io
+      - longhorn.io
+      - metallb.io
+      - monitoring.coreos.com
+      - postgresql.cnpg.io
+      - source.toolkit.fluxcd.io
+      - traefik.io
+      - upgrade.cattle.io
+    resources: ["*"]
+    verbs: [get, list, watch]
+  - nonResourceURLs: [/version, /healthz, /livez, /readyz, /metrics]
+    verbs: [get]
+  {{- if .Values.permissions.usage }}
+  - apiGroups: [""]
+    resources: [nodes/proxy]
+    verbs: [get]
+  {{- end }}
+  {{- if .Values.permissions.control }}
+  - apiGroups: [apps]
+    resources: [deployments, statefulsets, daemonsets, deployments/scale, statefulsets/scale]
+    verbs: [patch, update]
+  - apiGroups: [batch]
+    resources: [jobs]
+    verbs: [create, delete]
+  - apiGroups: [batch]
+    resources: [cronjobs]
+    verbs: [patch, update]
+  - apiGroups: [""]
+    resources: [pods]
+    verbs: [delete]
+  - apiGroups: [""]
+    resources: [persistentvolumeclaims]
+    verbs: [patch]
+  - apiGroups: [cert-manager.io]
+    resources: [certificates/status]
+    verbs: [patch, update]
+  - apiGroups: [subresources.kubevirt.io]
+    resources: [virtualmachines/start, virtualmachines/stop, virtualmachines/restart]
+    verbs: [update]
+  - apiGroups: [argoproj.io]
+    resources: [applications]
+    verbs: [patch, update]
+  - apiGroups: [helm.toolkit.fluxcd.io, kustomize.toolkit.fluxcd.io, source.toolkit.fluxcd.io]
+    resources: ["*"]
+    verbs: [patch, update]
+  {{- end }}
+  {{- if .Values.permissions.terminal }}
+  - apiGroups: [""]
+    resources: [pods/exec]
+    verbs: [create, get]
+  - apiGroups: [""]
+    resources: [pods/ephemeralcontainers]
+    verbs: [patch]
+  {{- end }}
+  {{- if .Values.permissions.storage }}
+  - apiGroups: [""]
+    resources: [persistentvolumeclaims]
+    verbs: [delete]
+  - apiGroups: [""]
+    resources: [persistentvolumes]
+    verbs: [patch, delete]
+  - apiGroups: [longhorn.io]
+    resources: [volumes, replicas]
+    verbs: [delete]
+  {{- end }}
+  {{- if .Values.permissions.secrets }}
+  - apiGroups: [""]
+    resources: [secrets]
+    verbs: [get, list, watch, create, patch, update, delete]
+  {{- end }}
+  {{- if .Values.permissions.forward }}
+  - apiGroups: [""]
+    resources: [pods/portforward]
+    verbs: [create, get]
+  {{- end }}
+  {{- if .Values.permissions.nodes }}
+  - apiGroups: [""]
+    resources: [nodes]
+    verbs: [patch, update]
+  - apiGroups: [""]
+    resources: [pods, pods/eviction]
+    verbs: [create]
+  {{- end }}
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: {{ $name }}
+  labels:
+    {{- include "labstead.labels" . | nindent 4 }}
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: {{ $name }}
+subjects:
+  - kind: ServiceAccount
+    name: {{ include "labstead.serviceAccount" . }}
+    namespace: {{ .Release.Namespace }}
+{{- if .Values.permissions.install }}
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: {{ printf "%s-admin" ($name | trunc 57 | trimSuffix "-") }}
+  labels:
+    {{- include "labstead.labels" . | nindent 4 }}
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: cluster-admin
+subjects:
+  - kind: ServiceAccount
+    name: {{ include "labstead.serviceAccount" . }}
+    namespace: {{ .Release.Namespace }}
+{{- end }}
+{{- if .Values.helper.enabled }}
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: {{ include "labstead.fullname" . }}-helper
+  namespace: {{ .Release.Namespace }}
+  labels:
+    {{- include "labstead.labels" . | nindent 4 }}
+rules:
+  - apiGroups: [""]
+    resources: [pods/exec]
+    verbs: [create, get]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: {{ include "labstead.fullname" . }}-helper
+  namespace: {{ .Release.Namespace }}
+  labels:
+    {{- include "labstead.labels" . | nindent 4 }}
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: {{ include "labstead.fullname" . }}-helper
+subjects:
+  - kind: ServiceAccount
+    name: {{ include "labstead.serviceAccount" . }}
+    namespace: {{ .Release.Namespace }}
+{{- end }}
+{{- end }}

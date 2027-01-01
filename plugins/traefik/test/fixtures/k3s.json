@@ -1,0 +1,341 @@
+{
+  "about": "Traefik 3.7.15 in K3s, recorded 2027-01-01",
+  "calls": {
+    "GET /api/version": {
+      "Version": "3.7.15",
+      "Codename": "x"
+    },
+    "GET /api/rawdata": {
+      "routers": {
+        "media-dashboard-d012b7f875133eeab4e5@kubernetescrd": {
+          "entryPoints": [
+            "traefik"
+          ],
+          "service": "api@internal",
+          "rule": "PathPrefix(`/dashboard`) || PathPrefix(`/api`)",
+          "priority": 46,
+          "observability": {
+            "accessLogs": true,
+            "metrics": true,
+            "tracing": true,
+            "traceVerbosity": "minimal",
+            "metadata": {
+              "ingress": {
+                "namespace": "media",
+                "name": "dashboard",
+                "kind": "IngressRoute"
+              }
+            }
+          },
+          "status": "enabled",
+          "using": [
+            "traefik"
+          ]
+        },
+        "media-photos-326b9ec465f17b1175db@kubernetescrd": {
+          "entryPoints": [
+            "websecure"
+          ],
+          "middlewares": [
+            "media-safe@kubernetescrd"
+          ],
+          "service": "media-photos-326b9ec465f17b1175db",
+          "rule": "Host(`photos.home.example`)",
+          "priority": 27,
+          "tls": {},
+          "observability": {
+            "accessLogs": true,
+            "metrics": true,
+            "tracing": true,
+            "traceVerbosity": "minimal",
+            "metadata": {
+              "ingress": {
+                "namespace": "media",
+                "name": "photos",
+                "kind": "IngressRoute"
+              }
+            }
+          },
+          "status": "enabled",
+          "using": [
+            "websecure"
+          ]
+        },
+        "web-whoami-whoami-home-example@kubernetes": {
+          "entryPoints": [
+            "metrics",
+            "web"
+          ],
+          "service": "web-whoami-http",
+          "rule": "Host(\"whoami.home.example\") && PathPrefix(\"/\")",
+          "priority": 46,
+          "observability": {
+            "accessLogs": true,
+            "metrics": true,
+            "tracing": true,
+            "traceVerbosity": "minimal",
+            "metadata": {
+              "ingress": {
+                "namespace": "web",
+                "name": "whoami",
+                "kind": "Ingress"
+              }
+            }
+          },
+          "status": "enabled",
+          "using": [
+            "metrics",
+            "web"
+          ]
+        },
+        "websecure-web-whoami-whoami-home-example@kubernetes": {
+          "entryPoints": [
+            "websecure"
+          ],
+          "service": "web-whoami-http",
+          "rule": "Host(\"whoami.home.example\") && PathPrefix(\"/\")",
+          "priority": 46,
+          "tls": {},
+          "observability": {
+            "accessLogs": true,
+            "metrics": true,
+            "tracing": true,
+            "traceVerbosity": "minimal",
+            "metadata": {
+              "ingress": {
+                "namespace": "web",
+                "name": "whoami",
+                "kind": "Ingress"
+              }
+            }
+          },
+          "status": "enabled",
+          "using": [
+            "websecure"
+          ]
+        }
+      },
+      "services": {
+        "media-photos-326b9ec465f17b1175db@kubernetescrd": {
+          "loadBalancer": {
+            "strategy": "wrr",
+            "passHostHeader": true,
+            "responseForwarding": {
+              "flushInterval": "100ms"
+            }
+          },
+          "observability": {
+            "metadata": {
+              "kubernetes": {
+                "namespace": "media",
+                "name": "nothing",
+                "port": "80"
+              }
+            }
+          },
+          "status": "enabled",
+          "usedBy": [
+            "media-photos-326b9ec465f17b1175db@kubernetescrd"
+          ]
+        },
+        "web-whoami-http@kubernetes": {
+          "loadBalancer": {
+            "servers": [
+              {
+                "url": "http://192.0.2.15:80"
+              },
+              {
+                "url": "http://192.0.2.20:80"
+              }
+            ],
+            "strategy": "wrr",
+            "passHostHeader": true,
+            "responseForwarding": {
+              "flushInterval": "100ms"
+            }
+          },
+          "observability": {
+            "metadata": {
+              "kubernetes": {
+                "namespace": "web",
+                "name": "whoami",
+                "port": "http"
+              }
+            }
+          },
+          "status": "enabled",
+          "usedBy": [
+            "web-whoami-whoami-home-example@kubernetes",
+            "websecure-web-whoami-whoami-home-example@kubernetes"
+          ],
+          "serverStatus": {
+            "http://192.0.2.15:80": "UP",
+            "http://192.0.2.20:80": "UP"
+          }
+        }
+      },
+      "middlewares": {
+        "media-login@kubernetescrd": {
+          "basicAuth": {
+            "users": [
+              "alex:removed"
+            ]
+          },
+          "status": "enabled"
+        },
+        "media-safe@kubernetescrd": {
+          "chain": {
+            "middlewares": [
+              "media-login@kubernetescrd"
+            ]
+          },
+          "status": "enabled",
+          "usedBy": [
+            "media-photos-326b9ec465f17b1175db@kubernetescrd"
+          ]
+        }
+      },
+      "tcpRouters": {
+        "media-db-54ae43d7d6998290d273@kubernetescrd": {
+          "entryPoints": [
+            "websecure"
+          ],
+          "service": "media-db-54ae43d7d6998290d273",
+          "rule": "HostSNI(`db.home.example`)",
+          "priority": 26,
+          "tls": {
+            "passthrough": true
+          },
+          "status": "enabled",
+          "using": [
+            "websecure"
+          ]
+        }
+      },
+      "tcpServices": {
+        "media-db-54ae43d7d6998290d273@kubernetescrd": {
+          "loadBalancer": {},
+          "status": "enabled",
+          "usedBy": [
+            "media-db-54ae43d7d6998290d273@kubernetescrd"
+          ]
+        }
+      }
+    },
+    "GET /api/entrypoints?per_page=100": [
+      {
+        "address": ":9100/tcp",
+        "transport": {
+          "lifeCycle": {
+            "graceTimeOut": "10s"
+          },
+          "respondingTimeouts": {
+            "readTimeout": "1m0s",
+            "idleTimeout": "3m0s"
+          }
+        },
+        "forwardedHeaders": {},
+        "http": {
+          "sanitizePath": true,
+          "maxHeaderBytes": 1048576
+        },
+        "http2": {
+          "maxConcurrentStreams": 250,
+          "maxDecoderHeaderTableSize": 4096,
+          "maxEncoderHeaderTableSize": 4096
+        },
+        "udp": {
+          "timeout": "3s"
+        },
+        "name": "metrics"
+      },
+      {
+        "address": ":8080/tcp",
+        "transport": {
+          "lifeCycle": {
+            "graceTimeOut": "10s"
+          },
+          "respondingTimeouts": {
+            "readTimeout": "1m0s",
+            "idleTimeout": "3m0s"
+          }
+        },
+        "forwardedHeaders": {},
+        "http": {
+          "sanitizePath": true,
+          "maxHeaderBytes": 1048576
+        },
+        "http2": {
+          "maxConcurrentStreams": 250,
+          "maxDecoderHeaderTableSize": 4096,
+          "maxEncoderHeaderTableSize": 4096
+        },
+        "udp": {
+          "timeout": "3s"
+        },
+        "name": "traefik"
+      },
+      {
+        "address": ":8000/tcp",
+        "transport": {
+          "lifeCycle": {
+            "graceTimeOut": "10s"
+          },
+          "respondingTimeouts": {
+            "readTimeout": "1m0s",
+            "idleTimeout": "3m0s"
+          }
+        },
+        "forwardedHeaders": {},
+        "http": {
+          "sanitizePath": true,
+          "maxHeaderBytes": 1048576
+        },
+        "http2": {
+          "maxConcurrentStreams": 250,
+          "maxDecoderHeaderTableSize": 4096,
+          "maxEncoderHeaderTableSize": 4096
+        },
+        "udp": {
+          "timeout": "3s"
+        },
+        "name": "web"
+      },
+      {
+        "address": ":8443/tcp",
+        "transport": {
+          "lifeCycle": {
+            "graceTimeOut": "10s"
+          },
+          "respondingTimeouts": {
+            "readTimeout": "1m0s",
+            "idleTimeout": "3m0s"
+          }
+        },
+        "forwardedHeaders": {},
+        "http": {
+          "tls": {},
+          "sanitizePath": true,
+          "maxHeaderBytes": 1048576
+        },
+        "http2": {
+          "maxConcurrentStreams": 250,
+          "maxDecoderHeaderTableSize": 4096,
+          "maxEncoderHeaderTableSize": 4096
+        },
+        "udp": {
+          "timeout": "3s"
+        },
+        "name": "websecure"
+      }
+    ],
+    "GET /api/certificates?per_page=1000": {
+      "$status": 404,
+      "$body": ""
+    },
+    "GET /metrics": {
+      "$status": 404,
+      "$body": ""
+    }
+  }
+}

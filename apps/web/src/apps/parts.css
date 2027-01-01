@@ -1,0 +1,125 @@
+.shelves {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.crate {
+  position: relative;
+  display: grid;
+  grid-template-rows: auto auto 1fr;
+  min-height: 126px;
+  padding: 16px 16px;
+  border-radius: 18px;
+  background: rgb(255 255 255 / 0.045);
+  overflow: hidden;
+  transition: background-color 0.16s var(--ease);
+}
+.crate[data-bad] {
+  background: var(--slim-error) -2px 0 / 18px 16px repeat-y rgb(255 255 255 / 0.045);
+}
+.crate:hover {
+  background-color: rgb(255 255 255 / 0.065);
+}
+.crate > :not(.crate-open, .plot) {
+  position: relative;
+  pointer-events: none;
+}
+.crate :is(.tanks > button, .crate-head > button) {
+  pointer-events: auto;
+}
+.crate-open {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+.crate-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 22px;
+}
+.crate-head > b {
+  flex: none;
+  max-width: 62%;
+  font-size: 14px;
+  font-weight: 500;
+}
+.crate-head > span {
+  flex: 1;
+  text-align: right;
+  font-size: 12.5px;
+  color: var(--w55);
+}
+.crate-head > button {
+  margin: -4px -6px -4px -6px;
+}
+.crate-note {
+  font-size: 12.5px;
+  line-height: 18px;
+  color: var(--w42);
+}
+.crate-foot {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+}
+.crate-facts {
+  display: grid;
+  gap: 1px;
+  min-width: 0;
+  font-size: 12.5px;
+  line-height: 17px;
+  color: var(--w55);
+  white-space: nowrap;
+}
+.crate-graph {
+  flex: 1 1 0;
+  max-width: 200px;
+  height: 48px;
+  margin: 0 -16px -14px 0;
+  mask-image: linear-gradient(90deg, transparent, #000 40%);
+}
+.crate-facts b {
+  font-size: 19px;
+  line-height: 24px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: #fff;
+}
+.crate-facts small {
+  font-size: 12.5px;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--w55);
+}
+.tanks {
+  position: relative;
+  flex: none;
+  display: flex;
+  gap: 5px;
+  height: 48px;
+}
+.tanks-plot {
+  position: absolute;
+  inset: 0;
+}
+.tanks > button {
+  position: relative;
+  border-radius: 5px;
+}
+.tanks:has(.tanks-more) {
+  margin-right: 34px;
+}
+.tanks-more {
+  position: absolute;
+  right: -32px;
+  bottom: 0;
+  font-size: 12.5px;
+  color: var(--w55);
+}
+@media (max-width: 760px) {
+  .shelves {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

@@ -1,0 +1,22 @@
+name: Open WebUI
+what: Chat page for own and paid AI models
+group: Assistant
+link: https://openwebui.com
+docs: [https://docs.openwebui.com/getting-started/quick-start/]
+memory: 2 GB
+processors: [amd64, arm64]
+port: 3009
+services:
+  app:
+    image: ghcr.io/open-webui/open-webui:v0.14.3
+    web: 8080
+    data: { data: { path: /app/backend/data, size: 20 GB } }
+    variables: { OLLAMA_BASE_URL: "{ask.ollama}", WEBUI_SECRET_KEY: "{secret.sessions}" }
+    health: { path: /health }
+ask:
+  ollama: { label: Address of Ollama, optional: true, what: For example http://192.0.2.10:11434 }
+secrets: { sessions: { length: 48 } }
+wants:
+  model-server: { what: Answers questions with models on an own machine }
+notes:
+  - The first account is the administrator

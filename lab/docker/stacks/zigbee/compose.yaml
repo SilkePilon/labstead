@@ -1,0 +1,11 @@
+services:
+  zigbee2mqtt:
+    image: ghcr.io/koenkk/zigbee2mqtt:2.14.3
+    container_name: zigbee2mqtt
+    restart: unless-stopped
+    environment:
+      TZ: Europe/Amsterdam
+    ports:
+      - 8082:8080
+    volumes:
+      - /opt/appdata/zigbee2mqtt:/app/data

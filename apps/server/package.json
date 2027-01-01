@@ -1,0 +1,43 @@
+{
+  "name": "@labstead/server",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/main.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ai-sdk/anthropic": "^4.0.129",
+    "@ai-sdk/google": "^4.0.150",
+    "@ai-sdk/openai": "^4.0.145",
+    "@ai-sdk/openai-compatible": "^3.0.112",
+    "@better-auth/mcp": "^1.7.32",
+    "@better-auth/oauth-provider": "^1.7.32",
+    "@better-auth/passkey": "^1.7.32",
+    "@hono/node-server": "^2.2.0",
+    "@modelcontextprotocol/server": "^2.6.0",
+    "@labstead/kit": "workspace:*",
+    "@labstead/protocol": "workspace:*",
+    "@labstead/sandbox": "workspace:*",
+    "@labstead/sdk": "workspace:*",
+    "ai": "^7.1.23",
+    "better-auth": "^1.7.32",
+    "hono": "^5.0.7",
+    "mqtt": "^5.18.1",
+    "net-snmp": "^3.29.3",
+    "ssh2": "^2.0.0",
+    "ws": "^8.23.4",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@types/net-snmp": "^3.23.0",
+    "@types/node": "^26.0.0",
+    "@types/ssh2": "^1.15.6",
+    "@types/ws": "^8.18.2",
+    "typescript": "^7.1.2"
+  }
+}

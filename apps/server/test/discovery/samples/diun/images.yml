@@ -1,0 +1,10 @@
+- name: docker.io/library/caddy:2
+  watch_repo: true
+  include_tags:
+    - ^2\.\d+\.\d+$
+  metadata:
+    owner: alex
+- name: git.home.example/alex/site:latest
+  regopt: git.home.example
+  notify_on:
+    - update

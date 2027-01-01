@@ -1,0 +1,30 @@
+name: Tandoor Recipes
+what: Recipes and meal plans for a family or a group
+group: Home
+logo: tandoor-recipes
+link: https://tandoor.dev
+docs: [https://docs.tandoor.dev/install/docker/, https://github.com/TandoorRecipes/recipes/blob/develop/.env.template]
+memory: 1 GB
+processors: [amd64, arm64]
+port: 8092
+also: [docker.io/vabene1111/recipes]
+services:
+  app:
+    image: ghcr.io/tandoorrecipes/recipes:2.7.12
+    web: 80
+    data: { media: /opt/recipes/mediafiles }
+    variables:
+      SECRET_KEY: "{secret.sessions}"
+      TZ: "{zone}"
+      ALLOWED_HOSTS: "*"
+      DB_ENGINE: django.db.backends.postgresql
+      POSTGRES_HOST: database
+      POSTGRES_PORT: 5432
+      POSTGRES_DB: app
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: "{secret.database}"
+    needs: [database]
+  database: { use: postgres }
+secrets: { database: {}, sessions: { length: 50 } }
+notes:
+  - The first page makes the administrator account

@@ -1,0 +1,20 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: photo-index
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: http://10.77.0.15:3000/alex/homelab.git
+    targetRevision: main
+    path: apps/photo-index
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: media
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+      - CreateNamespace=true

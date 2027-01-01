@@ -1,0 +1,334 @@
+{
+  "azure-openai": {
+    "list": {
+      "status": 401,
+      "body": {
+        "error": {
+          "code": "401",
+          "message": "Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource."
+        }
+      }
+    },
+    "chat": {
+      "status": 401,
+      "body": {
+        "error": {
+          "code": "401",
+          "message": "Access denied due to invalid subscription key or wrong API endpoint. Make sure to provide a valid key for an active subscription and use a correct regional API endpoint for your resource."
+        }
+      }
+    }
+  },
+  "bedrock": {
+    "list": {
+      "status": 401,
+      "body": {
+        "error": {
+          "code": "invalid_api_key",
+          "message": "Invalid bearer token",
+          "param": null,
+          "type": "permission_denied_error"
+        }
+      }
+    },
+    "chat": {
+      "status": 401,
+      "body": {
+        "error": {
+          "message": "Invalid API Key format: Must start with pre-defined prefix",
+          "type": "permission_denied_error",
+          "param": null,
+          "code": "access_denied"
+        }
+      }
+    }
+  },
+  "cerebras": {
+    "list": {
+      "status": 401,
+      "body": {
+        "message": "Wrong API Key",
+        "type": "invalid_request_error",
+        "param": "api_key",
+        "code": "wrong_api_key"
+      }
+    },
+    "chat": {
+      "status": 401,
+      "body": {
+        "message": "Wrong API Key",
+        "type": "invalid_request_error",
+        "param": "api_key",
+        "code": "wrong_api_key"
+      }
+    }
+  },
+  "cohere": {
+    "list": {
+      "status": 401,
+      "body": {
+        "message": "Incorrect API key provided: ********************************0000. You can find your API key at https://dashboard.cohere.com/api-keys."
+      }
+    },
+    "chat": {
+      "status": 401,
+      "body": {
+        "error": {
+          "message": "Incorrect API key provided: ********************************0000. You can find your API key at https://dashboard.cohere.com/api-keys.",
+          "type": "Unauthorized",
+          "param": null,
+          "code": 401
+        }
+      }
+    }
+  },
+  "deepseek": {
+    "list": {
+      "status": 401,
+      "body": {
+        "error": {
+          "message": "Authentication Fails, Your api key: ****0000 is invalid)",
+          "type": "authentication_error",
+          "param": null,
+          "code": "authentication_error"
+        }
+      }
+    },
+    "chat": {
+      "status": 401,
+      "body": {
+        "error": {
+          "message": "Authentication Fails, Your api key: ****0000 is invalid)",
+          "type": "authentication_error",
+          "param": null,
+          "code": "authentication_error"
+        }
+      }
+    }
+  },
+  "fireworks": {
+    "list": {
+      "status": 401,
+      "body": {
+        "error": {
+          "message": "The API key you provided is invalid.",
+          "param": null,
+          "code": "UNAUTHORIZED",
+          "type": "error"
+        }
+      }
+    },
+    "chat": {
+      "status": 401,
+      "body": {
+        "error": {
+          "message": "The API key you provided is invalid.",
+          "param": null,
+          "code": "UNAUTHORIZED",
+          "type": "error"
+        }
+      }
+    }
+  },
+  "groq": {
+    "list": {
+      "status": 401,
+      "body": {
+        "error": {
+          "message": "Invalid API Key",
+          "type": "invalid_request_error",
+          "code": "invalid_api_key"
+        }
+      }
+    },
+    "chat": {
+      "status": 401,
+      "body": {
+        "error": {
+          "message": "Invalid API Key",
+          "type": "invalid_request_error",
+          "code": "invalid_api_key"
+        }
+      }
+    }
+  },
+  "huggingface": {
+    "chat": {
+      "status": 401,
+      "body": {
+        "error": "Invalid username or password."
+      }
+    }
+  },
+  "minimax": {
+    "list": {
+      "status": 401,
+      "body": {
+        "type": "error",
+        "error": {
+          "type": "authorized_error",
+          "message": "login fail: Please carry the API secret key in the 'Authorization' field of the request header (1004)",
+          "http_code": "401"
+        }
+      }
+    },
+    "chat": {
+      "status": 401,
+      "body": {
+        "type": "error",
+        "error": {
+          "type": "authorized_error",
+          "message": "login fail: Please carry the API secret key in the 'Authorization' field of the request header (1004)",
+          "http_code": "401"
+        }
+      }
+    }
+  },
+  "mistral": {
+    "list": {
+      "status": 401,
+      "body": {
+        "detail": "Invalid API Key"
+      }
+    },
+    "chat": {
+      "status": 401,
+      "body": {
+        "detail": "Invalid API Key"
+      }
+    }
+  },
+  "moonshot": {
+    "list": {
+      "status": 401,
+      "body": {
+        "error": {
+          "message": "Invalid Authentication",
+          "type": "invalid_authentication_error"
+        }
+      }
+    },
+    "chat": {
+      "status": 401,
+      "body": {
+        "error": {
+          "message": "Invalid Authentication",
+          "type": "invalid_authentication_error"
+        }
+      }
+    }
+  },
+  "nvidia": {
+    "chat": {
+      "status": 410,
+      "body": {
+        "type": "about:blank",
+        "title": "Gone",
+        "status": 410,
+        "detail": "The model 'openai/gpt-oss-20b' has reached its end of life on 2026-11-18T08:00:00Z and is no longer available."
+      }
+    }
+  },
+  "perplexity": {
+    "list": {
+      "status": 401,
+      "body": {
+        "error": {
+          "message": "Invalid API key provided. You can find your API key at https://console.perplexity.ai.",
+          "type": "invalid_api_key",
+          "code": 401
+        }
+      }
+    },
+    "chat": {
+      "status": 401,
+      "body": {
+        "error": {
+          "message": "Invalid API key provided. You can find your API key at https://console.perplexity.ai.",
+          "type": "invalid_api_key",
+          "code": 401
+        }
+      }
+    }
+  },
+  "qwen": {
+    "list": {
+      "status": 401,
+      "body": {
+        "error": {
+          "message": "Incorrect API key provided. For details, see: https://www.alibabacloud.com/help/en/model-studio/error-code#apikey-error",
+          "type": "invalid_request_error",
+          "param": null,
+          "code": "invalid_api_key"
+        }
+      }
+    },
+    "chat": {
+      "status": 401,
+      "body": {
+        "error": {
+          "message": "Invalid API-key provided. For details, see: https://www.alibabacloud.com/help/en/model-studio/error-code#apikey-error",
+          "type": "invalid_request_error",
+          "code": "invalid_api_key"
+        }
+      }
+    }
+  },
+  "together": {
+    "list": {
+      "status": 401,
+      "body": {
+        "error": {
+          "message": "Unauthorized"
+        }
+      }
+    },
+    "chat": {
+      "status": 401,
+      "body": {
+        "error": {
+          "message": "Invalid API key provided. You can find your API key at https://api.together.ai/settings/api-keys.",
+          "type": "invalid_request_error",
+          "code": "invalid_api_key",
+          "param": null
+        }
+      }
+    }
+  },
+  "xai": {
+    "list": {
+      "status": 400,
+      "body": {
+        "code": "invalid-argument",
+        "error": "Incorrect API key provided. You can obtain an API key from https://console.x.ai."
+      }
+    },
+    "chat": {
+      "status": 400,
+      "body": {
+        "code": "invalid-argument",
+        "error": "Incorrect API key provided. You can obtain an API key from https://console.x.ai."
+      }
+    }
+  },
+  "zai": {
+    "list": {
+      "status": 401,
+      "body": {
+        "error": {
+          "code": "401",
+          "message": "token expired or incorrect"
+        }
+      }
+    },
+    "chat": {
+      "status": 401,
+      "body": {
+        "error": {
+          "code": "401",
+          "message": "token expired or incorrect"
+        }
+      }
+    }
+  }
+}

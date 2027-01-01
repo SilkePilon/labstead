@@ -1,0 +1,6 @@
+{
+  "extends": "../tsconfig.base.json",
+  "compilerOptions": { "types": ["@labstead/sdk/box"] },
+  "include": ["*/*.ts", "*/src/**/*.ts"],
+  "exclude": ["*/test"]
+}

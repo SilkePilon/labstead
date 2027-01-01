@@ -1,0 +1,127 @@
+.dns-cards {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 10px;
+  margin-top: 18px;
+}
+.dns-side {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+.dns-card {
+  position: relative;
+  min-width: 0;
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: rgb(255 255 255 / 0.04);
+}
+.dns-card > h3 {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 18px;
+  color: var(--w55);
+}
+.dns-card > h3 button {
+  font-size: 12.5px;
+  color: var(--w55);
+  cursor: pointer;
+}
+.dns-card > h3 button:hover {
+  color: #fff;
+}
+.dns-domains > ul {
+  display: grid;
+  align-content: start;
+  margin: 8px -8px 0;
+}
+.dns-domains > ul > li {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 96px 46px;
+  align-items: center;
+  gap: 14px;
+  height: 34px;
+  padding: 0 8px;
+  border-radius: 10px;
+  font-size: 13px;
+  color: var(--w90);
+}
+.dns-domains li:hover {
+  background: rgb(255 255 255 / 0.04);
+}
+.dns-domains i {
+  font-style: normal;
+  color: var(--w42);
+}
+.dns-domains b {
+  text-align: right;
+  font-weight: 500;
+}
+.dns-domains .act {
+  position: absolute;
+  right: 66px;
+  height: 26px;
+  padding: 0 12px;
+  border-radius: 9px;
+  font-size: 12px;
+}
+@media (hover: hover) {
+  .dns-domains li:not(:hover, :focus-within) .act:not([data-state]) {
+    opacity: 0;
+  }
+  .dns-domains [data-may] li:is(:hover, :focus-within) > :nth-child(2) {
+    opacity: 0;
+  }
+}
+@media (hover: none) {
+  .dns-domains [data-may] li > :nth-child(2) {
+    visibility: hidden;
+  }
+}
+.dns-domains .none {
+  padding: 48px 0;
+}
+.dns-card .tasks {
+  margin-top: 6px;
+}
+.dns-lists {
+  flex: 1;
+  min-height: 112px;
+}
+.dns-lists > .big {
+  left: 0;
+  top: 0;
+  margin-top: 2px;
+}
+.dns-lists > p:not(.big) {
+  font-size: 12.5px;
+  color: var(--w55);
+}
+.dns-lists {
+  overflow: hidden;
+}
+.dns-lists > :not(.dns-floor) {
+  position: relative;
+  z-index: 1;
+}
+.dns-lists .act {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+}
+.dns-floor {
+  position: absolute;
+  inset: 96px 0 0;
+}
+.dns-domains > .tabs {
+  margin: -5px 0 0 -11px;
+}
+@media (max-width: 760px) {
+  .dns-cards {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

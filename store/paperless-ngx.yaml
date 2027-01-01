@@ -1,0 +1,43 @@
+name: Paperless-ngx
+what: Scans, sorts and finds documents
+group: Files
+link: https://docs.paperless-ngx.com
+docs: [https://docs.paperless-ngx.com/setup/, https://github.com/paperless-ngx/paperless-ngx/blob/main/docker/compose/docker-compose.postgres.yml]
+memory: 2 GB
+processors: [amd64, arm64]
+port: 8010
+also: [lscr.io/linuxserver/paperless-ngx]
+services:
+  app:
+    image: ghcr.io/paperless-ngx/paperless-ngx:3.6.3
+    web: 8000
+    data: { data: /usr/src/paperless/data, media: { path: /usr/src/paperless/media, size: 50 GB } }
+    folders: { inbox: /usr/src/paperless/consume }
+    variables:
+      PAPERLESS_REDIS: redis://cache:6379
+      PAPERLESS_DBENGINE: postgresql
+      PAPERLESS_DBHOST: database
+      PAPERLESS_DBNAME: app
+      PAPERLESS_DBUSER: app
+      PAPERLESS_DBPASS: "{secret.database}"
+      PAPERLESS_SECRET_KEY: "{secret.sessions}"
+      PAPERLESS_ADMIN_USER: admin
+      PAPERLESS_ADMIN_PASSWORD: "{secret.admin}"
+      PAPERLESS_URL: "{address}"
+      PAPERLESS_TIME_ZONE: "{zone}"
+      PAPERLESS_OCR_LANGUAGE: "{ask.language}"
+      USERMAP_UID: "{user}"
+      USERMAP_GID: "{group}"
+    needs: [database, cache]
+  database: { use: postgres }
+  cache: { use: valkey }
+ask:
+  language: { label: Language, default: eng, what: Three letters for the language of the documents. Join several with a plus }
+secrets:
+  database: {}
+  sessions: { length: 50 }
+  admin: { label: Password, length: 20, what: The name to sign in with is admin }
+folders:
+  inbox: { label: Inbox folder, like: other, what: Files that are put here are read and then removed }
+notes:
+  - The first start takes a few minutes

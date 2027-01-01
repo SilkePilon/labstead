@@ -1,0 +1,571 @@
+{
+  "about": "authentik, recorded 2027-01-01",
+  "calls": {
+    "GET /api/v3/core/users/me/": {
+      "user": {
+        "pk": 11,
+        "username": "Alex",
+        "name": "Labstead",
+        "is_active": true,
+        "is_superuser": false,
+        "is_current": true,
+        "groups": [],
+        "email": "",
+        "type": "service_account",
+        "system_permissions": [
+          "view_system_info"
+        ]
+      },
+      "users": []
+    },
+    "GET /api/v3/admin/version/": {
+      "version_current": "2026.11.1",
+      "version_latest": {
+        "version": "0.0.0",
+        "changelog": "",
+        "reason": "other",
+        "valid": false
+      },
+      "outdated": false,
+      "outpost_outdated": false
+    },
+    "GET /api/v3/events/events/?page_size=1": {
+      "pagination": {
+        "next": 2,
+        "previous": 0,
+        "count": 111,
+        "current": 1,
+        "total_pages": 111
+      },
+      "results": [
+        {
+          "pk": "30b183c5-a7cc-4cf1-ab94-c02f712c0a01",
+          "user": {
+            "pk": 4,
+            "email": "root@example.com",
+            "username": "Sam"
+          },
+          "action": "secret_view",
+          "app": "authentik.core.api.tokens",
+          "context": {
+            "secret": {
+              "pk": "7e9eb9e430ed409da7fae04c5cbdfd71",
+              "app": "authentik_core",
+              "name": "labstead",
+              "model_name": "token"
+            }
+          },
+          "client_ip": "::ffff:192.0.2.1",
+          "created": "2027-01-01T12:27:46.872585Z"
+        }
+      ]
+    },
+    "OPTIONS /api/v3/core/users/11/": {
+      "$status": 200,
+      "$headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "$body": {
+        "name": "User Instance",
+        "description": "User Viewset"
+      }
+    },
+    "GET /api/v3/tasks/workers/": [
+      {
+        "worker_id": "971d6ce1-6734-4842-92b5-5d40eb5676bf@15be2329777e",
+        "version": "2026.11.1",
+        "version_matching": true
+      }
+    ],
+    "GET /api/v3/outposts/instances/?page=1&page_size=100": {
+      "pagination": {
+        "next": 0,
+        "previous": 0,
+        "count": 2,
+        "current": 1,
+        "total_pages": 1
+      },
+      "results": [
+        {
+          "pk": "3335faea-1813-4145-92fc-902f004356e0",
+          "name": "Garage",
+          "type": "proxy",
+          "providers": [
+            1
+          ],
+          "service_connection": null,
+          "refresh_interval_s": 300,
+          "managed": null
+        },
+        {
+          "pk": "0c36ed11-57e7-4c78-aa40-ed3be0a12ee2",
+          "name": "authentik Embedded Outpost",
+          "type": "proxy",
+          "providers": [
+            1
+          ],
+          "service_connection": null,
+          "refresh_interval_s": 300,
+          "managed": "goauthentik.io/outposts/embedded"
+        }
+      ]
+    },
+    "GET /api/v3/events/events/?actions=login&actions=login_failed&ordering=-created&page=1&page_size=100": {
+      "pagination": {
+        "next": 0,
+        "previous": 0,
+        "count": 5,
+        "current": 1,
+        "total_pages": 1
+      },
+      "results": [
+        {
+          "pk": "fd07b822-b648-4983-b7c0-1448c492e764",
+          "user": {
+            "pk": null,
+            "email": "alex",
+            "username": "Robin",
+            "authenticated_as": {
+              "pk": 1,
+              "email": "",
+              "username": "Kim",
+              "is_anonymous": true
+            }
+          },
+          "action": "login_failed",
+          "app": "authentik.events.signals",
+          "context": {
+            "stage": {
+              "pk": "25a4199fac214e589b648c2f925ff57a",
+              "app": "authentik_stages_password",
+              "name": "default-authentication-password",
+              "model_name": "passwordstage"
+            },
+            "password": "secret",
+            "username": "Robin"
+          },
+          "client_ip": "::ffff:192.0.2.1",
+          "created": "2027-01-01T12:26:23.011145Z"
+        },
+        {
+          "pk": "41cecd01-b10c-4435-8ea2-6391200c73c1",
+          "user": {
+            "pk": 6,
+            "email": "",
+            "username": "Charlie"
+          },
+          "action": "login_failed",
+          "app": "authentik.events.signals",
+          "context": {
+            "stage": {
+              "pk": "25a4199fac214e589b648c2f925ff57a",
+              "app": "authentik_stages_password",
+              "name": "default-authentication-password",
+              "model_name": "passwordstage"
+            },
+            "password": "secret",
+            "username": "Charlie"
+          },
+          "client_ip": "::ffff:192.0.2.1",
+          "created": "2027-01-01T12:26:22.386806Z"
+        },
+        {
+          "pk": "00dda46f-1622-4181-80e2-ab62415cf23d",
+          "user": {
+            "pk": 6,
+            "email": "",
+            "username": "Charlie"
+          },
+          "action": "login",
+          "app": "authentik.events.signals",
+          "context": {
+            "auth_method": "password"
+          },
+          "client_ip": "::ffff:192.0.2.1",
+          "created": "2027-01-01T12:26:21.878539Z"
+        },
+        {
+          "pk": "60cb54a1-3102-4d35-b4bf-31bf6da7c502",
+          "user": {
+            "pk": 5,
+            "email": "",
+            "username": "Jamie"
+          },
+          "action": "login",
+          "app": "authentik.events.signals",
+          "context": {
+            "auth_method": "password"
+          },
+          "client_ip": "::ffff:192.0.2.1",
+          "created": "2027-01-01T12:26:21.234606Z"
+        },
+        {
+          "pk": "ff404730-9e0a-4648-a729-e38ce2e8947b",
+          "user": {
+            "pk": 5,
+            "email": "",
+            "username": "Jamie"
+          },
+          "action": "login",
+          "app": "authentik.events.signals",
+          "context": {
+            "auth_method": "password"
+          },
+          "client_ip": "::ffff:192.0.2.1",
+          "created": "2027-01-01T12:26:20.392931Z"
+        }
+      ]
+    },
+    "GET /api/v3/events/events/?actions=login&page_size=1": {
+      "pagination": {
+        "next": 2,
+        "previous": 0,
+        "count": 3,
+        "current": 1,
+        "total_pages": 3
+      },
+      "results": [
+        {
+          "pk": "00dda46f-1622-4181-80e2-ab62415cf23d",
+          "user": {
+            "pk": 6,
+            "email": "",
+            "username": "Charlie"
+          },
+          "action": "login",
+          "app": "authentik.events.signals",
+          "context": {
+            "auth_method": "password"
+          },
+          "client_ip": "::ffff:192.0.2.1",
+          "created": "2027-01-01T12:26:21.878539Z"
+        }
+      ]
+    },
+    "GET /api/v3/events/events/?actions=login_failed&page_size=1": {
+      "pagination": {
+        "next": 2,
+        "previous": 0,
+        "count": 2,
+        "current": 1,
+        "total_pages": 2
+      },
+      "results": [
+        {
+          "pk": "fd07b822-b648-4983-b7c0-1448c492e764",
+          "user": {
+            "pk": null,
+            "email": "alex",
+            "username": "Robin",
+            "authenticated_as": {
+              "pk": 1,
+              "email": "",
+              "username": "Kim",
+              "is_anonymous": true
+            }
+          },
+          "action": "login_failed",
+          "app": "authentik.events.signals",
+          "context": {
+            "stage": {
+              "pk": "25a4199fac214e589b648c2f925ff57a",
+              "app": "authentik_stages_password",
+              "name": "default-authentication-password",
+              "model_name": "passwordstage"
+            },
+            "password": "secret",
+            "username": "Robin"
+          },
+          "client_ip": "::ffff:192.0.2.1",
+          "created": "2027-01-01T12:26:23.011145Z"
+        }
+      ]
+    },
+    "GET /api/v3/outposts/instances/3335faea-1813-4145-92fc-902f004356e0/health/": [],
+    "GET /api/v3/outposts/instances/0c36ed11-57e7-4c78-aa40-ed3be0a12ee2/health/": [
+      {
+        "last_seen": "2027-01-01T12:27:41.828601Z",
+        "version": "2026.11.1",
+        "version_should": "2026.11.1",
+        "version_outdated": false
+      }
+    ],
+    "GET /api/v3/core/users/?include_groups=false&include_roles=false&is_active=true&page=1&page_size=100": {
+      "pagination": {
+        "next": 0,
+        "previous": 0,
+        "count": 6,
+        "current": 1,
+        "total_pages": 1
+      },
+      "results": [
+        {
+          "pk": 2,
+          "username": "Morgan",
+          "name": "Outpost authentik Embedded Outpost Service-Account",
+          "is_active": true,
+          "last_login": null,
+          "date_joined": "2027-01-01T12:24:09.292568Z",
+          "is_superuser": false,
+          "groups": [],
+          "email": "",
+          "path": "goauthentik.io/outposts",
+          "type": "internal_service_account",
+          "password_change_date": "secret",
+          "password_locked": false,
+          "password_device": null,
+          "last_updated": "2027-01-01T12:24:09.298570Z"
+        },
+        {
+          "pk": 8,
+          "username": "Riley",
+          "name": "Outpost Garage Service-Account",
+          "is_active": true,
+          "last_login": null,
+          "date_joined": "2027-01-01T12:26:19.434687Z",
+          "is_superuser": false,
+          "groups": [],
+          "email": "",
+          "path": "goauthentik.io/outposts",
+          "type": "internal_service_account",
+          "password_change_date": "secret",
+          "password_locked": false,
+          "password_device": null,
+          "last_updated": "2027-01-01T12:26:19.480676Z"
+        },
+        {
+          "pk": 4,
+          "username": "Sam",
+          "name": "authentik Default Admin",
+          "is_active": true,
+          "last_login": null,
+          "date_joined": "2027-01-01T12:24:09.754445Z",
+          "is_superuser": true,
+          "groups": [
+            "65ea38ab-2a2f-439b-b5d0-174f2d7db7f4"
+          ],
+          "email": "root@example.com",
+          "path": "users",
+          "type": "internal",
+          "password_change_date": "secret",
+          "password_locked": false,
+          "password_device": 2,
+          "last_updated": "2027-01-01T12:24:09.909755Z"
+        },
+        {
+          "pk": 5,
+          "username": "Jamie",
+          "name": "Alex",
+          "is_active": true,
+          "last_login": "2027-01-01T12:26:21.288629Z",
+          "date_joined": "2027-01-01T12:26:16.886117Z",
+          "is_superuser": false,
+          "groups": [],
+          "email": "",
+          "path": "users",
+          "type": "internal",
+          "password_change_date": "secret",
+          "password_locked": false,
+          "password_device": 3,
+          "last_updated": "2027-01-01T12:26:17.313750Z"
+        },
+        {
+          "pk": 11,
+          "username": "Alex",
+          "name": "Labstead",
+          "is_active": true,
+          "last_login": null,
+          "date_joined": "2027-01-01T12:27:46.483163Z",
+          "is_superuser": false,
+          "groups": [],
+          "email": "",
+          "path": "users",
+          "type": "service_account",
+          "password_change_date": "secret",
+          "password_locked": false,
+          "password_device": null,
+          "last_updated": "2027-01-01T12:27:46.483462Z"
+        },
+        {
+          "pk": 6,
+          "username": "Charlie",
+          "name": "Sam",
+          "is_active": true,
+          "last_login": "2027-01-01T12:26:21.932758Z",
+          "date_joined": "2027-01-01T12:26:17.394828Z",
+          "is_superuser": false,
+          "groups": [],
+          "email": "",
+          "path": "users",
+          "type": "internal",
+          "password_change_date": "secret",
+          "password_locked": false,
+          "password_device": 4,
+          "last_updated": "2027-01-01T12:26:17.774011Z"
+        }
+      ]
+    },
+    "GET /api/v3/authenticators/admin/totp/?page=1&page_size=100": {
+      "pagination": {
+        "next": 0,
+        "previous": 0,
+        "count": 1,
+        "current": 1,
+        "total_pages": 1
+      },
+      "results": [
+        {
+          "name": "Phone",
+          "pk": 2,
+          "user": {
+            "pk": 5,
+            "username": "Jamie",
+            "name": "Alex",
+            "is_active": true,
+            "last_login": "2027-01-01T12:26:21.288629Z",
+            "email": ""
+          }
+        }
+      ]
+    },
+    "GET /api/v3/authenticators/admin/webauthn/?page=1&page_size=100": {
+      "pagination": {
+        "next": 0,
+        "previous": 0,
+        "count": 0,
+        "current": 1,
+        "total_pages": 1
+      },
+      "results": []
+    },
+    "GET /api/v3/authenticators/admin/duo/?page=1&page_size=100": {
+      "pagination": {
+        "next": 0,
+        "previous": 0,
+        "count": 0,
+        "current": 1,
+        "total_pages": 1
+      },
+      "results": []
+    },
+    "GET /api/v3/authenticators/admin/sms/?page=1&page_size=100": {
+      "pagination": {
+        "next": 0,
+        "previous": 0,
+        "count": 0,
+        "current": 1,
+        "total_pages": 1
+      },
+      "results": []
+    },
+    "GET /api/v3/authenticators/admin/email/?page=1&page_size=100": {
+      "pagination": {
+        "next": 0,
+        "previous": 0,
+        "count": 0,
+        "current": 1,
+        "total_pages": 1
+      },
+      "results": []
+    },
+    "GET /api/v3/core/applications/?page=1&page_size=100": {
+      "pagination": {
+        "next": 0,
+        "previous": 0,
+        "count": 3,
+        "current": 1,
+        "total_pages": 1
+      },
+      "results": [
+        {
+          "pk": "1698199b-7373-4012-bc2e-cf266c3be7cd",
+          "pbm_uuid": "4443707c-5208-8100-dc6c-da751e0ba6ad",
+          "name": "Notes",
+          "slug": "notes",
+          "provider": 1,
+          "launch_url": "https://notes.home.example",
+          "open_in_new_tab": false,
+          "meta_launch_url": "",
+          "meta_description": "",
+          "meta_publisher": "",
+          "policy_engine_mode": "any",
+          "group": "",
+          "meta_hide": false
+        },
+        {
+          "pk": "91e25974-7fdc-4f02-beaf-67f58c1898b6",
+          "pbm_uuid": "65e70841-1cfc-9f63-ecdd-73a17b9887a9",
+          "name": "Photos",
+          "slug": "photos",
+          "provider": 2,
+          "launch_url": "https://photos.home.example/",
+          "open_in_new_tab": false,
+          "meta_launch_url": "https://photos.home.example/",
+          "meta_description": "",
+          "meta_publisher": "",
+          "policy_engine_mode": "any",
+          "group": "",
+          "meta_hide": false
+        },
+        {
+          "pk": "31ce4810-b4be-4d31-807e-761b6d8f2279",
+          "pbm_uuid": "32eb6609-f7fa-5f11-110f-391d6f9d5487",
+          "name": "Wiki",
+          "slug": "wiki",
+          "provider": null,
+          "launch_url": "https://wiki.home.example",
+          "open_in_new_tab": false,
+          "meta_launch_url": "https://wiki.home.example",
+          "meta_description": "",
+          "meta_publisher": "",
+          "policy_engine_mode": "any",
+          "group": "",
+          "meta_hide": false
+        }
+      ]
+    },
+    "GET /api/v3/providers/proxy/?page=1&page_size=100": {
+      "pagination": {
+        "next": 0,
+        "previous": 0,
+        "count": 1,
+        "current": 1,
+        "total_pages": 1
+      },
+      "results": [
+        {
+          "pk": 1,
+          "name": "notes",
+          "authentication_flow": null,
+          "component": "ak-provider-proxy-form",
+          "assigned_application_slug": "notes",
+          "assigned_application_name": "Notes",
+          "assigned_backchannel_application_slug": null,
+          "assigned_backchannel_application_name": null,
+          "verbose_name": "Proxy Provider",
+          "verbose_name_plural": "Proxy Providers",
+          "meta_model_name": "authentik_providers_proxy.proxyprovider",
+          "internal_host": "http://192.0.2.10:8080",
+          "external_host": "https://notes.home.example",
+          "internal_host_ssl_validation": true,
+          "certificate": null,
+          "skip_path_regex": "",
+          "basic_auth_enabled": false,
+          "basic_auth_password_attribute": "",
+          "basic_auth_user_attribute": "",
+          "mode": "proxy",
+          "intercept_header_auth": true,
+          "cookie_domain": "",
+          "jwt_federation_sources": [],
+          "jwt_federation_providers": [],
+          "access_token_validity": "secret",
+          "refresh_token_validity": "secret",
+          "outpost_set": [
+            "Outpost Garage",
+            "Outpost authentik Embedded Outpost"
+          ]
+        }
+      ]
+    }
+  }
+}

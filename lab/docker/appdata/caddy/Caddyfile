@@ -1,0 +1,19 @@
+{
+	admin 0.0.0.0:2019
+	auto_https off
+	servers {
+		metrics
+	}
+}
+
+http://media.home.example {
+	reverse_proxy 10.77.0.10:8096
+}
+
+http://photos.home.example {
+	reverse_proxy 10.77.0.10:2283
+}
+
+:80 {
+	respond "mini"
+}

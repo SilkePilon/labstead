@@ -1,0 +1,53 @@
+{{- if .Values.helper.enabled }}
+apiVersion: apps/v1
+kind: DaemonSet
+metadata:
+  name: {{ include "labstead.fullname" . }}-helper
+  namespace: {{ .Release.Namespace }}
+  labels:
+    {{- include "labstead.labels" . | nindent 4 }}
+    app.kubernetes.io/component: helper
+spec:
+  revisionHistoryLimit: 3
+  selector:
+    matchLabels:
+      {{- include "labstead.match" . | nindent 6 }}
+      app.kubernetes.io/component: helper
+  updateStrategy:
+    rollingUpdate:
+      maxUnavailable: 100%
+  template:
+    metadata:
+      labels:
+        {{- include "labstead.labels" . | nindent 8 }}
+        app.kubernetes.io/component: helper
+      annotations:
+        kubectl.kubernetes.io/default-container: helper
+    spec:
+      hostPID: true
+      hostNetwork: true
+      automountServiceAccountToken: false
+      enableServiceLinks: false
+      terminationGracePeriodSeconds: 2
+      containers:
+        - name: helper
+          image: {{ include "labstead.image" (dict "image" .Values.helper.image "version" "latest") }}
+          imagePullPolicy: {{ .Values.helper.image.pullPolicy }}
+          command: ["/bin/sh", "-c", "trap exit TERM INT; while :; do sleep 86400 & wait $!; done"]
+          securityContext:
+            privileged: true
+          resources:
+            {{- toYaml .Values.helper.resources | nindent 12 }}
+      {{- with .Values.helper.nodeSelector }}
+      nodeSelector:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with .Values.helper.tolerations }}
+      tolerations:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+      {{- with .Values.helper.affinity }}
+      affinity:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
+{{- end }}

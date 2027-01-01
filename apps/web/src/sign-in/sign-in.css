@@ -1,0 +1,40 @@
+.sign-quiet {
+  justify-self: center;
+  height: 34px;
+  padding: 0 14px;
+  border-radius: 12px;
+  font-size: 13px;
+  color: var(--w55);
+  transition: color 0.16s var(--ease);
+}
+.sign-quiet:hover {
+  color: #fff;
+}
+.you-row .act.sign-other {
+  background: var(--tile);
+}
+.you-row .act.sign-other:hover:not(:disabled) {
+  background: var(--lift);
+}
+.sign-agent {
+  width: min(680px, 100%);
+}
+.sign-agent .acc-levels button {
+  background: var(--tile);
+}
+.sign-act {
+  flex: 1 1 0;
+  display: flex;
+}
+.sign-act + .sign-act {
+  margin-left: 10px;
+}
+.sign-act + .sign-act .act {
+  background: var(--tile);
+}
+.sign-act[data-off] {
+  opacity: 0.4;
+}
+.you-row.alone {
+  width: min(380px, 100%);
+}

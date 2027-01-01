@@ -1,0 +1,17 @@
+name: Gotify
+what: Push messages to phones and browsers
+group: Notifications
+link: https://gotify.net
+docs: [https://gotify.net/docs/install]
+memory: 64 MB
+processors: [amd64, arm64, arm]
+port: 8070
+services:
+  app:
+    image: ghcr.io/gotify/server:3.2.0
+    web: 80
+    data: { data: /app/data }
+    variables: { GOTIFY_DEFAULTUSER_PASS: "{secret.admin}", TZ: "{zone}" }
+    health: { path: /health }
+secrets:
+  admin: { label: Password, length: 20, what: The name to sign in with is admin }

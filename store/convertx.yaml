@@ -1,0 +1,19 @@
+name: ConvertX
+what: Converts files between more than a thousand formats
+group: Files
+link: https://github.com/C4illin/ConvertX
+docs: [https://github.com/C4illin/ConvertX#deployment]
+memory: 512 MB
+processors: [amd64, arm64]
+port: 3003
+services:
+  app:
+    image: ghcr.io/c4illin/convertx:v0.20.0
+    web: 3000
+    data: { data: /app/data }
+    variables: { JWT_SECRET: "{secret.sessions}", PUID: "{user}", PGID: "{group}", TZ: "{zone}", HTTP_ALLOWED: "{ask.plain}" }
+ask:
+  plain: { label: Allow without HTTPS, type: flag, default: "true", what: Turn this off when the app has an HTTPS address }
+secrets: { sessions: { length: 48 } }
+notes:
+  - The first page makes the account

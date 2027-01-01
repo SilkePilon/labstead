@@ -1,0 +1,24 @@
+services:
+  vaultwarden:
+    image: vaultwarden/server:1.37.5-alpine
+    container_name: vaultwarden
+    restart: unless-stopped
+    environment:
+      ADMIN_TOKEN: ${VAULTWARDEN_ADMIN_TOKEN}
+      DOMAIN: http://vault.home.example
+      SIGNUPS_ALLOWED: "false"
+    ports:
+      - 8222:80
+    volumes:
+      - /opt/appdata/vaultwarden:/data
+    networks:
+      - default
+      - proxy
+    labels:
+      traefik.enable: "true"
+      traefik.http.routers.vaultwarden.rule: Host(`vault.home.example`)
+
+networks:
+  proxy:
+    name: proxy
+    external: true

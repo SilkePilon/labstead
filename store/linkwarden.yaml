@@ -1,0 +1,22 @@
+name: Linkwarden
+what: Saves links together with a copy of the page
+group: Other
+link: https://linkwarden.app
+docs: [https://docs.linkwarden.app/self-hosting/installation, https://github.com/linkwarden/linkwarden/blob/main/docker-compose.yml]
+memory: 2 GB
+processors: [amd64, arm64]
+port: 3006
+services:
+  app:
+    image: ghcr.io/linkwarden/linkwarden:v2.18.0
+    web: 3000
+    data: { data: { path: /data/data, size: 20 GB } }
+    variables:
+      DATABASE_URL: "postgresql://app:{secret.database}@database:5432/app"
+      NEXTAUTH_SECRET: "{secret.sessions}"
+      NEXTAUTH_URL: "{address}/api/v1/auth"
+    needs: [database]
+  database: { use: postgres }
+secrets: { database: {}, sessions: { length: 48 } }
+notes:
+  - The first page lets people register

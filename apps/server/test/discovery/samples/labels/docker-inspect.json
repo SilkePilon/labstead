@@ -1,0 +1,177 @@
+[
+  {
+    "Config": {
+      "Env": [],
+      "Image": "lscr.io/linuxserver/sonarr:latest",
+      "Labels": {
+        "build_version": "Linuxserver.io version:- 4.0.20.3014-ls11 Build-date:- 2026-12-26T03:12:26+00:00",
+        "caddy": "sonarr.home.example",
+        "caddy.reverse_proxy": "{{upstreams 8989}}",
+        "com.centurylinklabs.watchtower.lifecycle.pre-update": "/app/stop.sh",
+        "com.centurylinklabs.watchtower.monitor-only": "true",
+        "com.centurylinklabs.watchtower.scope": "media",
+        "com.docker.compose.config-hash": "b6b1d3070e7c3348550c0b2249cf7a996424d4ee960c5d795c868de0624b5049",
+        "com.docker.compose.container-number": "1",
+        "com.docker.compose.depends_on": "jellyfin:service_started:false",
+        "com.docker.compose.image": "sha256:edf01b3173778d3c5ab75b40ad6952d752d08f1bcb12baeb3517a2de0c33cb37",
+        "com.docker.compose.oneoff": "False",
+        "com.docker.compose.project": "media",
+        "com.docker.compose.project.config_files": "/opt/stacks/media/compose.yaml",
+        "com.docker.compose.project.working_dir": "/opt/stacks/media",
+        "com.docker.compose.service": "sonarr",
+        "com.docker.compose.version": "5.8.1",
+        "diun.enable": "true",
+        "homepage.group": "Media",
+        "homepage.href": "https://sonarr.home.example",
+        "homepage.icon": "sonarr.png",
+        "homepage.name": "Sonarr",
+        "homepage.widgets[0].key": "demo0000000000000000000000sonarr",
+        "homepage.widgets[0].type": "sonarr",
+        "homepage.widgets[0].url": "http://sonarr:8989",
+        "homepage.widgets[1].slug": "home",
+        "homepage.widgets[1].type": "uptimekuma",
+        "homepage.widgets[1].url": "http://uptime-kuma:3001",
+        "maintainer": "thespad",
+        "org.opencontainers.image.authors": "linuxserver.io",
+        "org.opencontainers.image.created": "2026-12-26T03:12:26+00:00",
+        "org.opencontainers.image.description": "[Sonarr](https://sonarr.tv/) (formerly NZBdrone) is a PVR for usenet and bittorrent users. It can monitor multiple RSS feeds for new episodes of your favorite shows and will grab, sort and rename them. It can also be configured to automatically upgrade the quality of files already downloaded when a better quality format becomes available.  ",
+        "org.opencontainers.image.documentation": "https://docs.linuxserver.io/images/docker-sonarr",
+        "org.opencontainers.image.licenses": "GPL-3.0-only",
+        "org.opencontainers.image.ref.name": "6ed57fb384f2d9100266d9a68207237c31047419",
+        "org.opencontainers.image.revision": "6ed57fb384f2d9100266d9a68207237c31047419",
+        "org.opencontainers.image.source": "https://github.com/linuxserver/docker-sonarr",
+        "org.opencontainers.image.title": "Sonarr",
+        "org.opencontainers.image.url": "https://github.com/linuxserver/docker-sonarr/packages",
+        "org.opencontainers.image.vendor": "linuxserver.io",
+        "org.opencontainers.image.version": "4.0.20.3014-ls11",
+        "wud.trigger.exclude": "docker.local",
+        "wud.watch.digest": "true"
+      }
+    },
+    "HostConfig": {
+      "PortBindings": {},
+      "RestartPolicy": {
+        "MaximumRetryCount": 0,
+        "Name": "no"
+      }
+    },
+    "Id": "ad0edbcb923314a0f4b66f57b03311a7b1a550acea7d6c509fee73f1bfa50f5b",
+    "Name": "/sonarr",
+    "RepoDigestsImage": "sha256:d6bac2bcea29983e4588289bfcea8264639a7f2fce5d2a71af2c4283c15e9293",
+    "State": {
+      "Status": "running"
+    }
+  },
+  {
+    "Config": {
+      "Env": [],
+      "Image": "postgres:17-alpine",
+      "Labels": {
+        "com.centurylinklabs.watchtower.enable": "false",
+        "com.docker.compose.config-hash": "afdeef71001a23d1e460503fd1be5c5bdc5aedf8d2cfc7ac737d967f9227cbe1",
+        "com.docker.compose.container-number": "1",
+        "com.docker.compose.depends_on": "",
+        "com.docker.compose.image": "sha256:a14efa697bb582f59212a4f2005ba9429e8d5d1211c0473420c5355b81413006",
+        "com.docker.compose.oneoff": "False",
+        "com.docker.compose.project": "media",
+        "com.docker.compose.project.config_files": "/opt/stacks/media/compose.yaml",
+        "com.docker.compose.project.working_dir": "/opt/stacks/media",
+        "com.docker.compose.service": "postgres",
+        "com.docker.compose.version": "5.8.1",
+        "diun.enable": "false",
+        "glance.hide": "true",
+        "wud.watch": "false"
+      }
+    },
+    "HostConfig": {
+      "PortBindings": {},
+      "RestartPolicy": {
+        "MaximumRetryCount": 0,
+        "Name": "no"
+      }
+    },
+    "Id": "7acc9c21bf08659fe1c15dda8198e4c7fcaf79389784837de4dd4b5795274c5f",
+    "Name": "/media-postgres",
+    "RepoDigestsImage": "sha256:84962f84a57fd2e6333de040999ad81cb6497e10bbf428579955fec06c5db325",
+    "State": {
+      "Status": "running"
+    }
+  },
+  {
+    "Config": {
+      "Env": ["TZ=Etc/UTC"],
+      "Image": "jellyfin/jellyfin:12.3",
+      "Labels": {
+        "com.centurylinklabs.watchtower.enable": "true",
+        "com.docker.compose.config-hash": "643479de8a1647890bb1732b45736029ba85d243fa4ad817fadfb70573c50f03",
+        "com.docker.compose.container-number": "1",
+        "com.docker.compose.depends_on": "",
+        "com.docker.compose.image": "sha256:720ad28968e040f1ea049749f4ce546b28c7251244a6eb8aacf9147d8afbc24d",
+        "com.docker.compose.oneoff": "False",
+        "com.docker.compose.project": "media",
+        "com.docker.compose.project.config_files": "/opt/stacks/media/compose.yaml",
+        "com.docker.compose.project.working_dir": "/opt/stacks/media",
+        "com.docker.compose.service": "jellyfin",
+        "com.docker.compose.version": "5.8.1",
+        "diun.enable": "true",
+        "diun.include_tags": "^\\d+\\.\\d+$",
+        "diun.max_tags": "10",
+        "diun.watch_repo": "true",
+        "glance.category": "media",
+        "glance.icon": "di:jellyfin",
+        "glance.name": "Jellyfin",
+        "glance.url": "https://jellyfin.home.example",
+        "homepage.description": "Movies and series",
+        "homepage.group": "Media",
+        "homepage.href": "https://jellyfin.home.example",
+        "homepage.icon": "jellyfin.png",
+        "homepage.instance.public.href": "https://jellyfin.example.com",
+        "homepage.name": "Jellyfin",
+        "homepage.siteMonitor": "http://jellyfin:8096/health",
+        "homepage.weight": "10",
+        "homepage.widget.fields": "[\"movies\",\"series\"]",
+        "homepage.widget.key": "{{HOMEPAGE_VAR_JELLYFIN_KEY}}",
+        "homepage.widget.type": "jellyfin",
+        "homepage.widget.url": "http://jellyfin:8096",
+        "org.opencontainers.image.description": "The Free Software Media System",
+        "org.opencontainers.image.documentation": "https://jellyfin.org/docs/",
+        "org.opencontainers.image.source": "https://github.com/jellyfin/jellyfin-packaging",
+        "org.opencontainers.image.title": "Jellyfin",
+        "org.opencontainers.image.url": "https://jellyfin.org",
+        "org.opencontainers.image.version": "12.3",
+        "traefik.enable": "true",
+        "traefik.http.routers.jellyfin.entrypoints": "websecure",
+        "traefik.http.routers.jellyfin.rule": "Host(`jellyfin.home.example`) || Host(`tv.home.example`)",
+        "traefik.http.routers.jellyfin.tls.certresolver": "demo",
+        "traefik.http.services.jellyfin.loadbalancer.server.port": "8096",
+        "wud.display.icon": "hl:jellyfin",
+        "wud.display.name": "Jellyfin",
+        "wud.link.template": "https://github.com/jellyfin/jellyfin/releases/tag/v${major}.${minor}",
+        "wud.tag.include": "^\\d+\\.\\d+$",
+        "wud.trigger.include": "docker.local:minor",
+        "wud.watch": "true",
+        "wud.watch.delay": "3d"
+      }
+    },
+    "HostConfig": {
+      "PortBindings": {
+        "8096/tcp": [
+          {
+            "HostIp": "",
+            "HostPort": "8096"
+          }
+        ]
+      },
+      "RestartPolicy": {
+        "MaximumRetryCount": 0,
+        "Name": "unless-stopped"
+      }
+    },
+    "Id": "3da42945ca6b83a97f86a67cd8b30232ea9a230acf3d84ab88bcb2a4a33ed88b",
+    "Name": "/jellyfin",
+    "RepoDigestsImage": "sha256:2038fe038ab3876a80f6e7b7e0aef6607b032c7dc0c9b3ad3296d0b2eba3bbb5",
+    "State": {
+      "Status": "running"
+    }
+  }
+]

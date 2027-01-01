@@ -1,0 +1,19 @@
+name: Calibre-Web
+what: Web page for an existing Calibre library
+group: Media
+link: https://github.com/janeczku/calibre-web
+docs: [https://github.com/linuxserver/docker-calibre-web]
+memory: 512 MB
+processors: [amd64, arm64]
+services:
+  app:
+    use: linuxserver
+    image: lscr.io/linuxserver/calibre-web:0.6.28
+    web: 8083
+    data: { config: /config }
+    folders: { books: /books }
+folders:
+  books: { label: Calibre library, like: books, what: The folder that holds metadata.db }
+notes:
+  - Sign in with admin and admin123, and change the password right away
+  - Enter /books as the location of the library

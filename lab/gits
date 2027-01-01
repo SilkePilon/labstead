@@ -1,0 +1,134 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+cache="${LAB_CACHE:-$HOME/.cache/labstead}/gits"
+file="$cache/servers.json"
+password=lab-password-1
+all=(gitea gogs gitbucket soft bare)
+
+wait_for() {
+  local count=0
+  until curl -sf -m 2 -o /dev/null "$1"; do
+    count=$((count + 1))
+    [ "$count" -lt "${tries:-45}" ] && [ -n "$(docker ps -q --filter "name=^$started$")" ] || { echo "$1 does not answer" >&2; exit 1; }
+    sleep 1
+  done
+}
+run() {
+  local name="$1"; shift
+  started="labstead-gits-$name"
+  docker rm -f -v "labstead-gits-$name" >/dev/null 2>&1 || true
+  docker run -d --name "labstead-gits-$name" --cpus 2 "$@" >/dev/null
+}
+note() {
+  [ -f "$file" ] || echo '{}' > "$file"
+  jq --arg name "$1" --argjson facts "$2" '.[$name] = $facts' "$file" > "$file.new" && mv "$file.new" "$file"
+}
+
+up_gitea() {
+  run gitea --memory 512m -p 127.0.0.1:24001:3000 -p 127.0.0.1:24002:22 \
+    -e GITEA__security__INSTALL_LOCK=true -e GITEA__service__DISABLE_REGISTRATION=true \
+    -e GITEA__cron__ENABLED=false -e GITEA__repository__DEFAULT_BRANCH=main -e GITEA__log__LEVEL=Warn \
+    -e GITEA__server__ROOT_URL=http://127.0.0.1:24001/ -e GITEA__server__SSH_PORT=24002 -e GITEA__server__SSH_DOMAIN=127.0.0.1 \
+    docker.gitea.com/gitea:latest
+  wait_for http://127.0.0.1:24001/api/healthz
+  docker exec -u git labstead-gits-gitea gitea admin user create --admin --username alex --password "$password" \
+    --email alex@example.com --must-change-password=false >/dev/null
+  local token
+  token=$(docker exec -u git labstead-gits-gitea gitea admin user generate-access-token --username alex \
+    --token-name lab --scopes all --raw)
+  note gitea "{\"url\":\"http://127.0.0.1:24001\",\"ssh\":\"ssh://git@127.0.0.1:24002\",\"username\":\"alex\",\"password\":\"$password\",\"token\":\"$token\"}"
+}
+
+up_gogs() {
+  run gogs --memory 512m -p 127.0.0.1:24003:3000 -p 127.0.0.1:24004:22 ghcr.io/gogs/gogs:latest
+  wait_for http://127.0.0.1:24003/healthcheck
+  curl -sf -o /dev/null http://127.0.0.1:24003/install \
+    -d db_type=SQLite3 -d db_path=data/gogs.db -d app_name=Gogs -d repo_root_path=/data/git/gogs-repositories \
+    -d default_branch=main -d run_user=git -d domain=127.0.0.1 -d ssh_port=24004 -d http_port=3000 \
+    -d app_url=http://127.0.0.1:24003/ -d log_root_path=/app/gogs/log -d disable_registration=on \
+    -d admin_name=alex -d admin_passwd="$password" -d admin_confirm_passwd="$password" -d admin_email=alex@example.com
+  wait_for http://127.0.0.1:24003/user/login
+  local token
+  token=$(curl -sf -u "alex:$password" http://127.0.0.1:24003/api/v1/users/alex/tokens -H 'content-type: application/json' \
+    -d '{"name":"lab"}' | jq -r .sha1)
+  note gogs "{\"url\":\"http://127.0.0.1:24003\",\"ssh\":\"ssh://git@127.0.0.1:24004\",\"username\":\"alex\",\"password\":\"$password\",\"token\":\"$token\"}"
+}
+
+up_gitbucket() {
+  run gitbucket --memory 1g -p 127.0.0.1:24005:8080 -e JAVA_TOOL_OPTIONS=-Xmx512m ghcr.io/gitbucket/gitbucket:latest
+  wait_for http://127.0.0.1:24005/api/v3/
+  note gitbucket '{"url":"http://127.0.0.1:24005","username":"root","password":"root","token":""}'
+}
+
+up_soft() {
+  [ -f "$cache/id" ] || ssh-keygen -q -t ed25519 -N '' -C lab -f "$cache/id"
+  run soft --memory 256m -p 127.0.0.1:24007:23231 -p 127.0.0.1:24008:23232 \
+    -e SOFT_SERVE_INITIAL_ADMIN_KEYS="$(cat "$cache/id.pub")" ghcr.io/charmbracelet/soft-serve:latest
+  wait_for http://127.0.0.1:24008/livez
+  note soft "$(jq -n --rawfile key "$cache/id" '{url:"http://127.0.0.1:24008",ssh:"ssh://admin@127.0.0.1:24007",username:"admin",key:$key}')"
+}
+
+up_onedev() {
+  run onedev --memory 1500m -v /opt/onedev -p 127.0.0.1:24011:6610 -e initial_user=alex -e "initial_password=$password" \
+    -e initial_email=alex@example.com -e initial_server_url=http://127.0.0.1:24011 1dev/server:latest
+  wait_for http://127.0.0.1:24011/~help/api
+  note onedev "{\"url\":\"http://127.0.0.1:24011\",\"username\":\"alex\",\"password\":\"$password\"}"
+}
+
+up_gitlab() {
+  local first
+  first=$(head -c 18 /dev/urandom | base64 | tr -d '+/=')
+  run gitlab --cpus 6 --memory 5g --shm-size 256m -p 127.0.0.1:24012:24012 -e GITLAB_OMNIBUS_CONFIG="
+    external_url 'http://127.0.0.1:24012'
+    gitlab_rails['initial_root_password'] = '$first'
+    puma['worker_processes'] = 0
+    sidekiq['concurrency'] = 5
+    prometheus_monitoring['enable'] = false
+    gitlab_rails['usage_ping_enabled'] = false
+    registry['enable'] = false
+    gitlab_kas['enable'] = false" gitlab/gitlab-ce:latest
+  tries=300 wait_for http://127.0.0.1:24012/users/sign_in
+  local token="glpat-$(head -c 15 /dev/urandom | od -An -tx1 | tr -d ' \n')"
+  docker exec labstead-gits-gitlab gitlab-rails runner "
+    ApplicationSetting.current.update!(require_personal_access_token_expiry: false, allow_local_requests_from_web_hooks_and_services: false, version_check_enabled: false)
+    t = User.find_by_username('root').personal_access_tokens.create!(scopes: ['api'], name: 'lab', expires_at: 30.days.from_now)
+    t.set_token('$token'); t.save!"
+  note gitlab "{\"url\":\"http://127.0.0.1:24012\",\"username\":\"root\",\"token\":\"$token\"}"
+}
+
+up_bare() {
+  local web='server.document-root = "/www"
+server.port = 80
+server.modules = ("mod_cgi")
+$HTTP["url"] =~ "^/cgi-bin/" { cgi.assign = ("" => "") }
+'
+  [ -f "$cache/id" ] || ssh-keygen -q -t ed25519 -N '' -C lab -f "$cache/id"
+  run bare --memory 128m -p 127.0.0.1:24009:22 -p 127.0.0.1:24010:80 -e KEY="$(cat "$cache/id.pub")" -e WEB="$web" \
+    public.ecr.aws/docker/library/alpine:3.25 sh -c '
+      apk add -q --no-cache git openssh-server cgit lighttpd
+      adduser -D -s /usr/bin/git-shell git && echo "git:$(head -c 24 /dev/urandom | base64)" | chpasswd
+      mkdir -p /home/git/.ssh /srv/git /www/cgi-bin && echo "$KEY" > /home/git/.ssh/authorized_keys
+      git config --system init.defaultBranch main
+      for name in home empty; do git init -q --bare "/srv/git/$name.git"; touch "/srv/git/$name.git/git-daemon-export-ok"; done
+      chown -R git:git /home/git /srv/git && chmod 700 /home/git/.ssh && chmod 600 /home/git/.ssh/authorized_keys
+      printf "scan-path=/srv/git\nenable-http-clone=1\nvirtual-root=/cgi-bin/cgit\n" > /etc/cgitrc
+      cp "$(find /usr -name cgit.cgi | head -1)" /www/cgi-bin/cgit
+      git config --system --add safe.directory "*"
+      printf %s "$WEB" > /etc/lighttpd.conf
+      ssh-keygen -A && /usr/sbin/sshd && exec lighttpd -D -f /etc/lighttpd.conf'
+  wait_for http://127.0.0.1:24010/cgi-bin/cgit/
+  note bare "$(jq -n --rawfile key "$cache/id" '{url:"http://127.0.0.1:24010/cgi-bin/cgit",ssh:"ssh://git@127.0.0.1:24009/srv/git",username:"git",key:$key}')"
+}
+
+mkdir -p "$cache"
+chmod 700 "$cache"
+what="${1:-}"; shift || true
+names=("$@"); [ ${#names[@]} -gt 0 ] || names=("${all[@]}")
+case "$what" in
+  up) for name in "${names[@]}"; do "up_$name"; echo "$name is ready"; done; chmod 600 "$file" ;;
+  down)
+    for name in "${names[@]}"; do docker rm -f -v "labstead-gits-$name" >/dev/null 2>&1 || true; done
+    [ $# -gt 0 ] || rm -f "$file" ;;
+  *) echo 'usage: lab/gits up|down [gitea|gogs|gitbucket|soft|bare|onedev|gitlab ...]' >&2; exit 2 ;;
+esac

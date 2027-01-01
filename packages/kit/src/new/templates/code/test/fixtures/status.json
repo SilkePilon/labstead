@@ -1,0 +1,7 @@
+{
+  "about": "Written by hand. Record real answers with: pnpm plugin try my-service --field address=... --field key=... --record plugins/my-service/test/fixtures/status.json",
+  "calls": {
+    "GET /api/status": { "version": "1.4.0", "healthy": true, "startedAt": "2027-01-01T08:00:00Z" },
+    "POST /api/restart": {}
+  }
+}

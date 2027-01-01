@@ -1,0 +1,25 @@
+name: Miniflux
+what: Simple and fast list of news and blogs
+group: Other
+link: https://miniflux.app
+docs: [https://miniflux.app/docs/docker.html]
+memory: 128 MB
+processors: [amd64, arm64, arm]
+port: 8089
+services:
+  app:
+    image: ghcr.io/miniflux/miniflux:2.3.7
+    web: 8080
+    variables:
+      DATABASE_URL: "postgres://app:{secret.database}@database/app?sslmode=disable"
+      RUN_MIGRATIONS: 1
+      CREATE_ADMIN: 1
+      ADMIN_USERNAME: admin
+      ADMIN_PASSWORD: "{secret.admin}"
+      BASE_URL: "{address}"
+    health: { path: /healthcheck, command: /usr/bin/miniflux -healthcheck auto }
+    needs: [database]
+  database: { use: postgres }
+secrets:
+  database: {}
+  admin: { label: Password, length: 20, what: The name to sign in with is admin }

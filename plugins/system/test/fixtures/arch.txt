@@ -1,0 +1,49 @@
+@facts
+user 0
+host mini
+kernel 7.3.11-300.fc45.x86_64
+NAME "Arch Linux"
+PRETTY_NAME "Arch Linux"
+ID arch
+VERSION_ID 20261220.0.641360
+container yes
+@driver pacman
+=touched
+1797725044
+
+=updates
+base 3-3 -> 3-4
+glib2 2.90.2-1 -> 2.90.3-1
+glibc 2.44+r95+ga19add984c22-1 -> 2.44+r118+gac9a357efef1-1
+iproute2 7.3.0-1 -> 7.4.0-1
+krb5 1.22.4-1 -> 1.22.5-1
+libarchive 3.8.11-2 -> 3.8.12-2
+libnghttp2 1.71.0-1 -> 1.72.0-1
+libnghttp3 1.19.0-1 -> 1.20.0-1
+libngtcp2 1.26.0-2 -> 1.27.1-1
+libnl 3.12.0-1 -> 3.12.0-2
+linux-api-headers 7.3-1 -> 7.4-1
+pam 1.7.3-1 -> 1.7.4-1
+systemd 262.2-1 -> 263-2
+systemd-libs 262.2-1 -> 263-2
+systemd-sysvcompat 262.2-1 -> 263-2
+=sizes
+linux-api-headers 1614056
+glibc 10882260
+systemd-libs 1597247
+krb5 1410041
+pam 630140
+libnghttp2 104388
+libnghttp3 89150
+libngtcp2 234750
+systemd 12049724
+systemd-sysvcompat 6757
+libnl 447642
+iproute2 1252091
+libarchive 606364
+glib2 5361801
+base 2542
+=stale
+=end
+@stamp 918338489 165
+@done

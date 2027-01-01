@@ -1,0 +1,178 @@
+{
+  "about": "Subsonic, recorded 2027-01-01",
+  "calls": {
+    "GET /rest/ping.view": {
+      "subsonic-response": {
+        "status": "ok",
+        "version": "1.15.0",
+        "type": "Airsonic-Advanced"
+      }
+    },
+    "GET /rest/getUser.view?username=admin": {
+      "subsonic-response": {
+        "status": "ok",
+        "version": "1.15.0",
+        "type": "Airsonic-Advanced",
+        "user": {
+          "username": "Alex",
+          "scrobblingEnabled": false,
+          "adminRole": true,
+          "settingsRole": true,
+          "downloadRole": true,
+          "uploadRole": true,
+          "playlistRole": true,
+          "coverArtRole": true,
+          "commentRole": true,
+          "podcastRole": true,
+          "streamRole": true,
+          "jukeboxRole": true,
+          "shareRole": true,
+          "videoConversionRole": false,
+          "folder": [
+            0
+          ]
+        }
+      }
+    },
+    "GET /rest/getNowPlaying.view": {
+      "subsonic-response": {
+        "status": "ok",
+        "version": "1.15.0",
+        "type": "Airsonic-Advanced",
+        "nowPlaying": {
+          "entry": [
+            {
+              "id": "5",
+              "parent": "3",
+              "isDir": false,
+              "title": "Track 2",
+              "album": "Slow Weather",
+              "artist": "Vervain",
+              "track": 2,
+              "size": 3721798,
+              "contentType": "audio/flac",
+              "suffix": "flac",
+              "transcodedContentType": "audio/mpeg",
+              "transcodedSuffix": "mp3",
+              "duration": 240,
+              "bitRate": 123,
+              "path": "Vervain/Slow Weather/02.flac",
+              "isVideo": false,
+              "playCount": 0,
+              "created": "2027-01-01T07:12:12.258Z",
+              "albumId": "0",
+              "artistId": "0",
+              "type": "music",
+              "username": "Alex",
+              "minutesAgo": 0,
+              "playerId": 3,
+              "playerName": "Supersonic"
+            }
+          ]
+        }
+      }
+    },
+    "GET /rest/getScanStatus.view": {
+      "subsonic-response": {
+        "status": "ok",
+        "version": "1.15.0",
+        "type": "Airsonic-Advanced",
+        "scanStatus": {
+          "scanning": false,
+          "count": 9
+        }
+      }
+    },
+    "GET /rest/getArtists.view": {
+      "subsonic-response": {
+        "status": "ok",
+        "version": "1.15.0",
+        "type": "Airsonic-Advanced",
+        "artists": {
+          "ignoredArticles": "The El La Los Las Le Les",
+          "index": [
+            {
+              "name": "A",
+              "artist": [
+                {
+                  "id": "1",
+                  "name": "Aune",
+                  "albumCount": 1
+                }
+              ]
+            },
+            {
+              "name": "V",
+              "artist": [
+                {
+                  "id": "0",
+                  "name": "Vervain",
+                  "albumCount": 1
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "GET /rest/getUsers.view": {
+      "subsonic-response": {
+        "status": "ok",
+        "version": "1.15.0",
+        "type": "Airsonic-Advanced",
+        "users": {
+          "user": [
+            {
+              "username": "Alex",
+              "scrobblingEnabled": false,
+              "adminRole": true,
+              "settingsRole": true,
+              "downloadRole": true,
+              "uploadRole": true,
+              "playlistRole": true,
+              "coverArtRole": true,
+              "commentRole": true,
+              "podcastRole": true,
+              "streamRole": true,
+              "jukeboxRole": true,
+              "shareRole": true,
+              "videoConversionRole": false,
+              "folder": [
+                0
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "GET /rest/getAlbumList2.view?size=20&type=newest": {
+      "subsonic-response": {
+        "status": "ok",
+        "version": "1.15.0",
+        "type": "Airsonic-Advanced",
+        "albumList2": {
+          "album": [
+            {
+              "id": "1",
+              "name": "Moss",
+              "artist": "Aune",
+              "artistId": "1",
+              "songCount": 1,
+              "duration": 200,
+              "created": "2027-01-01T07:12:19.938Z"
+            },
+            {
+              "id": "0",
+              "name": "Slow Weather",
+              "artist": "Vervain",
+              "artistId": "0",
+              "songCount": 3,
+              "duration": 720,
+              "created": "2027-01-01T07:12:09.956Z"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

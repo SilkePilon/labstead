@@ -1,0 +1,23 @@
+name: NZBGet
+what: Small download client for Usenet
+group: Media
+link: https://nzbget.com
+docs: [https://github.com/nzbgetcom/nzbget/blob/develop/docker/README.md]
+memory: 256 MB
+processors: [amd64, arm64, arm]
+also: [lscr.io/linuxserver/nzbget]
+services:
+  app:
+    use: linuxserver
+    image: ghcr.io/nzbgetcom/nzbget:v26.3
+    web: 6789
+    data: { config: /config }
+    folders: { downloads: /downloads }
+    variables: { NZBGET_USER: admin, NZBGET_PASS: "{secret.admin}" }
+secrets:
+  admin: { label: Password, length: 20, what: The name to sign in with is admin }
+folders:
+  downloads: { label: Download folder, like: downloads }
+offers: [download-client]
+notes:
+  - Needs an account of a Usenet provider

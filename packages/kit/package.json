@@ -1,0 +1,34 @@
+{
+  "name": "@labstead/kit",
+  "version": "0.1.0",
+  "description": "Build, try, check and test plugins for Labstead",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    "./build": "./src/build/index.ts",
+    "./ready": "./src/ready/index.ts",
+    "./check": "./src/check/index.ts",
+    "./test": "./src/test/index.ts",
+    "./try": "./src/try/index.ts",
+    "./file": "./src/file/index.ts"
+  },
+  "bin": {
+    "labstead-plugin": "./src/cli.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@labstead/sandbox": "workspace:*",
+    "@labstead/sdk": "workspace:*",
+    "esbuild": "^0.28.2",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

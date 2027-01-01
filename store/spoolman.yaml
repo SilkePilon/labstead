@@ -1,0 +1,18 @@
+name: Spoolman
+what: Keeps track of filament for 3D printers
+group: Home
+link: https://github.com/Donkie/Spoolman
+docs: [https://github.com/Donkie/Spoolman/wiki/Installation]
+memory: 256 MB
+processors: [amd64, arm64, arm]
+port: 7912
+services:
+  app:
+    image: ghcr.io/donkie/spoolman:0.27.1
+    web: 8000
+    data: { data: /home/app/.local/share/spoolman }
+    owner: "1000:1000"
+    variables: { TZ: "{zone}" }
+    health: { path: /api/v1/health }
+notes:
+  - There is no sign-in. Everyone who can open the page can use it

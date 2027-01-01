@@ -1,0 +1,215 @@
+{
+  "about": "Tandoor Recipes, recorded 2027-01-01",
+  "calls": {
+    "GET /api/recipe/?page_size=1": {
+      "count": 2,
+      "next": "http://service.example/api/recipe/?page=2&page_size=1",
+      "previous": null,
+      "results": [
+        {
+          "id": 2,
+          "name": "Chili",
+          "description": null,
+          "image": null,
+          "keywords": [],
+          "working_time": 0,
+          "waiting_time": 0,
+          "created_by": {
+            "id": 1,
+            "username": "Alex",
+            "first_name": "",
+            "last_name": "",
+            "display_name": "Alex",
+            "is_staff": true,
+            "is_superuser": true,
+            "is_active": true
+          },
+          "created_at": "2027-01-01T12:46:13.034157+01:00",
+          "updated_at": "2027-01-01T12:46:13.034205+01:00",
+          "internal": true,
+          "private": false,
+          "servings": 1,
+          "servings_text": "",
+          "rating": null,
+          "last_cooked": null,
+          "new": true
+        }
+      ]
+    },
+    "GET /api/server-settings/current/": {
+      "shopping_min_autosync_interval": "5",
+      "disable_external_connectors": false,
+      "terms_url": "",
+      "privacy_url": "",
+      "imprint_url": "",
+      "hosted": false,
+      "debug": false,
+      "version": "2.7.12",
+      "email": false,
+      "unauthenticated_theme_from_space": 0,
+      "force_theme_from_space": 0,
+      "enable_signup": false,
+      "socialaccount_only": false,
+      "logo_color_32": null,
+      "logo_color_128": null,
+      "logo_color_144": null,
+      "logo_color_180": null,
+      "logo_color_192": null,
+      "logo_color_512": null,
+      "logo_color_svg": null,
+      "custom_space_theme": null,
+      "nav_logo": null,
+      "nav_bg_color": null
+    },
+    "GET /api/meal-plan/?from_date=2027-01-01&page_size=100&to_date=2027-01-07": {
+      "count": 2,
+      "next": null,
+      "previous": null,
+      "timestamp": "2027-01-01T11:46:48.317081+00:00",
+      "results": [
+        {
+          "id": 1,
+          "title": "",
+          "recipe": {
+            "id": 2,
+            "name": "Chili",
+            "description": null,
+            "image": null,
+            "keywords": [],
+            "working_time": 0,
+            "waiting_time": 0,
+            "created_by": {
+              "id": 1,
+              "username": "Alex",
+              "first_name": "",
+              "last_name": "",
+              "display_name": "Alex",
+              "is_staff": true,
+              "is_superuser": true,
+              "is_active": true
+            },
+            "created_at": "2027-01-01T12:46:13.034157+01:00",
+            "updated_at": "2027-01-01T12:46:13.034205+01:00",
+            "internal": true,
+            "private": false,
+            "servings": 1,
+            "servings_text": "",
+            "rating": null,
+            "last_cooked": null,
+            "new": true
+          },
+          "servings": 2,
+          "note": "",
+          "note_markdown": "",
+          "from_date": "2027-01-01T19:00:00+01:00",
+          "to_date": "2027-01-01T19:00:00+01:00",
+          "meal_type": {
+            "id": 1,
+            "name": "Dinner",
+            "order": 1,
+            "time": null,
+            "color": null,
+            "created_by": 1
+          },
+          "created_by": 1,
+          "recipe_name": "Chili",
+          "meal_type_name": "Dinner",
+          "shopping": false
+        },
+        {
+          "id": 2,
+          "title": "Leftovers",
+          "recipe": null,
+          "servings": 2,
+          "note": "",
+          "note_markdown": "",
+          "from_date": "2027-01-02T19:00:00+01:00",
+          "to_date": "2027-01-02T19:00:00+01:00",
+          "meal_type": {
+            "id": 1,
+            "name": "Dinner",
+            "order": 1,
+            "time": null,
+            "color": null,
+            "created_by": 1
+          },
+          "created_by": 1,
+          "meal_type_name": "Dinner",
+          "shopping": false
+        }
+      ]
+    },
+    "GET /api/shopping-list-entry/?page=1&page_size=200": {
+      "count": 2,
+      "next": null,
+      "previous": null,
+      "timestamp": "2027-01-01T11:46:48.270859+00:00",
+      "results": [
+        {
+          "id": 1,
+          "list_recipe": null,
+          "shopping_lists": [],
+          "food": {
+            "id": 1,
+            "name": "Milk",
+            "plural_name": null,
+            "supermarket_category": null,
+            "shopping_lists": []
+          },
+          "unit": null,
+          "amount": 1,
+          "order": 0,
+          "checked": false,
+          "ingredient": null,
+          "list_recipe_data": null,
+          "created_by": {
+            "id": 1,
+            "username": "Alex",
+            "first_name": "",
+            "last_name": "",
+            "display_name": "Alex",
+            "is_staff": true,
+            "is_superuser": true,
+            "is_active": true
+          },
+          "created_at": "2027-01-01T12:46:13.768736+01:00",
+          "updated_at": "2027-01-01T12:46:13.768782+01:00",
+          "completed_at": null,
+          "delay_until": null
+        },
+        {
+          "id": 2,
+          "list_recipe": null,
+          "shopping_lists": [],
+          "food": {
+            "id": 2,
+            "name": "Bread",
+            "plural_name": null,
+            "supermarket_category": null,
+            "shopping_lists": []
+          },
+          "unit": null,
+          "amount": 1,
+          "order": 0,
+          "checked": false,
+          "ingredient": null,
+          "list_recipe_data": null,
+          "created_by": {
+            "id": 1,
+            "username": "Alex",
+            "first_name": "",
+            "last_name": "",
+            "display_name": "Alex",
+            "is_staff": true,
+            "is_superuser": true,
+            "is_active": true
+          },
+          "created_at": "2027-01-01T12:46:13.896622+01:00",
+          "updated_at": "2027-01-01T12:46:13.896665+01:00",
+          "completed_at": null,
+          "delay_until": null
+        }
+      ]
+    }
+  }
+}

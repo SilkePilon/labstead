@@ -1,0 +1,6 @@
+.grid[data-lost] .inside {
+  opacity: 0.55;
+}
+.grid .inside {
+  transition: opacity 0.3s;
+}

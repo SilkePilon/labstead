@@ -1,0 +1,17 @@
+name: Stirling PDF
+what: Splits, joins, signs and converts PDF files
+group: Files
+link: https://stirlingpdf.com
+docs: [https://docs.stirlingpdf.com/Installation/Docker%20Install]
+memory: 2 GB
+processors: [amd64, arm64]
+port: 8084
+also: [docker.io/stirlingtools/stirling-pdf]
+services:
+  app:
+    image: ghcr.io/stirling-tools/stirling-pdf:3.6.3
+    web: 8080
+    data: { configs: /configs, languages: /usr/share/tessdata }
+    health: { path: /api/v1/info/status }
+notes:
+  - Sign in with admin and stirling if it asks for an account, and change the password right away

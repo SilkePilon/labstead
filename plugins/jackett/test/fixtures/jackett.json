@@ -1,0 +1,129 @@
+{
+  "about": "Jackett, recorded 2027-01-01",
+  "calls": {
+    "GET /api/v2.0/indexers": [
+      {
+        "id": "internetarchive",
+        "name": "Internet Archive",
+        "description": "Internet Archive is a non-profit digital library offering free universal access to books, movies & music, as well as 406 billion archived web pages",
+        "type": "public",
+        "configured": true,
+        "site_link": "https://archive.org/",
+        "alternativesitelinks": [],
+        "language": "en-US",
+        "tags": [],
+        "last_error": "",
+        "potatoenabled": true,
+        "caps": [
+          {
+            "ID": "2000",
+            "Name": "Movies"
+          },
+          {
+            "ID": "3000",
+            "Name": "Audio"
+          },
+          {
+            "ID": "4000",
+            "Name": "PC"
+          },
+          {
+            "ID": "5000",
+            "Name": "TV"
+          },
+          {
+            "ID": "7000",
+            "Name": "Books"
+          },
+          {
+            "ID": "8000",
+            "Name": "Other"
+          },
+          {
+            "ID": "8010",
+            "Name": "Other/Misc"
+          },
+          {
+            "ID": "108394",
+            "Name": "account"
+          },
+          {
+            "ID": "127296",
+            "Name": "audio"
+          },
+          {
+            "ID": "114112",
+            "Name": "collection"
+          },
+          {
+            "ID": "131905",
+            "Name": "data"
+          },
+          {
+            "ID": "154563",
+            "Name": "etree"
+          },
+          {
+            "ID": "130222",
+            "Name": "image"
+          },
+          {
+            "ID": "112696",
+            "Name": "movies"
+          },
+          {
+            "ID": "112696",
+            "Name": "movies"
+          },
+          {
+            "ID": "138096",
+            "Name": "other"
+          },
+          {
+            "ID": "133225",
+            "Name": "software"
+          },
+          {
+            "ID": "130440",
+            "Name": "texts"
+          },
+          {
+            "ID": "133994",
+            "Name": "web"
+          }
+        ]
+      }
+    ],
+    "GET /UI/Login": null,
+    "POST /UI/Dashboard": null,
+    "GET /api/v2.0/server/config": {
+      "notices": [],
+      "port": 9117,
+      "external": true,
+      "local_bind_address": "service.example",
+      "cors": false,
+      "api_key": "secret",
+      "blackholedir": null,
+      "updatedisabled": false,
+      "prerelease": false,
+      "password": "secret",
+      "logging": false,
+      "basepathoverride": null,
+      "baseurloverride": null,
+      "cache_enabled": true,
+      "cache_ttl": 2100,
+      "cache_max_results_per_indexer": 1000,
+      "flaresolverrurl": null,
+      "flaresolverr_maxtimeout": 55000,
+      "omdbkey": null,
+      "omdburl": null,
+      "app_version": "v0.25.388",
+      "can_run_netcore": false,
+      "proxy_type": -1,
+      "proxy_url": null,
+      "proxy_port": null,
+      "proxy_username": null,
+      "proxy_password": null
+    }
+  }
+}

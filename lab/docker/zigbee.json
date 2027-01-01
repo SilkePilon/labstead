@@ -1,0 +1,45 @@
+{
+  "bridge/state": { "state": "online" },
+  "bridge/info": {
+    "version": "2.14.3",
+    "coordinator": { "type": "EmberZNet", "ieee_address": "0x00124b0000000001" },
+    "permit_join": false,
+    "log_level": "info"
+  },
+  "bridge/devices": [
+    {
+      "ieee_address": "0x00124b0000000001",
+      "type": "Coordinator",
+      "friendly_name": "Coordinator",
+      "supported": true,
+      "interview_state": "SUCCESSFUL"
+    },
+    {
+      "ieee_address": "0x00124b0000000002",
+      "type": "Router",
+      "friendly_name": "Desk lamp",
+      "supported": true,
+      "power_source": "Mains (single phase)",
+      "interview_state": "SUCCESSFUL"
+    },
+    {
+      "ieee_address": "0x00124b0000000003",
+      "type": "EndDevice",
+      "friendly_name": "Hall sensor",
+      "supported": true,
+      "power_source": "Battery",
+      "interview_state": "SUCCESSFUL"
+    },
+    {
+      "ieee_address": "0x00124b0000000004",
+      "type": "EndDevice",
+      "friendly_name": "Front door",
+      "supported": true,
+      "power_source": "Battery",
+      "interview_state": "SUCCESSFUL"
+    }
+  ],
+  "Desk lamp": { "state": "ON", "brightness": 180, "linkquality": 142 },
+  "Hall sensor": { "temperature": 20.4, "humidity": 51, "battery": 88, "linkquality": 97 },
+  "Front door": { "contact": true, "battery": 12, "linkquality": 61 }
+}

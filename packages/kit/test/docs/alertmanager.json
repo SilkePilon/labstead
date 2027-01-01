@@ -1,0 +1,100 @@
+{
+  "about": "My alerts, recorded 2027-01-01",
+  "calls": {
+    "GET /api/v2/status": {
+      "cluster": {
+        "peers": [],
+        "status": "disabled"
+      },
+      "config": {
+        "original": "global:\n  resolve_timeout: 5m\n  http_config:\n    follow_redirects: true\n    enable_http2: true\n  smtp_hello: localhost\n  smtp_require_tls: true\n  smtp_tls_config:\n    insecure_skip_verify: false\n  slack_app_url: https://slack.com/api/chat.postMessage\n  pagerduty_url: https://events.pagerduty.com/v2/enqueue\n  opsgenie_api_url: https://api.opsgenie.com/\n  wechat_api_url: https://qyapi.weixin.qq.com/cgi-bin/\n  victorops_api_url: https://alert.victorops.com/integrations/generic/20131114/alert/\n  telegram_api_url: https://api.telegram.org\n  webex_api_url: https://webexapis.com/v1/messages\n  rocketchat_api_url: https://open.rocket.chat/\nroute:\n  receiver: web.hook\n  group_by:\n  - alertname\n  continue: false\n  group_wait: 30s\n  group_interval: 5m\n  repeat_interval: 1h\ninhibit_rules:\n- source_matchers:\n  - severity=\"critical\"\n  target_matchers:\n  - severity=\"warning\"\n  equal:\n  - alertname\n  - dev\n  - instance\nreceivers:\n- name: web.hook\n  webhook_configs:\n  - send_resolved: true\n    http_config:\n      follow_redirects: true\n      enable_http2: true\n    url: <secret>\n    url_file: \"\"\n    max_alerts: 0\n    timeout: 0s\ntemplates: []\n"
+      },
+      "uptime": "2027-01-01T06:54:08.821Z",
+      "versionInfo": {
+        "branch": "HEAD",
+        "buildDate": "20260211-21:08:35",
+        "buildUser": "root@d57bf8cf52ff",
+        "goVersion": "go1.25.7",
+        "revision": "7a639ba087d6e877038cabfdaa645230f79001b8",
+        "version": "0.31.1"
+      }
+    },
+    "GET /api/v2/alerts": [
+      {
+        "annotations": {
+          "summary": "The water is 14 degrees"
+        },
+        "endsAt": "2099-01-01T00:00:00.000Z",
+        "fingerprint": "34b6a7418656948b",
+        "receivers": [
+          {
+            "name": "web.hook"
+          }
+        ],
+        "startsAt": "2027-01-01T08:00:00.000Z",
+        "status": {
+          "inhibitedBy": [],
+          "mutedBy": [],
+          "silencedBy": ["ef5dd741-0dc1-4f26-a9d5-cd0145516fe0"],
+          "state": "suppressed"
+        },
+        "updatedAt": "2027-01-01T06:54:09.142Z",
+        "labels": {
+          "alertname": "Pool is cold",
+          "severity": "warning"
+        }
+      },
+      {
+        "annotations": {
+          "summary": "Nobody closed it"
+        },
+        "endsAt": "2099-01-01T00:00:00.000Z",
+        "fingerprint": "2a79ecc8fa2eb5d5",
+        "receivers": [
+          {
+            "name": "web.hook"
+          }
+        ],
+        "startsAt": "2027-01-01T08:00:00.000Z",
+        "status": {
+          "inhibitedBy": [],
+          "mutedBy": [],
+          "silencedBy": [],
+          "state": "active"
+        },
+        "updatedAt": "2027-01-01T06:54:09.142Z",
+        "labels": {
+          "alertname": "Gate is open",
+          "severity": "critical"
+        }
+      }
+    ],
+    "GET /api/v2/silences": [
+      {
+        "id": "ef5dd741-0dc1-4f26-a9d5-cd0145516fe0",
+        "status": {
+          "state": "active"
+        },
+        "updatedAt": "2027-01-01T06:54:13.473Z",
+        "comment": "Muted on the site",
+        "createdBy": "Labstead",
+        "endsAt": "2027-01-01T07:54:13.468Z",
+        "matchers": [
+          {
+            "isEqual": true,
+            "isRegex": false,
+            "name": "alertname",
+            "value": "Pool is cold"
+          },
+          {
+            "isEqual": true,
+            "isRegex": false,
+            "name": "severity",
+            "value": "warning"
+          }
+        ],
+        "startsAt": "2027-01-01T06:54:13.473Z"
+      }
+    ]
+  }
+}

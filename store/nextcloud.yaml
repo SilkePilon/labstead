@@ -1,0 +1,32 @@
+name: Nextcloud
+what: Files, calendar and contacts on every device
+group: Files
+link: https://nextcloud.com
+docs: [https://github.com/nextcloud/docker]
+memory: 1 GB
+processors: [amd64, arm64, arm]
+port: 8081
+also: [lscr.io/linuxserver/nextcloud]
+services:
+  app:
+    image: public.ecr.aws/docker/library/nextcloud:35.0.4-apache
+    web: 80
+    data: { data: { path: /var/www/html, size: 100 GB } }
+    variables:
+      POSTGRES_HOST: database
+      POSTGRES_DB: app
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: "{secret.database}"
+      REDIS_HOST: cache
+      NEXTCLOUD_ADMIN_USER: admin
+      NEXTCLOUD_ADMIN_PASSWORD: "{secret.admin}"
+      NEXTCLOUD_TRUSTED_DOMAINS: "{host} localhost"
+    health: { path: /status.php, command: curl -fsS -H 'Host:localhost' http://localhost/status.php }
+    needs: [database, cache]
+  database: { use: postgres }
+  cache: { use: valkey }
+secrets:
+  database: {}
+  admin: { label: Password, length: 20, what: The name to sign in with is admin }
+notes:
+  - The first start takes a few minutes

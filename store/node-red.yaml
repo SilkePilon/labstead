@@ -1,0 +1,17 @@
+name: Node-RED
+what: Automations made by connecting blocks
+group: Home
+link: https://nodered.org
+docs: [https://nodered.org/docs/getting-started/docker]
+memory: 256 MB
+processors: [amd64, arm64]
+also: [docker.io/nodered/node-red]
+services:
+  app:
+    image: ghcr.io/node-red/node-red:5.0.12-24
+    web: 1880
+    data: { data: /data }
+    owner: "1000:1000"
+    variables: { TZ: "{zone}" }
+notes:
+  - There is no sign-in until adminAuth is set in settings.js

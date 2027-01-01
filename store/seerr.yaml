@@ -1,0 +1,21 @@
+name: Seerr
+what: Requests for movies and series from family and friends
+group: Media
+link: https://seerr.dev
+docs: [https://docs.seerr.dev/getting-started/docker]
+memory: 512 MB
+processors: [amd64, arm64]
+also: [docker.io/fallenbagel/jellyseerr, docker.io/sctx/overseerr, lscr.io/linuxserver/overseerr]
+services:
+  app:
+    image: ghcr.io/seerr-team/seerr:v3.5.2
+    web: 5055
+    data: { config: /app/config }
+    owner: "1000:1000"
+    variables: { TZ: "{zone}" }
+    health:
+      path: /api/v1/settings/public
+      command: wget --no-verbose --tries=1 --spider http://localhost:5055/api/v1/settings/public || exit 1
+wants:
+  media-server: { what: People sign in with their account of the media server, must: true }
+  release-manager: { what: Approved requests go to Sonarr and Radarr }

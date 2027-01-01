@@ -1,0 +1,13 @@
+.mute-one {
+  color: var(--w42);
+}
+.mute-one:hover {
+  color: #fff;
+}
+.ended-all {
+  margin-left: auto;
+}
+.sub:has(.ended-all) {
+  display: flex;
+  align-items: center;
+}

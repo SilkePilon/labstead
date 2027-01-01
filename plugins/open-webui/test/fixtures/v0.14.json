@@ -1,0 +1,49 @@
+{
+  "about": "Open WebUI, recorded 2027-01-01",
+  "calls": {
+    "GET /api/version": {
+      "version": "0.14.3",
+      "deployment_id": ""
+    },
+    "GET /api/models": {
+      "data": [
+        {
+          "id": "tiny-chat",
+          "object": "model",
+          "owned_by": "openai",
+          "connection_type": "external",
+          "name": "tiny-chat",
+          "provider": "",
+          "urlIdx": 0,
+          "actions": [],
+          "filters": [],
+          "tags": []
+        },
+        {
+          "id": "big-chat",
+          "object": "model",
+          "owned_by": "openai",
+          "connection_type": "external",
+          "name": "big-chat",
+          "provider": "",
+          "urlIdx": 0,
+          "actions": [],
+          "filters": [],
+          "tags": []
+        }
+      ]
+    },
+    "GET /api/v1/users/?page=1": {
+      "users": [],
+      "total": 3
+    },
+    "GET /api/v1/users/?page=1&role=pending": {
+      "users": [],
+      "total": 1
+    },
+    "GET /api/usage": {
+      "model_ids": [],
+      "user_count": 3
+    }
+  }
+}

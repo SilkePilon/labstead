@@ -1,0 +1,118 @@
+:root {
+  --scan-h: 316px;
+}
+.scan-tile {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: none;
+  background: #222526;
+  overflow: hidden;
+}
+.scan-busy {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.35s var(--ease);
+}
+.scan-busy[data-on] {
+  opacity: 1;
+}
+.scan-logo {
+  position: relative;
+  display: grid;
+  transition: opacity 0.3s var(--ease);
+}
+.scan-one {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  height: var(--scan-h);
+}
+.scan-one .scan-logo {
+  animation: condense 0.45s steps(1) backwards;
+}
+.scan-card {
+  border-radius: 28px;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  width: 168px;
+  height: 168px;
+  background: var(--tile);
+  text-align: center;
+  overflow: hidden;
+}
+.scan-card[data-open] {
+  width: 312px;
+  height: var(--scan-h);
+}
+.scan-hold {
+  display: grid;
+}
+.scan-says {
+  width: 312px;
+  padding: 0 22px;
+}
+.scan-says h2 {
+  margin-top: 18px;
+  font-size: 24px;
+  line-height: 30px;
+  font-weight: 650;
+  color: #fff;
+}
+.scan-says p {
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--w55);
+}
+.scan-says dl {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+}
+.scan-says dd {
+  font-size: 19px;
+  line-height: 25px;
+  font-weight: 600;
+  color: #fff;
+}
+.scan-says dt {
+  font-size: 12.5px;
+  line-height: 18px;
+  color: var(--w55);
+}
+.scan-more {
+  margin-top: 14px;
+  opacity: 0;
+  transition: opacity 0.3s var(--ease);
+}
+.scan-more[data-seen] {
+  opacity: 1;
+}
+.scan-more button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  height: 36px;
+  padding: 0 14px;
+  border-radius: 12px;
+  font-size: 13.5px;
+  color: rgb(255 255 255 / 0.68);
+}
+.scan-more button:hover {
+  color: #fff;
+}
+@media (max-width: 760px) {
+  .scan-one[data-many] {
+    flex-direction: column;
+    height: auto;
+  }
+  .scan-card[data-open] {
+    max-width: 100%;
+  }
+  .scan-one[data-many] .scan-card[data-open] {
+    height: 270px;
+  }
+}

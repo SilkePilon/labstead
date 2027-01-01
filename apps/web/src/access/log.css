@@ -1,0 +1,95 @@
+.log-bar {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.log-bar > .tabs {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.log-find {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.log-find .find {
+  width: 190px;
+}
+.log {
+  margin: 0 -8px;
+}
+.log-row {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  width: 100%;
+  min-height: 52px;
+  padding: 0 8px;
+  border-radius: 12px;
+  text-align: left;
+  transition: background-color 0.16s var(--ease);
+}
+button.log-row:hover {
+  background: rgb(255 255 255 / 0.045);
+}
+.log-time {
+  flex: none;
+  min-width: 42px;
+  font-size: 12.5px;
+  color: var(--w42);
+}
+.log-row .lit-icon {
+  color: var(--w75);
+}
+.log-row .text {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  font-size: 12.5px;
+  line-height: 18px;
+  color: var(--w55);
+}
+.log-row b {
+  font-size: 13.5px;
+  line-height: 19px;
+  font-weight: 500;
+  color: var(--w90);
+}
+.log-row b > span {
+  margin-left: 4px;
+  font-weight: 400;
+  color: var(--w75);
+}
+.log-result {
+  flex: none;
+  font-size: 12.5px;
+  color: var(--w55);
+}
+.log-result.bad {
+  color: var(--bad-text);
+}
+.log-result.look {
+  color: var(--warn-text);
+}
+.log-more {
+  display: flex;
+  justify-content: center;
+  padding: 14px 0 4px;
+}
+@media (max-width: 760px) {
+  .log-bar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+  }
+  .log-find .find {
+    flex: 1;
+    width: auto;
+  }
+  .log-row {
+    gap: 10px;
+  }
+}

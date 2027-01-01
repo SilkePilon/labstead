@@ -1,0 +1,407 @@
+.scene > header {
+  position: relative;
+  z-index: 2;
+}
+.scene > header h3 {
+  color: var(--w75);
+}
+.scene > header .aside {
+  color: var(--w55);
+}
+.foot b {
+  font-weight: 600;
+  color: var(--w90);
+}
+
+.globe {
+  position: absolute;
+  inset: 0;
+  cursor: grab;
+  touch-action: pan-y;
+}
+.globe:active {
+  cursor: grabbing;
+}
+.visit-view .big {
+  position: static;
+}
+.bars-list {
+  display: grid;
+  gap: 9px;
+  font-size: 12.5px;
+  line-height: 16px;
+  color: var(--w75);
+}
+.bars-list li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 4px 10px;
+}
+.bars-list b {
+  font-weight: 500;
+  color: var(--w90);
+}
+.bars-list .meter {
+  grid-column: 1 / -1;
+}
+
+.actions {
+  position: absolute;
+  inset: 42px 16px 12px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  align-content: center;
+}
+.actions li {
+  display: grid;
+  align-content: start;
+  justify-items: center;
+  gap: 6px;
+  min-width: 0;
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--w55);
+}
+.actions li > span {
+  text-align: center;
+}
+.action {
+  color: var(--w90);
+  overflow: hidden;
+  transition:
+    background-color 0.16s var(--ease),
+    scale 0.16s var(--ease);
+}
+.action:hover {
+  --card: rgb(255 255 255 / 0.12);
+}
+.action:active {
+  scale: 0.95;
+}
+.app-card > svg {
+  position: relative;
+}
+
+.wire {
+  height: 18px;
+  margin: 0 7px;
+}
+
+.energy {
+  position: absolute;
+  inset: 36px 16px 18px;
+  display: grid;
+  grid-template-columns: 1fr 118px;
+  grid-template-rows: 50px 1fr;
+  gap: 14px;
+}
+.energy-now {
+  grid-column: 1 / -1;
+}
+.energy-now .big {
+  position: static;
+  line-height: 44px;
+}
+.energy-plot {
+  position: relative;
+}
+.energy-names {
+  position: relative;
+  font-size: 12.5px;
+  color: var(--w75);
+}
+.energy-names li {
+  position: absolute;
+  left: 0;
+  right: 0;
+  translate: 0 -50%;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  line-height: 20px;
+}
+.energy-names li:hover {
+  color: #fff;
+}
+.energy-names b {
+  font-weight: 500;
+  color: var(--w90);
+}
+
+.under {
+  position: absolute;
+  left: 16px;
+  right: 12px;
+  top: 83px;
+  font-size: 12.5px;
+  color: var(--w55);
+}
+.devices:not(.named) .app-card {
+  width: min(100%, 50px);
+  margin-inline: auto;
+}
+.devices .off {
+  opacity: 0.4;
+}
+.devices li {
+  min-width: 0;
+}
+.devices.named {
+  gap: 10px 8px;
+}
+.devices.named li {
+  display: grid;
+  justify-items: center;
+  gap: 5px;
+  font-size: 12px;
+  line-height: 15px;
+  color: var(--w55);
+}
+.devices.named .app-card {
+  width: min(60px, 100%);
+}
+.devices.named .cut {
+  max-width: 100%;
+}
+
+.mini-button {
+  position: absolute;
+  right: 16px;
+  top: 48px;
+  height: 32px;
+  padding: 0 13px;
+  border-radius: 12px;
+  background: rgb(255 255 255 / 0.08);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--w90);
+  transition:
+    background-color 0.16s var(--ease),
+    scale 0.16s var(--ease);
+}
+.mini-button:hover {
+  background: rgb(255 255 255 / 0.14);
+}
+.mini-button:active {
+  scale: 0.96;
+}
+.mini-button.low {
+  top: auto;
+  right: auto;
+  left: 16px;
+  bottom: 14px;
+}
+.mini-button:disabled {
+  color: var(--w55);
+  cursor: default;
+}
+.sync-cells.one,
+.days.short.one {
+  height: 22px !important;
+}
+.sync-cells {
+  position: absolute !important;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  height: 40px;
+}
+
+.tail {
+  position: absolute;
+  inset: 36px 16px 13px;
+  display: grid;
+  align-content: end;
+  overflow: hidden;
+  mask-image: linear-gradient(transparent, #000 52px);
+  font-size: 12.5px;
+}
+.tail li {
+  display: grid;
+  grid-template-columns: 58px 96px 1fr;
+  gap: 12px;
+  align-items: baseline;
+  height: 24px;
+  line-height: 24px;
+  color: var(--w75);
+}
+.tail li:last-child {
+  animation: rise 0.24s var(--ease);
+}
+.tail time {
+  color: var(--w42);
+  font-variant-numeric: tabular-nums;
+}
+.tail span {
+  color: color-mix(in srgb, var(--tint) 78%, white);
+}
+.tail code {
+  font: inherit;
+}
+.tail .warn code {
+  color: var(--warn-text);
+}
+.tail .bad {
+  color: var(--bad-text);
+}
+.tail .bad span {
+  color: inherit;
+}
+.aside code {
+  font: 11.5px var(--mono);
+}
+
+.visit-view {
+  display: grid;
+  grid-template-columns: 330px 1fr;
+  align-items: center;
+  gap: 34px;
+}
+.visit-globe {
+  position: relative;
+  height: 330px;
+}
+.visit-globe[data-near] .plot {
+  mask-image: radial-gradient(
+    circle closest-side,
+    #000 calc(118% - 32% * min(1, (var(--near) - 1) * 6)),
+    transparent calc(130% - 30% * min(1, (var(--near) - 1) * 6))
+  );
+}
+.visit-view .bars-list {
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 26px;
+  margin-top: 16px;
+}
+.visit-chart {
+  height: 110px;
+}
+.row.muted .text,
+.row.muted .chip {
+  opacity: 0.45;
+}
+@container (min-width: 560px) {
+  .tail li {
+    grid-template-columns: 58px 112px 1fr;
+  }
+}
+@media (max-width: 760px) {
+  .visit-view {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  .visit-globe {
+    height: 260px;
+  }
+}
+
+.heat.small {
+  left: 16px;
+  bottom: 16px;
+  height: 58px;
+}
+
+.scene > :not(.plot, .plot-box, .globe) {
+  z-index: 1;
+}
+.scene-foot {
+  position: absolute;
+  left: 16px;
+  right: 14px;
+  bottom: 13px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+}
+.scene-foot p {
+  min-width: 0;
+  display: grid;
+  font-size: 12.5px;
+  line-height: 17px;
+  color: var(--w75);
+}
+.scene-foot b {
+  font-size: 30px;
+  line-height: 36px;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  color: #fff;
+}
+.scene-foot .act:not(.main) {
+  background: rgb(38 41 44 / 0.92);
+}
+
+.mosaic {
+  position: absolute;
+  inset: 45px 16px 16px;
+}
+.mosaic.with-foot {
+  bottom: 42px;
+}
+.mosaic.strip {
+  top: auto;
+  bottom: 15px;
+  height: 42px;
+}
+.mosaic.side {
+  left: 142px;
+  top: 46px;
+  bottom: 15px;
+}
+.mosaic.map {
+  position: relative;
+  inset: auto;
+  height: 292px;
+  margin-top: 16px;
+}
+.mosaic.map.low {
+  height: 210px;
+  margin: 4px 0 10px;
+}
+.mosaic.can-open {
+  cursor: pointer;
+}
+.mosaic p {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 20px;
+  padding-bottom: 2px;
+  font-size: 12.5px;
+  line-height: 18px;
+  color: var(--w42);
+  white-space: nowrap;
+  pointer-events: none;
+  animation: map-in 0.3s var(--ease) 0.12s backwards;
+}
+.mosaic p[data-dim] {
+  opacity: 0.35;
+}
+.mosaic p b {
+  font-weight: 500;
+  color: var(--w90);
+}
+.mosaic p svg {
+  flex: none;
+  color: var(--w75);
+}
+@keyframes map-in {
+  from {
+    opacity: 0;
+  }
+}
+.unused {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.unused i,
+.unused-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 2.5px;
+  background: #e5a95e;
+}

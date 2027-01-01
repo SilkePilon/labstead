@@ -1,0 +1,1052 @@
+{
+  "about": "Jellystat, recorded 2027-01-01",
+  "calls": {
+    "GET /auth/isConfigured": {
+      "state": 2,
+      "version": "1.1.12"
+    },
+    "GET /api/getconfig": {
+      "JF_HOST": "http://192.0.2.1:8096",
+      "APP_USER": "alex",
+      "settings": {
+        "time_format": "12hr",
+        "Tasks": {
+          "PartialJellyfinSync": {
+            "Interval": 60
+          },
+          "JellyfinSync": {
+            "Interval": 1440
+          },
+          "Backup": {
+            "Interval": 1440
+          }
+        }
+      },
+      "REQUIRE_LOGIN": true,
+      "IS_JELLYFIN": true
+    },
+    "GET /proxy/getSessions": [
+      {
+        "PlayState": {
+          "PositionTicks": 600000000,
+          "CanSeek": true,
+          "IsPaused": true,
+          "IsMuted": false,
+          "AudioStreamIndex": 1,
+          "MediaSourceId": "7742d8ba75b19323faf1a2be0af2a1b8",
+          "PlayMethod": "DirectPlay",
+          "RepeatMode": "RepeatNone",
+          "PlaybackOrder": "Default"
+        },
+        "AdditionalUsers": [],
+        "Capabilities": {
+          "PlayableMediaTypes": [
+            "Video",
+            "Audio"
+          ],
+          "SupportedCommands": [
+            "DisplayMessage",
+            "Play",
+            "PlayState"
+          ],
+          "SupportsMediaControl": true,
+          "SupportsPersistentIdentifier": false
+        },
+        "RemoteEndPoint": "192.0.2.2",
+        "PlayableMediaTypes": [
+          "Video",
+          "Audio"
+        ],
+        "Id": "e57416f527d7ed4576ac406d72c7ba33",
+        "UserId": "ff1564c71f4644838c010641ce2b975d",
+        "UserName": "Alex",
+        "Client": "iOS",
+        "LastActivityDate": "2027-01-01T12:43:17.9794768Z",
+        "LastPlaybackCheckIn": "2027-01-01T12:43:17.9794768Z",
+        "LastPausedDate": "2027-01-01T12:43:17.9794769Z",
+        "DeviceName": "Phone",
+        "NowPlayingItem": {
+          "Name": "Charge (2022)",
+          "ServerId": "55b98760e9c049269e2764fb3fde5578",
+          "Id": "7742d8ba75b19323faf1a2be0af2a1b8",
+          "DateCreated": "2027-01-01T07:12:19.1788285Z",
+          "Container": "mov,mp4,m4a,3gp,3g2,mj2",
+          "ExternalUrls": [],
+          "Path": "/media/movies/Charge (2022)/Charge (2022).mp4",
+          "EnableMediaSourceDisplay": true,
+          "ChannelId": null,
+          "Taglines": [],
+          "Genres": [],
+          "RunTimeTicks": 4000000000,
+          "ProductionYear": 2022,
+          "ProviderIds": {},
+          "IsHD": true,
+          "IsFolder": false,
+          "ParentId": "ba9c5cad4ccd875366bf54fd50e04928",
+          "Type": "Movie",
+          "Studios": [],
+          "GenreItems": [],
+          "LocalTrailerCount": 0,
+          "SpecialFeatureCount": 0,
+          "PrimaryImageAspectRatio": 1.7777777777777777,
+          "MediaStreams": [
+            {
+              "Codec": "h264",
+              "CodecTag": "avc1",
+              "Language": "und",
+              "TimeBase": "1/10240",
+              "VideoRange": "SDR",
+              "VideoRangeType": "SDR",
+              "AudioSpatialFormat": "None",
+              "DisplayTitle": "1080p H264 SDR",
+              "NalLengthSize": "4",
+              "IsInterlaced": false,
+              "IsAVC": true,
+              "BitRate": 1924700,
+              "BitDepth": 8,
+              "RefFrames": 1,
+              "IsDefault": true,
+              "IsForced": false,
+              "IsHearingImpaired": false,
+              "IsOriginal": false,
+              "Height": 1080,
+              "Width": 1920,
+              "AverageFrameRate": 10,
+              "RealFrameRate": 10,
+              "ReferenceFrameRate": 10,
+              "Profile": "Constrained Baseline",
+              "Type": "Video",
+              "AspectRatio": "16:9",
+              "Index": 0,
+              "IsExternal": false,
+              "IsTextSubtitleStream": false,
+              "SupportsExternalStream": false,
+              "PixelFormat": "yuv420p",
+              "Level": 40,
+              "IsAnamorphic": false
+            },
+            {
+              "Codec": "aac",
+              "CodecTag": "mp4a",
+              "Language": "und",
+              "TimeBase": "1/44100",
+              "VideoRange": "Unknown",
+              "VideoRangeType": "Unknown",
+              "AudioSpatialFormat": "None",
+              "LocalizedDefault": "Default",
+              "LocalizedExternal": "External",
+              "LocalizedLanguage": "Undetermined",
+              "LocalizedOriginal": "Original",
+              "DisplayTitle": "AAC - Mono - Default",
+              "IsInterlaced": false,
+              "ChannelLayout": "mono",
+              "BitRate": 69359,
+              "Channels": 1,
+              "SampleRate": 44100,
+              "IsDefault": true,
+              "IsForced": false,
+              "IsHearingImpaired": false,
+              "IsOriginal": false,
+              "Profile": "LC",
+              "Type": "Audio",
+              "Index": 1,
+              "IsExternal": false,
+              "IsTextSubtitleStream": false,
+              "SupportsExternalStream": false
+            }
+          ],
+          "VideoType": "VideoFile",
+          "ImageTags": {
+            "Primary": "85a82cf1de1b469bcc0d668f28456df7"
+          },
+          "BackdropImageTags": [],
+          "ImageBlurHashes": {
+            "Primary": {
+              "85a82cf1de1b469bcc0d668f28456df7": "W~L4]A]0osz6iQ^Ixvn|jYnUafs,njjZjYnkjZjGxuoHkAj0e=so"
+            }
+          },
+          "Chapters": [],
+          "Trickplay": {},
+          "LocationType": "FileSystem",
+          "MediaType": "Video",
+          "Width": 1920,
+          "Height": 1080
+        },
+        "DeviceId": "pause-charge",
+        "ApplicationVersion": "1.0",
+        "IsActive": true,
+        "SupportsMediaControl": true,
+        "SupportsRemoteControl": true,
+        "NowPlayingQueue": [],
+        "HasCustomDeviceName": false,
+        "ServerId": "55b98760e9c049269e2764fb3fde5578",
+        "SupportedCommands": [
+          "DisplayMessage",
+          "Play",
+          "PlayState"
+        ]
+      },
+      {
+        "PlayState": {
+          "PositionTicks": 600000000,
+          "CanSeek": true,
+          "IsPaused": false,
+          "IsMuted": false,
+          "AudioStreamIndex": 1,
+          "MediaSourceId": "4d9bae7ba369f70422265cc2c7634e95",
+          "PlayMethod": "DirectPlay",
+          "RepeatMode": "RepeatNone",
+          "PlaybackOrder": "Default"
+        },
+        "AdditionalUsers": [],
+        "Capabilities": {
+          "PlayableMediaTypes": [
+            "Video",
+            "Audio"
+          ],
+          "SupportedCommands": [
+            "DisplayMessage",
+            "Play",
+            "PlayState"
+          ],
+          "SupportsMediaControl": true,
+          "SupportsPersistentIdentifier": false
+        },
+        "RemoteEndPoint": "192.0.2.2",
+        "PlayableMediaTypes": [
+          "Video",
+          "Audio"
+        ],
+        "Id": "3d7a27f4da375b92bf086ac555a6a9d7",
+        "UserId": "ca0d8ff564204e66b67033b1c6048ca5",
+        "UserName": "Sam",
+        "Client": "Jellyfin Android TV",
+        "LastActivityDate": "2027-01-01T12:43:17.843256Z",
+        "LastPlaybackCheckIn": "2027-01-01T12:43:17.843256Z",
+        "DeviceName": "Living room TV",
+        "NowPlayingItem": {
+          "Name": "Sintel (2010)",
+          "ServerId": "55b98760e9c049269e2764fb3fde5578",
+          "Id": "4d9bae7ba369f70422265cc2c7634e95",
+          "DateCreated": "2027-01-01T07:17:16.9839495Z",
+          "Container": "mkv",
+          "ExternalUrls": [],
+          "Path": "/media/movies/Sintel (2010)/Sintel (2010).mkv",
+          "EnableMediaSourceDisplay": true,
+          "ChannelId": null,
+          "Taglines": [],
+          "Genres": [],
+          "RunTimeTicks": 6000060000,
+          "ProductionYear": 2010,
+          "ProviderIds": {},
+          "IsHD": true,
+          "IsFolder": false,
+          "ParentId": "ba9c5cad4ccd875366bf54fd50e04928",
+          "Type": "Movie",
+          "Studios": [],
+          "GenreItems": [],
+          "LocalTrailerCount": 0,
+          "SpecialFeatureCount": 0,
+          "PrimaryImageAspectRatio": 1.7777777777777777,
+          "MediaStreams": [
+            {
+              "Codec": "hevc",
+              "ColorSpace": "bt2020nc",
+              "ColorTransfer": "smpte2084",
+              "ColorPrimaries": "bt2020",
+              "TimeBase": "1/1000",
+              "VideoRange": "HDR",
+              "VideoRangeType": "HDR10",
+              "AudioSpatialFormat": "None",
+              "DisplayTitle": "4K HEVC HDR",
+              "IsInterlaced": false,
+              "BitRate": 485024,
+              "BitDepth": 10,
+              "RefFrames": 1,
+              "IsDefault": false,
+              "IsForced": false,
+              "IsHearingImpaired": false,
+              "IsOriginal": false,
+              "Height": 2160,
+              "Width": 3840,
+              "AverageFrameRate": 10,
+              "RealFrameRate": 10,
+              "ReferenceFrameRate": 10,
+              "Profile": "Main 10",
+              "Type": "Video",
+              "AspectRatio": "16:9",
+              "Index": 0,
+              "IsExternal": false,
+              "IsTextSubtitleStream": false,
+              "SupportsExternalStream": false,
+              "PixelFormat": "yuv420p10le",
+              "Level": 150,
+              "IsAnamorphic": false
+            },
+            {
+              "Codec": "ac3",
+              "TimeBase": "1/1000",
+              "VideoRange": "Unknown",
+              "VideoRangeType": "Unknown",
+              "AudioSpatialFormat": "None",
+              "LocalizedDefault": "Default",
+              "LocalizedExternal": "External",
+              "LocalizedOriginal": "Original",
+              "DisplayTitle": "Dolby Digital - 5.1",
+              "IsInterlaced": false,
+              "ChannelLayout": "5.1",
+              "BitRate": 448000,
+              "Channels": 6,
+              "SampleRate": 44100,
+              "IsDefault": false,
+              "IsForced": false,
+              "IsHearingImpaired": false,
+              "IsOriginal": false,
+              "Type": "Audio",
+              "Index": 1,
+              "IsExternal": false,
+              "IsTextSubtitleStream": false,
+              "SupportsExternalStream": false
+            }
+          ],
+          "VideoType": "VideoFile",
+          "ImageTags": {
+            "Primary": "c80db56d5427b576e5336ca045220c09"
+          },
+          "BackdropImageTags": [],
+          "ImageBlurHashes": {
+            "Primary": {
+              "c80db56d5427b576e5336ca045220c09": "WgGS15^Ctv*Zqh{4%2oabYnSWEr]jGfka|fibHf7x[skobj1nPsA"
+            }
+          },
+          "Chapters": [],
+          "Trickplay": {},
+          "LocationType": "FileSystem",
+          "MediaType": "Video",
+          "Width": 3840,
+          "Height": 2160
+        },
+        "DeviceId": "direct-sintel",
+        "ApplicationVersion": "1.0",
+        "IsActive": true,
+        "SupportsMediaControl": true,
+        "SupportsRemoteControl": true,
+        "NowPlayingQueue": [],
+        "HasCustomDeviceName": false,
+        "ServerId": "55b98760e9c049269e2764fb3fde5578",
+        "SupportedCommands": [
+          "DisplayMessage",
+          "Play",
+          "PlayState"
+        ]
+      }
+    ],
+    "GET /stats/getPlaybackActivity?page=1&size=25": {
+      "current_page": 1,
+      "pages": 1,
+      "size": 25,
+      "sort": "ActivityDateInserted",
+      "desc": true,
+      "results": [
+        {
+          "Id": "86d920bc-0e9d-457d-bf0c-bb8f7e0a774c",
+          "IsPaused": false,
+          "UserId": "ca0d8ff564204e66b67033b1c6048ca5",
+          "UserName": "Sam",
+          "Client": "Jellyfin Android TV",
+          "DeviceName": "Living room TV",
+          "DeviceId": "direct-sintel",
+          "ApplicationVersion": 1,
+          "NowPlayingItemId": "4d9bae7ba369f70422265cc2c7634e95",
+          "NowPlayingItemName": "Sintel (2010)",
+          "SeasonId": null,
+          "SeriesName": null,
+          "EpisodeId": null,
+          "PlaybackDuration": 47,
+          "ActivityDateInserted": "2027-01-01T12:42:29.348Z",
+          "PlayMethod": "DirectPlay",
+          "MediaStreams": [
+            {
+              "Codec": "hevc",
+              "ColorSpace": "bt2020nc",
+              "ColorTransfer": "smpte2084",
+              "ColorPrimaries": "bt2020",
+              "TimeBase": "1/1000",
+              "VideoRange": "HDR",
+              "VideoRangeType": "HDR10",
+              "AudioSpatialFormat": "None",
+              "DisplayTitle": "4K HEVC HDR",
+              "IsInterlaced": false,
+              "BitRate": 485024,
+              "BitDepth": 10,
+              "RefFrames": 1,
+              "IsDefault": false,
+              "IsForced": false,
+              "IsHearingImpaired": false,
+              "IsOriginal": false,
+              "Height": 2160,
+              "Width": 3840,
+              "AverageFrameRate": 10,
+              "RealFrameRate": 10,
+              "ReferenceFrameRate": 10,
+              "Profile": "Main 10",
+              "Type": "Video",
+              "AspectRatio": "16:9",
+              "Index": 0,
+              "IsExternal": false,
+              "IsTextSubtitleStream": false,
+              "SupportsExternalStream": false,
+              "PixelFormat": "yuv420p10le",
+              "Level": 150,
+              "IsAnamorphic": false
+            },
+            {
+              "Codec": "ac3",
+              "TimeBase": "1/1000",
+              "VideoRange": "Unknown",
+              "VideoRangeType": "Unknown",
+              "AudioSpatialFormat": "None",
+              "LocalizedDefault": "Default",
+              "LocalizedExternal": "External",
+              "LocalizedOriginal": "Original",
+              "DisplayTitle": "Dolby Digital - 5.1",
+              "IsInterlaced": false,
+              "ChannelLayout": "5.1",
+              "BitRate": 448000,
+              "Channels": 6,
+              "SampleRate": 44100,
+              "IsDefault": false,
+              "IsForced": false,
+              "IsHearingImpaired": false,
+              "IsOriginal": false,
+              "Type": "Audio",
+              "Index": 1,
+              "IsExternal": false,
+              "IsTextSubtitleStream": false,
+              "SupportsExternalStream": false
+            }
+          ],
+          "TranscodingInfo": null,
+          "PlayState": {
+            "PositionTicks": 640240000,
+            "CanSeek": true,
+            "IsPaused": false,
+            "IsMuted": false,
+            "AudioStreamIndex": 1,
+            "MediaSourceId": "4d9bae7ba369f70422265cc2c7634e95",
+            "PlayMethod": "DirectPlay",
+            "RepeatMode": "RepeatNone",
+            "PlaybackOrder": "Default"
+          },
+          "OriginalContainer": "mkv",
+          "RemoteEndPoint": "192.0.2.2",
+          "ServerId": "55b98760e9c049269e2764fb3fde5578",
+          "imported": false
+        }
+      ]
+    },
+    "GET /stats/getViewsOverTime?days=30": {
+      "libraries": [
+        {
+          "Id": "5ddaa59a73205234890fdcfc683e14ed",
+          "Name": "Series"
+        },
+        {
+          "Id": "f137a2dd21bbc1b99aa5c0f6bf02a805",
+          "Name": "Movies"
+        },
+        {
+          "Id": "7e64e319657a9516ec78490da03edccb",
+          "Name": "Music"
+        }
+      ],
+      "stats": [
+        {
+          "Key": "Dec 02, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 03, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 04, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 05, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 06, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 07, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 08, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 09, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 10, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 11, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 12, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 13, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 14, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 15, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 16, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 17, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 18, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 19, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 20, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 21, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 22, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 23, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 24, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 25, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 26, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 27, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 28, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 29, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 30, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Dec 31, 2026",
+          "Movies": {
+            "count": 0,
+            "duration": 0
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        },
+        {
+          "Key": "Jan 01, 2027",
+          "Movies": {
+            "count": 1,
+            "duration": 1
+          },
+          "Music": {
+            "count": 0,
+            "duration": 0
+          },
+          "Series": {
+            "count": 0,
+            "duration": 0
+          }
+        }
+      ]
+    },
+    "GET /logs/getLogs": [
+      {
+        "Id": "9c2cd983-2b7c-4ede-8318-fcb25e3824f7",
+        "Name": "Full Jellyfin Sync",
+        "Type": "Task",
+        "ExecutionType": "Manual",
+        "Duration": 0,
+        "TimeRun": "2027-01-01T12:41:36.032Z",
+        "Log": [
+          {
+            "color": "lawngreen",
+            "Message": "Syncing... 1/4"
+          },
+          {
+            "color": "yellow",
+            "Message": "Beginning User Sync"
+          },
+          {
+            "color": "yellow",
+            "Message": "User Sync Complete"
+          },
+          {
+            "color": "lawngreen",
+            "Message": "Syncing... 2/4"
+          },
+          {
+            "color": "yellow",
+            "Message": "Beginning Library Sync"
+          },
+          {
+            "color": "yellow",
+            "Message": "Library Sync Complete"
+          },
+          {
+            "color": "lawngreen",
+            "Message": "Syncing... 3/4"
+          },
+          {
+            "color": "yellow",
+            "Message": "Beginning Media Sync"
+          },
+          {
+            "color": "dodgerblue",
+            "Message": "4 Items inserted. 10 Item Info Updated"
+          },
+          {
+            "color": "dodgerblue",
+            "Message": "1 Seasons inserted. 0 Seasons Updated"
+          },
+          {
+            "color": "dodgerblue",
+            "Message": "3 Episodes inserted. 6 Episodes Updated"
+          },
+          {
+            "color": "dodgerblue",
+            "Message": "7 Item Info inserted. 0 Item Info Updated"
+          },
+          {
+            "color": "dodgerblue",
+            "Message": "3 Episodes Info inserted. 0 Episodes Info Updated"
+          },
+          {
+            "color": "yellow",
+            "Message": "Media Sync Complete"
+          },
+          {
+            "color": "lawngreen",
+            "Message": "Syncing... 4/4"
+          },
+          {
+            "color": "yellow",
+            "Message": "Removing Orphaned FileInfo/Episode/Season Records"
+          },
+          {
+            "color": "dodgerblue",
+            "Message": "0 Rows updated."
+          },
+          {
+            "color": "dodgerblue",
+            "Message": "0 Rows updated."
+          },
+          {
+            "color": "dodgerblue",
+            "Message": "0 Rows updated."
+          },
+          {
+            "color": "dodgerblue",
+            "Message": "Orphaned FileInfo/Episode/Season Removed."
+          },
+          {
+            "color": "yellow",
+            "Message": "Migrating Archived Activity to New Items"
+          },
+          {
+            "color": "dodgerblue",
+            "Message": "Archived Activity Migrated to New Items Succesfully."
+          },
+          {
+            "color": "yellow",
+            "Message": "Updating Library Stats"
+          },
+          {
+            "color": "dodgerblue",
+            "Message": "Library Stats Updated."
+          }
+        ],
+        "Result": "Success"
+      }
+    ],
+    "GET /api/getTaskSettings": {
+      "PartialJellyfinSync": {
+        "Interval": 60
+      },
+      "JellyfinSync": {
+        "Interval": 1440
+      },
+      "Backup": {
+        "Interval": 1440
+      }
+    }
+  }
+}

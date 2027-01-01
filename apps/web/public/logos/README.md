@@ -1,0 +1,3 @@
+# Logos
+
+Made with `node scripts/logos.ts`. They come from [Dashboard Icons](https://github.com/homarr-labs/dashboard-icons) (Apache 2.0), the ones of LM Studio and of the systems and makers in `scripts/logos-simple.json` from [Simple Icons](https://github.com/simple-icons/simple-icons) (CC0), and those of Bedrock, Cerebras, Cohere, Fireworks AI, Groq and Together AI from [Lobe Icons](https://github.com/lobehub/lobe-icons) (MIT). The ones of [llama.cpp](https://github.com/ggml-org/llama.cpp) and [LiteLLM](https://github.com/BerriAI/litellm) come from their own projects (MIT). Names and logos belong to their owners and are only used to show which app is meant.

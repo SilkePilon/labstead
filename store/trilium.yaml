@@ -1,0 +1,18 @@
+name: Trilium Notes
+what: Large collection of notes in a tree
+group: Other
+link: https://triliumnotes.org
+docs: [https://docs.triliumnotes.org/user-guide/setup/server/installation/docker]
+memory: 256 MB
+processors: [amd64, arm64, arm]
+port: 8095
+also: [docker.io/zadam/trilium]
+services:
+  app:
+    image: ghcr.io/triliumnext/trilium:v0.109.1
+    web: 8080
+    data: { data: /home/node/trilium-data }
+    variables: { TZ: "{zone}" }
+    health: { path: /api/health-check }
+notes:
+  - The first page asks for a password

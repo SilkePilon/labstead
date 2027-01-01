@@ -1,0 +1,101 @@
+{
+  "about": "Paperless-ngx, recorded 2027-01-01",
+  "calls": {
+    "GET /api/status/": {
+      "pngx_version": "3.5.1",
+      "server_os": "Linux-7.3.11-300.fc45.x86_64-x86_64-with-glibc2.41",
+      "install_type": "docker",
+      "storage": {
+        "total": 1021431513088,
+        "available": 272294621184
+      },
+      "database": {
+        "type": "sqlite",
+        "url": "/usr/src/paperless/data/db.sqlite3",
+        "status": "OK",
+        "error": null,
+        "migration_status": {
+          "latest_migration": "paperless_mail.0001_squashed",
+          "unapplied_migrations": []
+        }
+      },
+      "tasks": {
+        "redis_url": "redis:///1:6379",
+        "redis_status": "OK",
+        "redis_error": null,
+        "celery_status": "OK",
+        "celery_url": "celery@0aee61356aef",
+        "celery_error": null,
+        "index_status": "OK",
+        "index_last_modified": "2027-01-01T09:03:10.829053Z",
+        "index_error": null,
+        "classifier_status": "WARNING",
+        "classifier_last_trained": null,
+        "classifier_error": "No classifier training tasks found",
+        "sanity_check_status": "OK",
+        "sanity_check_last_run": "2027-01-01T09:03:18.257787Z",
+        "sanity_check_error": null,
+        "llmindex_status": "DISABLED",
+        "llmindex_last_modified": null,
+        "llmindex_error": null,
+        "summary": {
+          "days": 30,
+          "total_count": 6,
+          "pending_count": 0,
+          "success_count": 5,
+          "failure_count": 1
+        }
+      }
+    },
+    "GET /api/ui_settings/": {
+      "$status": 403,
+      "$body": "{\"detail\":\"You do not have permission to perform this action.\"}"
+    },
+    "GET /api/statistics/": {
+      "documents_total": 4,
+      "documents_inbox": 4,
+      "inbox_tag": 1,
+      "inbox_tags": [
+        1
+      ],
+      "document_file_type_counts": [
+        {
+          "mime_type": "text/plain",
+          "mime_type_count": 4
+        }
+      ],
+      "character_count": 80,
+      "tag_count": 1,
+      "correspondent_count": 0,
+      "document_type_count": 0,
+      "storage_path_count": 0,
+      "current_asn": 0
+    },
+    "GET /api/tasks/summary/?days=7": [
+      {
+        "task_type": "consume_file",
+        "total_count": 5,
+        "pending_count": 0,
+        "success_count": 4,
+        "failure_count": 1,
+        "avg_duration_seconds": 0.6185174,
+        "avg_wait_time_seconds": 0.9489128000000001,
+        "last_run": "2027-01-01T09:03:47.479336Z",
+        "last_success": "2027-01-01T09:03:10.874781Z",
+        "last_failure": "2027-01-01T09:03:48.557845Z"
+      },
+      {
+        "task_type": "sanity_check",
+        "total_count": 1,
+        "pending_count": 0,
+        "success_count": 1,
+        "failure_count": 0,
+        "avg_duration_seconds": 0.060346,
+        "avg_wait_time_seconds": 0.018162,
+        "last_run": "2027-01-01T09:03:18.179279Z",
+        "last_success": "2027-01-01T09:03:18.257787Z",
+        "last_failure": null
+      }
+    ]
+  }
+}

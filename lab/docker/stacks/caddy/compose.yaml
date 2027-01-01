@@ -1,0 +1,14 @@
+services:
+  caddy:
+    image: caddy:2.11.8-alpine
+    container_name: caddy
+    restart: unless-stopped
+    ports:
+      - 8089:80
+      - 2019:2019
+    volumes:
+      - /opt/appdata/caddy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+
+volumes:
+  caddy-data:

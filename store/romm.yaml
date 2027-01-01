@@ -1,0 +1,31 @@
+name: RomM
+what: Library for games, with saves and a player in the browser
+group: Media
+link: https://romm.app
+docs: [https://docs.romm.app/latest/install/docker-compose/, https://github.com/rommapp/romm/blob/master/examples/docker-compose.example.yml]
+memory: 1 GB
+processors: [amd64, arm64]
+port: 8085
+services:
+  app:
+    image: ghcr.io/rommapp/romm:5.5.2
+    web: 8080
+    data: { resources: { path: /romm/resources, size: 20 GB }, assets: /romm/assets, config: /romm/config, queue: /redis-data }
+    folders: { games: /romm/library }
+    variables:
+      ROMM_DB_DRIVER: postgresql
+      DB_HOST: database
+      DB_PORT: 5432
+      DB_NAME: app
+      DB_USER: app
+      DB_PASSWD: "{secret.database}"
+      ROMM_AUTH_SECRET_KEY: "{secret.sessions}"
+      HASHEOUS_API_ENABLED: true
+    health: { path: /api/heartbeat }
+    needs: [database]
+  database: { use: postgres }
+secrets: { database: {}, sessions: { length: 64, hex: true } }
+folders:
+  games: { label: Game folder, like: other, what: Holds one folder per console }
+notes:
+  - The first page makes the administrator account

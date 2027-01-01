@@ -1,0 +1,156 @@
+.up-why {
+  margin-top: 6px;
+  font-size: 14px;
+  line-height: 21px;
+  color: var(--w75);
+  overflow-wrap: anywhere;
+}
+.up-why.stop,
+.up-hint.stop,
+.up-takes.stop,
+.take-foot .stop {
+  color: var(--bad-text);
+}
+.up-takes.look {
+  color: var(--warn-text);
+}
+.up-takes {
+  min-width: 0;
+}
+.up-missing {
+  margin-top: 9px;
+  font-size: 14px;
+  line-height: 21px;
+  color: var(--w55);
+}
+.up-changes li {
+  overflow-wrap: anywhere;
+}
+a.up-source {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+.up-source.left {
+  margin: 6px 0 0 -6px;
+}
+.up-more-marks {
+  align-self: center;
+  padding-left: 4px;
+  font-size: 12.5px;
+  color: var(--w55);
+}
+.up-foot .up-times {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  padding: 0;
+}
+.up-own-time {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.up-own-time input {
+  height: 40px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 13px;
+  background: rgb(255 255 255 / 0.07);
+  font: inherit;
+  font-size: 13.5px;
+  color: var(--w90);
+  color-scheme: dark;
+}
+.up-older {
+  display: block;
+  height: 40px;
+  margin: 10px auto 0;
+  padding: 0 14px;
+  font-size: 13px;
+  color: var(--w55);
+}
+.up-older:hover {
+  color: #fff;
+}
+.up-empty {
+  grid-column: 1 / -1;
+  align-self: center;
+  justify-self: center;
+}
+.up-held {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 18px;
+  padding: 11px 13px;
+  border-radius: 15px;
+  background: rgb(255 255 255 / 0.045);
+  color: var(--w75);
+}
+.up-held svg {
+  flex: none;
+}
+.up-held p {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  font-size: 13.5px;
+  line-height: 20px;
+}
+.up-held p span {
+  font-size: 12.5px;
+  color: var(--w55);
+}
+.up-hint {
+  font-size: 13px;
+  line-height: 19px;
+  color: var(--w42);
+}
+.up-info .up-check {
+  margin-left: 10px;
+  font: inherit;
+  color: color-mix(in srgb, var(--tint) 85%, white);
+}
+.up-info .up-check:hover {
+  color: #fff;
+}
+.up-info .up-check:disabled {
+  color: var(--w42);
+}
+@media (min-width: 761px) {
+  .sheet-updates:has(.up-held) {
+    --h: 700px;
+  }
+}
+.keeper {
+  display: grid;
+  align-content: start;
+}
+.up-all:disabled {
+  color: var(--w42);
+}
+@media (max-width: 760px) {
+  .up-own-time {
+    flex-wrap: wrap;
+  }
+  .up-own-time input {
+    flex: 1 0 100%;
+  }
+}
+
+.up-note {
+  display: grid;
+  gap: 5px;
+  margin-top: 10px;
+  font-size: 13.5px;
+  line-height: 20px;
+  color: var(--w75);
+  overflow-wrap: anywhere;
+}
+.up-safe {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--w55);
+}

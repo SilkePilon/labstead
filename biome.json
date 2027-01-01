@@ -1,0 +1,41 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.6.12/schema.json",
+  "files": {
+    "includes": [
+      "**",
+      "!**/node_modules",
+      "!**/dist",
+      "!**/out",
+      "!**/.next*",
+      "!**/.data",
+      "!.plan",
+      "!**/*.md",
+      "!**/*.yml",
+      "!**/*.yaml",
+      "!**/fixtures",
+      "!apps/web/src/components/arc",
+      "!store/images.json"
+    ]
+  },
+  "vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true },
+  "assist": { "actions": { "source": { "organizeImports": "on" } } },
+  "formatter": { "indentStyle": "space", "indentWidth": 2, "lineWidth": 120 },
+  "javascript": { "formatter": { "quoteStyle": "single" } },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "style": {
+        "noNonNullAssertion": "off",
+        "useImportType": "error",
+        "useExportType": "error",
+        "useNodejsImportProtocol": "error",
+        "useConst": "error",
+        "useTemplate": "error"
+      },
+      "correctness": { "noUnusedImports": "error", "noUnusedVariables": "error", "useExhaustiveDependencies": "off" },
+      "suspicious": { "noAssignInExpressions": "off", "noArrayIndexKey": "off", "noExplicitAny": "warn" },
+      "a11y": { "noSvgWithoutTitle": "off", "noStaticElementInteractions": "off", "noAutofocus": "off" },
+      "complexity": { "noForEach": "off" }
+    }
+  }
+}

@@ -1,0 +1,415 @@
+{
+  "about": "Karakeep, recorded 2027-01-01",
+  "calls": {
+    "GET /api/version": {
+      "version": "0.36.0"
+    },
+    "GET /api/v1/users/me/stats": {
+      "numBookmarks": 3,
+      "numFavorites": 0,
+      "numArchived": 0,
+      "numTags": 0,
+      "numLists": 0,
+      "numHighlights": 0,
+      "bookmarksByType": {
+        "link": 3,
+        "text": 0,
+        "asset": 0
+      },
+      "topDomains": [
+        {
+          "domain": "192.0.2.1",
+          "count": 3
+        }
+      ],
+      "totalAssetSize": 0,
+      "assetsByType": [],
+      "bookmarkingActivity": {
+        "thisWeek": 3,
+        "thisMonth": 3,
+        "thisYear": 3,
+        "byHour": [
+          {
+            "hour": 0,
+            "count": 0
+          },
+          {
+            "hour": 1,
+            "count": 0
+          },
+          {
+            "hour": 2,
+            "count": 0
+          },
+          {
+            "hour": 3,
+            "count": 0
+          },
+          {
+            "hour": 4,
+            "count": 0
+          },
+          {
+            "hour": 5,
+            "count": 0
+          },
+          {
+            "hour": 6,
+            "count": 0
+          },
+          {
+            "hour": 7,
+            "count": 0
+          },
+          {
+            "hour": 8,
+            "count": 0
+          },
+          {
+            "hour": 9,
+            "count": 0
+          },
+          {
+            "hour": 10,
+            "count": 0
+          },
+          {
+            "hour": 11,
+            "count": 3
+          },
+          {
+            "hour": 12,
+            "count": 0
+          },
+          {
+            "hour": 13,
+            "count": 0
+          },
+          {
+            "hour": 14,
+            "count": 0
+          },
+          {
+            "hour": 15,
+            "count": 0
+          },
+          {
+            "hour": 16,
+            "count": 0
+          },
+          {
+            "hour": 17,
+            "count": 0
+          },
+          {
+            "hour": 18,
+            "count": 0
+          },
+          {
+            "hour": 19,
+            "count": 0
+          },
+          {
+            "hour": 20,
+            "count": 0
+          },
+          {
+            "hour": 21,
+            "count": 0
+          },
+          {
+            "hour": 22,
+            "count": 0
+          },
+          {
+            "hour": 23,
+            "count": 0
+          }
+        ],
+        "byDayOfWeek": [
+          {
+            "day": 0,
+            "count": 0
+          },
+          {
+            "day": 1,
+            "count": 0
+          },
+          {
+            "day": 2,
+            "count": 0
+          },
+          {
+            "day": 3,
+            "count": 0
+          },
+          {
+            "day": 4,
+            "count": 0
+          },
+          {
+            "day": 5,
+            "count": 3
+          },
+          {
+            "day": 6,
+            "count": 0
+          }
+        ]
+      },
+      "tagUsage": [],
+      "bookmarksBySource": [
+        {
+          "source": "api",
+          "count": 3
+        }
+      ]
+    },
+    "GET /api/v1/feeds": {
+      "feeds": [
+        {
+          "id": "iepjmgi3uabyr9xwd1yo0nke",
+          "name": "Feed one",
+          "url": "http://192.0.2.1/breaks.xml",
+          "enabled": true,
+          "importTags": false,
+          "lastFetchedStatus": "failure",
+          "lastFetchedAt": "2027-01-01T11:53:37.000Z",
+          "lastSuccessfulFetchAt": null
+        }
+      ]
+    },
+    "GET /api/v1/bookmarks?includeContent=false&limit=50": {
+      "bookmarks": [
+        {
+          "id": "qfmwf7yfm1zk9qez6kztiawv",
+          "firstCreatedAt": "2027-01-01T11:53:35.000Z",
+          "createdAt": "2027-01-01T11:53:35.000Z",
+          "modifiedAt": "2027-01-01T11:53:37.000Z",
+          "title": "Link",
+          "archived": false,
+          "favourited": false,
+          "taggingStatus": null,
+          "summarizationStatus": null,
+          "embeddingStatus": null,
+          "note": null,
+          "summary": null,
+          "source": "api",
+          "userId": "rvxm4zner9c82pia270bgpdi",
+          "tags": [],
+          "content": {
+            "type": "link",
+            "url": "http://192.0.2.1/news.html?1",
+            "title": null,
+            "description": null,
+            "imageUrl": null,
+            "favicon": null,
+            "htmlContent": null,
+            "contentAssetId": null,
+            "readerViewStatus": null,
+            "readerViewScore": null,
+            "preferredPreview": "reader_view",
+            "crawledAt": null,
+            "crawlStatus": "failure",
+            "author": null,
+            "publisher": null,
+            "datePublished": null,
+            "dateModified": null
+          },
+          "assets": []
+        },
+        {
+          "id": "prf036tqamb5nsuaxogvz170",
+          "firstCreatedAt": "2027-01-01T11:53:35.000Z",
+          "createdAt": "2027-01-01T11:53:35.000Z",
+          "modifiedAt": "2027-01-01T11:53:37.000Z",
+          "title": "Link",
+          "archived": false,
+          "favourited": false,
+          "taggingStatus": null,
+          "summarizationStatus": null,
+          "embeddingStatus": null,
+          "note": null,
+          "summary": null,
+          "source": "api",
+          "userId": "rvxm4zner9c82pia270bgpdi",
+          "tags": [],
+          "content": {
+            "type": "link",
+            "url": "http://192.0.2.1/gone.html",
+            "title": null,
+            "description": null,
+            "imageUrl": null,
+            "favicon": null,
+            "htmlContent": null,
+            "contentAssetId": null,
+            "readerViewStatus": null,
+            "readerViewScore": null,
+            "preferredPreview": "reader_view",
+            "crawledAt": null,
+            "crawlStatus": "failure",
+            "author": null,
+            "publisher": null,
+            "datePublished": null,
+            "dateModified": null
+          },
+          "assets": []
+        },
+        {
+          "id": "cji4t46ah471eruaacwkooo3",
+          "firstCreatedAt": "2027-01-01T11:53:35.000Z",
+          "createdAt": "2027-01-01T11:53:35.000Z",
+          "modifiedAt": "2027-01-01T11:53:37.000Z",
+          "title": "Link",
+          "archived": false,
+          "favourited": false,
+          "taggingStatus": null,
+          "summarizationStatus": null,
+          "embeddingStatus": null,
+          "note": null,
+          "summary": null,
+          "source": "api",
+          "userId": "rvxm4zner9c82pia270bgpdi",
+          "tags": [],
+          "content": {
+            "type": "link",
+            "url": "http://192.0.2.1/news.html?2",
+            "title": null,
+            "description": null,
+            "imageUrl": null,
+            "favicon": null,
+            "htmlContent": null,
+            "contentAssetId": null,
+            "readerViewStatus": null,
+            "readerViewScore": null,
+            "preferredPreview": "reader_view",
+            "crawledAt": null,
+            "crawlStatus": "failure",
+            "author": null,
+            "publisher": null,
+            "datePublished": null,
+            "dateModified": null
+          },
+          "assets": []
+        }
+      ],
+      "nextCursor": null
+    },
+    "GET /api/v1/bookmarks/search?includeContent=false&limit=100&q=is:broken": {
+      "bookmarks": [
+        {
+          "id": "qfmwf7yfm1zk9qez6kztiawv",
+          "firstCreatedAt": "2027-01-01T11:53:35.000Z",
+          "createdAt": "2027-01-01T11:53:35.000Z",
+          "modifiedAt": "2027-01-01T11:53:37.000Z",
+          "title": "Link",
+          "archived": false,
+          "favourited": false,
+          "taggingStatus": null,
+          "summarizationStatus": null,
+          "embeddingStatus": null,
+          "note": null,
+          "summary": null,
+          "source": "api",
+          "userId": "rvxm4zner9c82pia270bgpdi",
+          "tags": [],
+          "content": {
+            "type": "link",
+            "url": "http://192.0.2.1/news.html?1",
+            "title": null,
+            "description": null,
+            "imageUrl": null,
+            "favicon": null,
+            "htmlContent": null,
+            "contentAssetId": null,
+            "readerViewStatus": null,
+            "readerViewScore": null,
+            "preferredPreview": "reader_view",
+            "crawledAt": null,
+            "crawlStatus": "failure",
+            "author": null,
+            "publisher": null,
+            "datePublished": null,
+            "dateModified": null
+          },
+          "assets": []
+        },
+        {
+          "id": "prf036tqamb5nsuaxogvz170",
+          "firstCreatedAt": "2027-01-01T11:53:35.000Z",
+          "createdAt": "2027-01-01T11:53:35.000Z",
+          "modifiedAt": "2027-01-01T11:53:37.000Z",
+          "title": "Link",
+          "archived": false,
+          "favourited": false,
+          "taggingStatus": null,
+          "summarizationStatus": null,
+          "embeddingStatus": null,
+          "note": null,
+          "summary": null,
+          "source": "api",
+          "userId": "rvxm4zner9c82pia270bgpdi",
+          "tags": [],
+          "content": {
+            "type": "link",
+            "url": "http://192.0.2.1/gone.html",
+            "title": null,
+            "description": null,
+            "imageUrl": null,
+            "favicon": null,
+            "htmlContent": null,
+            "contentAssetId": null,
+            "readerViewStatus": null,
+            "readerViewScore": null,
+            "preferredPreview": "reader_view",
+            "crawledAt": null,
+            "crawlStatus": "failure",
+            "author": null,
+            "publisher": null,
+            "datePublished": null,
+            "dateModified": null
+          },
+          "assets": []
+        },
+        {
+          "id": "cji4t46ah471eruaacwkooo3",
+          "firstCreatedAt": "2027-01-01T11:53:35.000Z",
+          "createdAt": "2027-01-01T11:53:35.000Z",
+          "modifiedAt": "2027-01-01T11:53:37.000Z",
+          "title": "Link",
+          "archived": false,
+          "favourited": false,
+          "taggingStatus": null,
+          "summarizationStatus": null,
+          "embeddingStatus": null,
+          "note": null,
+          "summary": null,
+          "source": "api",
+          "userId": "rvxm4zner9c82pia270bgpdi",
+          "tags": [],
+          "content": {
+            "type": "link",
+            "url": "http://192.0.2.1/news.html?2",
+            "title": null,
+            "description": null,
+            "imageUrl": null,
+            "favicon": null,
+            "htmlContent": null,
+            "contentAssetId": null,
+            "readerViewStatus": null,
+            "readerViewScore": null,
+            "preferredPreview": "reader_view",
+            "crawledAt": null,
+            "crawlStatus": "failure",
+            "author": null,
+            "publisher": null,
+            "datePublished": null,
+            "dateModified": null
+          },
+          "assets": []
+        }
+      ],
+      "nextCursor": null
+    }
+  }
+}

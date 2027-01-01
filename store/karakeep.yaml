@@ -1,0 +1,30 @@
+name: Karakeep
+what: Saves links, notes and pictures, with search
+group: Other
+link: https://karakeep.app
+docs: [https://docs.karakeep.app/installation/docker]
+memory: 1 GB
+processors: [amd64, arm64]
+port: 3004
+also: [ghcr.io/hoarder-app/hoarder]
+services:
+  app:
+    image: ghcr.io/karakeep-app/karakeep:0.36.0
+    web: 3000
+    data: { data: /data }
+    variables:
+      DATA_DIR: /data
+      NEXTAUTH_SECRET: "{secret.sessions}"
+      NEXTAUTH_URL: "{address}"
+      MEILI_ADDR: http://search:7700
+      MEILI_MASTER_KEY: "{secret.search}"
+    health: { path: /api/health }
+    needs: [search]
+  search:
+    image: docker.io/getmeili/meilisearch:v1.60.2
+    inner: [7700]
+    data: { data: /meili_data }
+    variables: { MEILI_NO_ANALYTICS: "true", MEILI_MASTER_KEY: "{secret.search}" }
+secrets: { sessions: { length: 48 }, search: { length: 48 } }
+notes:
+  - The first page lets people register. The first account is the administrator

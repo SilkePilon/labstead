@@ -1,0 +1,21 @@
+name: Zigbee2MQTT
+what: Connects Zigbee devices without the hub of the maker
+group: Home
+link: https://www.zigbee2mqtt.io
+docs: [https://www.zigbee2mqtt.io/guide/installation/02_docker.html]
+memory: 256 MB
+processors: [amd64, arm64, arm]
+port: 8088
+services:
+  app:
+    image: ghcr.io/koenkk/zigbee2mqtt:2.14.4
+    web: 8080
+    data: { data: /app/data }
+    devices: { adapter: /dev/ttyACM0 }
+    variables: { TZ: "{zone}" }
+devices:
+  adapter: { label: Zigbee adapter, path: /dev/ttyACM0, what: The path below /dev/serial/by-id stays the same after a restart }
+wants:
+  mqtt-broker: { what: Zigbee2MQTT sends everything through MQTT, must: true }
+notes:
+  - The first page asks for the adapter and the address of the MQTT broker

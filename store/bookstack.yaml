@@ -1,0 +1,29 @@
+name: BookStack
+what: Wiki with books, chapters and pages
+group: Other
+link: https://www.bookstackapp.com
+docs: [https://github.com/linuxserver/docker-bookstack]
+memory: 512 MB
+processors: [amd64, arm64]
+port: 6875
+also: [docker.io/solidnerd/bookstack]
+services:
+  app:
+    use: linuxserver
+    image: lscr.io/linuxserver/bookstack:26.12.1
+    web: 80
+    data: { config: /config }
+    variables:
+      APP_URL: "{address}"
+      APP_KEY: "{secret.app}"
+      DB_HOST: database
+      DB_PORT: 3306
+      DB_DATABASE: app
+      DB_USERNAME: app
+      DB_PASSWORD: "{secret.database}"
+    health: { path: /status }
+    needs: [database]
+  database: { use: mariadb }
+secrets: { database: {}, app: { length: 32 } }
+notes:
+  - Sign in with admin@admin.com and password, and change both right away

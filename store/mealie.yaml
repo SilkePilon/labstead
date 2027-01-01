@@ -1,0 +1,17 @@
+name: Mealie
+what: Recipes, meal plans and shopping lists
+group: Home
+link: https://mealie.io
+docs: [https://docs.mealie.io/documentation/getting-started/installation/sqlite/]
+memory: 1 GB
+processors: [amd64, arm64]
+port: 9925
+services:
+  app:
+    image: ghcr.io/mealie-recipes/mealie:v3.33.0
+    web: 9000
+    data: { data: /app/data }
+    variables: { ALLOW_SIGNUP: "false", PUID: "{user}", PGID: "{group}", TZ: "{zone}", BASE_URL: "{address}" }
+    health: { path: /api/app/about }
+notes:
+  - Sign in with changeme@example.com and MyPassword, and change both right away

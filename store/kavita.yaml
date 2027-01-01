@@ -1,0 +1,20 @@
+name: Kavita
+what: Comics, manga and ebooks in the browser
+group: Media
+link: https://www.kavitareader.com
+docs: [https://wiki.kavitareader.com/installation/docker/dockerhub/]
+memory: 512 MB
+processors: [amd64, arm64, arm]
+also: [docker.io/jvmilazz0/kavita, lscr.io/linuxserver/kavita]
+services:
+  app:
+    image: ghcr.io/kareadita/kavita:0.9.2
+    web: 5000
+    data: { config: /kavita/config }
+    folders: { books: /books }
+    variables: { TZ: "{zone}" }
+    health: { path: /api/health }
+folders:
+  books: { label: Book folder, like: books }
+notes:
+  - The first page makes the administrator account. Add /books as a library

@@ -1,0 +1,21 @@
+services:
+  labstead:
+    image: ghcr.io/silkepilon/labstead:latest
+    container_name: labstead
+    restart: unless-stopped
+    ports:
+      - 7456:7456
+    volumes:
+      - ./data:/data
+      - ${XDG_RUNTIME_DIR}/docker.sock:/var/run/docker.sock
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    cap_add:
+      - CHOWN
+      - SETGID
+      - SETUID
+    security_opt:
+      - no-new-privileges:true

@@ -1,0 +1,75 @@
+.turn-side {
+  flex: none;
+  display: grid;
+  gap: 10px;
+  max-width: 473px;
+}
+.turn-side > .proposal {
+  width: 473px;
+  max-width: 100%;
+}
+.turn-side > .proposal > .files + .proposal-foot {
+  margin-top: 2px;
+}
+.turn-text p + p:not(.turn-lead) {
+  margin-top: 8px;
+}
+.turn-lead + p {
+  margin-top: 0 !important;
+}
+.turn-text .turn-now {
+  margin-top: 8px;
+}
+.turn-fault {
+  color: var(--w55);
+}
+.turn-list li[data-failed] {
+  color: var(--w42);
+}
+.turn-now .app-card,
+.proposal-state .app-card {
+  overflow: hidden;
+}
+.proposal-state {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+  font-size: 13px;
+  color: var(--w75);
+}
+.proposal-foot .hint {
+  min-width: 0;
+  padding-left: 6px;
+}
+@media (max-width: 1009px) {
+  .turn-side,
+  .turn-side > .proposal {
+    width: 100%;
+    max-width: none;
+  }
+  .turn-side {
+    flex: auto;
+    align-self: stretch;
+  }
+}
+.view-body.report {
+  display: grid;
+  align-content: start;
+  gap: 20px;
+}
+.report .turn-list {
+  animation: none;
+}
+.view-body.maker.plain {
+  grid-template-columns: minmax(0, 1fr);
+}
+.activity-asks {
+  display: grid;
+  gap: 10px;
+  margin: 14px 0 6px;
+}
+.activity-asks + .rows,
+.line + .rows {
+  margin-top: 10px;
+}

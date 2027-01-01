@@ -1,0 +1,13 @@
+- resources:
+    label: mini
+    cpu: true
+    memory: true
+    disk: /
+- openmeteo:
+    label: Home
+    latitude: 52.0
+    longitude: 5.0
+    units: metric
+- search:
+    provider: duckduckgo
+    target: _blank

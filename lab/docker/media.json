@@ -1,0 +1,19 @@
+{
+  "movies": [
+    { "title": "Big Buck Bunny", "year": 2008, "seconds": 596 },
+    { "title": "Sintel", "year": 2010, "seconds": 0 },
+    { "title": "Tears of Steel", "year": 2012, "seconds": 734 },
+    { "title": "Elephants Dream", "year": 2006, "seconds": 654 },
+    { "title": "Cosmos Laundromat", "year": 2015, "seconds": 730 },
+    { "title": "Spring", "year": 2019, "seconds": 464 },
+    { "title": "Agent 327: Operation Barbershop", "year": 2017, "seconds": 232 },
+    { "title": "Caminandes: Llamigos", "year": 2016, "seconds": 150 },
+    { "title": "Sprite Fright", "year": 2024, "seconds": 630 },
+    { "title": "Charge", "year": 2022, "seconds": 0 }
+  ],
+  "series": [
+    { "title": "Pioneer One", "year": 2010, "episodes": 4, "seconds": 900 },
+    { "title": "Sesame Street", "year": 1969, "episodes": 0, "seconds": 0 },
+    { "title": "NOVA", "year": 1974, "episodes": 0, "seconds": 0 }
+  ]
+}

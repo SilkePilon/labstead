@@ -1,0 +1,343 @@
+{
+  "about": "CrowdSec, recorded 2027-01-01",
+  "calls": {
+    "GET /v1/alerts": [
+      {
+        "capacity": 10,
+        "created_at": "2027-01-01T12:43:09Z",
+        "decisions": [
+          {
+            "duration": "3h58m2s",
+            "id": 5,
+            "origin": "crowdsec",
+            "scenario": "crowdsecurity/ssh-slow-bf_user-enum",
+            "scope": "Ip",
+            "simulated": false,
+            "type": "ban",
+            "value": "203.0.113.190"
+          }
+        ],
+        "events": [
+          {
+            "meta": [
+              {
+                "key": "ASNNumber",
+                "value": "0"
+              },
+              {
+                "key": "IsInEU",
+                "value": "false"
+              },
+              {
+                "key": "datasource_path",
+                "value": "/logs/auth.log"
+              },
+              {
+                "key": "datasource_type",
+                "value": "file"
+              },
+              {
+                "key": "log_type",
+                "value": "ssh_failed-auth"
+              },
+              {
+                "key": "machine",
+                "value": "mini"
+              },
+              {
+                "key": "service",
+                "value": "ssh"
+              },
+              {
+                "key": "source_ip",
+                "value": "203.0.113.190"
+              },
+              {
+                "key": "target_user",
+                "value": "admin0"
+              },
+              {
+                "key": "timestamp",
+                "value": "2027-01-01T12:43:09Z"
+              }
+            ],
+            "timestamp": "2027-01-01 12:43:09 +0000 UTC"
+          }
+        ],
+        "events_count": 11,
+        "id": 5,
+        "kind": "crowdsec",
+        "labels": null,
+        "leakspeed": "1m0s",
+        "machine_id": "tvafqzruy",
+        "message": "Ip 203.0.113.190 performed 'crowdsecurity/ssh-slow-bf_user-enum' (11 events over 2.149775ms) at 2027-01-01 12:43:09.432822529 +0000 UTC",
+        "remediation": true,
+        "scenario": "crowdsecurity/ssh-slow-bf_user-enum",
+        "scenario_hash": "892f9a153c4dafb5392ba40d70616e88896571be8f4cc00996e7f5e8277c869e",
+        "scenario_version": "0.4",
+        "simulated": false,
+        "source": {
+          "as_number": "0",
+          "ip": "203.0.113.190",
+          "scope": "Ip",
+          "value": "203.0.113.190"
+        },
+        "start_at": "2027-01-01T12:43:09Z",
+        "stop_at": "2027-01-01T12:43:09Z",
+        "uuid": "e7501ea7-9726-0644-4a4f-9914df73a97a"
+      },
+      {
+        "capacity": 10,
+        "created_at": "2027-01-01T12:43:09Z",
+        "decisions": [
+          {
+            "duration": "3h58m2s",
+            "id": 4,
+            "origin": "crowdsec",
+            "scenario": "crowdsecurity/ssh-slow-bf",
+            "scope": "Ip",
+            "simulated": false,
+            "type": "ban",
+            "value": "203.0.113.190"
+          }
+        ],
+        "events": [
+          {
+            "meta": [
+              {
+                "key": "ASNNumber",
+                "value": "0"
+              },
+              {
+                "key": "IsInEU",
+                "value": "false"
+              },
+              {
+                "key": "datasource_path",
+                "value": "/logs/auth.log"
+              },
+              {
+                "key": "datasource_type",
+                "value": "file"
+              },
+              {
+                "key": "log_type",
+                "value": "ssh_failed-auth"
+              },
+              {
+                "key": "machine",
+                "value": "mini"
+              },
+              {
+                "key": "service",
+                "value": "ssh"
+              },
+              {
+                "key": "source_ip",
+                "value": "203.0.113.190"
+              },
+              {
+                "key": "target_user",
+                "value": "admin0"
+              },
+              {
+                "key": "timestamp",
+                "value": "2027-01-01T12:43:09Z"
+              }
+            ],
+            "timestamp": "2027-01-01 12:43:09 +0000 UTC"
+          }
+        ],
+        "events_count": 11,
+        "id": 4,
+        "kind": "crowdsec",
+        "labels": null,
+        "leakspeed": "1m0s",
+        "machine_id": "tvafqzruy",
+        "message": "Ip 203.0.113.190 performed 'crowdsecurity/ssh-slow-bf' (11 events over 2.193376ms) at 2027-01-01 12:43:09.432739826 +0000 UTC",
+        "remediation": true,
+        "scenario": "crowdsecurity/ssh-slow-bf",
+        "scenario_hash": "892f9a153c4dafb5392ba40d70616e88896571be8f4cc00996e7f5e8277c869e",
+        "scenario_version": "0.4",
+        "simulated": false,
+        "source": {
+          "as_number": "0",
+          "ip": "203.0.113.190",
+          "scope": "Ip",
+          "value": "203.0.113.190"
+        },
+        "start_at": "2027-01-01T12:43:09Z",
+        "stop_at": "2027-01-01T12:43:09Z",
+        "uuid": "42e7151d-b8dc-1d8f-d084-b5d9b3376aa9"
+      },
+      {
+        "capacity": 5,
+        "created_at": "2027-01-01T12:43:09Z",
+        "decisions": [
+          {
+            "duration": "3h58m2s",
+            "id": 3,
+            "origin": "crowdsec",
+            "scenario": "crowdsecurity/ssh-bf",
+            "scope": "Ip",
+            "simulated": false,
+            "type": "ban",
+            "value": "203.0.113.190"
+          }
+        ],
+        "events": [
+          {
+            "meta": [
+              {
+                "key": "ASNNumber",
+                "value": "0"
+              },
+              {
+                "key": "IsInEU",
+                "value": "false"
+              },
+              {
+                "key": "datasource_path",
+                "value": "/logs/auth.log"
+              },
+              {
+                "key": "datasource_type",
+                "value": "file"
+              },
+              {
+                "key": "log_type",
+                "value": "ssh_failed-auth"
+              },
+              {
+                "key": "machine",
+                "value": "mini"
+              },
+              {
+                "key": "service",
+                "value": "ssh"
+              },
+              {
+                "key": "source_ip",
+                "value": "203.0.113.190"
+              },
+              {
+                "key": "target_user",
+                "value": "admin0"
+              },
+              {
+                "key": "timestamp",
+                "value": "2027-01-01T12:43:09Z"
+              }
+            ],
+            "timestamp": "2027-01-01 12:43:09 +0000 UTC"
+          }
+        ],
+        "events_count": 6,
+        "id": 3,
+        "kind": "crowdsec",
+        "labels": null,
+        "leakspeed": "10s",
+        "machine_id": "tvafqzruy",
+        "message": "Ip 203.0.113.190 performed 'crowdsecurity/ssh-bf' (6 events over 1.202731ms) at 2027-01-01 12:43:09.432084214 +0000 UTC",
+        "remediation": true,
+        "scenario": "crowdsecurity/ssh-bf",
+        "scenario_hash": "242f36684d66bbae3044e576b7cfffef62d5323465f3f74f87923167c6d93356",
+        "scenario_version": "0.3",
+        "simulated": false,
+        "source": {
+          "as_number": "0",
+          "ip": "203.0.113.190",
+          "scope": "Ip",
+          "value": "203.0.113.190"
+        },
+        "start_at": "2027-01-01T12:43:09Z",
+        "stop_at": "2027-01-01T12:43:09Z",
+        "uuid": "8c7ebf30-e890-3286-859c-6e54f4beee94"
+      },
+      {
+        "capacity": 5,
+        "created_at": "2027-01-01T12:43:09Z",
+        "decisions": [
+          {
+            "duration": "3h58m2s",
+            "id": 2,
+            "origin": "crowdsec",
+            "scenario": "crowdsecurity/ssh-bf_user-enum",
+            "scope": "Ip",
+            "simulated": false,
+            "type": "ban",
+            "value": "203.0.113.190"
+          }
+        ],
+        "events": [
+          {
+            "meta": [
+              {
+                "key": "ASNNumber",
+                "value": "0"
+              },
+              {
+                "key": "IsInEU",
+                "value": "false"
+              },
+              {
+                "key": "datasource_path",
+                "value": "/logs/auth.log"
+              },
+              {
+                "key": "datasource_type",
+                "value": "file"
+              },
+              {
+                "key": "log_type",
+                "value": "ssh_failed-auth"
+              },
+              {
+                "key": "machine",
+                "value": "mini"
+              },
+              {
+                "key": "service",
+                "value": "ssh"
+              },
+              {
+                "key": "source_ip",
+                "value": "203.0.113.190"
+              },
+              {
+                "key": "target_user",
+                "value": "admin0"
+              },
+              {
+                "key": "timestamp",
+                "value": "2027-01-01T12:43:09Z"
+              }
+            ],
+            "timestamp": "2027-01-01 12:43:09 +0000 UTC"
+          }
+        ],
+        "events_count": 6,
+        "id": 2,
+        "kind": "crowdsec",
+        "labels": null,
+        "leakspeed": "10s",
+        "machine_id": "tvafqzruy",
+        "message": "Ip 203.0.113.190 performed 'crowdsecurity/ssh-bf_user-enum' (6 events over 648.263\u00b5s) at 2027-01-01 12:43:09.431526151 +0000 UTC",
+        "remediation": true,
+        "scenario": "crowdsecurity/ssh-bf_user-enum",
+        "scenario_hash": "242f36684d66bbae3044e576b7cfffef62d5323465f3f74f87923167c6d93356",
+        "scenario_version": "0.3",
+        "simulated": false,
+        "source": {
+          "as_number": "0",
+          "ip": "203.0.113.190",
+          "scope": "Ip",
+          "value": "203.0.113.190"
+        },
+        "start_at": "2027-01-01T12:43:09Z",
+        "stop_at": "2027-01-01T12:43:09Z",
+        "uuid": "4dc5278f-052e-90dd-6052-7a94ac7fa9eb"
+      }
+    ]
+  }
+}

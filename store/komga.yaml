@@ -1,0 +1,18 @@
+name: Komga
+what: Comics, manga and magazines in the browser
+group: Media
+link: https://komga.org
+docs: [https://komga.org/docs/installation/docker]
+memory: 1 GB
+processors: [amd64, arm64, arm]
+services:
+  app:
+    image: ghcr.io/gotson/komga:1.30.3
+    web: 25600
+    data: { config: /config }
+    folders: { books: /data }
+    variables: { TZ: "{zone}" }
+folders:
+  books: { label: Comic folder, like: books }
+notes:
+  - The first page makes the administrator account. Add /data as a library

@@ -1,0 +1,17 @@
+name: MeTube
+what: Downloads videos from YouTube and many other sites
+group: Media
+link: https://github.com/alexta69/metube
+docs: [https://github.com/alexta69/metube#run-using-docker-compose]
+memory: 512 MB
+processors: [amd64, arm64]
+services:
+  app:
+    image: ghcr.io/alexta69/metube:2026.12.25
+    web: 8081
+    folders: { videos: /downloads }
+    variables: { PUID: "{user}", PGID: "{group}" }
+folders:
+  videos: { label: Video folder, like: videos }
+notes:
+  - There is no sign-in. Everyone who can open the page can use it

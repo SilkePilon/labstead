@@ -1,0 +1,4 @@
+mirrors:
+  docker.io:
+    endpoint:
+      - http://10.77.0.5:5000

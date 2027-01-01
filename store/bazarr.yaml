@@ -1,0 +1,19 @@
+name: Bazarr
+what: Finds subtitles for Sonarr and Radarr
+group: Media
+link: https://www.bazarr.media
+docs: [https://github.com/linuxserver/docker-bazarr]
+memory: 512 MB
+processors: [amd64, arm64]
+services:
+  app:
+    use: linuxserver
+    image: lscr.io/linuxserver/bazarr:1.6.3
+    web: 6767
+    data: { config: /config }
+    folders: { movies: /movies, series: /tv }
+folders:
+  movies: { label: Movie folder, like: movies }
+  series: { label: Series folder, like: series }
+wants:
+  release-manager: { what: Bazarr reads the series and movies of Sonarr or Radarr, must: true }

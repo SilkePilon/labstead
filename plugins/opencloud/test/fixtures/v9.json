@@ -1,0 +1,105 @@
+{
+  "about": "OpenCloud, recorded 2027-01-01",
+  "calls": {
+    "GET /status.php": {
+      "installed": true,
+      "maintenance": false,
+      "needsDbUpgrade": false,
+      "version": "192.0.2.1",
+      "versionstring": "0.1.0",
+      "edition": "rolling",
+      "productname": "OpenCloud",
+      "product": "OpenCloud",
+      "productversion": "9.3.0",
+      "channel": ""
+    },
+    "GET /graph/v1.0/drives": {
+      "value": [
+        {
+          "driveAlias": "virtual/shares",
+          "driveType": "virtual",
+          "id": "a0ca6a90-a365-4782-871e-d44447bbc668$a0ca6a90-a365-4782-871e-d44447bbc668",
+          "name": "Shares",
+          "root": {
+            "eTag": "DECAFC00FEE",
+            "id": "a0ca6a90-a365-4782-871e-d44447bbc668$a0ca6a90-a365-4782-871e-d44447bbc668",
+            "webDavUrl": "https://opencloud.home.example:9200/dav/spaces/a0ca6a90-a365-4782-871e-d44447bbc668$a0ca6a90-a365-4782-871e-d44447bbc668"
+          },
+          "webUrl": "https://opencloud.home.example:9200/f/a0ca6a90-a365-4782-871e-d44447bbc668$a0ca6a90-a365-4782-871e-d44447bbc668"
+        },
+        {
+          "driveAlias": "personal/admin",
+          "driveType": "personal",
+          "id": "1b1c2613-2f85-4b84-920f-d98b73978ca7$75228910-7795-4454-af18-2159ffc6a7af",
+          "lastModifiedDateTime": "2027-01-01T11:44:09.788202913Z",
+          "name": "Admin",
+          "owner": {
+            "user": {
+              "displayName": "",
+              "id": "b8e8b3a6-960d-4638-b3ee-806c65da1caa"
+            }
+          },
+          "quota": {
+            "remaining": 9223372036854776000,
+            "state": "normal",
+            "total": 0,
+            "used": 27
+          },
+          "root": {
+            "@libre.graph.me.following": false,
+            "eTag": "\"03f5e88ca326c302a6d8fc9ae0044a8d\"",
+            "id": "1b1c2613-2f85-4b84-920f-d98b73978ca7$75228910-7795-4454-af18-2159ffc6a7af",
+            "webDavUrl": "https://opencloud.home.example:9200/dav/spaces/1b1c2613-2f85-4b84-920f-d98b73978ca7$75228910-7795-4454-af18-2159ffc6a7af"
+          },
+          "webUrl": "https://opencloud.home.example:9200/f/1b1c2613-2f85-4b84-920f-d98b73978ca7$75228910-7795-4454-af18-2159ffc6a7af"
+        },
+        {
+          "driveAlias": "project/family",
+          "driveType": "project",
+          "id": "1b1c2613-2f85-4b84-920f-d98b73978ca7$1cecfac1-3773-4ca7-b5ac-3038d8cdc762",
+          "lastModifiedDateTime": "2027-01-01T11:44:09.483277936Z",
+          "name": "Family",
+          "owner": {
+            "user": {
+              "displayName": "",
+              "id": "1cecfac1-3773-4ca7-b5ac-3038d8cdc762"
+            }
+          },
+          "quota": {
+            "remaining": 1000000000,
+            "state": "normal",
+            "total": 1000000000,
+            "used": 0
+          },
+          "root": {
+            "@libre.graph.me.following": false,
+            "eTag": "\"859c807451013a9c96d139a56194d5dc\"",
+            "id": "1b1c2613-2f85-4b84-920f-d98b73978ca7$1cecfac1-3773-4ca7-b5ac-3038d8cdc762",
+            "webDavUrl": "https://opencloud.home.example:9200/dav/spaces/1b1c2613-2f85-4b84-920f-d98b73978ca7$1cecfac1-3773-4ca7-b5ac-3038d8cdc762"
+          },
+          "webUrl": "https://opencloud.home.example:9200/f/1b1c2613-2f85-4b84-920f-d98b73978ca7$1cecfac1-3773-4ca7-b5ac-3038d8cdc762"
+        }
+      ]
+    },
+    "GET /graph/v1.0/users": {
+      "value": [
+        {
+          "accountEnabled": true,
+          "displayName": "Alex",
+          "givenName": "Admin",
+          "id": "b8e8b3a6-960d-4638-b3ee-806c65da1caa",
+          "identities": [
+            {
+              "issuer": "https://opencloud.home.example:9200",
+              "issuerAssignedId": "b8e8b3a6-960d-4638-b3ee-806c65da1caa"
+            }
+          ],
+          "mail": "admin@example.org",
+          "onPremisesSamAccountName": "admin",
+          "surname": "Admin",
+          "userType": "Member"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+name: Maintainerr
+what: Removes movies and series that nobody watches
+group: Media
+link: https://maintainerr.info
+docs: [https://github.com/Maintainerr/Maintainerr]
+memory: 512 MB
+processors: [amd64, arm64]
+services:
+  app:
+    image: ghcr.io/maintainerr/maintainerr:3.36.0
+    web: 6246
+    data: { data: /opt/data }
+    owner: "1000:1000"
+    variables: { TZ: "{zone}" }
+    health: { path: /api/health/ready }
+wants:
+  media-server: { what: Maintainerr reads what was watched from the media server, must: true }

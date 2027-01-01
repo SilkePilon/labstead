@@ -1,0 +1,53 @@
+{
+  "about": "Seafile, recorded 2027-01-01",
+  "calls": {
+    "GET /api2/server-info/": {
+      "version": "13.0.32",
+      "encrypted_library_version": 2,
+      "features": [
+        "seafile-basic"
+      ]
+    },
+    "GET /api2/auth/ping/": "pong",
+    "GET /api/v2.1/admin/sysinfo/": {
+      "users_count": 2,
+      "active_users_count": 2,
+      "repos_count": 2,
+      "total_files_count": 1,
+      "groups_count": 0,
+      "org_count": 0,
+      "multi_tenancy_enabled": false,
+      "is_pro": false,
+      "with_license": false,
+      "license_expiration": "",
+      "license_mode": "",
+      "license_maxusers": 0,
+      "license_to": "",
+      "total_storage": 2000000,
+      "total_devices_count": 0,
+      "current_connected_devices_count": 0
+    },
+    "GET /api/v2.1/admin/libraries/?order_by=size&page=1&per_page=50": {
+      "page_info": {
+        "has_next_page": false,
+        "current_page": 1
+      },
+      "repos": [
+        {
+          "id": "112aa40d-1656-451e-b669-7c9288de0cf8",
+          "name": "Documents",
+          "owner": "Alex",
+          "owner_email": "alex@example.com",
+          "owner_contact_email": "alex@example.com",
+          "size": 2000000,
+          "size_formatted": "1.9 MB",
+          "encrypted": false,
+          "file_count": 1,
+          "status": "normal",
+          "last_modified": "2027-01-01T11:45:55+00:00",
+          "owner_name": "alex"
+        }
+      ]
+    }
+  }
+}

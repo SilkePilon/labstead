@@ -1,0 +1,761 @@
+{
+  "about": "Radarr, recorded 2027-01-01",
+  "calls": {
+    "GET /api/v3/system/status": {
+      "appName": "Radarr",
+      "instanceName": "Radarr",
+      "version": "7.1.2.11103",
+      "buildTime": "2026-12-20T15:07:02Z",
+      "isDebug": false,
+      "isProduction": true,
+      "isAdmin": false,
+      "isUserInteractive": true,
+      "startupPath": "/app/radarr/bin",
+      "appData": "/config",
+      "osName": "alpine",
+      "osVersion": "3.24.4",
+      "isNetCore": true,
+      "isLinux": true,
+      "isOsx": false,
+      "isWindows": false,
+      "isDocker": true,
+      "isContainerized": true,
+      "mode": "console",
+      "branch": "master",
+      "databaseType": "sqLite",
+      "databaseVersion": "3.55.0",
+      "authentication": "none",
+      "migrationVersion": 243,
+      "urlBase": "",
+      "runtimeVersion": "10.0.16",
+      "runtimeName": "netcore",
+      "startTime": "2027-01-01T06:53:38Z",
+      "packageVersion": "7.1.2.11103-ls333",
+      "packageAuthor": "[linuxserver.io](https://linuxserver.io)",
+      "packageUpdateMechanism": "docker"
+    },
+    "GET /api/v3/queue": {
+      "page": 1,
+      "pageSize": 200,
+      "sortKey": "timeleft",
+      "sortDirection": "descending",
+      "totalRecords": 1,
+      "records": [
+        {
+          "movieId": 2,
+          "movie": {
+            "title": "Cosmos Laundromat",
+            "status": "released",
+            "digitalRelease": "2015-08-10T00:00:00Z",
+            "releaseDate": "2015-08-10T00:00:00Z",
+            "year": 2015,
+            "studio": "Blender Foundation",
+            "path": "/media/movies/Cosmos Laundromat (2015)",
+            "qualityProfileId": 4,
+            "movieFileId": 0,
+            "monitored": true,
+            "minimumAvailability": "released",
+            "isAvailable": true,
+            "folderName": "/media/movies/Cosmos Laundromat (2015)",
+            "runtime": 12,
+            "imdbId": "tt4957236",
+            "tmdbId": 358332,
+            "titleSlug": "358332",
+            "tags": [],
+            "added": "2027-01-01T06:53:56Z",
+            "popularity": 1.6994,
+            "lastSearchTime": "2027-01-01T06:57:34Z",
+            "id": 2
+          },
+          "languages": [
+            {
+              "id": 1,
+              "name": "English"
+            }
+          ],
+          "quality": {
+            "quality": {
+              "id": 2,
+              "name": "DVD",
+              "source": "dvd",
+              "resolution": 0,
+              "modifier": "none"
+            },
+            "revision": {
+              "version": 1,
+              "real": 0,
+              "isRepack": false
+            }
+          },
+          "customFormatScore": 0,
+          "size": 3000000,
+          "title": "Cosmos.Laundromat.2015.480p.DVD.x264-LAB",
+          "added": "2027-01-01T06:57:36Z",
+          "status": "warning",
+          "trackedDownloadStatus": "ok",
+          "trackedDownloadState": "downloading",
+          "statusMessages": [],
+          "errorMessage": "The download is stalled with no connections",
+          "downloadId": "627C9582A78197B97F35164D6FB490BCB7627969",
+          "protocol": "torrent",
+          "downloadClient": "qBittorrent",
+          "downloadClientHasPostImportCategory": false,
+          "indexer": "Fake",
+          "sizeleft": 3000000,
+          "id": 1986559033
+        }
+      ]
+    },
+    "GET /api/v3/calendar": [],
+    "GET /api/v3/movie": {
+      "$status": 200,
+      "$headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "$body": [
+        {
+          "title": "Sintel",
+          "sizeOnDisk": 3000000,
+          "status": "released",
+          "inCinemas": "2010-09-30T00:00:00Z",
+          "releaseDate": "2010-12-29T00:00:00Z",
+          "year": 2010,
+          "studio": "Blender Foundation",
+          "path": "/media/movies/Sintel (2010)",
+          "qualityProfileId": 4,
+          "hasFile": true,
+          "movieFileId": 1,
+          "monitored": true,
+          "minimumAvailability": "released",
+          "isAvailable": true,
+          "folderName": "/media/movies/Sintel (2010)",
+          "runtime": 14,
+          "imdbId": "tt1727587",
+          "tmdbId": 45745,
+          "titleSlug": "45745",
+          "rootFolderPath": "/media/movies",
+          "certification": "PG",
+          "tags": [],
+          "added": "2027-01-01T06:53:56Z",
+          "movieFile": {
+            "movieId": 1,
+            "relativePath": "Sintel.2010.1080p.BluRay.x264-LAB.mkv",
+            "path": "/media/movies/Sintel (2010)/Sintel.2010.1080p.BluRay.x264-LAB.mkv",
+            "size": 3000000,
+            "dateAdded": "2027-01-01T06:55:23Z",
+            "sceneName": "Sintel.2010.1080p.BluRay.x264-LAB",
+            "releaseGroup": "LAB",
+            "edition": "",
+            "languages": [
+              {
+                "id": 1,
+                "name": "English"
+              }
+            ],
+            "quality": {
+              "quality": {
+                "id": 7,
+                "name": "Bluray-1080p",
+                "source": "bluray",
+                "resolution": 1080,
+                "modifier": "none"
+              },
+              "revision": {
+                "version": 1,
+                "real": 0,
+                "isRepack": false
+              }
+            },
+            "indexerFlags": 0,
+            "qualityCutoffNotMet": false,
+            "id": 1
+          },
+          "popularity": 2.827,
+          "lastSearchTime": "2027-01-01T06:54:26Z",
+          "statistics": {
+            "movieFileCount": 1,
+            "sizeOnDisk": 3000000,
+            "releaseGroups": [
+              "LAB"
+            ],
+            "movieFileQualities": [
+              {
+                "id": 7,
+                "name": "Bluray-1080p",
+                "source": "bluray",
+                "resolution": 1080,
+                "modifier": "none"
+              }
+            ]
+          },
+          "id": 1
+        },
+        {
+          "title": "Cosmos Laundromat",
+          "sizeOnDisk": 0,
+          "status": "released",
+          "digitalRelease": "2015-08-10T00:00:00Z",
+          "releaseDate": "2015-08-10T00:00:00Z",
+          "year": 2015,
+          "studio": "Blender Foundation",
+          "path": "/media/movies/Cosmos Laundromat (2015)",
+          "qualityProfileId": 4,
+          "hasFile": false,
+          "movieFileId": 0,
+          "monitored": true,
+          "minimumAvailability": "released",
+          "isAvailable": true,
+          "folderName": "/media/movies/Cosmos Laundromat (2015)",
+          "runtime": 12,
+          "imdbId": "tt4957236",
+          "tmdbId": 358332,
+          "titleSlug": "358332",
+          "rootFolderPath": "/media/movies",
+          "tags": [],
+          "added": "2027-01-01T06:53:56Z",
+          "popularity": 1.6994,
+          "lastSearchTime": "2027-01-01T06:57:34Z",
+          "statistics": {
+            "movieFileCount": 0,
+            "sizeOnDisk": 0,
+            "releaseGroups": [],
+            "movieFileQualities": []
+          },
+          "id": 2
+        },
+        {
+          "title": "Spring",
+          "sizeOnDisk": 0,
+          "status": "released",
+          "digitalRelease": "2019-04-04T00:00:00Z",
+          "releaseDate": "2019-04-04T00:00:00Z",
+          "year": 2019,
+          "studio": "Blender Animation Studio",
+          "path": "/media/movies/Spring (2019)",
+          "qualityProfileId": 4,
+          "hasFile": false,
+          "movieFileId": 0,
+          "monitored": false,
+          "minimumAvailability": "released",
+          "isAvailable": true,
+          "folderName": "/media/movies/Spring (2019)",
+          "runtime": 8,
+          "imdbId": "tt9249278",
+          "tmdbId": 593048,
+          "titleSlug": "593048",
+          "rootFolderPath": "/media/movies",
+          "certification": "PG",
+          "tags": [],
+          "added": "2027-01-01T06:53:56Z",
+          "popularity": 0.7131,
+          "lastSearchTime": "2027-01-01T06:56:51Z",
+          "statistics": {
+            "movieFileCount": 0,
+            "sizeOnDisk": 0,
+            "releaseGroups": [],
+            "movieFileQualities": []
+          },
+          "id": 3
+        }
+      ]
+    },
+    "GET /api/v3/health": [],
+    "GET /api/v3/history": {
+      "page": 1,
+      "pageSize": 50,
+      "sortKey": "date",
+      "sortDirection": "descending",
+      "totalRecords": 6,
+      "records": [
+        {
+          "movieId": 2,
+          "sourceTitle": "Cosmos.Laundromat.2015.480p.DVD.x264-LAB",
+          "languages": [
+            {
+              "id": 1,
+              "name": "English"
+            }
+          ],
+          "quality": {
+            "quality": {
+              "id": 2,
+              "name": "DVD",
+              "source": "dvd",
+              "resolution": 0,
+              "modifier": "none"
+            },
+            "revision": {
+              "version": 1,
+              "real": 0,
+              "isRepack": false
+            }
+          },
+          "customFormatScore": 0,
+          "qualityCutoffNotMet": true,
+          "date": "2027-01-01T06:57:36Z",
+          "downloadId": "627C9582A78197B97F35164D6FB490BCB7627969",
+          "eventType": "grabbed",
+          "data": {
+            "indexer": "Fake",
+            "nzbInfoUrl": null,
+            "releaseGroup": "LAB",
+            "age": "1",
+            "ageHours": "24.000672196638888",
+            "ageMinutes": "1440.04033207",
+            "publishedDate": "2026-12-31T06:57:34Z",
+            "downloadClient": "qBittorrent",
+            "downloadClientName": "qBittorrent",
+            "size": "1500000000",
+            "downloadUrl": "http://192.0.2.1:39100/torrent/1",
+            "guid": "http://192.0.2.1:39100/torrent/1",
+            "tmdbId": "0",
+            "imdbId": "0",
+            "protocol": "2",
+            "customFormatScore": "0",
+            "movieMatchType": "Title",
+            "releaseSource": "InteractiveSearch",
+            "indexerFlags": "0",
+            "indexerId": "1",
+            "torrentInfoHash": "627C9582A78197B97F35164D6FB490BCB7627969"
+          },
+          "movie": {
+            "title": "Cosmos Laundromat",
+            "status": "released",
+            "digitalRelease": "2015-08-10T00:00:00Z",
+            "releaseDate": "2015-08-10T00:00:00Z",
+            "year": 2015,
+            "studio": "Blender Foundation",
+            "path": "/media/movies/Cosmos Laundromat (2015)",
+            "qualityProfileId": 4,
+            "movieFileId": 0,
+            "monitored": true,
+            "minimumAvailability": "released",
+            "isAvailable": true,
+            "folderName": "/media/movies/Cosmos Laundromat (2015)",
+            "runtime": 12,
+            "imdbId": "tt4957236",
+            "tmdbId": 358332,
+            "titleSlug": "358332",
+            "tags": [],
+            "added": "2027-01-01T06:53:56Z",
+            "popularity": 1.6994,
+            "lastSearchTime": "2027-01-01T06:57:34Z",
+            "id": 2
+          },
+          "id": 6
+        },
+        {
+          "movieId": 3,
+          "sourceTitle": "Spring.2019.1080p.BluRay.x264-OTHER",
+          "languages": [
+            {
+              "id": 1,
+              "name": "English"
+            }
+          ],
+          "quality": {
+            "quality": {
+              "id": 7,
+              "name": "Bluray-1080p",
+              "source": "bluray",
+              "resolution": 1080,
+              "modifier": "none"
+            },
+            "revision": {
+              "version": 1,
+              "real": 0,
+              "isRepack": false
+            }
+          },
+          "customFormatScore": 0,
+          "qualityCutoffNotMet": false,
+          "date": "2027-01-01T06:56:51Z",
+          "downloadId": "73355FAEC57B9010F245B6D4B2F7B055E67511A1",
+          "eventType": "downloadFailed",
+          "data": {
+            "downloadClient": "qBittorrent",
+            "downloadClientName": "qBittorrent",
+            "message": "Manually marked as failed",
+            "releaseGroup": "OTHER",
+            "size": "3000000",
+            "indexer": "Fake"
+          },
+          "movie": {
+            "title": "Spring",
+            "status": "released",
+            "digitalRelease": "2019-04-04T00:00:00Z",
+            "releaseDate": "2019-04-04T00:00:00Z",
+            "year": 2019,
+            "studio": "Blender Animation Studio",
+            "path": "/media/movies/Spring (2019)",
+            "qualityProfileId": 4,
+            "movieFileId": 0,
+            "monitored": false,
+            "minimumAvailability": "released",
+            "isAvailable": true,
+            "folderName": "/media/movies/Spring (2019)",
+            "runtime": 8,
+            "imdbId": "tt9249278",
+            "tmdbId": 593048,
+            "titleSlug": "593048",
+            "certification": "PG",
+            "tags": [],
+            "added": "2027-01-01T06:53:56Z",
+            "popularity": 0.7131,
+            "lastSearchTime": "2027-01-01T06:56:51Z",
+            "id": 3
+          },
+          "id": 5
+        },
+        {
+          "movieId": 2,
+          "sourceTitle": "Cosmos.Laundromat.2015.480p.DVD.x264-LAB",
+          "languages": [
+            {
+              "id": 1,
+              "name": "English"
+            }
+          ],
+          "quality": {
+            "quality": {
+              "id": 2,
+              "name": "DVD",
+              "source": "dvd",
+              "resolution": 0,
+              "modifier": "none"
+            },
+            "revision": {
+              "version": 1,
+              "real": 0,
+              "isRepack": false
+            }
+          },
+          "customFormatScore": 0,
+          "qualityCutoffNotMet": true,
+          "date": "2027-01-01T06:56:17Z",
+          "downloadId": "627C9582A78197B97F35164D6FB490BCB7627969",
+          "eventType": "grabbed",
+          "data": {
+            "indexer": "Fake",
+            "nzbInfoUrl": null,
+            "releaseGroup": "LAB",
+            "age": "1",
+            "ageHours": "24.00083104925",
+            "ageMinutes": "1440.0498630033333",
+            "publishedDate": "2026-12-31T06:56:15Z",
+            "downloadClient": "qBittorrent",
+            "downloadClientName": "qBittorrent",
+            "size": "1500000000",
+            "downloadUrl": "http://192.0.2.1:39100/torrent/1",
+            "guid": "http://192.0.2.1:39100/torrent/1",
+            "tmdbId": "0",
+            "imdbId": "0",
+            "protocol": "2",
+            "customFormatScore": "0",
+            "movieMatchType": "Title",
+            "releaseSource": "InteractiveSearch",
+            "indexerFlags": "0",
+            "indexerId": "1",
+            "torrentInfoHash": "627C9582A78197B97F35164D6FB490BCB7627969"
+          },
+          "movie": {
+            "title": "Cosmos Laundromat",
+            "status": "released",
+            "digitalRelease": "2015-08-10T00:00:00Z",
+            "releaseDate": "2015-08-10T00:00:00Z",
+            "year": 2015,
+            "studio": "Blender Foundation",
+            "path": "/media/movies/Cosmos Laundromat (2015)",
+            "qualityProfileId": 4,
+            "movieFileId": 0,
+            "monitored": true,
+            "minimumAvailability": "released",
+            "isAvailable": true,
+            "folderName": "/media/movies/Cosmos Laundromat (2015)",
+            "runtime": 12,
+            "imdbId": "tt4957236",
+            "tmdbId": 358332,
+            "titleSlug": "358332",
+            "tags": [],
+            "added": "2027-01-01T06:53:56Z",
+            "popularity": 1.6994,
+            "lastSearchTime": "2027-01-01T06:57:34Z",
+            "id": 2
+          },
+          "id": 4
+        },
+        {
+          "movieId": 3,
+          "sourceTitle": "Spring.2019.1080p.BluRay.x264-OTHER",
+          "languages": [
+            {
+              "id": 1,
+              "name": "English"
+            }
+          ],
+          "quality": {
+            "quality": {
+              "id": 7,
+              "name": "Bluray-1080p",
+              "source": "bluray",
+              "resolution": 1080,
+              "modifier": "none"
+            },
+            "revision": {
+              "version": 1,
+              "real": 0,
+              "isRepack": false
+            }
+          },
+          "customFormatScore": 0,
+          "qualityCutoffNotMet": false,
+          "date": "2027-01-01T06:55:25Z",
+          "downloadId": "73355FAEC57B9010F245B6D4B2F7B055E67511A1",
+          "eventType": "grabbed",
+          "data": {
+            "indexer": "Fake",
+            "nzbInfoUrl": null,
+            "releaseGroup": "OTHER",
+            "age": "1",
+            "ageHours": "24.000178088555554",
+            "ageMinutes": "1440.01068542",
+            "publishedDate": "2026-12-31T06:55:25Z",
+            "downloadClient": "qBittorrent",
+            "downloadClientName": "qBittorrent",
+            "size": "1500000000",
+            "downloadUrl": "http://192.0.2.1:39100/torrent/3",
+            "guid": "http://192.0.2.1:39100/torrent/3",
+            "tmdbId": "0",
+            "imdbId": "0",
+            "protocol": "2",
+            "customFormatScore": "0",
+            "movieMatchType": "Title",
+            "releaseSource": "InteractiveSearch",
+            "indexerFlags": "0",
+            "indexerId": "1",
+            "torrentInfoHash": "73355FAEC57B9010F245B6D4B2F7B055E67511A1"
+          },
+          "movie": {
+            "title": "Spring",
+            "status": "released",
+            "digitalRelease": "2019-04-04T00:00:00Z",
+            "releaseDate": "2019-04-04T00:00:00Z",
+            "year": 2019,
+            "studio": "Blender Animation Studio",
+            "path": "/media/movies/Spring (2019)",
+            "qualityProfileId": 4,
+            "movieFileId": 0,
+            "monitored": false,
+            "minimumAvailability": "released",
+            "isAvailable": true,
+            "folderName": "/media/movies/Spring (2019)",
+            "runtime": 8,
+            "imdbId": "tt9249278",
+            "tmdbId": 593048,
+            "titleSlug": "593048",
+            "certification": "PG",
+            "tags": [],
+            "added": "2027-01-01T06:53:56Z",
+            "popularity": 0.7131,
+            "lastSearchTime": "2027-01-01T06:56:51Z",
+            "id": 3
+          },
+          "id": 3
+        },
+        {
+          "movieId": 1,
+          "sourceTitle": "Sintel.2010.1080p.BluRay.x264-LAB",
+          "languages": [
+            {
+              "id": 1,
+              "name": "English"
+            }
+          ],
+          "quality": {
+            "quality": {
+              "id": 7,
+              "name": "Bluray-1080p",
+              "source": "bluray",
+              "resolution": 1080,
+              "modifier": "none"
+            },
+            "revision": {
+              "version": 1,
+              "real": 0,
+              "isRepack": false
+            }
+          },
+          "customFormatScore": 0,
+          "qualityCutoffNotMet": false,
+          "date": "2027-01-01T06:55:24Z",
+          "downloadId": "0D02C5032A26C9564E0B1D03F64EE6368571E063",
+          "eventType": "downloadFolderImported",
+          "data": {
+            "fileId": "1",
+            "droppedPath": "/downloads/Sintel.2010.1080p.BluRay.x264-LAB/sintel.mkv",
+            "importedPath": "/media/movies/Sintel (2010)/Sintel.2010.1080p.BluRay.x264-LAB.mkv",
+            "downloadClient": "qBittorrent",
+            "downloadClientName": "qBittorrent",
+            "releaseGroup": "LAB",
+            "customFormatScore": "0",
+            "size": "3000000",
+            "indexerFlags": "0"
+          },
+          "movie": {
+            "title": "Sintel",
+            "status": "released",
+            "inCinemas": "2010-09-30T00:00:00Z",
+            "releaseDate": "2010-12-29T00:00:00Z",
+            "year": 2010,
+            "studio": "Blender Foundation",
+            "path": "/media/movies/Sintel (2010)",
+            "qualityProfileId": 4,
+            "movieFileId": 1,
+            "monitored": true,
+            "minimumAvailability": "released",
+            "isAvailable": true,
+            "folderName": "/media/movies/Sintel (2010)",
+            "runtime": 14,
+            "imdbId": "tt1727587",
+            "tmdbId": 45745,
+            "titleSlug": "45745",
+            "certification": "PG",
+            "tags": [],
+            "added": "2027-01-01T06:53:56Z",
+            "popularity": 2.827,
+            "lastSearchTime": "2027-01-01T06:54:26Z",
+            "id": 1
+          },
+          "id": 2
+        },
+        {
+          "movieId": 1,
+          "sourceTitle": "Sintel.2010.1080p.BluRay.x264-LAB",
+          "languages": [
+            {
+              "id": 1,
+              "name": "English"
+            }
+          ],
+          "quality": {
+            "quality": {
+              "id": 7,
+              "name": "Bluray-1080p",
+              "source": "bluray",
+              "resolution": 1080,
+              "modifier": "none"
+            },
+            "revision": {
+              "version": 1,
+              "real": 0,
+              "isRepack": false
+            }
+          },
+          "customFormatScore": 0,
+          "qualityCutoffNotMet": false,
+          "date": "2027-01-01T06:54:28Z",
+          "downloadId": "0D02C5032A26C9564E0B1D03F64EE6368571E063",
+          "eventType": "grabbed",
+          "data": {
+            "indexer": "Fake",
+            "nzbInfoUrl": null,
+            "releaseGroup": "LAB",
+            "age": "1",
+            "ageHours": "24.000634897666668",
+            "ageMinutes": "1440.0380944033334",
+            "publishedDate": "2026-12-31T06:54:26Z",
+            "downloadClient": "qBittorrent",
+            "downloadClientName": "qBittorrent",
+            "size": "1500000000",
+            "downloadUrl": "http://192.0.2.1:39100/torrent/0",
+            "guid": "http://192.0.2.1:39100/torrent/0",
+            "tmdbId": "0",
+            "imdbId": "0",
+            "protocol": "2",
+            "customFormatScore": "0",
+            "movieMatchType": "Title",
+            "releaseSource": "InteractiveSearch",
+            "indexerFlags": "0",
+            "indexerId": "1",
+            "torrentInfoHash": "0D02C5032A26C9564E0B1D03F64EE6368571E063"
+          },
+          "movie": {
+            "title": "Sintel",
+            "status": "released",
+            "inCinemas": "2010-09-30T00:00:00Z",
+            "releaseDate": "2010-12-29T00:00:00Z",
+            "year": 2010,
+            "studio": "Blender Foundation",
+            "path": "/media/movies/Sintel (2010)",
+            "qualityProfileId": 4,
+            "movieFileId": 1,
+            "monitored": true,
+            "minimumAvailability": "released",
+            "isAvailable": true,
+            "folderName": "/media/movies/Sintel (2010)",
+            "runtime": 14,
+            "imdbId": "tt1727587",
+            "tmdbId": 45745,
+            "titleSlug": "45745",
+            "certification": "PG",
+            "tags": [],
+            "added": "2027-01-01T06:53:56Z",
+            "popularity": 2.827,
+            "lastSearchTime": "2027-01-01T06:54:26Z",
+            "id": 1
+          },
+          "id": 1
+        }
+      ]
+    },
+    "GET /api/v3/wanted/missing": {
+      "page": 1,
+      "pageSize": 50,
+      "sortKey": "movieMetadata.sortTitle",
+      "sortDirection": "descending",
+      "totalRecords": 1,
+      "records": [
+        {
+          "title": "Cosmos Laundromat",
+          "sizeOnDisk": 0,
+          "status": "released",
+          "digitalRelease": "2015-08-10T00:00:00Z",
+          "releaseDate": "2015-08-10T00:00:00Z",
+          "year": 2015,
+          "studio": "Blender Foundation",
+          "path": "/media/movies/Cosmos Laundromat (2015)",
+          "qualityProfileId": 4,
+          "hasFile": false,
+          "movieFileId": 0,
+          "monitored": true,
+          "minimumAvailability": "released",
+          "isAvailable": true,
+          "folderName": "/media/movies/Cosmos Laundromat (2015)",
+          "runtime": 12,
+          "imdbId": "tt4957236",
+          "tmdbId": 358332,
+          "titleSlug": "358332",
+          "tags": [],
+          "added": "2027-01-01T06:53:56Z",
+          "popularity": 1.6994,
+          "lastSearchTime": "2027-01-01T06:57:34Z",
+          "statistics": {
+            "movieFileCount": 0,
+            "sizeOnDisk": 0,
+            "releaseGroups": [],
+            "movieFileQualities": []
+          },
+          "id": 2
+        }
+      ]
+    },
+    "GET /api/v3/wanted/cutoff": {
+      "page": 1,
+      "pageSize": 50,
+      "sortKey": "movieMetadata.sortTitle",
+      "sortDirection": "descending",
+      "totalRecords": 0,
+      "records": []
+    }
+  }
+}

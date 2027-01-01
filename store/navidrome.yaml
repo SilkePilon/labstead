@@ -1,0 +1,20 @@
+name: Navidrome
+what: Music server for the web and for Subsonic apps
+group: Media
+link: https://www.navidrome.org
+docs: [https://www.navidrome.org/docs/installation/docker/]
+memory: 256 MB
+processors: [amd64, arm64, arm]
+also: [docker.io/deluan/navidrome]
+services:
+  app:
+    image: ghcr.io/navidrome/navidrome:0.66.0
+    web: 4533
+    data: { data: /data }
+    folders: { music: { path: /music, readOnly: true } }
+    variables: { TZ: "{zone}" }
+    health: { path: /ping }
+folders:
+  music: { label: Music folder, like: music }
+notes:
+  - The first page makes the administrator account

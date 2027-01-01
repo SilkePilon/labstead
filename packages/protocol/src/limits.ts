@@ -1,0 +1,15 @@
+export const limits = {
+  disk: 85,
+  memory: 90,
+  heat: 80,
+  restarts: 3,
+  unused: 30,
+  full: 8,
+  waste: 250,
+  diskLife: 20,
+  diskHeat: 70,
+  volume: 90,
+  quota: 80,
+  battery: 20,
+  certificate: 14,
+} as const;

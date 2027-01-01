@@ -1,0 +1,22 @@
+name: Sonarr
+what: Finds, downloads and sorts series
+group: Media
+link: https://sonarr.tv
+docs: [https://github.com/linuxserver/docker-sonarr]
+memory: 512 MB
+processors: [amd64, arm64]
+services:
+  app:
+    use: linuxserver
+    image: lscr.io/linuxserver/sonarr:4.0.20
+    web: 8989
+    data: { config: /config }
+    folders: { series: /tv, downloads: /downloads }
+    health: { path: /ping }
+folders:
+  series: { label: Series folder, like: series }
+  downloads: { label: Download folder, like: downloads, what: The same folder as in the download client }
+offers: [release-manager]
+wants:
+  download-client: { what: Sonarr sends releases to a download client, must: true }
+  indexer-manager: { what: Keeps the indexers of Sonarr up to date }

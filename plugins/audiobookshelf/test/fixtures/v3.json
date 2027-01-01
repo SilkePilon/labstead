@@ -1,0 +1,946 @@
+{
+  "about": "Audiobookshelf, recorded 2027-01-01",
+  "calls": {
+    "GET /status": {
+      "app": "audiobookshelf",
+      "serverVersion": "3.0.1",
+      "isInit": true,
+      "language": "en-us",
+      "authMethods": [
+        "local"
+      ],
+      "authFormData": {
+        "authLoginCustomMessage": ""
+      }
+    },
+    "GET /api/users/online": {
+      "usersOnline": [],
+      "openSessions": [
+        {
+          "id": "41de7e21-3135-4cea-9b40-b919f545f229",
+          "userId": "c4857a04-22cc-4adb-afcd-5a1d975d139f",
+          "libraryId": "30c200df-88c5-4c43-8708-c36950005314",
+          "libraryItemId": "1d35de88-5d3b-4098-bb53-66ad3f19066a",
+          "bookId": "fca6092f-a6f6-459c-86f9-a1b80283d41d",
+          "episodeId": null,
+          "mediaType": "book",
+          "mediaMetadata": {
+            "title": "A Small Book",
+            "subtitle": null,
+            "authors": [
+              {
+                "id": "39c77288-6dee-471a-8a7a-abccf23fff44",
+                "name": "Alex Example"
+              }
+            ],
+            "narrators": [],
+            "series": [],
+            "genres": [],
+            "publishedYear": null,
+            "publishedDate": null,
+            "publisher": null,
+            "description": null,
+            "isbn": null,
+            "asin": null,
+            "language": null,
+            "explicit": false,
+            "abridged": false
+          },
+          "chapters": [],
+          "displayTitle": "A Small Book",
+          "displayAuthor": "Alex Example",
+          "coverPath": null,
+          "duration": 900,
+          "playMethod": 0,
+          "mediaPlayer": "exo-player",
+          "deviceInfo": {
+            "id": "21163bbb-7891-49dc-8fac-7c7b54ae3359",
+            "userId": "c4857a04-22cc-4adb-afcd-5a1d975d139f",
+            "deviceId": "abc",
+            "ipAddress": "::ffff:192.0.2.1",
+            "clientVersion": "0.9",
+            "manufacturer": "Google",
+            "model": "Pixel 9",
+            "clientName": "Abs Android",
+            "deviceName": "Google Pixel 9"
+          },
+          "serverVersion": "3.0.1",
+          "date": "2027-01-01",
+          "dayOfWeek": "Friday",
+          "timeListening": 720,
+          "startTime": 0,
+          "currentTime": 60,
+          "startedAt": 1798806410145,
+          "updatedAt": 1798806437370
+        }
+      ]
+    },
+    "GET /api/libraries": {
+      "$list": [
+        {
+          "libraries": [
+            {
+              "id": "30c200df-88c5-4c43-8708-c36950005314",
+              "name": "Audiobooks",
+              "folders": [
+                {
+                  "id": "74f0d625-3eec-493e-83d7-cdb2012d3011",
+                  "fullPath": "/media/books",
+                  "libraryId": "30c200df-88c5-4c43-8708-c36950005314",
+                  "addedAt": 1798806391560
+                }
+              ],
+              "displayOrder": 1,
+              "icon": "database",
+              "mediaType": "book",
+              "provider": "google",
+              "settings": {
+                "coverAspectRatio": 1,
+                "disableWatcher": false,
+                "autoScanCronExpression": null,
+                "skipMatchingMediaWithAsin": false,
+                "skipMatchingMediaWithIsbn": false,
+                "audiobooksOnly": false,
+                "epubsAllowScriptedContent": false,
+                "hideSingleBookSeries": false,
+                "onlyShowLaterBooksInContinueSeries": false,
+                "metadataPrecedence": [
+                  "folderStructure",
+                  "audioMetatags",
+                  "nfoFile",
+                  "txtFiles",
+                  "opfFile",
+                  "absMetadata"
+                ],
+                "markAsFinishedPercentComplete": null,
+                "markAsFinishedTimeRemaining": 10
+              },
+              "lastScan": 1798806392171,
+              "lastScanVersion": "3.0.1",
+              "createdAt": 1798806391527,
+              "lastUpdate": 1798806392172
+            },
+            {
+              "id": "7b76b019-8cc9-477a-8d2c-617043af1b60",
+              "name": "More books",
+              "folders": [
+                {
+                  "id": "657d1de5-9510-49ff-8c10-41c658879607",
+                  "fullPath": "/more",
+                  "libraryId": "7b76b019-8cc9-477a-8d2c-617043af1b60",
+                  "addedAt": 1798806391660
+                }
+              ],
+              "displayOrder": 2,
+              "icon": "database",
+              "mediaType": "book",
+              "provider": "google",
+              "settings": {
+                "coverAspectRatio": 1,
+                "disableWatcher": false,
+                "autoScanCronExpression": null,
+                "skipMatchingMediaWithAsin": false,
+                "skipMatchingMediaWithIsbn": false,
+                "audiobooksOnly": false,
+                "epubsAllowScriptedContent": false,
+                "hideSingleBookSeries": false,
+                "onlyShowLaterBooksInContinueSeries": false,
+                "metadataPrecedence": [
+                  "folderStructure",
+                  "audioMetatags",
+                  "nfoFile",
+                  "txtFiles",
+                  "opfFile",
+                  "absMetadata"
+                ],
+                "markAsFinishedPercentComplete": null,
+                "markAsFinishedTimeRemaining": 10
+              },
+              "lastScan": 1798806410041,
+              "lastScanVersion": "3.0.1",
+              "createdAt": 1798806391632,
+              "lastUpdate": 1798806410041
+            }
+          ]
+        },
+        {
+          "libraries": [
+            {
+              "id": "30c200df-88c5-4c43-8708-c36950005314",
+              "name": "Audiobooks",
+              "folders": [
+                {
+                  "id": "74f0d625-3eec-493e-83d7-cdb2012d3011",
+                  "fullPath": "/media/books",
+                  "libraryId": "30c200df-88c5-4c43-8708-c36950005314",
+                  "addedAt": 1798806391560
+                }
+              ],
+              "displayOrder": 1,
+              "icon": "database",
+              "mediaType": "book",
+              "provider": "google",
+              "settings": {
+                "coverAspectRatio": 1,
+                "disableWatcher": false,
+                "autoScanCronExpression": null,
+                "skipMatchingMediaWithAsin": false,
+                "skipMatchingMediaWithIsbn": false,
+                "audiobooksOnly": false,
+                "epubsAllowScriptedContent": false,
+                "hideSingleBookSeries": false,
+                "onlyShowLaterBooksInContinueSeries": false,
+                "metadataPrecedence": [
+                  "folderStructure",
+                  "audioMetatags",
+                  "nfoFile",
+                  "txtFiles",
+                  "opfFile",
+                  "absMetadata"
+                ],
+                "markAsFinishedPercentComplete": null,
+                "markAsFinishedTimeRemaining": 10
+              },
+              "lastScan": 1798806392171,
+              "lastScanVersion": "3.0.1",
+              "createdAt": 1798806391527,
+              "lastUpdate": 1798806392172
+            },
+            {
+              "id": "7b76b019-8cc9-477a-8d2c-617043af1b60",
+              "name": "More books",
+              "folders": [
+                {
+                  "id": "657d1de5-9510-49ff-8c10-41c658879607",
+                  "fullPath": "/more",
+                  "libraryId": "7b76b019-8cc9-477a-8d2c-617043af1b60",
+                  "addedAt": 1798806391660
+                }
+              ],
+              "displayOrder": 2,
+              "icon": "database",
+              "mediaType": "book",
+              "provider": "google",
+              "settings": {
+                "coverAspectRatio": 1,
+                "disableWatcher": false,
+                "autoScanCronExpression": null,
+                "skipMatchingMediaWithAsin": false,
+                "skipMatchingMediaWithIsbn": false,
+                "audiobooksOnly": false,
+                "epubsAllowScriptedContent": false,
+                "hideSingleBookSeries": false,
+                "onlyShowLaterBooksInContinueSeries": false,
+                "metadataPrecedence": [
+                  "folderStructure",
+                  "audioMetatags",
+                  "nfoFile",
+                  "txtFiles",
+                  "opfFile",
+                  "absMetadata"
+                ],
+                "markAsFinishedPercentComplete": null,
+                "markAsFinishedTimeRemaining": 10
+              },
+              "lastScan": 1798806410041,
+              "lastScanVersion": "3.0.1",
+              "createdAt": 1798806391632,
+              "lastUpdate": 1798806410041
+            }
+          ]
+        }
+      ]
+    },
+    "GET /api/tasks": {
+      "tasks": []
+    },
+    "GET /api/users": {
+      "$list": [
+        {
+          "users": [
+            {
+              "id": "c4857a04-22cc-4adb-afcd-5a1d975d139f",
+              "username": "Alex",
+              "email": null,
+              "type": "root",
+              "seriesHideFromContinueListening": [],
+              "isActive": true,
+              "isLocked": false,
+              "lastSeen": null,
+              "createdAt": 1798806391316,
+              "permissions": {
+                "download": true,
+                "update": true,
+                "delete": true,
+                "upload": true,
+                "createEreader": true,
+                "accessAllLibraries": true,
+                "accessAllTags": true,
+                "accessExplicitContent": true,
+                "selectedTagsNotAccessible": false
+              },
+              "librariesAccessible": [],
+              "itemTagsSelected": [],
+              "hasOpenIDLink": false
+            }
+          ]
+        },
+        {
+          "users": [
+            {
+              "id": "c4857a04-22cc-4adb-afcd-5a1d975d139f",
+              "username": "Alex",
+              "email": null,
+              "type": "root",
+              "seriesHideFromContinueListening": [],
+              "isActive": true,
+              "isLocked": false,
+              "lastSeen": null,
+              "createdAt": 1798806391316,
+              "permissions": {
+                "download": true,
+                "update": true,
+                "delete": true,
+                "upload": true,
+                "createEreader": true,
+                "accessAllLibraries": true,
+                "accessAllTags": true,
+                "accessExplicitContent": true,
+                "selectedTagsNotAccessible": false
+              },
+              "librariesAccessible": [],
+              "itemTagsSelected": [],
+              "hasOpenIDLink": false
+            }
+          ]
+        }
+      ]
+    },
+    "GET /api/sessions?desc=1&itemsPerPage=200&page=0&sort=updatedAt": {
+      "total": 1,
+      "numPages": 1,
+      "page": 0,
+      "itemsPerPage": 200,
+      "sessions": [
+        {
+          "id": "41de7e21-3135-4cea-9b40-b919f545f229",
+          "userId": "c4857a04-22cc-4adb-afcd-5a1d975d139f",
+          "libraryId": "30c200df-88c5-4c43-8708-c36950005314",
+          "libraryItemId": "1d35de88-5d3b-4098-bb53-66ad3f19066a",
+          "bookId": "fca6092f-a6f6-459c-86f9-a1b80283d41d",
+          "episodeId": null,
+          "mediaType": "book",
+          "mediaMetadata": {
+            "title": "A Small Book",
+            "subtitle": null,
+            "authors": [
+              {
+                "id": "39c77288-6dee-471a-8a7a-abccf23fff44",
+                "name": "Alex Example"
+              }
+            ],
+            "narrators": [],
+            "series": [],
+            "genres": [],
+            "publishedYear": null,
+            "publishedDate": null,
+            "publisher": null,
+            "description": null,
+            "isbn": null,
+            "asin": null,
+            "language": null,
+            "explicit": false,
+            "abridged": false
+          },
+          "chapters": [],
+          "displayTitle": "A Small Book",
+          "displayAuthor": "Alex Example",
+          "coverPath": null,
+          "duration": 900,
+          "playMethod": 0,
+          "mediaPlayer": "exo-player",
+          "deviceInfo": {
+            "id": "21163bbb-7891-49dc-8fac-7c7b54ae3359",
+            "userId": "c4857a04-22cc-4adb-afcd-5a1d975d139f",
+            "deviceId": "abc",
+            "ipAddress": "::ffff:192.0.2.1",
+            "clientVersion": "0.9",
+            "manufacturer": "Google",
+            "model": "Pixel 9",
+            "sdkVersion": "",
+            "clientName": "Abs Android",
+            "deviceName": "Google Pixel 9"
+          },
+          "serverVersion": "3.0.1",
+          "date": "2027-01-01",
+          "dayOfWeek": "Friday",
+          "timeListening": 720,
+          "startTime": 0,
+          "currentTime": 60,
+          "startedAt": 1798806410145,
+          "updatedAt": 1798806437370,
+          "lastSave": 0,
+          "audioTracks": [],
+          "stream": null,
+          "shareSessionId": null,
+          "mediaItemShareId": null,
+          "coverAspectRatio": null,
+          "user": {
+            "id": "c4857a04-22cc-4adb-afcd-5a1d975d139f",
+            "username": "Alex"
+          }
+        }
+      ]
+    },
+    "GET /api/libraries/30c200df-88c5-4c43-8708-c36950005314/items?filter=issues&limit=3&minified=1&page=0": {
+      "results": [],
+      "total": 0,
+      "limit": 3,
+      "page": 0,
+      "sortDesc": false,
+      "filterBy": "issues",
+      "mediaType": "book",
+      "minified": true,
+      "collapseseries": false,
+      "include": "",
+      "offset": 0
+    },
+    "GET /api/libraries/30c200df-88c5-4c43-8708-c36950005314/items?desc=1&limit=10&minified=1&page=0&sort=addedAt": {
+      "results": [
+        {
+          "id": "1d35de88-5d3b-4098-bb53-66ad3f19066a",
+          "ino": "51700280",
+          "oldLibraryItemId": null,
+          "libraryId": "30c200df-88c5-4c43-8708-c36950005314",
+          "folderId": "74f0d625-3eec-493e-83d7-cdb2012d3011",
+          "path": "/media/books/Alex Example/A Small Book",
+          "relPath": "Alex Example/A Small Book",
+          "isFile": false,
+          "mtimeMs": 1798787540569,
+          "ctimeMs": 1798787540569,
+          "birthtimeMs": 1798787489651,
+          "addedAt": 1798806391922,
+          "updatedAt": 1798806391922,
+          "isMissing": false,
+          "isInvalid": false,
+          "mediaType": "book",
+          "media": {
+            "id": "fca6092f-a6f6-459c-86f9-a1b80283d41d",
+            "metadata": {
+              "title": "A Small Book",
+              "titleIgnorePrefix": "Small Book, A",
+              "subtitle": null,
+              "authorName": "Alex Example",
+              "authorNameLF": "Example, Alex",
+              "narratorName": "",
+              "seriesName": "",
+              "genres": [],
+              "publishedYear": null,
+              "publishedDate": null,
+              "publisher": null,
+              "description": null,
+              "isbn": null,
+              "asin": null,
+              "language": null,
+              "explicit": false,
+              "abridged": false
+            },
+            "coverPath": null,
+            "tags": [],
+            "numTracks": 1,
+            "numAudioFiles": 1,
+            "numChapters": 0,
+            "duration": 900,
+            "size": 7200715
+          },
+          "numFiles": 1,
+          "size": 7200715
+        }
+      ],
+      "total": 1,
+      "limit": 10,
+      "page": 0,
+      "sortBy": "addedAt",
+      "sortDesc": true,
+      "mediaType": "book",
+      "minified": true,
+      "collapseseries": false,
+      "include": "",
+      "offset": 0
+    },
+    "GET /api/libraries/7b76b019-8cc9-477a-8d2c-617043af1b60/items?filter=issues&limit=3&minified=1&page=0": {
+      "results": [
+        {
+          "id": "768a8bbf-8476-4d52-a09e-c284e9e4afd8",
+          "ino": "52275443",
+          "oldLibraryItemId": null,
+          "libraryId": "7b76b019-8cc9-477a-8d2c-617043af1b60",
+          "folderId": "657d1de5-9510-49ff-8c10-41c658879607",
+          "path": "/more/Sam Sample/Gone Book",
+          "relPath": "Sam Sample/Gone Book",
+          "isFile": false,
+          "mtimeMs": 1798806388291,
+          "ctimeMs": 1798806388291,
+          "birthtimeMs": 1798806388290,
+          "addedAt": 1798806392226,
+          "updatedAt": 1798806410013,
+          "isMissing": true,
+          "isInvalid": false,
+          "mediaType": "book",
+          "media": {
+            "id": "1834559b-d3ac-47c8-a844-ed59a2459372",
+            "metadata": {
+              "title": "A Small Book",
+              "titleIgnorePrefix": "Small Book, A",
+              "subtitle": null,
+              "authorName": "Alex Example",
+              "authorNameLF": "Example, Alex",
+              "narratorName": "",
+              "seriesName": "",
+              "genres": [],
+              "publishedYear": null,
+              "publishedDate": null,
+              "publisher": null,
+              "description": null,
+              "isbn": null,
+              "asin": null,
+              "language": null,
+              "explicit": false,
+              "abridged": false
+            },
+            "coverPath": null,
+            "tags": [],
+            "numTracks": 1,
+            "numAudioFiles": 1,
+            "numChapters": 0,
+            "duration": 900,
+            "size": 7200715
+          },
+          "numFiles": 1,
+          "size": 7200715
+        }
+      ],
+      "total": 1,
+      "limit": 3,
+      "page": 0,
+      "sortDesc": false,
+      "filterBy": "issues",
+      "mediaType": "book",
+      "minified": true,
+      "collapseseries": false,
+      "include": "",
+      "offset": 0
+    },
+    "GET /api/libraries/7b76b019-8cc9-477a-8d2c-617043af1b60/items?desc=1&limit=10&minified=1&page=0&sort=addedAt": {
+      "results": [
+        {
+          "id": "768a8bbf-8476-4d52-a09e-c284e9e4afd8",
+          "ino": "52275443",
+          "oldLibraryItemId": null,
+          "libraryId": "7b76b019-8cc9-477a-8d2c-617043af1b60",
+          "folderId": "657d1de5-9510-49ff-8c10-41c658879607",
+          "path": "/more/Sam Sample/Gone Book",
+          "relPath": "Sam Sample/Gone Book",
+          "isFile": false,
+          "mtimeMs": 1798806388291,
+          "ctimeMs": 1798806388291,
+          "birthtimeMs": 1798806388290,
+          "addedAt": 1798806392226,
+          "updatedAt": 1798806410013,
+          "isMissing": true,
+          "isInvalid": false,
+          "mediaType": "book",
+          "media": {
+            "id": "1834559b-d3ac-47c8-a844-ed59a2459372",
+            "metadata": {
+              "title": "A Small Book",
+              "titleIgnorePrefix": "Small Book, A",
+              "subtitle": null,
+              "authorName": "Alex Example",
+              "authorNameLF": "Example, Alex",
+              "narratorName": "",
+              "seriesName": "",
+              "genres": [],
+              "publishedYear": null,
+              "publishedDate": null,
+              "publisher": null,
+              "description": null,
+              "isbn": null,
+              "asin": null,
+              "language": null,
+              "explicit": false,
+              "abridged": false
+            },
+            "coverPath": null,
+            "tags": [],
+            "numTracks": 1,
+            "numAudioFiles": 1,
+            "numChapters": 0,
+            "duration": 900,
+            "size": 7200715
+          },
+          "numFiles": 1,
+          "size": 7200715
+        },
+        {
+          "id": "82c33ba5-6d96-4d52-863e-5c6af5a3afde",
+          "ino": "52275444",
+          "oldLibraryItemId": null,
+          "libraryId": "7b76b019-8cc9-477a-8d2c-617043af1b60",
+          "folderId": "657d1de5-9510-49ff-8c10-41c658879607",
+          "path": "/more/Sam Sample/Quiet Book",
+          "relPath": "Sam Sample/Quiet Book",
+          "isFile": false,
+          "mtimeMs": 1798806388292,
+          "ctimeMs": 1798806388292,
+          "birthtimeMs": 1798806388290,
+          "addedAt": 1798806391928,
+          "updatedAt": 1798806391928,
+          "isMissing": false,
+          "isInvalid": false,
+          "mediaType": "book",
+          "media": {
+            "id": "003160b8-ceb9-4fe2-8cd7-2cabe386944b",
+            "metadata": {
+              "title": "Moss",
+              "titleIgnorePrefix": "Moss",
+              "subtitle": null,
+              "authorName": "Aune",
+              "authorNameLF": "Aune",
+              "narratorName": "",
+              "seriesName": "",
+              "genres": [],
+              "publishedYear": null,
+              "publishedDate": null,
+              "publisher": null,
+              "description": null,
+              "isbn": null,
+              "asin": null,
+              "language": null,
+              "explicit": false,
+              "abridged": false
+            },
+            "coverPath": null,
+            "tags": [],
+            "numTracks": 1,
+            "numAudioFiles": 1,
+            "numChapters": 0,
+            "duration": 200,
+            "size": 4801844
+          },
+          "numFiles": 1,
+          "size": 4801844
+        }
+      ],
+      "total": 2,
+      "limit": 10,
+      "page": 0,
+      "sortBy": "addedAt",
+      "sortDesc": true,
+      "mediaType": "book",
+      "minified": true,
+      "collapseseries": false,
+      "include": "",
+      "offset": 0
+    },
+    "GET /api/libraries/30c200df-88c5-4c43-8708-c36950005314/stats": {
+      "largestItems": [
+        {
+          "id": "1d35de88-5d3b-4098-bb53-66ad3f19066a",
+          "title": "A Small Book",
+          "size": 7200715
+        }
+      ],
+      "totalAuthors": 1,
+      "authorsWithCount": [
+        {
+          "id": "39c77288-6dee-471a-8a7a-abccf23fff44",
+          "name": "Alex Example",
+          "count": 1
+        }
+      ],
+      "totalGenres": 0,
+      "genresWithCount": [],
+      "totalItems": 1,
+      "longestItems": [
+        {
+          "id": "1d35de88-5d3b-4098-bb53-66ad3f19066a",
+          "title": "A Small Book",
+          "duration": 900
+        }
+      ],
+      "totalSize": 7200715,
+      "totalDuration": 900,
+      "numAudioTracks": 1
+    },
+    "GET /api/users/c4857a04-22cc-4adb-afcd-5a1d975d139f": {
+      "id": "c4857a04-22cc-4adb-afcd-5a1d975d139f",
+      "username": "Alex",
+      "email": null,
+      "type": "root",
+      "mediaProgress": [
+        {
+          "id": "b0382b57-db2f-4be1-a664-b5dd14e2aeb6",
+          "userId": "c4857a04-22cc-4adb-afcd-5a1d975d139f",
+          "libraryItemId": "1d35de88-5d3b-4098-bb53-66ad3f19066a",
+          "episodeId": null,
+          "mediaItemId": "fca6092f-a6f6-459c-86f9-a1b80283d41d",
+          "mediaItemType": "book",
+          "duration": 900,
+          "progress": 0.06666666666666667,
+          "currentTime": 60,
+          "isFinished": false,
+          "hideFromContinueListening": false,
+          "ebookLocation": null,
+          "ebookProgress": 0,
+          "lastUpdate": 1798806437379,
+          "startedAt": 1798806410167,
+          "finishedAt": null,
+          "displayTitle": "A Small Book",
+          "coverPath": null,
+          "mediaUpdatedAt": "2027-01-01T12:26:31.923Z"
+        }
+      ],
+      "seriesHideFromContinueListening": [],
+      "bookmarks": [],
+      "isActive": true,
+      "isLocked": false,
+      "lastSeen": null,
+      "createdAt": 1798806391316,
+      "permissions": {
+        "download": true,
+        "update": true,
+        "delete": true,
+        "upload": true,
+        "createEreader": true,
+        "accessAllLibraries": true,
+        "accessAllTags": true,
+        "accessExplicitContent": true,
+        "selectedTagsNotAccessible": false
+      },
+      "librariesAccessible": [],
+      "itemTagsSelected": [],
+      "hasOpenIDLink": false
+    },
+    "GET /api/libraries/7b76b019-8cc9-477a-8d2c-617043af1b60/stats": {
+      "largestItems": [
+        {
+          "id": "768a8bbf-8476-4d52-a09e-c284e9e4afd8",
+          "title": "A Small Book",
+          "size": 7200715
+        },
+        {
+          "id": "82c33ba5-6d96-4d52-863e-5c6af5a3afde",
+          "title": "Moss",
+          "size": 4801844
+        }
+      ],
+      "totalAuthors": 2,
+      "authorsWithCount": [
+        {
+          "id": "0c4105fa-e314-4f0a-b823-d39886996ef8",
+          "name": "Alex Example",
+          "count": 1
+        },
+        {
+          "id": "c07fa90e-9c89-4f8b-a8af-78eaa471f0ba",
+          "name": "Aune",
+          "count": 1
+        }
+      ],
+      "totalGenres": 0,
+      "genresWithCount": [],
+      "totalItems": 2,
+      "longestItems": [
+        {
+          "id": "768a8bbf-8476-4d52-a09e-c284e9e4afd8",
+          "title": "A Small Book",
+          "duration": 900
+        },
+        {
+          "id": "82c33ba5-6d96-4d52-863e-5c6af5a3afde",
+          "title": "Moss",
+          "duration": 200
+        }
+      ],
+      "totalSize": 12002559,
+      "totalDuration": 1100,
+      "numAudioTracks": 2
+    },
+    "GET /api/libraries/30c200df-88c5-4c43-8708-c36950005314/items?limit=500&minified=1&page=0&sort=addedAt": {
+      "results": [
+        {
+          "id": "1d35de88-5d3b-4098-bb53-66ad3f19066a",
+          "ino": "51700280",
+          "oldLibraryItemId": null,
+          "libraryId": "30c200df-88c5-4c43-8708-c36950005314",
+          "folderId": "74f0d625-3eec-493e-83d7-cdb2012d3011",
+          "path": "/media/books/Alex Example/A Small Book",
+          "relPath": "Alex Example/A Small Book",
+          "isFile": false,
+          "mtimeMs": 1798787540569,
+          "ctimeMs": 1798787540569,
+          "birthtimeMs": 1798787489651,
+          "addedAt": 1798806391922,
+          "updatedAt": 1798806391922,
+          "isMissing": false,
+          "isInvalid": false,
+          "mediaType": "book",
+          "media": {
+            "id": "fca6092f-a6f6-459c-86f9-a1b80283d41d",
+            "metadata": {
+              "title": "A Small Book",
+              "titleIgnorePrefix": "Small Book, A",
+              "subtitle": null,
+              "authorName": "Alex Example",
+              "authorNameLF": "Example, Alex",
+              "narratorName": "",
+              "seriesName": "",
+              "genres": [],
+              "publishedYear": null,
+              "publishedDate": null,
+              "publisher": null,
+              "description": null,
+              "isbn": null,
+              "asin": null,
+              "language": null,
+              "explicit": false,
+              "abridged": false
+            },
+            "coverPath": null,
+            "tags": [],
+            "numTracks": 1,
+            "numAudioFiles": 1,
+            "numChapters": 0,
+            "duration": 900,
+            "size": 7200715
+          },
+          "numFiles": 1,
+          "size": 7200715
+        }
+      ],
+      "total": 1,
+      "limit": 500,
+      "page": 0,
+      "sortBy": "addedAt",
+      "sortDesc": false,
+      "mediaType": "book",
+      "minified": true,
+      "collapseseries": false,
+      "include": "",
+      "offset": 0
+    },
+    "GET /api/libraries/7b76b019-8cc9-477a-8d2c-617043af1b60/items?limit=500&minified=1&page=0&sort=addedAt": {
+      "results": [
+        {
+          "id": "82c33ba5-6d96-4d52-863e-5c6af5a3afde",
+          "ino": "52275444",
+          "oldLibraryItemId": null,
+          "libraryId": "7b76b019-8cc9-477a-8d2c-617043af1b60",
+          "folderId": "657d1de5-9510-49ff-8c10-41c658879607",
+          "path": "/more/Sam Sample/Quiet Book",
+          "relPath": "Sam Sample/Quiet Book",
+          "isFile": false,
+          "mtimeMs": 1798806388292,
+          "ctimeMs": 1798806388292,
+          "birthtimeMs": 1798806388290,
+          "addedAt": 1798806391928,
+          "updatedAt": 1798806391928,
+          "isMissing": false,
+          "isInvalid": false,
+          "mediaType": "book",
+          "media": {
+            "id": "003160b8-ceb9-4fe2-8cd7-2cabe386944b",
+            "metadata": {
+              "title": "Moss",
+              "titleIgnorePrefix": "Moss",
+              "subtitle": null,
+              "authorName": "Aune",
+              "authorNameLF": "Aune",
+              "narratorName": "",
+              "seriesName": "",
+              "genres": [],
+              "publishedYear": null,
+              "publishedDate": null,
+              "publisher": null,
+              "description": null,
+              "isbn": null,
+              "asin": null,
+              "language": null,
+              "explicit": false,
+              "abridged": false
+            },
+            "coverPath": null,
+            "tags": [],
+            "numTracks": 1,
+            "numAudioFiles": 1,
+            "numChapters": 0,
+            "duration": 200,
+            "size": 4801844
+          },
+          "numFiles": 1,
+          "size": 4801844
+        },
+        {
+          "id": "768a8bbf-8476-4d52-a09e-c284e9e4afd8",
+          "ino": "52275443",
+          "oldLibraryItemId": null,
+          "libraryId": "7b76b019-8cc9-477a-8d2c-617043af1b60",
+          "folderId": "657d1de5-9510-49ff-8c10-41c658879607",
+          "path": "/more/Sam Sample/Gone Book",
+          "relPath": "Sam Sample/Gone Book",
+          "isFile": false,
+          "mtimeMs": 1798806388291,
+          "ctimeMs": 1798806388291,
+          "birthtimeMs": 1798806388290,
+          "addedAt": 1798806392226,
+          "updatedAt": 1798806410013,
+          "isMissing": true,
+          "isInvalid": false,
+          "mediaType": "book",
+          "media": {
+            "id": "1834559b-d3ac-47c8-a844-ed59a2459372",
+            "metadata": {
+              "title": "A Small Book",
+              "titleIgnorePrefix": "Small Book, A",
+              "subtitle": null,
+              "authorName": "Alex Example",
+              "authorNameLF": "Example, Alex",
+              "narratorName": "",
+              "seriesName": "",
+              "genres": [],
+              "publishedYear": null,
+              "publishedDate": null,
+              "publisher": null,
+              "description": null,
+              "isbn": null,
+              "asin": null,
+              "language": null,
+              "explicit": false,
+              "abridged": false
+            },
+            "coverPath": null,
+            "tags": [],
+            "numTracks": 1,
+            "numAudioFiles": 1,
+            "numChapters": 0,
+            "duration": 900,
+            "size": 7200715
+          },
+          "numFiles": 1,
+          "size": 7200715
+        }
+      ],
+      "total": 2,
+      "limit": 500,
+      "page": 0,
+      "sortBy": "addedAt",
+      "sortDesc": false,
+      "mediaType": "book",
+      "minified": true,
+      "collapseseries": false,
+      "include": "",
+      "offset": 0
+    }
+  }
+}

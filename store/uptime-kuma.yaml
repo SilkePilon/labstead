@@ -1,0 +1,15 @@
+name: Uptime Kuma
+what: Checks sites and services, and makes status pages
+group: Metrics
+link: https://uptimekuma.org
+docs: [https://github.com/louislam/uptime-kuma#-how-to-install]
+memory: 256 MB
+processors: [amd64, arm64, arm]
+services:
+  app:
+    image: ghcr.io/louislam/uptime-kuma:2.5.14
+    web: 3001
+    data: { data: /app/data }
+    variables: { TZ: "{zone}" }
+notes:
+  - The first page makes the administrator account

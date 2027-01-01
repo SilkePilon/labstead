@@ -1,0 +1,17 @@
+name: Actual Budget
+what: Budget with envelopes, on every device
+group: Other
+link: https://actualbudget.org
+docs: [https://actualbudget.org/docs/install/docker]
+memory: 256 MB
+processors: [amd64, arm64]
+services:
+  app:
+    image: ghcr.io/actualbudget/actual-server:26.12.0
+    web: 5006
+    data: { data: /data }
+    variables: { TZ: "{zone}" }
+    health: { command: node scripts/health-check.js }
+address: { secure: true, what: The HTTPS address of this app in the reverse proxy }
+notes:
+  - Browsers only open it over HTTPS or on localhost

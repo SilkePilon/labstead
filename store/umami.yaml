@@ -1,0 +1,22 @@
+name: Umami
+what: Visitor numbers of sites, without cookies
+group: Metrics
+link: https://umami.is
+docs: [https://github.com/umami-software/umami/blob/master/docker-compose.yml]
+memory: 512 MB
+processors: [amd64, arm64]
+port: 3005
+services:
+  app:
+    image: ghcr.io/umami-software/umami:3.5.1
+    web: 3000
+    variables:
+      DATABASE_URL: "postgresql://app:{secret.database}@database:5432/app"
+      APP_SECRET: "{secret.sessions}"
+      TWO_FACTOR_ENCRYPTION_KEY: "{secret.factor}"
+    health: { path: /api/heartbeat, command: curl -f http://localhost:3000/api/heartbeat }
+    needs: [database]
+  database: { use: postgres }
+secrets: { database: {}, sessions: {}, factor: { length: 64, hex: true } }
+notes:
+  - Sign in with admin and umami, and change the password right away

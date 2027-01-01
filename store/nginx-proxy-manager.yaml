@@ -1,0 +1,20 @@
+name: Nginx Proxy Manager
+what: Gives apps an own address with HTTPS
+group: Network
+link: https://nginxproxymanager.com
+docs: [https://nginxproxymanager.com/setup/]
+memory: 256 MB
+processors: [amd64, arm64]
+also: [docker.io/jlesage/nginx-proxy-manager]
+services:
+  app:
+    image: docker.io/jc21/nginx-proxy-manager:2.17.1
+    web: 81
+    open:
+      http: { port: 80, label: HTTP, fixed: true }
+      https: { port: 443, label: HTTPS, fixed: true }
+    data: { data: /data, certificates: /etc/letsencrypt }
+    variables: { TZ: "{zone}" }
+offers: [reverse-proxy]
+notes:
+  - The first page makes the administrator account

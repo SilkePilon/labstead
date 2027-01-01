@@ -1,0 +1,468 @@
+{
+  "about": "Caddy, recorded 2027-01-01",
+  "calls": {
+    "GET /config/": {
+      "admin": {
+        "listen": ":2019"
+      },
+      "apps": {
+        "http": {
+          "metrics": {
+            "per_host": true
+          },
+          "servers": {
+            "srv0": {
+              "listen": [
+                ":443"
+              ],
+              "routes": [
+                {
+                  "handle": [
+                    {
+                      "handler": "subroute",
+                      "routes": [
+                        {
+                          "handle": [
+                            {
+                              "handler": "authentication",
+                              "providers": {
+                                "http_basic": {
+                                  "accounts": [
+                                    {
+                                      "password": "secret",
+                                      "username": "Alex"
+                                    }
+                                  ],
+                                  "hash": {
+                                    "algorithm": "bcrypt"
+                                  },
+                                  "hash_cache": {}
+                                }
+                              }
+                            },
+                            {
+                              "handler": "reverse_proxy",
+                              "upstreams": [
+                                {
+                                  "dial": "web:80"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "match": [
+                    {
+                      "host": [
+                        "photos.home.example"
+                      ]
+                    }
+                  ],
+                  "terminal": true
+                },
+                {
+                  "handle": [
+                    {
+                      "handler": "subroute",
+                      "routes": [
+                        {
+                          "handle": [
+                            {
+                              "handler": "vars",
+                              "root": "/srv"
+                            },
+                            {
+                              "handler": "file_server",
+                              "hide": [
+                                "/etc/caddy/Caddyfile"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "match": [
+                    {
+                      "host": [
+                        "files.home.example"
+                      ]
+                    }
+                  ],
+                  "terminal": true
+                },
+                {
+                  "handle": [
+                    {
+                      "handler": "subroute",
+                      "routes": [
+                        {
+                          "group": "group6",
+                          "handle": [
+                            {
+                              "handler": "subroute",
+                              "routes": [
+                                {
+                                  "handle": [
+                                    {
+                                      "handler": "reverse_proxy",
+                                      "upstreams": [
+                                        {
+                                          "dial": "api:8000"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          "match": [
+                            {
+                              "path": [
+                                "/api/*"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "group": "group6",
+                          "handle": [
+                            {
+                              "handler": "subroute",
+                              "routes": [
+                                {
+                                  "handle": [
+                                    {
+                                      "handler": "reverse_proxy",
+                                      "upstreams": [
+                                        {
+                                          "dial": "web:80"
+                                        },
+                                        {
+                                          "dial": "other:80"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "match": [
+                    {
+                      "host": [
+                        "wiki.home.example",
+                        "docs.home.example"
+                      ]
+                    }
+                  ],
+                  "terminal": true
+                },
+                {
+                  "handle": [
+                    {
+                      "handler": "subroute",
+                      "routes": [
+                        {
+                          "handle": [
+                            {
+                              "handle_response": [
+                                {
+                                  "match": {
+                                    "status_code": [
+                                      2
+                                    ]
+                                  },
+                                  "routes": [
+                                    {
+                                      "handle": [
+                                        {
+                                          "handler": "vars"
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "handle": [
+                                        {
+                                          "handler": "headers",
+                                          "request": {
+                                            "delete": [
+                                              "Remote-User"
+                                            ]
+                                          }
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "handle": [
+                                        {
+                                          "handler": "headers",
+                                          "request": {
+                                            "set": {
+                                              "Remote-User": [
+                                                "{http.reverse_proxy.header.Remote-User}"
+                                              ]
+                                            }
+                                          }
+                                        }
+                                      ],
+                                      "match": [
+                                        {
+                                          "not": [
+                                            {
+                                              "vars": {
+                                                "{http.reverse_proxy.header.Remote-User}": [
+                                                  ""
+                                                ]
+                                              }
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ],
+                              "handler": "reverse_proxy",
+                              "headers": {
+                                "request": {
+                                  "set": {
+                                    "X-Forwarded-Method": [
+                                      "{http.request.method}"
+                                    ],
+                                    "X-Forwarded-Uri": [
+                                      "{http.request.uri}"
+                                    ]
+                                  }
+                                }
+                              },
+                              "rewrite": {
+                                "method": "GET",
+                                "uri": "/api/authz/forward-auth"
+                              },
+                              "upstreams": [
+                                {
+                                  "dial": "auth:9091"
+                                }
+                              ]
+                            },
+                            {
+                              "handler": "reverse_proxy",
+                              "upstreams": [
+                                {
+                                  "dial": "web:80"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "match": [
+                    {
+                      "host": [
+                        "sso.home.example"
+                      ]
+                    }
+                  ],
+                  "terminal": true
+                },
+                {
+                  "handle": [
+                    {
+                      "handler": "subroute",
+                      "routes": [
+                        {
+                          "handle": [
+                            {
+                              "handler": "static_response",
+                              "headers": {
+                                "Location": [
+                                  "https://photos.home.example{http.request.uri}"
+                                ]
+                              },
+                              "status_code": 302
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "match": [
+                    {
+                      "host": [
+                        "old.home.example"
+                      ]
+                    }
+                  ],
+                  "terminal": true
+                },
+                {
+                  "handle": [
+                    {
+                      "handler": "subroute",
+                      "routes": [
+                        {
+                          "group": "group10",
+                          "handle": [
+                            {
+                              "handler": "subroute",
+                              "routes": [
+                                {
+                                  "handle": [
+                                    {
+                                      "handler": "reverse_proxy",
+                                      "upstreams": [
+                                        {
+                                          "dial": "web:80"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          "match": [
+                            {
+                              "host": [
+                                "music.apps.home.example"
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "group": "group10",
+                          "handle": [
+                            {
+                              "handler": "subroute",
+                              "routes": [
+                                {
+                                  "handle": [
+                                    {
+                                      "handler": "reverse_proxy",
+                                      "health_checks": {
+                                        "active": {
+                                          "interval": 2000000000,
+                                          "uri": "/"
+                                        }
+                                      },
+                                      "upstreams": [
+                                        {
+                                          "dial": "gone:80"
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ],
+                          "match": [
+                            {
+                              "host": [
+                                "books.apps.home.example"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "match": [
+                    {
+                      "host": [
+                        "*.apps.home.example"
+                      ]
+                    }
+                  ],
+                  "terminal": true
+                }
+              ]
+            },
+            "srv1": {
+              "listen": [
+                ":80"
+              ],
+              "routes": [
+                {
+                  "handle": [
+                    {
+                      "handler": "subroute",
+                      "routes": [
+                        {
+                          "handle": [
+                            {
+                              "handler": "reverse_proxy",
+                              "upstreams": [
+                                {
+                                  "dial": "web:80"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "match": [
+                    {
+                      "host": [
+                        "plain.home.example"
+                      ]
+                    }
+                  ],
+                  "terminal": true
+                }
+              ]
+            },
+            "srv2": {
+              "listen": [
+                ":8081"
+              ],
+              "routes": [
+                {
+                  "handle": [
+                    {
+                      "body": "ok",
+                      "handler": "static_response"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "pki": {
+          "certificate_authorities": {
+            "local": {
+              "install_trust": false
+            }
+          }
+        },
+        "tls": {
+          "automation": {
+            "policies": [
+              {
+                "issuers": [
+                  {
+                    "module": "internal"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    },
+    "GET /metrics": "caddy_http_request_duration_seconds_count{code=\"308\",handler=\"static_response\",host=\"wiki.home.example\",method=\"GET\",server=\"srv1\"} 1\ncaddy_http_request_duration_seconds_count{code=\"308\",handler=\"subroute\",host=\"wiki.home.example\",method=\"GET\",server=\"srv0\"} 1\ncaddy_http_request_duration_seconds_count{code=\"404\",handler=\"subroute\",host=\"files.home.example\",method=\"GET\",server=\"srv0\"} 1\ncaddy_http_request_duration_seconds_count{code=\"431\",handler=\"subroute\",host=\"plain.home.example\",method=\"GET\",server=\"srv1\"} 494\ncaddy_reverse_proxy_upstreams_healthy{upstream=\"api:8000\"} 1\ncaddy_reverse_proxy_upstreams_healthy{upstream=\"auth:9091\"} 1\ncaddy_reverse_proxy_upstreams_healthy{upstream=\"gone:80\"} 0\ncaddy_reverse_proxy_upstreams_healthy{upstream=\"other:80\"} 1\ncaddy_reverse_proxy_upstreams_healthy{upstream=\"web:80\"} 1\n"
+  }
+}

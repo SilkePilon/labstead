@@ -1,0 +1,17 @@
+apiVersion: v2
+name: labstead
+description: One site to see and control a whole homelab
+type: application
+version: 0.1.0
+appVersion: 0.1.0
+kubeVersion: ">=1.30.0-0"
+home: https://github.com/SilkePilon/labstead
+sources:
+  - https://github.com/SilkePilon/labstead
+keywords:
+  - dashboard
+  - homelab
+  - monitoring
+maintainers:
+  - name: SilkePilon
+    url: https://github.com/SilkePilon

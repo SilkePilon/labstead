@@ -1,0 +1,16 @@
+{
+  "about": "Stirling PDF, recorded 2027-01-01",
+  "calls": {
+    "GET /api/v1/info/status": {
+      "version": "3.6.3",
+      "status": "UP"
+    },
+    "GET /api/v1/info/requests": 1,
+    "GET /api/v1/info/wau": {
+      "trackingSince": "2027-01-01T11:43:25.725314952Z",
+      "daysOnline": 0,
+      "totalUniqueBrowsers": 0,
+      "weeklyActiveUsers": 0
+    }
+  }
+}

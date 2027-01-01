@@ -1,0 +1,98 @@
+.sync-off {
+  border-bottom: 1px solid rgb(255 255 255 / 0.06);
+}
+.change-hash {
+  color: inherit;
+  text-decoration: none;
+}
+.change[data-on] .text b {
+  color: #fff;
+}
+.change time {
+  flex: none;
+  font-size: 12.5px;
+}
+.change .act {
+  margin: 0;
+}
+.change-hash:hover code {
+  color: #fff;
+}
+.change-end {
+  flex: none;
+  min-width: 84px;
+  text-align: right;
+  font-size: 12.5px;
+  color: var(--w42);
+}
+.change-fault {
+  max-width: 220px;
+  font-size: 12.5px;
+}
+.git-filter {
+  max-height: min(420px, 70vh);
+  overflow-y: auto;
+}
+.build-runs {
+  width: 168px;
+  height: 30px;
+}
+.build-none {
+  width: 62px;
+}
+.differs {
+  display: grid;
+  gap: 4px;
+  margin: 2px 0 10px 50px;
+  font-size: 12.5px;
+  line-height: 18px;
+}
+.differs li {
+  display: flex;
+  gap: 10px;
+}
+.differs li > :first-child {
+  flex: 0 0 110px;
+}
+.differs li > :last-child {
+  margin-left: auto;
+}
+.differs b {
+  font-weight: 500;
+  color: var(--w75);
+}
+@media (max-width: 760px) {
+  .change time,
+  .change code {
+    display: none;
+  }
+  .change-end {
+    min-width: 0;
+  }
+  .build-runs {
+    width: 84px;
+  }
+  .build-none {
+    display: none;
+  }
+  .differs {
+    margin-left: 0;
+  }
+}
+.fix-step {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 0 14px;
+  border-radius: 14px;
+  background: rgb(255 255 255 / 0.045);
+  color: var(--w90);
+}
+@media (max-width: 760px) {
+  :is(.sheet-changes, .sheet-sync, .sheet-fix, .sheet-pullRequest) .view-actions {
+    order: 0;
+    flex: none;
+    margin-right: 4px;
+  }
+}

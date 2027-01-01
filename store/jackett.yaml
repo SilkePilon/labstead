@@ -1,0 +1,16 @@
+name: Jackett
+what: Lets other apps search trackers without their own support
+group: Media
+link: https://github.com/Jackett/Jackett
+docs: [https://github.com/linuxserver/docker-jackett]
+memory: 256 MB
+processors: [amd64, arm64]
+services:
+  app:
+    use: linuxserver
+    image: lscr.io/linuxserver/jackett:0.25.388
+    web: 9117
+    data: { config: /config }
+    variables: { AUTO_UPDATE: false }
+    health: { path: /UI/Login }
+offers: [indexer-manager]

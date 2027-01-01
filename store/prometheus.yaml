@@ -1,0 +1,19 @@
+name: Prometheus
+what: Collects and keeps numbers from machines and apps
+group: Metrics
+link: https://prometheus.io
+docs: [https://prometheus.io/docs/prometheus/latest/installation/]
+memory: 512 MB
+processors: [amd64, arm64, arm]
+also: [docker.io/prom/prometheus]
+services:
+  app:
+    image: ghcr.io/prometheus/prometheus:v3.17.0
+    web: 9090
+    data: { data: { path: /prometheus, size: 20 GB } }
+    owner: "65534:65534"
+    health: { path: /-/healthy }
+offers: [metrics]
+notes:
+  - It only watches itself until targets are added in prometheus.yml
+  - There is no sign-in. Everyone who can open the page can use it

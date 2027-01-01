@@ -1,0 +1,184 @@
+apiVersion: v1
+kind: Namespace
+metadata: { name: tools }
+---
+apiVersion: v1
+kind: Namespace
+metadata: { name: photos }
+---
+apiVersion: v1
+kind: Namespace
+metadata: { name: broken }
+---
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata: { name: notes-data, namespace: tools }
+spec:
+  accessModes: [ReadWriteOnce]
+  resources: { requests: { storage: 1Gi } }
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: { name: notes, namespace: tools }
+spec:
+  replicas: 1
+  strategy: { type: Recreate }
+  selector: { matchLabels: { app: notes } }
+  template:
+    metadata: { labels: { app: notes } }
+    spec:
+      terminationGracePeriodSeconds: 1
+      containers:
+        - name: notes
+          image: public.ecr.aws/docker/library/busybox:1.37.0
+          command: [sh, -c, "echo started; date > /data/last; httpd -f -p 8080 -h /data"]
+          env:
+            - { name: LANGUAGE, value: en }
+            - { name: PASSWORD, valueFrom: { secretKeyRef: { name: notes, key: password } } }
+          ports: [{ name: web, containerPort: 8080 }]
+          readinessProbe: { httpGet: { path: /last, port: web }, periodSeconds: 5, failureThreshold: 6 }
+          resources:
+            requests: { cpu: 10m, memory: 16Mi }
+            limits: { cpu: 500m, memory: 64Mi }
+          volumeMounts: [{ name: data, mountPath: /data }]
+      volumes: [{ name: data, persistentVolumeClaim: { claimName: notes-data } }]
+---
+apiVersion: v1
+kind: Secret
+metadata: { name: notes, namespace: tools }
+stringData: { password: not-a-real-password }
+---
+apiVersion: v1
+kind: Service
+metadata: { name: notes, namespace: tools }
+spec:
+  selector: { app: notes }
+  ports: [{ name: web, port: 80, targetPort: web }]
+---
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: notes
+  namespace: tools
+  annotations:
+    gethomepage.dev/name: Quick Notes
+    gethomepage.dev/description: Short notes
+    gethomepage.dev/group: Tools
+spec:
+  tls: [{ hosts: [notes.home.example], secretName: notes-tls }]
+  rules:
+    - host: notes.home.example
+      http: { paths: [{ path: /, pathType: Prefix, backend: { service: { name: notes, port: { name: web } } } }] }
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: { name: gallery-server, namespace: photos, labels: { app.kubernetes.io/part-of: gallery } }
+spec:
+  replicas: 2
+  selector: { matchLabels: { app: gallery-server } }
+  template:
+    metadata: { labels: { app: gallery-server } }
+    spec:
+      terminationGracePeriodSeconds: 1
+      containers:
+        - name: server
+          image: ghcr.io/stefanprodan/podinfo:6.15.0
+          ports: [{ containerPort: 9898 }]
+          resources: { requests: { memory: 8Mi } }
+---
+apiVersion: v1
+kind: Service
+metadata: { name: gallery, namespace: photos }
+spec:
+  type: NodePort
+  selector: { app: gallery-server }
+  ports: [{ port: 80, targetPort: 9898, nodePort: 30090 }]
+---
+apiVersion: apps/v1
+kind: StatefulSet
+metadata: { name: gallery-postgres, namespace: photos }
+spec:
+  serviceName: gallery-postgres
+  replicas: 1
+  selector: { matchLabels: { app: gallery-postgres } }
+  template:
+    metadata: { labels: { app: gallery-postgres } }
+    spec:
+      containers:
+        - name: postgres
+          image: public.ecr.aws/docker/library/postgres:18-alpine
+          env: [{ name: POSTGRES_PASSWORD, value: example }]
+          volumeMounts: [{ name: data, mountPath: /var/lib/postgresql }]
+  volumeClaimTemplates:
+    - metadata: { name: data }
+      spec:
+        accessModes: [ReadWriteOnce]
+        resources: { requests: { storage: 500Mi } }
+---
+apiVersion: batch/v1
+kind: CronJob
+metadata: { name: gallery-index, namespace: photos }
+spec:
+  schedule: "*/2 * * * *"
+  concurrencyPolicy: Forbid
+  jobTemplate:
+    spec:
+      backoffLimit: 0
+      template:
+        spec:
+          restartPolicy: Never
+          containers:
+            - name: index
+              image: public.ecr.aws/docker/library/busybox:1.37.0
+              command: [sh, -c, "echo indexing; sleep 2; test $(( $(date +%M | sed s/^0//) / 2 % 3 )) -ne 0"]
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: { name: no-image, namespace: broken }
+spec:
+  selector: { matchLabels: { app: no-image } }
+  template:
+    metadata: { labels: { app: no-image } }
+    spec: { containers: [{ name: main, image: ghcr.io/stefanprodan/podinfo:0.0.0-nothing }] }
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: { name: crashes, namespace: broken }
+spec:
+  selector: { matchLabels: { app: crashes } }
+  template:
+    metadata: { labels: { app: crashes } }
+    spec: { containers: [{ name: main, image: "public.ecr.aws/docker/library/busybox:1.37.0", command: [sh, -c, "echo database is missing; exit 3"] }] }
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: { name: hungry, namespace: broken }
+spec:
+  selector: { matchLabels: { app: hungry } }
+  template:
+    metadata: { labels: { app: hungry } }
+    spec:
+      containers:
+        - name: main
+          image: public.ecr.aws/docker/library/busybox:1.37.0
+          command: [sh, -c, "sleep 5; tail /dev/zero"]
+          resources: { limits: { memory: 32Mi } }
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: { name: too-large, namespace: broken }
+spec:
+  selector: { matchLabels: { app: too-large } }
+  template:
+    metadata: { labels: { app: too-large } }
+    spec: { containers: [{ name: main, image: "public.ecr.aws/docker/library/busybox:1.37.0", resources: { requests: { memory: 900Gi } } }] }
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata: { name: asleep, namespace: tools }
+spec:
+  replicas: 0
+  selector: { matchLabels: { app: asleep } }
+  template:
+    metadata: { labels: { app: asleep } }
+    spec: { containers: [{ name: main, image: ghcr.io/stefanprodan/podinfo:6.15.0 }] }

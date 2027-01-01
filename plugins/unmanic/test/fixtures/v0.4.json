@@ -1,0 +1,202 @@
+{
+  "about": "Unmanic, recorded 2027-01-01",
+  "calls": {
+    "GET /unmanic/api/v2/version/read": {
+      "version": "0.4.1~1c324b8"
+    },
+    "GET /unmanic/api/v2/workers/status": {
+      "workers_status": [
+        {
+          "id": "Alder-0",
+          "name": "Alder-Worker-1",
+          "idle": false,
+          "paused": false,
+          "start_time": "1798807752.0241544",
+          "current_file": "",
+          "current_task": null,
+          "current_command": "",
+          "worker_log_tail": [],
+          "runners_info": {},
+          "subprocess": {
+            "pid": "None",
+            "percent": "0",
+            "elapsed": 0,
+            "cpu_percent": "0",
+            "mem_percent": "0",
+            "rss_bytes": "0",
+            "vms_bytes": "0"
+          }
+        },
+        {
+          "id": "Alder-1",
+          "name": "Alder-Worker-2",
+          "idle": false,
+          "paused": false,
+          "start_time": "1798807749.1908426",
+          "current_file": "Charge (2022).mp4",
+          "current_task": 1,
+          "current_command": "ffmpeg -hide_banner -y -re -readrate 6 -i '/library/Charge (2022).mp4' -c:v libx264 -crf 35 -preset ultrafast -c:a copy '/tmp/unmanic/unmanic_file_conversion-nwoht-1798807683/Charge (2022)-nwoht-1798807683-WORKING-1-1.mp4'",
+          "worker_log_tail": [
+            "        vendor_id       : [0][0][0][0]\n",
+            "        encoder         : Lavc63.1.103 libx264\n",
+            "  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, mono, fltp, 69 kb/s (default)\n",
+            "      Metadata:\n",
+            "        handler_name    : SoundHandler\n",
+            "        vendor_id       : [0][0][0][0]\n",
+            "Stream mapping:\n",
+            "  Stream #0:0 -> #0:0 (h264 (native) -> h264 (libx264))\n",
+            "  Stream #0:1 -> #0:1 (copy)\n",
+            "Press [q] to stop, [?] for help\n",
+            "[libx264 @ 0x5594573799c0] using SAR=1/1\n",
+            "[libx264 @ 0x5594573799c0] using cpu capabilities: MMX2 SSE2Fast SSSE3 SSE4.2 AVX FMA3 BMI2 AVX2\n",
+            "[libx264 @ 0x5594573799c0] profile Constrained Baseline, level 4.0, 4:2:0, 8-bit\n",
+            "[libx264 @ 0x5594573799c0] 264 - core 164 r3108 31e19f9 - H.264/MPEG-4 AVC codec - Copyleft 2003-2023 - http://www.videolan.org/x264.html - options: cabac=0 ref=1 deblock=0:0:0 analyse=0:0 me=dia subme=0 psy=1 psy_rd=1.00:0.00 mixed_ref=0 me_range=16 chroma_me=1 trellis=0 8x8dct=0 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=0 threads=34 lookahead_threads=5 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=0 weightp=0 keyint=250 keyint_min=10 scenecut=0 intra_refresh=0 rc=crf mbtree=0 crf=35.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=0\n",
+            "Output #0, mp4, to '/tmp/unmanic/unmanic_file_conversion-nwoht-1798807683/Charge (2022)-nwoht-1798807683-WORKING-1-1.mp4':\n",
+            "  Metadata:\n",
+            "    major_brand     : isom\n",
+            "    minor_version   : 512\n",
+            "    compatible_brands: isomiso2avc1mp41\n",
+            "    encoder         : Lavf61.7.103\n",
+            "  Stream #0:0(und): Video: h264 (avc1 / 0x31637661), yuv420p(tv, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 10 fps, 10240 tbn (default)\n",
+            "      Metadata:\n",
+            "        handler_name    : VideoHandler\n",
+            "        vendor_id       : [0][0][0][0]\n",
+            "        encoder         : Lavc61.19.101 libx264\n",
+            "      Side data:\n",
+            "        cpb: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A\n",
+            "  Stream #0:1(und): Audio: aac (LC) (mp4a / 0x6134706D), 44100 Hz, mono, fltp, 69 kb/s (default)\n",
+            "      Metadata:\n",
+            "        handler_name    : SoundHandler\n",
+            "        vendor_id       : [0][0][0][0]\n",
+            "frame=    0 fps=0.0 q=0.0 size=       0KiB time=N/A bitrate=N/A speed=N/A    \n",
+            "frame=   15 fps= 15 q=29.0 size=     256KiB time=00:00:01.50 bitrate=1398.4kbits/s speed= 1.5x    \n",
+            "frame=   45 fps= 30 q=29.0 size=    1024KiB time=00:00:04.50 bitrate=1864.2kbits/s speed=   3x    \n",
+            "frame=   75 fps= 37 q=29.0 size=    2048KiB time=00:00:07.50 bitrate=2237.0kbits/s speed=3.75x    \n",
+            "frame=  105 fps= 42 q=29.0 size=    2816KiB time=00:00:10.50 bitrate=2197.1kbits/s speed= 4.2x    \n",
+            "frame=  135 fps= 45 q=29.0 size=    3584KiB time=00:00:13.50 bitrate=2174.9kbits/s speed= 4.5x    \n",
+            "frame=  165 fps= 47 q=29.0 size=    4352KiB time=00:00:16.50 bitrate=2160.7kbits/s speed=4.71x    \n",
+            "frame=  195 fps= 49 q=29.0 size=    5376KiB time=00:00:19.50 bitrate=2258.5kbits/s speed=4.87x    \n"
+          ],
+          "runners_info": {
+            "shrink": {
+              "plugin_id": "shrink",
+              "status": "in_progress",
+              "name": "Shrink",
+              "author": "",
+              "version": "0.0.1",
+              "icon": "",
+              "description": "",
+              "success": false
+            }
+          },
+          "subprocess": {
+            "pid": "174",
+            "percent": "4",
+            "elapsed": 4,
+            "cpu_percent": "1.3125",
+            "mem_percent": "1.668828920630362",
+            "rss_bytes": "555966464",
+            "vms_bytes": "2950291456"
+          }
+        }
+      ]
+    },
+    "POST /unmanic/api/v2/pending/tasks": {
+      "recordsTotal": 3,
+      "recordsFiltered": 1,
+      "results": [
+        {
+          "id": 3,
+          "abspath": "/library/Pioneer One (2010) - S01E02.mp4",
+          "priority": 3,
+          "type": "local",
+          "status": "pending",
+          "library_id": 1,
+          "library_name": "Movies"
+        }
+      ]
+    },
+    "GET /unmanic/api/v2/settings/read": {
+      "settings": {
+        "ui_port": 8888,
+        "ui_address": "",
+        "ssl_enabled": false,
+        "ssl_certfilepath": null,
+        "ssl_keyfilepath": null,
+        "config_path": "/config/.unmanic/config",
+        "log_path": "/config/.unmanic/logs",
+        "plugins_path": "/config/.unmanic/plugins",
+        "userdata_path": "/config/.unmanic/userdata",
+        "debugging": false,
+        "log_buffer_retention": 0,
+        "first_run": false,
+        "release_notes_viewed": null,
+        "trial_welcome_viewed": null,
+        "library_path": "/library",
+        "enable_library_scanner": false,
+        "schedule_full_scan_minutes": 1440,
+        "follow_symlinks": true,
+        "concurrent_file_testers": 2,
+        "run_full_scan_on_start": false,
+        "clear_pending_tasks_on_restart": true,
+        "auto_manage_completed_tasks": false,
+        "compress_completed_tasks_logs": false,
+        "max_age_of_completed_tasks": 91,
+        "always_keep_failed_tasks": true,
+        "cache_path": "/tmp/unmanic",
+        "installation_name": "",
+        "installation_public_address": "",
+        "remote_installations": [],
+        "distributed_worker_count_target": 0,
+        "number_of_workers": null,
+        "worker_event_schedules": null
+      }
+    },
+    "GET /unmanic/api/v2/pending/rescan/status": {
+      "state": "idle",
+      "current_library_id": null,
+      "current_library_name": null,
+      "current_library_path": null,
+      "can_rescan": true,
+      "can_pause": false,
+      "can_resume": false,
+      "can_cancel": false
+    },
+    "POST /unmanic/api/v2/history/tasks": {
+      "$list": [
+        {
+          "recordsTotal": 3,
+          "recordsFiltered": 3,
+          "results": [
+            {
+              "id": 3,
+              "task_label": "Pioneer One (2010) - S01E01.mp4",
+              "task_success": true,
+              "start_time": 1798807698.125406,
+              "finish_time": 1798807748.523259,
+              "has_metadata": false
+            }
+          ],
+          "successCount": 2,
+          "failedCount": 1
+        },
+        {
+          "recordsTotal": 3,
+          "recordsFiltered": 1,
+          "results": [
+            {
+              "id": 1,
+              "task_label": "Pioneer One (2010) - S01E03.mp4",
+              "task_success": false,
+              "start_time": 1798807694.196369,
+              "finish_time": 1798807694.624692,
+              "has_metadata": false
+            }
+          ],
+          "successCount": 2,
+          "failedCount": 1
+        }
+      ]
+    }
+  }
+}

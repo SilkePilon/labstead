@@ -1,0 +1,16 @@
+name: SearXNG
+what: Search page that asks many search engines at once
+group: Other
+link: https://docs.searxng.org
+docs: [https://docs.searxng.org/admin/installation-docker.html]
+memory: 256 MB
+processors: [amd64, arm64, arm]
+port: 8889
+services:
+  app:
+    image: ghcr.io/searxng/searxng:2026.12.29-520f91eae
+    web: 8080
+    data: { config: /etc/searxng, cache: /var/cache/searxng }
+    variables: { SEARXNG_BASE_URL: "{address}/", SEARXNG_SECRET: "{secret.sessions}" }
+    health: { path: /healthz }
+secrets: { sessions: { length: 48 } }

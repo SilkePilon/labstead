@@ -1,0 +1,27 @@
+name: n8n
+what: Automations between apps and services
+group: Code
+link: https://n8n.io
+docs: [https://docs.n8n.io/hosting/installation/docker/]
+memory: 1 GB
+processors: [amd64, arm64]
+also: [docker.io/n8nio/n8n, docker.n8n.io/n8nio/n8n]
+services:
+  app:
+    image: ghcr.io/n8n-io/n8n:3.8.5
+    web: 5678
+    data: { data: /home/node/.n8n }
+    owner: "1000:1000"
+    variables:
+      GENERIC_TIMEZONE: "{zone}"
+      TZ: "{zone}"
+      N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS: true
+      N8N_ENCRYPTION_KEY: "{secret.keys}"
+      N8N_SECURE_COOKIE: "{ask.secure}"
+      WEBHOOK_URL: "{address}/"
+    health: { path: /healthz }
+ask:
+  secure: { label: Only over HTTPS, type: flag, default: "false", what: Turn this on when the app has an HTTPS address }
+secrets: { keys: { length: 48 } }
+notes:
+  - The first page makes the owner account

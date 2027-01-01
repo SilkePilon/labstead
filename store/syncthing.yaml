@@ -1,0 +1,25 @@
+name: Syncthing
+what: Keeps folders the same on several devices
+group: Files
+link: https://syncthing.net
+docs: [https://github.com/syncthing/syncthing/blob/main/README-Docker.md]
+memory: 256 MB
+processors: [amd64, arm64, arm]
+also: [lscr.io/linuxserver/syncthing]
+services:
+  app:
+    image: ghcr.io/syncthing/syncthing:2.2.0
+    web: 8384
+    open:
+      sync: { port: 22000, protocol: both, label: Sync, fixed: true }
+      find: { port: 21027, protocol: udp, label: Finding devices, fixed: true }
+    data: { data: { path: /var/syncthing, size: 50 GB } }
+    folders: { files: /files }
+    variables: { PUID: "{user}", PGID: "{group}", TZ: "{zone}" }
+    health:
+      path: /rest/noauth/health
+      command: curl -fkLsS -m 2 127.0.0.1:8384/rest/noauth/health | grep -q OK
+folders:
+  files: { label: Folder to sync, like: files }
+notes:
+  - There is no sign-in until a password is set under Actions, Settings, GUI

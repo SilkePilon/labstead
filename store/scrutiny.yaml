@@ -1,0 +1,20 @@
+name: Scrutiny
+what: Health and temperature of hard disks
+group: Storage
+link: https://github.com/AnalogJ/scrutiny
+docs: [https://github.com/AnalogJ/scrutiny#docker]
+memory: 512 MB
+processors: [amd64, arm64]
+port: 8096
+services:
+  app:
+    image: ghcr.io/analogj/scrutiny:v0.11.0-omnibus
+    web: 8080
+    data: { config: /opt/scrutiny/config, influxdb: { path: /opt/scrutiny/influxdb, size: 10 GB } }
+    devices: { disk: /dev/sda }
+    capabilities: [SYS_RAWIO, SYS_ADMIN]
+    health: { path: /api/health }
+devices:
+  disk: { label: Disk, path: /dev/sda, what: The first disk to watch. More disks can be added under devices in the file }
+notes:
+  - There is no sign-in. Everyone who can open the page can use it

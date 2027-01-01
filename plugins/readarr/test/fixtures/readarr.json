@@ -1,0 +1,640 @@
+{
+  "about": "Readarr, recorded 2027-01-01",
+  "calls": {
+    "GET /api/v1/system/status": {
+      "appName": "Readarr",
+      "instanceName": "Readarr",
+      "version": "0.4.18.2805",
+      "buildTime": "2025-06-10T10:34:36Z",
+      "isDebug": false,
+      "isProduction": true,
+      "isAdmin": false,
+      "isUserInteractive": true,
+      "startupPath": "/app/readarr/bin",
+      "appData": "/config",
+      "osName": "alpine",
+      "osVersion": "3.21.3",
+      "isNetCore": true,
+      "isLinux": true,
+      "isOsx": false,
+      "isWindows": false,
+      "isDocker": true,
+      "mode": "console",
+      "branch": "develop",
+      "databaseType": "sqLite",
+      "databaseVersion": "3.48.0",
+      "authentication": "none",
+      "migrationVersion": 158,
+      "urlBase": "",
+      "runtimeVersion": "6.0.35",
+      "runtimeName": "netcore",
+      "startTime": "2027-01-01T06:56:18Z",
+      "packageVersion": "0.4.18.2805-ls157",
+      "packageAuthor": "[linuxserver.io](https://www.linuxserver.io/)",
+      "packageUpdateMechanism": "docker"
+    },
+    "GET /api/v1/queue": {
+      "page": 1,
+      "pageSize": 200,
+      "sortKey": "timeleft",
+      "sortDirection": "descending",
+      "totalRecords": 1,
+      "records": [
+        {
+          "authorId": 1,
+          "bookId": 40,
+          "author": {
+            "authorMetadataId": 1,
+            "status": "continuing",
+            "ended": false,
+            "authorName": "Cory Doctorow",
+            "authorNameLastFirst": "Doctorow, Cory",
+            "foreignAuthorId": "12581",
+            "titleSlug": "12581",
+            "path": "/media/books/Cory Doctorow",
+            "qualityProfileId": 1,
+            "metadataProfileId": 1,
+            "monitored": true,
+            "monitorNewItems": "all",
+            "sortNameLastFirst": "doctorow, cory",
+            "tags": [],
+            "added": "2027-01-01T06:56:41Z",
+            "statistics": {
+              "bookFileCount": 0,
+              "bookCount": 0,
+              "availableBookCount": 0,
+              "totalBookCount": 0,
+              "sizeOnDisk": 0,
+              "percentOfBooks": 0
+            },
+            "id": 1
+          },
+          "book": {
+            "title": "The Bezzle",
+            "authorTitle": "doctorow, cory The Bezzle",
+            "seriesTitle": "Martin Hench #2",
+            "authorId": 1,
+            "foreignBookId": "148188943",
+            "foreignEditionId": "127306588",
+            "titleSlug": "148188943",
+            "monitored": true,
+            "anyEditionOk": true,
+            "releaseDate": "2024-02-20T08:00:00Z",
+            "pageCount": 230,
+            "added": "2027-01-01T06:56:41Z",
+            "lastSearchTime": "2027-01-01T06:56:53Z",
+            "grabbed": false,
+            "id": 40
+          },
+          "quality": {
+            "quality": {
+              "id": 3,
+              "name": "EPUB"
+            },
+            "revision": {
+              "version": 1,
+              "real": 0,
+              "isRepack": false
+            }
+          },
+          "customFormatScore": 0,
+          "size": 266,
+          "title": "Cory Doctorow - The Bezzle (2024) EPUB",
+          "sizeleft": 0,
+          "timeleft": "00:00:00",
+          "estimatedCompletionTime": "2027-01-01T07:01:21Z",
+          "status": "completed",
+          "trackedDownloadStatus": "warning",
+          "trackedDownloadState": "importFailed",
+          "statusMessages": [
+            {
+              "title": "The Bezzle.epub",
+              "messages": [
+                "Couldn't find similar book for [/downloads/books-done/Cory Doctorow - The Bezzle (2024) EPUB]"
+              ]
+            }
+          ],
+          "downloadId": "Blackhole_Cory Doctorow - The Bezzle (2024) EPUB_639343834094777917",
+          "protocol": "torrent",
+          "downloadClient": "Blackhole",
+          "downloadClientHasPostImportCategory": false,
+          "outputPath": "/downloads/books-done/Cory Doctorow - The Bezzle (2024) EPUB",
+          "downloadForced": false,
+          "id": 894345428
+        }
+      ]
+    },
+    "GET /api/v1/calendar": [],
+    "GET /api/v1/author": {
+      "$status": 200,
+      "$headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "$body": [
+        {
+          "authorMetadataId": 1,
+          "status": "continuing",
+          "ended": false,
+          "authorName": "Cory Doctorow",
+          "authorNameLastFirst": "Doctorow, Cory",
+          "foreignAuthorId": "12581",
+          "titleSlug": "12581",
+          "path": "/media/books/Cory Doctorow",
+          "qualityProfileId": 1,
+          "metadataProfileId": 1,
+          "monitored": true,
+          "monitorNewItems": "all",
+          "rootFolderPath": "/media/books",
+          "sortNameLastFirst": "doctorow, cory",
+          "tags": [],
+          "added": "2027-01-01T06:56:41Z",
+          "statistics": {
+            "bookFileCount": 0,
+            "bookCount": 45,
+            "availableBookCount": 0,
+            "totalBookCount": 55,
+            "sizeOnDisk": 0,
+            "percentOfBooks": 0
+          },
+          "id": 1
+        }
+      ]
+    },
+    "GET /api/v1/health": [],
+    "GET /api/v1/history": {
+      "page": 1,
+      "pageSize": 50,
+      "sortKey": "date",
+      "sortDirection": "descending",
+      "totalRecords": 2,
+      "records": [
+        {
+          "bookId": 40,
+          "authorId": 1,
+          "sourceTitle": "Cory Doctorow - The Bezzle (2024) EPUB",
+          "quality": {
+            "quality": {
+              "id": 3,
+              "name": "EPUB"
+            },
+            "revision": {
+              "version": 1,
+              "real": 0,
+              "isRepack": false
+            }
+          },
+          "customFormatScore": 0,
+          "qualityCutoffNotMet": false,
+          "date": "2027-01-01T06:58:21Z",
+          "downloadId": "Blackhole_Cory Doctorow - The Bezzle (2024) EPUB_639343834094777917",
+          "eventType": "bookImportIncomplete",
+          "data": {
+            "statusMessages": "[\n  {\n    \"title\": \"The Bezzle.epub\",\n    \"messages\": [\n      \"Couldn't find similar book for [/downloads/books-done/Cory Doctorow - The Bezzle (2024) EPUB]\"\n    ]\n  }\n]",
+            "releaseGroup": null,
+            "indexerFlags": null
+          },
+          "book": {
+            "title": "The Bezzle",
+            "authorTitle": "doctorow, cory The Bezzle",
+            "seriesTitle": "Martin Hench #2",
+            "authorId": 1,
+            "foreignBookId": "148188943",
+            "foreignEditionId": "127306588",
+            "titleSlug": "148188943",
+            "monitored": true,
+            "anyEditionOk": true,
+            "releaseDate": "2024-02-20T08:00:00Z",
+            "pageCount": 230,
+            "added": "2027-01-01T06:56:41Z",
+            "lastSearchTime": "2027-01-01T06:56:53Z",
+            "grabbed": false,
+            "id": 40
+          },
+          "author": {
+            "authorMetadataId": 1,
+            "status": "continuing",
+            "ended": false,
+            "authorName": "Cory Doctorow",
+            "authorNameLastFirst": "Doctorow, Cory",
+            "foreignAuthorId": "12581",
+            "titleSlug": "12581",
+            "path": "/media/books/Cory Doctorow",
+            "qualityProfileId": 1,
+            "metadataProfileId": 1,
+            "monitored": true,
+            "monitorNewItems": "all",
+            "sortNameLastFirst": "doctorow, cory",
+            "tags": [],
+            "added": "2027-01-01T06:56:41Z",
+            "statistics": {
+              "bookFileCount": 0,
+              "bookCount": 0,
+              "availableBookCount": 0,
+              "totalBookCount": 0,
+              "sizeOnDisk": 0,
+              "percentOfBooks": 0
+            },
+            "id": 1
+          },
+          "id": 2
+        },
+        {
+          "bookId": 40,
+          "authorId": 1,
+          "sourceTitle": "Cory Doctorow - The Bezzle (2024) EPUB",
+          "quality": {
+            "quality": {
+              "id": 3,
+              "name": "EPUB"
+            },
+            "revision": {
+              "version": 1,
+              "real": 0,
+              "isRepack": false
+            }
+          },
+          "customFormatScore": 0,
+          "qualityCutoffNotMet": false,
+          "date": "2027-01-01T06:56:54Z",
+          "eventType": "grabbed",
+          "data": {
+            "indexer": "Fake",
+            "nzbInfoUrl": null,
+            "releaseGroup": null,
+            "age": "1",
+            "ageHours": "24.00092164622222",
+            "ageMinutes": "1440.0552995066666",
+            "publishedDate": "2026-12-31T06:56:51Z",
+            "downloadClient": "Torrent Blackhole",
+            "downloadClientName": "Blackhole",
+            "size": "2000000",
+            "downloadUrl": "http://192.0.2.1:39100/torrent/9",
+            "guid": "http://192.0.2.1:39100/torrent/9",
+            "protocol": "2",
+            "downloadForced": "False",
+            "customFormatScore": "0",
+            "releaseSource": "InteractiveSearch",
+            "indexerFlags": "0",
+            "torrentInfoHash": "D543D006764490C139B2983A759A81A48484502F"
+          },
+          "book": {
+            "title": "The Bezzle",
+            "authorTitle": "doctorow, cory The Bezzle",
+            "seriesTitle": "Martin Hench #2",
+            "authorId": 1,
+            "foreignBookId": "148188943",
+            "foreignEditionId": "127306588",
+            "titleSlug": "148188943",
+            "monitored": true,
+            "anyEditionOk": true,
+            "releaseDate": "2024-02-20T08:00:00Z",
+            "pageCount": 230,
+            "added": "2027-01-01T06:56:41Z",
+            "lastSearchTime": "2027-01-01T06:56:53Z",
+            "grabbed": false,
+            "id": 40
+          },
+          "author": {
+            "authorMetadataId": 1,
+            "status": "continuing",
+            "ended": false,
+            "authorName": "Cory Doctorow",
+            "authorNameLastFirst": "Doctorow, Cory",
+            "foreignAuthorId": "12581",
+            "titleSlug": "12581",
+            "path": "/media/books/Cory Doctorow",
+            "qualityProfileId": 1,
+            "metadataProfileId": 1,
+            "monitored": true,
+            "monitorNewItems": "all",
+            "sortNameLastFirst": "doctorow, cory",
+            "tags": [],
+            "added": "2027-01-01T06:56:41Z",
+            "statistics": {
+              "bookFileCount": 0,
+              "bookCount": 0,
+              "availableBookCount": 0,
+              "totalBookCount": 0,
+              "sizeOnDisk": 0,
+              "percentOfBooks": 0
+            },
+            "id": 1
+          },
+          "id": 1
+        }
+      ]
+    },
+    "GET /api/v1/wanted/missing": {
+      "page": 1,
+      "pageSize": 50,
+      "sortKey": "Books.Id",
+      "sortDirection": "descending",
+      "totalRecords": 45,
+      "records": [
+        {
+          "title": "The Reverse Centaur's Guide to Life After AI",
+          "authorTitle": "doctorow, cory The Reverse Centaur's Guide to Life After AI",
+          "seriesTitle": "",
+          "authorId": 1,
+          "foreignBookId": "274866605",
+          "foreignEditionId": "245645195",
+          "titleSlug": "274866605",
+          "monitored": true,
+          "anyEditionOk": true,
+          "releaseDate": "2026-06-23T07:00:00Z",
+          "pageCount": 240,
+          "author": {
+            "authorMetadataId": 1,
+            "status": "continuing",
+            "ended": false,
+            "authorName": "Cory Doctorow",
+            "authorNameLastFirst": "Doctorow, Cory",
+            "foreignAuthorId": "12581",
+            "titleSlug": "12581",
+            "path": "/media/books/Cory Doctorow",
+            "qualityProfileId": 1,
+            "metadataProfileId": 1,
+            "monitored": true,
+            "monitorNewItems": "all",
+            "sortNameLastFirst": "doctorow, cory",
+            "tags": [],
+            "added": "2027-01-01T06:56:41Z",
+            "statistics": {
+              "bookFileCount": 0,
+              "bookCount": 0,
+              "availableBookCount": 0,
+              "totalBookCount": 0,
+              "sizeOnDisk": 0,
+              "percentOfBooks": 0
+            },
+            "id": 1
+          },
+          "statistics": {
+            "bookFileCount": 0,
+            "bookCount": 1,
+            "totalBookCount": 1,
+            "sizeOnDisk": 0,
+            "percentOfBooks": 0
+          },
+          "added": "2027-01-01T06:56:41Z",
+          "grabbed": false,
+          "id": 45
+        },
+        {
+          "title": "Enshittification",
+          "authorTitle": "doctorow, cory Enshittification",
+          "seriesTitle": "",
+          "authorId": 1,
+          "foreignBookId": "229363318",
+          "foreignEditionId": "222376640",
+          "titleSlug": "229363318",
+          "monitored": true,
+          "anyEditionOk": true,
+          "releaseDate": "2025-10-07T07:00:00Z",
+          "pageCount": 338,
+          "author": {
+            "authorMetadataId": 1,
+            "status": "continuing",
+            "ended": false,
+            "authorName": "Cory Doctorow",
+            "authorNameLastFirst": "Doctorow, Cory",
+            "foreignAuthorId": "12581",
+            "titleSlug": "12581",
+            "path": "/media/books/Cory Doctorow",
+            "qualityProfileId": 1,
+            "metadataProfileId": 1,
+            "monitored": true,
+            "monitorNewItems": "all",
+            "sortNameLastFirst": "doctorow, cory",
+            "tags": [],
+            "added": "2027-01-01T06:56:41Z",
+            "statistics": {
+              "bookFileCount": 0,
+              "bookCount": 0,
+              "availableBookCount": 0,
+              "totalBookCount": 0,
+              "sizeOnDisk": 0,
+              "percentOfBooks": 0
+            },
+            "id": 1
+          },
+          "statistics": {
+            "bookFileCount": 0,
+            "bookCount": 1,
+            "totalBookCount": 1,
+            "sizeOnDisk": 0,
+            "percentOfBooks": 0
+          },
+          "added": "2027-01-01T06:56:41Z",
+          "grabbed": false,
+          "id": 44
+        },
+        {
+          "title": "Vigilant",
+          "authorTitle": "doctorow, cory Vigilant",
+          "seriesTitle": "Little Brother",
+          "authorId": 1,
+          "foreignBookId": "225535585",
+          "foreignEditionId": "218613159",
+          "titleSlug": "225535585",
+          "monitored": true,
+          "anyEditionOk": true,
+          "releaseDate": "2024-09-24T07:00:00Z",
+          "pageCount": 37,
+          "author": {
+            "authorMetadataId": 1,
+            "status": "continuing",
+            "ended": false,
+            "authorName": "Cory Doctorow",
+            "authorNameLastFirst": "Doctorow, Cory",
+            "foreignAuthorId": "12581",
+            "titleSlug": "12581",
+            "path": "/media/books/Cory Doctorow",
+            "qualityProfileId": 1,
+            "metadataProfileId": 1,
+            "monitored": true,
+            "monitorNewItems": "all",
+            "sortNameLastFirst": "doctorow, cory",
+            "tags": [],
+            "added": "2027-01-01T06:56:41Z",
+            "statistics": {
+              "bookFileCount": 0,
+              "bookCount": 0,
+              "availableBookCount": 0,
+              "totalBookCount": 0,
+              "sizeOnDisk": 0,
+              "percentOfBooks": 0
+            },
+            "id": 1
+          },
+          "statistics": {
+            "bookFileCount": 0,
+            "bookCount": 1,
+            "totalBookCount": 1,
+            "sizeOnDisk": 0,
+            "percentOfBooks": 0
+          },
+          "added": "2027-01-01T06:56:41Z",
+          "grabbed": false,
+          "id": 43
+        },
+        {
+          "title": "Picks and Shovels",
+          "authorTitle": "doctorow, cory Picks and Shovels",
+          "seriesTitle": "Martin Hench #3",
+          "authorId": 1,
+          "foreignBookId": "217234006",
+          "foreignEditionId": "211004856",
+          "titleSlug": "217234006",
+          "monitored": true,
+          "anyEditionOk": true,
+          "releaseDate": "2025-02-18T08:00:00Z",
+          "pageCount": 400,
+          "author": {
+            "authorMetadataId": 1,
+            "status": "continuing",
+            "ended": false,
+            "authorName": "Cory Doctorow",
+            "authorNameLastFirst": "Doctorow, Cory",
+            "foreignAuthorId": "12581",
+            "titleSlug": "12581",
+            "path": "/media/books/Cory Doctorow",
+            "qualityProfileId": 1,
+            "metadataProfileId": 1,
+            "monitored": true,
+            "monitorNewItems": "all",
+            "sortNameLastFirst": "doctorow, cory",
+            "tags": [],
+            "added": "2027-01-01T06:56:41Z",
+            "statistics": {
+              "bookFileCount": 0,
+              "bookCount": 0,
+              "availableBookCount": 0,
+              "totalBookCount": 0,
+              "sizeOnDisk": 0,
+              "percentOfBooks": 0
+            },
+            "id": 1
+          },
+          "statistics": {
+            "bookFileCount": 0,
+            "bookCount": 1,
+            "totalBookCount": 1,
+            "sizeOnDisk": 0,
+            "percentOfBooks": 0
+          },
+          "added": "2027-01-01T06:56:41Z",
+          "grabbed": false,
+          "id": 42
+        },
+        {
+          "title": "The Canadian Miracle",
+          "authorTitle": "doctorow, cory The Canadian Miracle",
+          "seriesTitle": "",
+          "authorId": 1,
+          "foreignBookId": "204356217",
+          "foreignEditionId": "199786555",
+          "titleSlug": "204356217",
+          "monitored": true,
+          "anyEditionOk": true,
+          "releaseDate": "2023-11-01T07:00:00Z",
+          "pageCount": 23,
+          "author": {
+            "authorMetadataId": 1,
+            "status": "continuing",
+            "ended": false,
+            "authorName": "Cory Doctorow",
+            "authorNameLastFirst": "Doctorow, Cory",
+            "foreignAuthorId": "12581",
+            "titleSlug": "12581",
+            "path": "/media/books/Cory Doctorow",
+            "qualityProfileId": 1,
+            "metadataProfileId": 1,
+            "monitored": true,
+            "monitorNewItems": "all",
+            "sortNameLastFirst": "doctorow, cory",
+            "tags": [],
+            "added": "2027-01-01T06:56:41Z",
+            "statistics": {
+              "bookFileCount": 0,
+              "bookCount": 0,
+              "availableBookCount": 0,
+              "totalBookCount": 0,
+              "sizeOnDisk": 0,
+              "percentOfBooks": 0
+            },
+            "id": 1
+          },
+          "statistics": {
+            "bookFileCount": 0,
+            "bookCount": 1,
+            "totalBookCount": 1,
+            "sizeOnDisk": 0,
+            "percentOfBooks": 0
+          },
+          "added": "2027-01-01T06:56:41Z",
+          "grabbed": false,
+          "id": 41
+        },
+        {
+          "title": "The Bezzle",
+          "authorTitle": "doctorow, cory The Bezzle",
+          "seriesTitle": "Martin Hench #2",
+          "authorId": 1,
+          "foreignBookId": "148188943",
+          "foreignEditionId": "127306588",
+          "titleSlug": "148188943",
+          "monitored": true,
+          "anyEditionOk": true,
+          "releaseDate": "2024-02-20T08:00:00Z",
+          "pageCount": 230,
+          "author": {
+            "authorMetadataId": 1,
+            "status": "continuing",
+            "ended": false,
+            "authorName": "Cory Doctorow",
+            "authorNameLastFirst": "Doctorow, Cory",
+            "foreignAuthorId": "12581",
+            "titleSlug": "12581",
+            "path": "/media/books/Cory Doctorow",
+            "qualityProfileId": 1,
+            "metadataProfileId": 1,
+            "monitored": true,
+            "monitorNewItems": "all",
+            "sortNameLastFirst": "doctorow, cory",
+            "tags": [],
+            "added": "2027-01-01T06:56:41Z",
+            "statistics": {
+              "bookFileCount": 0,
+              "bookCount": 0,
+              "availableBookCount": 0,
+              "totalBookCount": 0,
+              "sizeOnDisk": 0,
+              "percentOfBooks": 0
+            },
+            "id": 1
+          },
+          "statistics": {
+            "bookFileCount": 0,
+            "bookCount": 1,
+            "totalBookCount": 1,
+            "sizeOnDisk": 0,
+            "percentOfBooks": 0
+          },
+          "added": "2027-01-01T06:56:41Z",
+          "lastSearchTime": "2027-01-01T06:56:53Z",
+          "grabbed": false,
+          "id": 40
+        }
+      ]
+    },
+    "GET /api/v1/wanted/cutoff": {
+      "page": 1,
+      "pageSize": 50,
+      "sortKey": "Books.Id",
+      "sortDirection": "descending",
+      "totalRecords": 0,
+      "records": []
+    }
+  }
+}

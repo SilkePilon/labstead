@@ -1,0 +1,17 @@
+name: Ollama
+what: Runs AI models on an own machine
+group: Assistant
+link: https://ollama.com
+docs: [https://docs.ollama.com/docker]
+memory: 8 GB
+processors: [amd64, arm64]
+services:
+  app:
+    image: docker.io/ollama/ollama:0.40.26
+    web: 11434
+    data: { models: { path: /root/.ollama, size: 50 GB } }
+    health: { path: /api/version }
+offers: [model-server]
+notes:
+  - There is no sign-in. Everyone who can reach the port can use it
+  - Without a video card, answers of larger models are slow

@@ -1,0 +1,20 @@
+{
+  "olderThanTheirTag": {
+    "lscr.io/linuxserver/sonarr:latest": "lscr.io/linuxserver/sonarr:version-4.0.19.2979",
+    "lscr.io/linuxserver/radarr:latest": "lscr.io/linuxserver/radarr:version-7.0.3.10918",
+    "cloudflare/cloudflared:latest": "cloudflare/cloudflared:2026.11.2",
+    "corentinth/it-tools:latest": "ghcr.io/corentinth/it-tools:2024.5.13-a0bc346"
+  },
+  "otherRegistry": {
+    "jellyfin/jellyfin:12.3": "ghcr.io/jellyfin/jellyfin:12.3",
+    "pihole/pihole:2026.11.0": "ghcr.io/pi-hole/pihole:2026.11.0",
+    "louislam/uptime-kuma:2.5.13": "ghcr.io/louislam/uptime-kuma:2.5.13",
+    "prom/prometheus:v3.16.0": "quay.io/prometheus/prometheus:v3.16.0",
+    "prom/node-exporter:v1.13.1": "quay.io/prometheus/node-exporter:v1.13.1",
+    "vaultwarden/server:1.37.5-alpine": "ghcr.io/dani-garcia/vaultwarden:1.37.5-alpine",
+    "sissbruecker/linkding:1.46.2-alpine": "ghcr.io/sissbruecker/linkding:1.46.2-alpine",
+    "valkey/valkey:9.2.1-alpine": "ghcr.io/valkey-io/valkey:9.2.1-alpine",
+    "neosmemo/memos:26.11.2": "ghcr.io/usememos/memos:26.11.2"
+  },
+  "unused": ["caddy:2.11.4-alpine", "redis:8.8.6-alpine", "eclipse-mosquitto:2.0.20"]
+}

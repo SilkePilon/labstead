@@ -1,0 +1,22 @@
+name: Lidarr
+what: Finds, downloads and sorts music
+group: Media
+link: https://lidarr.audio
+docs: [https://github.com/linuxserver/docker-lidarr]
+memory: 512 MB
+processors: [amd64, arm64]
+services:
+  app:
+    use: linuxserver
+    image: lscr.io/linuxserver/lidarr:3.1.6
+    web: 8686
+    data: { config: /config }
+    folders: { music: /music, downloads: /downloads }
+    health: { path: /ping }
+folders:
+  music: { label: Music folder, like: music }
+  downloads: { label: Download folder, like: downloads, what: The same folder as in the download client }
+offers: [release-manager]
+wants:
+  download-client: { what: Lidarr sends releases to a download client, must: true }
+  indexer-manager: { what: Keeps the indexers of Lidarr up to date }

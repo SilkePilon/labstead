@@ -1,0 +1,19 @@
+name: Music Assistant
+what: Plays music from every source on every speaker
+group: Media
+link: https://www.music-assistant.io
+docs: [https://www.music-assistant.io/installation/]
+memory: 1 GB
+processors: [amd64, arm64]
+services:
+  app:
+    image: ghcr.io/music-assistant/server:2.11.3
+    web: 8095
+    network: host
+    data: { data: /data }
+    folders: { music: { path: /media/music, readOnly: true } }
+    variables: { LOG_LEVEL: info }
+folders:
+  music: { label: Music folder, like: music }
+notes:
+  - Uses the network of the machine, because speakers have to reach it directly

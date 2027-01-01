@@ -1,0 +1,426 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="910" height="1455" viewBox="0 0 910 1455" role="img" aria-label="184 plugins are included">
+  <title>184 plugins are included</title>
+  <style>
+    .t { fill: #1f2328; font: 600 16px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .n { fill: #1f2328; font: 600 13px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .i { fill: #1f2328; font: 13px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .c { fill: #59636e; font: 12px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .control { fill: #2d68de; }
+    .show { fill: #9dbcf5; }
+    .send { fill: #1a7f5a; }
+    .model { fill: #8c959f; }
+    @media (prefers-color-scheme: dark) {
+      .t, .n, .i { fill: #e6edf3; }
+      .c { fill: #8b949e; }
+      .control { fill: #4f86e8; }
+      .show { fill: #1f3c70; }
+      .send { fill: #2f9e74; }
+      .model { fill: #6e7681; }
+    }
+  </style>
+  <text class="t" x="20" y="30" aria-hidden="true">184 plugins are included</text>
+  <text class="n" x="20" y="65">Cluster</text>
+  <text class="c" x="890" y="65" text-anchor="end">3</text>
+  <rect class="control" x="150" y="54" width="13" height="13" rx="3"><title>Containers, Compose projects and volumes</title></rect>
+  <text class="i" x="170" y="65">Docker</text>
+  <rect class="control" x="326" y="54" width="13" height="13" rx="3"><title>Apps, pods and machines of a cluster</title></rect>
+  <text class="i" x="346" y="65">Kubernetes</text>
+  <rect class="control" x="502" y="54" width="13" height="13" rx="3"><title>Docker hosts that Portainer manages</title></rect>
+  <text class="i" x="522" y="65">Portainer</text>
+  <text class="n" x="20" y="100">Machines</text>
+  <text class="c" x="890" y="100" text-anchor="end">6</text>
+  <rect class="control" x="150" y="89" width="13" height="13" rx="3"><title>Processor, memory, disks and sensors</title></rect>
+  <text class="i" x="170" y="100">Machines</text>
+  <rect class="control" x="326" y="89" width="13" height="13" rx="3"><title>Battery, load and power outages</title></rect>
+  <text class="i" x="346" y="100">PeaNUT</text>
+  <rect class="control" x="502" y="89" width="13" height="13" rx="3"><title>Nodes, guests, storage and updates</title></rect>
+  <text class="i" x="522" y="100">Proxmox VE</text>
+  <rect class="control" x="678" y="89" width="13" height="13" rx="3"><title>Any machine with an SSH server</title></rect>
+  <text class="i" x="698" y="100">SSH</text>
+  <rect class="control" x="150" y="112" width="13" height="13" rx="3"><title>Packages and firmware of every machine</title></rect>
+  <text class="i" x="170" y="123">System updates</text>
+  <rect class="control" x="326" y="112" width="13" height="13" rx="3"><title>Battery, load and power outages</title></rect>
+  <text class="i" x="346" y="123">UPS</text>
+  <text class="n" x="20" y="158">Storage</text>
+  <text class="c" x="890" y="158" text-anchor="end">7</text>
+  <rect class="control" x="150" y="147" width="13" height="13" rx="3"><title>Health and copies of Longhorn volumes</title></rect>
+  <text class="i" x="170" y="158">Longhorn</text>
+  <rect class="control" x="326" y="147" width="13" height="13" rx="3"><title>File systems, RAID, disks and updates</title></rect>
+  <text class="i" x="346" y="158">openmediavault</text>
+  <rect class="show" x="502" y="147" width="13" height="13" rx="3"><title>State of the server and its storage</title></rect>
+  <text class="i" x="522" y="158">Proxmox Backup Server</text>
+  <rect class="show" x="678" y="147" width="13" height="13" rx="3"><title>Health and temperature of disks</title></rect>
+  <text class="i" x="698" y="158">Scrutiny</text>
+  <rect class="control" x="150" y="170" width="13" height="13" rx="3"><title>Volumes, disks, apps and updates of a NAS</title></rect>
+  <text class="i" x="170" y="181">Synology</text>
+  <rect class="control" x="326" y="170" width="13" height="13" rx="3"><title>Pools, disks, apps, machines and updates</title></rect>
+  <text class="i" x="346" y="181">TrueNAS</text>
+  <rect class="control" x="502" y="170" width="13" height="13" rx="3"><title>Array, pools, disks, apps and machines</title></rect>
+  <text class="i" x="522" y="181">Unraid</text>
+  <text class="n" x="20" y="216">Metrics</text>
+  <text class="c" x="890" y="216" text-anchor="end">14</text>
+  <rect class="control" x="150" y="205" width="13" height="13" rx="3"><title>Alerts of Prometheus and Grafana</title></rect>
+  <text class="i" x="170" y="216">Alertmanager</text>
+  <rect class="show" x="326" y="205" width="13" height="13" rx="3"><title>Machines, containers, disks and alerts</title></rect>
+  <text class="i" x="346" y="216">Beszel</text>
+  <rect class="control" x="502" y="205" width="13" height="13" rx="3"><title>Changed pages and pages that fail</title></rect>
+  <text class="i" x="522" y="216">changedetection.io</text>
+  <rect class="show" x="678" y="205" width="13" height="13" rx="3"><title>Checks, response times and certificates</title></rect>
+  <text class="i" x="698" y="216">Gatus</text>
+  <rect class="show" x="150" y="228" width="13" height="13" rx="3"><title>Processor, memory, disk and temperature</title></rect>
+  <text class="i" x="170" y="239">Glances</text>
+  <rect class="control" x="326" y="228" width="13" height="13" rx="3"><title>Alerts, dashboards and failing data sources</title></rect>
+  <text class="i" x="346" y="239">Grafana</text>
+  <rect class="control" x="502" y="228" width="13" height="13" rx="3"><title>Scheduled jobs that report here</title></rect>
+  <text class="i" x="522" y="239">Healthchecks</text>
+  <rect class="show" x="678" y="228" width="13" height="13" rx="3"><title>Logs of apps</title></rect>
+  <text class="i" x="698" y="239">Loki</text>
+  <rect class="show" x="150" y="251" width="13" height="13" rx="3"><title>Machines with their history and alerts</title></rect>
+  <text class="i" x="170" y="262">Netdata</text>
+  <rect class="show" x="326" y="251" width="13" height="13" rx="3"><title>Visitors of websites</title></rect>
+  <text class="i" x="346" y="262">Plausible</text>
+  <rect class="show" x="502" y="251" width="13" height="13" rx="3"><title>Machines, UPSes, targets and own queries</title></rect>
+  <text class="i" x="522" y="262">Prometheus</text>
+  <rect class="control" x="678" y="251" width="13" height="13" rx="3"><title>Jobs that have to call in on time</title></rect>
+  <text class="i" x="698" y="262">Push check</text>
+  <rect class="show" x="150" y="274" width="13" height="13" rx="3"><title>Visitors of websites</title></rect>
+  <text class="i" x="170" y="285">Umami</text>
+  <rect class="control" x="326" y="274" width="13" height="13" rx="3"><title>Checks, response times and certificates</title></rect>
+  <text class="i" x="346" y="285">Uptime Kuma</text>
+  <text class="n" x="20" y="320">Media</text>
+  <text class="c" x="890" y="320" text-anchor="end">38</text>
+  <rect class="control" x="150" y="309" width="13" height="13" rx="3"><title>Who listens, books, podcasts and scans</title></rect>
+  <text class="i" x="170" y="320">Audiobookshelf</text>
+  <rect class="control" x="326" y="309" width="13" height="13" rx="3"><title>Filters and added releases</title></rect>
+  <text class="i" x="346" y="320">autobrr</text>
+  <rect class="control" x="502" y="309" width="13" height="13" rx="3"><title>Missing subtitles</title></rect>
+  <text class="i" x="522" y="320">Bazarr</text>
+  <rect class="show" x="678" y="309" width="13" height="13" rx="3"><title>Books, conversions and uploads</title></rect>
+  <text class="i" x="698" y="320">Calibre-Web</text>
+  <rect class="control" x="150" y="332" width="13" height="13" rx="3"><title>Downloads, speed and free space</title></rect>
+  <text class="i" x="170" y="343">Deluge</text>
+  <rect class="control" x="326" y="332" width="13" height="13" rx="3"><title>Active streams, library and jobs</title></rect>
+  <text class="i" x="346" y="343">Emby</text>
+  <rect class="show" x="502" y="332" width="13" height="13" rx="3"><title>State of the helper for indexers</title></rect>
+  <text class="i" x="522" y="343">FlareSolverr</text>
+  <rect class="control" x="678" y="332" width="13" height="13" rx="3"><title>Photos, storage per user and job queues</title></rect>
+  <text class="i" x="698" y="343">Immich</text>
+  <rect class="control" x="150" y="355" width="13" height="13" rx="3"><title>Indexers and their errors</title></rect>
+  <text class="i" x="170" y="366">Jackett</text>
+  <rect class="control" x="326" y="355" width="13" height="13" rx="3"><title>Active streams, library and jobs</title></rect>
+  <text class="i" x="346" y="366">Jellyfin</text>
+  <rect class="control" x="502" y="355" width="13" height="13" rx="3"><title>Streams and watch history of Jellyfin</title></rect>
+  <text class="i" x="522" y="366">Jellystat</text>
+  <rect class="control" x="678" y="355" width="13" height="13" rx="3"><title>Who reads, comics, books and scans</title></rect>
+  <text class="i" x="698" y="366">Kavita</text>
+  <rect class="control" x="150" y="378" width="13" height="13" rx="3"><title>Comics, books, scans and failed files</title></rect>
+  <text class="i" x="170" y="389">Komga</text>
+  <rect class="control" x="326" y="378" width="13" height="13" rx="3"><title>Artists, missing albums and downloads</title></rect>
+  <text class="i" x="346" y="389">Lidarr</text>
+  <rect class="control" x="502" y="378" width="13" height="13" rx="3"><title>Video downloads and their progress</title></rect>
+  <text class="i" x="522" y="389">MeTube</text>
+  <rect class="control" x="678" y="378" width="13" height="13" rx="3"><title>Music that plays, albums and scans</title></rect>
+  <text class="i" x="698" y="389">Navidrome</text>
+  <rect class="control" x="150" y="401" width="13" height="13" rx="3"><title>Downloads, speed and free space</title></rect>
+  <text class="i" x="170" y="412">NZBGet</text>
+  <rect class="control" x="326" y="401" width="13" height="13" rx="3"><title>Requests for movies, series and music</title></rect>
+  <text class="i" x="346" y="412">Ombi</text>
+  <rect class="control" x="502" y="401" width="13" height="13" rx="3"><title>Photos, videos, albums and the index</title></rect>
+  <text class="i" x="522" y="412">PhotoPrism</text>
+  <rect class="control" x="678" y="401" width="13" height="13" rx="3"><title>Active streams, library and scans</title></rect>
+  <text class="i" x="698" y="412">Plex</text>
+  <rect class="control" x="150" y="424" width="13" height="13" rx="3"><title>Indexers and their searches</title></rect>
+  <text class="i" x="170" y="435">Prowlarr</text>
+  <rect class="control" x="326" y="424" width="13" height="13" rx="3"><title>Downloads, speed and free space</title></rect>
+  <text class="i" x="346" y="435">pyLoad</text>
+  <rect class="control" x="502" y="424" width="13" height="13" rx="3"><title>Downloads, speed and ratio</title></rect>
+  <text class="i" x="522" y="435">qBittorrent</text>
+  <rect class="control" x="678" y="424" width="13" height="13" rx="3"><title>Missing movies and downloads</title></rect>
+  <text class="i" x="698" y="435">Radarr</text>
+  <rect class="control" x="150" y="447" width="13" height="13" rx="3"><title>Authors, missing books and downloads</title></rect>
+  <text class="i" x="170" y="458">Readarr</text>
+  <rect class="control" x="326" y="447" width="13" height="13" rx="3"><title>Games, platforms and scans</title></rect>
+  <text class="i" x="346" y="458">RomM</text>
+  <rect class="control" x="502" y="447" width="13" height="13" rx="3"><title>Downloads, speed and free space</title></rect>
+  <text class="i" x="522" y="458">ruTorrent</text>
+  <rect class="control" x="678" y="447" width="13" height="13" rx="3"><title>Downloads, speed and free space</title></rect>
+  <text class="i" x="698" y="458">SABnzbd</text>
+  <rect class="control" x="150" y="470" width="13" height="13" rx="3"><title>Requests for movies and series</title></rect>
+  <text class="i" x="170" y="481">Seerr</text>
+  <rect class="control" x="326" y="470" width="13" height="13" rx="3"><title>Soulseek downloads</title></rect>
+  <text class="i" x="346" y="481">slskd</text>
+  <rect class="control" x="502" y="470" width="13" height="13" rx="3"><title>Missing episodes and downloads</title></rect>
+  <text class="i" x="522" y="481">Sonarr</text>
+  <rect class="control" x="678" y="470" width="13" height="13" rx="3"><title>Music that plays, albums and scans</title></rect>
+  <text class="i" x="698" y="481">Subsonic</text>
+  <rect class="control" x="150" y="493" width="13" height="13" rx="3"><title>Streams and watch history of Plex</title></rect>
+  <text class="i" x="170" y="504">Tautulli</text>
+  <rect class="control" x="326" y="493" width="13" height="13" rx="3"><title>Conversions, queues and saved space</title></rect>
+  <text class="i" x="346" y="504">Tdarr</text>
+  <rect class="control" x="502" y="493" width="13" height="13" rx="3"><title>Streams, history and broken rules</title></rect>
+  <text class="i" x="522" y="504">Tracearr</text>
+  <rect class="control" x="678" y="493" width="13" height="13" rx="3"><title>Downloads, speed and free space</title></rect>
+  <text class="i" x="698" y="504">Transmission</text>
+  <rect class="control" x="150" y="516" width="13" height="13" rx="3"><title>Files that are converted, queue, failures</title></rect>
+  <text class="i" x="170" y="527">Unmanic</text>
+  <rect class="control" x="326" y="516" width="13" height="13" rx="3"><title>Sites, missing scenes and downloads</title></rect>
+  <text class="i" x="346" y="527">Whisparr</text>
+  <text class="n" x="20" y="562">Network</text>
+  <text class="c" x="890" y="562" text-anchor="end">21</text>
+  <rect class="control" x="150" y="551" width="13" height="13" rx="3"><title>Ad blocking and DNS queries</title></rect>
+  <text class="i" x="170" y="562">AdGuard Home</text>
+  <rect class="control" x="326" y="551" width="13" height="13" rx="3"><title>Ad blocking and DNS queries</title></rect>
+  <text class="i" x="346" y="562">Blocky</text>
+  <rect class="show" x="502" y="551" width="13" height="13" rx="3"><title>Addresses of apps, requests and errors</title></rect>
+  <text class="i" x="522" y="562">Caddy</text>
+  <rect class="show" x="678" y="551" width="13" height="13" rx="3"><title>Tunnels, public addresses and visitors</title></rect>
+  <text class="i" x="698" y="562">Cloudflare</text>
+  <rect class="control" x="150" y="574" width="13" height="13" rx="3"><title>Host names that follow the home address</title></rect>
+  <text class="i" x="170" y="585">DDNS Updater</text>
+  <rect class="control" x="326" y="574" width="13" height="13" rx="3"><title>VPN tunnel, country and forwarded port</title></rect>
+  <text class="i" x="346" y="585">Gluetun</text>
+  <rect class="control" x="502" y="574" width="13" height="13" rx="3"><title>Devices of the private network</title></rect>
+  <text class="i" x="522" y="585">Headscale</text>
+  <rect class="control" x="678" y="574" width="13" height="13" rx="3"><title>Ad blocking and DNS queries</title></rect>
+  <text class="i" x="698" y="585">NextDNS</text>
+  <rect class="control" x="150" y="597" width="13" height="13" rx="3"><title>Addresses of apps and their certificates</title></rect>
+  <text class="i" x="170" y="608">Nginx Proxy Manager</text>
+  <rect class="control" x="326" y="597" width="13" height="13" rx="3"><title>Router, Wi-Fi, devices and the internet line</title></rect>
+  <text class="i" x="346" y="608">OpenWrt</text>
+  <rect class="control" x="502" y="597" width="13" height="13" rx="3"><title>Firewall, internet line, devices and VPN</title></rect>
+  <text class="i" x="522" y="608">OPNsense</text>
+  <rect class="control" x="678" y="597" width="13" height="13" rx="3"><title>Public addresses and the tunnels behind them</title></rect>
+  <text class="i" x="698" y="608">Pangolin</text>
+  <rect class="control" x="150" y="620" width="13" height="13" rx="3"><title>Firewall, internet line, devices and VPN</title></rect>
+  <text class="i" x="170" y="631">pfSense</text>
+  <rect class="control" x="326" y="620" width="13" height="13" rx="3"><title>Ad blocking and DNS queries</title></rect>
+  <text class="i" x="346" y="631">Pi-hole</text>
+  <rect class="control" x="502" y="620" width="13" height="13" rx="3"><title>Speed of the internet connection</title></rect>
+  <text class="i" x="522" y="631">Speedtest Tracker</text>
+  <rect class="control" x="678" y="620" width="13" height="13" rx="3"><title>Devices of the private network</title></rect>
+  <text class="i" x="698" y="631">Tailscale</text>
+  <rect class="control" x="150" y="643" width="13" height="13" rx="3"><title>Ad blocking and DNS queries</title></rect>
+  <text class="i" x="170" y="654">Technitium DNS Server</text>
+  <rect class="show" x="326" y="643" width="13" height="13" rx="3"><title>Addresses of apps, requests and errors</title></rect>
+  <text class="i" x="346" y="654">Traefik</text>
+  <rect class="control" x="502" y="643" width="13" height="13" rx="3"><title>Wi-Fi, switches, devices and the internet line</title></rect>
+  <text class="i" x="522" y="654">UniFi Network</text>
+  <rect class="control" x="678" y="643" width="13" height="13" rx="3"><title>Devices of the private network</title></rect>
+  <text class="i" x="698" y="654">wg-easy</text>
+  <rect class="show" x="150" y="666" width="13" height="13" rx="3"><title>Devices of the private network</title></rect>
+  <text class="i" x="170" y="677">WireGuard</text>
+  <text class="n" x="20" y="712">Home</text>
+  <text class="c" x="890" y="712" text-anchor="end">15</text>
+  <rect class="control" x="150" y="701" width="13" height="13" rx="3"><title>Devices and their firmware</title></rect>
+  <text class="i" x="170" y="712">ESPHome</text>
+  <rect class="control" x="326" y="701" width="13" height="13" rx="3"><title>Car charging, solar power and battery</title></rect>
+  <text class="i" x="346" y="712">evcc</text>
+  <rect class="control" x="502" y="701" width="13" height="13" rx="3"><title>Cameras, detections and recording</title></rect>
+  <text class="i" x="522" y="712">Frigate</text>
+  <rect class="control" x="678" y="701" width="13" height="13" rx="3"><title>Food that expires, chores and shopping lists</title></rect>
+  <text class="i" x="698" y="712">Grocy</text>
+  <rect class="control" x="150" y="724" width="13" height="13" rx="3"><title>Lights, sensors, scenes and updates</title></rect>
+  <text class="i" x="170" y="735">Home Assistant</text>
+  <rect class="control" x="326" y="724" width="13" height="13" rx="3"><title>Maintenance that is due and warranties that end</title></rect>
+  <text class="i" x="346" y="735">Homebox</text>
+  <rect class="control" x="502" y="724" width="13" height="13" rx="3"><title>Bridges, accessories and plugin updates</title></rect>
+  <text class="i" x="522" y="735">Homebridge</text>
+  <rect class="show" x="678" y="724" width="13" height="13" rx="3"><title>Planned meals, shopping lists and recipes</title></rect>
+  <text class="i" x="698" y="735">Mealie</text>
+  <rect class="show" x="150" y="747" width="13" height="13" rx="3"><title>Clients and messages of the MQTT broker</title></rect>
+  <text class="i" x="170" y="758">Mosquitto</text>
+  <rect class="control" x="326" y="747" width="13" height="13" rx="3"><title>Flows and nodes with a problem</title></rect>
+  <text class="i" x="346" y="758">Node-RED</text>
+  <rect class="control" x="502" y="747" width="13" height="13" rx="3"><title>Progress of a 3D print</title></rect>
+  <text class="i" x="522" y="758">OctoPrint</text>
+  <rect class="control" x="678" y="747" width="13" height="13" rx="3"><title>Switches, lights and power</title></rect>
+  <text class="i" x="698" y="758">Shelly</text>
+  <rect class="show" x="150" y="770" width="13" height="13" rx="3"><title>Planned meals, shopping list and recipes</title></rect>
+  <text class="i" x="170" y="781">Tandoor Recipes</text>
+  <rect class="control" x="326" y="770" width="13" height="13" rx="3"><title>Tasks that are due and overdue</title></rect>
+  <text class="i" x="346" y="781">Vikunja</text>
+  <rect class="control" x="502" y="770" width="13" height="13" rx="3"><title>Zigbee sensors, batteries and firmware</title></rect>
+  <text class="i" x="522" y="781">Zigbee2MQTT</text>
+  <text class="n" x="20" y="816">Code</text>
+  <text class="c" x="890" y="816" text-anchor="end">9</text>
+  <rect class="control" x="150" y="805" width="13" height="13" rx="3"><title>Apps that Argo CD keeps the same as git</title></rect>
+  <text class="i" x="170" y="816">Argo CD</text>
+  <rect class="control" x="326" y="805" width="13" height="13" rx="3"><title>Pull requests and pipelines</title></rect>
+  <text class="i" x="346" y="816">Azure DevOps</text>
+  <rect class="control" x="502" y="805" width="13" height="13" rx="3"><title>Pull requests and pipelines</title></rect>
+  <text class="i" x="522" y="816">Bitbucket</text>
+  <rect class="control" x="678" y="805" width="13" height="13" rx="3"><title>Repositories and pull requests</title></rect>
+  <text class="i" x="698" y="816">Bitbucket Data Center</text>
+  <rect class="control" x="150" y="828" width="13" height="13" rx="3"><title>Apps that Flux keeps the same as git</title></rect>
+  <text class="i" x="170" y="839">Flux</text>
+  <rect class="control" x="326" y="828" width="13" height="13" rx="3"><title>Builds and pull requests</title></rect>
+  <text class="i" x="346" y="839">Forgejo</text>
+  <rect class="show" x="502" y="828" width="13" height="13" rx="3"><title>Commits on any git server</title></rect>
+  <text class="i" x="522" y="839">Git</text>
+  <rect class="control" x="678" y="828" width="13" height="13" rx="3"><title>Commits, pull requests and builds</title></rect>
+  <text class="i" x="698" y="839">GitHub</text>
+  <rect class="control" x="150" y="851" width="13" height="13" rx="3"><title>Merge requests and pipelines</title></rect>
+  <text class="i" x="170" y="862">GitLab</text>
+  <text class="n" x="20" y="897">Files</text>
+  <text class="c" x="890" y="897" text-anchor="end">8</text>
+  <rect class="show" x="150" y="886" width="13" height="13" rx="3"><title>Free space, shares and users</title></rect>
+  <text class="i" x="170" y="897">File Browser</text>
+  <rect class="show" x="326" y="886" width="13" height="13" rx="3"><title>Sources, files and free space</title></rect>
+  <text class="i" x="346" y="897">FileBrowser Quantum</text>
+  <rect class="show" x="502" y="886" width="13" height="13" rx="3"><title>Active users, files and warnings</title></rect>
+  <text class="i" x="522" y="897">Nextcloud</text>
+  <rect class="show" x="678" y="886" width="13" height="13" rx="3"><title>Spaces, storage and limits</title></rect>
+  <text class="i" x="698" y="897">OpenCloud</text>
+  <rect class="control" x="150" y="909" width="13" height="13" rx="3"><title>Inbox, documents and imports</title></rect>
+  <text class="i" x="170" y="920">Paperless-ngx</text>
+  <rect class="show" x="326" y="909" width="13" height="13" rx="3"><title>Files, libraries and storage</title></rect>
+  <text class="i" x="346" y="920">Seafile</text>
+  <rect class="show" x="502" y="909" width="13" height="13" rx="3"><title>State, version and use</title></rect>
+  <text class="i" x="522" y="920">Stirling PDF</text>
+  <rect class="control" x="678" y="909" width="13" height="13" rx="3"><title>Synced folders, devices and conflicts</title></rect>
+  <text class="i" x="698" y="920">Syncthing</text>
+  <text class="n" x="20" y="955">Security</text>
+  <text class="c" x="890" y="955" text-anchor="end">7</text>
+  <rect class="show" x="150" y="944" width="13" height="13" rx="3"><title>Sign-ins, failures and protected addresses</title></rect>
+  <text class="i" x="170" y="955">Authelia</text>
+  <rect class="control" x="326" y="944" width="13" height="13" rx="3"><title>Users, sign-ins and apps behind a sign-in</title></rect>
+  <text class="i" x="346" y="955">authentik</text>
+  <rect class="control" x="502" y="944" width="13" height="13" rx="3"><title>Blocked addresses and attacks</title></rect>
+  <text class="i" x="522" y="955">CrowdSec</text>
+  <rect class="control" x="678" y="944" width="13" height="13" rx="3"><title>Users, sign-ins and apps of a realm</title></rect>
+  <text class="i" x="698" y="955">Keycloak</text>
+  <rect class="show" x="150" y="967" width="13" height="13" rx="3"><title>Users and groups</title></rect>
+  <text class="i" x="170" y="978">LLDAP</text>
+  <rect class="control" x="326" y="967" width="13" height="13" rx="3"><title>Users, sign-ins and apps behind a sign-in</title></rect>
+  <text class="i" x="346" y="978">Pocket ID</text>
+  <rect class="show" x="502" y="967" width="13" height="13" rx="3"><title>State, version and users without two-step login</title></rect>
+  <text class="i" x="522" y="978">Vaultwarden</text>
+  <text class="n" x="20" y="1013">Databases</text>
+  <text class="c" x="890" y="1013" text-anchor="end">2</text>
+  <rect class="show" x="150" y="1002" width="13" height="13" rx="3"><title>Buckets, tasks and own queries</title></rect>
+  <text class="i" x="170" y="1013">InfluxDB</text>
+  <rect class="show" x="326" y="1002" width="13" height="13" rx="3"><title>Connections, size and slow queries</title></rect>
+  <text class="i" x="346" y="1013">PostgreSQL</text>
+  <text class="n" x="20" y="1048">Notifications</text>
+  <text class="c" x="890" y="1048" text-anchor="end">13</text>
+  <rect class="send" x="150" y="1037" width="13" height="13" rx="3"><title>Messages to over 100 services</title></rect>
+  <text class="i" x="170" y="1048">Apprise</text>
+  <rect class="send" x="326" y="1037" width="13" height="13" rx="3"><title>Messages in a channel</title></rect>
+  <text class="i" x="346" y="1048">Discord</text>
+  <rect class="send" x="502" y="1037" width="13" height="13" rx="3"><title>Messages by email</title></rect>
+  <text class="i" x="522" y="1048">Email</text>
+  <rect class="send" x="678" y="1037" width="13" height="13" rx="3"><title>Messages through an own server</title></rect>
+  <text class="i" x="698" y="1048">Gotify</text>
+  <rect class="send" x="150" y="1060" width="13" height="13" rx="3"><title>Messages in a room</title></rect>
+  <text class="i" x="170" y="1071">Matrix</text>
+  <rect class="send" x="326" y="1060" width="13" height="13" rx="3"><title>Messages in a channel</title></rect>
+  <text class="i" x="346" y="1071">Mattermost</text>
+  <rect class="send" x="502" y="1060" width="13" height="13" rx="3"><title>Messages in a channel or chat</title></rect>
+  <text class="i" x="522" y="1071">Microsoft Teams</text>
+  <rect class="send" x="678" y="1060" width="13" height="13" rx="3"><title>Messages on phones and computers</title></rect>
+  <text class="i" x="698" y="1071">ntfy</text>
+  <rect class="send" x="150" y="1083" width="13" height="13" rx="3"><title>Messages on phones and computers</title></rect>
+  <text class="i" x="170" y="1094">Pushover</text>
+  <rect class="send" x="326" y="1083" width="13" height="13" rx="3"><title>Messages in a chat or group</title></rect>
+  <text class="i" x="346" y="1094">Signal</text>
+  <rect class="send" x="502" y="1083" width="13" height="13" rx="3"><title>Messages in a channel</title></rect>
+  <text class="i" x="522" y="1094">Slack</text>
+  <rect class="send" x="678" y="1083" width="13" height="13" rx="3"><title>Messages in a chat</title></rect>
+  <text class="i" x="698" y="1094">Telegram</text>
+  <rect class="send" x="150" y="1106" width="13" height="13" rx="3"><title>Messages to any address</title></rect>
+  <text class="i" x="170" y="1117">Webhook</text>
+  <text class="n" x="20" y="1152">Assistant</text>
+  <text class="c" x="890" y="1152" text-anchor="end">30</text>
+  <rect class="model" x="150" y="1141" width="13" height="13" rx="3"><title>AI models in an own Azure resource</title></rect>
+  <text class="i" x="170" y="1152">Azure OpenAI</text>
+  <rect class="model" x="326" y="1141" width="13" height="13" rx="3"><title>Open AI models on AWS</title></rect>
+  <text class="i" x="346" y="1152">Bedrock</text>
+  <rect class="model" x="502" y="1141" width="13" height="13" rx="3"><title>Open AI models with very fast answers</title></rect>
+  <text class="i" x="522" y="1152">Cerebras</text>
+  <rect class="model" x="678" y="1141" width="13" height="13" rx="3"><title>AI assistant by Anthropic</title></rect>
+  <text class="i" x="698" y="1152">Claude</text>
+  <rect class="model" x="150" y="1164" width="13" height="13" rx="3"><title>AI models by Cohere, with a free trial key</title></rect>
+  <text class="i" x="170" y="1175">Cohere</text>
+  <rect class="model" x="326" y="1164" width="13" height="13" rx="3"><title>Any AI service that works like OpenAI</title></rect>
+  <text class="i" x="346" y="1175">Custom</text>
+  <rect class="model" x="502" y="1164" width="13" height="13" rx="3"><title>Low-cost AI models by DeepSeek</title></rect>
+  <text class="i" x="522" y="1175">DeepSeek</text>
+  <rect class="model" x="678" y="1164" width="13" height="13" rx="3"><title>Many open AI models with one key</title></rect>
+  <text class="i" x="698" y="1175">Fireworks AI</text>
+  <rect class="model" x="150" y="1187" width="13" height="13" rx="3"><title>AI assistant by Google</title></rect>
+  <text class="i" x="170" y="1198">Gemini</text>
+  <rect class="model" x="326" y="1187" width="13" height="13" rx="3"><title>AI assistant by xAI</title></rect>
+  <text class="i" x="346" y="1198">Grok</text>
+  <rect class="model" x="502" y="1187" width="13" height="13" rx="3"><title>Open AI models with very fast answers</title></rect>
+  <text class="i" x="522" y="1198">Groq</text>
+  <rect class="model" x="678" y="1187" width="13" height="13" rx="3"><title>Open AI models of many providers with one token</title></rect>
+  <text class="i" x="698" y="1198">Hugging Face</text>
+  <rect class="model" x="150" y="1210" width="13" height="13" rx="3"><title>AI models on a PC</title></rect>
+  <text class="i" x="170" y="1221">Jan</text>
+  <rect class="model" x="326" y="1210" width="13" height="13" rx="3"><title>AI models by Moonshot AI</title></rect>
+  <text class="i" x="346" y="1221">Kimi</text>
+  <rect class="model" x="502" y="1210" width="13" height="13" rx="3"><title>AI models on a PC or server</title></rect>
+  <text class="i" x="522" y="1221">KoboldCpp</text>
+  <rect class="model" x="678" y="1210" width="13" height="13" rx="3"><title>One address for many AI services</title></rect>
+  <text class="i" x="698" y="1221">LiteLLM</text>
+  <rect class="model" x="150" y="1233" width="13" height="13" rx="3"><title>AI models on llama-server</title></rect>
+  <text class="i" x="170" y="1244">llama.cpp</text>
+  <rect class="model" x="326" y="1233" width="13" height="13" rx="3"><title>AI models on a PC</title></rect>
+  <text class="i" x="346" y="1244">LM Studio</text>
+  <rect class="model" x="502" y="1233" width="13" height="13" rx="3"><title>AI models on own hardware</title></rect>
+  <text class="i" x="522" y="1244">LocalAI</text>
+  <rect class="model" x="678" y="1233" width="13" height="13" rx="3"><title>AI models by MiniMax</title></rect>
+  <text class="i" x="698" y="1244">MiniMax</text>
+  <rect class="model" x="150" y="1256" width="13" height="13" rx="3"><title>AI models by Mistral, from Europe</title></rect>
+  <text class="i" x="170" y="1267">Mistral</text>
+  <rect class="model" x="326" y="1256" width="13" height="13" rx="3"><title>Open AI models on the computers of NVIDIA</title></rect>
+  <text class="i" x="346" y="1267">NVIDIA</text>
+  <rect class="model" x="502" y="1256" width="13" height="13" rx="3"><title>AI models on own hardware</title></rect>
+  <text class="i" x="522" y="1267">Ollama</text>
+  <rect class="model" x="678" y="1256" width="13" height="13" rx="3"><title>AI assistant by OpenAI</title></rect>
+  <text class="i" x="698" y="1267">OpenAI</text>
+  <rect class="model" x="150" y="1279" width="13" height="13" rx="3"><title>Hundreds of AI models with one key</title></rect>
+  <text class="i" x="170" y="1290">OpenRouter</text>
+  <rect class="model" x="326" y="1279" width="13" height="13" rx="3"><title>Models of several makers with one key</title></rect>
+  <text class="i" x="346" y="1290">Perplexity</text>
+  <rect class="model" x="502" y="1279" width="13" height="13" rx="3"><title>AI models on Alibaba Cloud Model Studio</title></rect>
+  <text class="i" x="522" y="1290">Qwen</text>
+  <rect class="model" x="678" y="1279" width="13" height="13" rx="3"><title>Many open AI models with one key</title></rect>
+  <text class="i" x="698" y="1290">Together AI</text>
+  <rect class="model" x="150" y="1302" width="13" height="13" rx="3"><title>AI models on a server with graphics cards</title></rect>
+  <text class="i" x="170" y="1313">vLLM</text>
+  <rect class="model" x="326" y="1302" width="13" height="13" rx="3"><title>GLM, the AI models by Z.ai</title></rect>
+  <text class="i" x="346" y="1313">Z.ai</text>
+  <text class="n" x="20" y="1348">Other</text>
+  <text class="c" x="890" y="1348" text-anchor="end">11</text>
+  <rect class="show" x="150" y="1337" width="13" height="13" rx="3"><title>Bills that are due</title></rect>
+  <text class="i" x="170" y="1348">Firefly III</text>
+  <rect class="control" x="326" y="1337" width="13" height="13" rx="3"><title>Unread articles and feeds</title></rect>
+  <text class="i" x="346" y="1348">FreshRSS</text>
+  <rect class="show" x="502" y="1337" width="13" height="13" rx="3"><title>Saved links, broken links and feeds that fail</title></rect>
+  <text class="i" x="522" y="1348">Karakeep</text>
+  <rect class="show" x="678" y="1337" width="13" height="13" rx="3"><title>Saved links and links to read</title></rect>
+  <text class="i" x="698" y="1348">linkding</text>
+  <rect class="show" x="150" y="1360" width="13" height="13" rx="3"><title>Apps that are only known by their address</title></rect>
+  <text class="i" x="170" y="1371">Links</text>
+  <rect class="show" x="326" y="1360" width="13" height="13" rx="3"><title>Saved links and pages that wait to be saved</title></rect>
+  <text class="i" x="346" y="1371">Linkwarden</text>
+  <rect class="control" x="502" y="1360" width="13" height="13" rx="3"><title>Unread articles and feeds that fail</title></rect>
+  <text class="i" x="522" y="1371">Miniflux</text>
+  <rect class="control" x="678" y="1360" width="13" height="13" rx="3"><title>Automations with their last runs</title></rect>
+  <text class="i" x="698" y="1371">n8n</text>
+  <rect class="model" x="150" y="1383" width="13" height="13" rx="3"><title>Users, models and version</title></rect>
+  <text class="i" x="170" y="1394">Open WebUI</text>
+  <rect class="show" x="326" y="1383" width="13" height="13" rx="3"><title>Search engines that fail</title></rect>
+  <text class="i" x="346" y="1394">SearXNG</text>
+  <rect class="show" x="502" y="1383" width="13" height="13" rx="3"><title>Unread articles</title></rect>
+  <text class="i" x="522" y="1394">wallabag</text>
+  <rect class="control" x="20" y="1422" width="13" height="13" rx="3"></rect>
+  <text class="c" x="39" y="1433">shows and controls</text>
+  <rect class="show" x="178" y="1422" width="13" height="13" rx="3"></rect>
+  <text class="c" x="197" y="1433">shows</text>
+  <rect class="send" x="251.5" y="1422" width="13" height="13" rx="3"></rect>
+  <text class="c" x="270.5" y="1433">sends alerts</text>
+  <rect class="model" x="370.5" y="1422" width="13" height="13" rx="3"></rect>
+  <text class="c" x="389.5" y="1433">answers questions</text>
+</svg>

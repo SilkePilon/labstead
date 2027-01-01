@@ -1,0 +1,17 @@
+name: linkding
+what: Small and fast list of bookmarks
+group: Other
+link: https://linkding.link
+docs: [https://linkding.link/installation/, https://linkding.link/options/]
+memory: 256 MB
+processors: [amd64, arm64, arm]
+port: 9094
+services:
+  app:
+    image: ghcr.io/sissbruecker/linkding:1.47.0
+    web: 9090
+    data: { data: /etc/linkding/data }
+    variables: { LD_SUPERUSER_NAME: admin, LD_SUPERUSER_PASSWORD: "{secret.admin}" }
+    health: { path: /health }
+secrets:
+  admin: { label: Password, length: 20, what: The name to sign in with is admin }

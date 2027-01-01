@@ -1,0 +1,92 @@
+x-linuxserver: &linuxserver
+  restart: unless-stopped
+  environment:
+    PUID: 1000
+    PGID: 1000
+    TZ: Europe/Amsterdam
+
+services:
+  jellyfin:
+    image: jellyfin/jellyfin:12.3
+    container_name: jellyfin
+    restart: unless-stopped
+    ports:
+      - 8096:8096
+    volumes:
+      - /opt/appdata/jellyfin/config:/config
+      - /opt/appdata/jellyfin/cache:/cache
+      - /srv/media:/media
+    networks:
+      - default
+      - proxy
+    labels:
+      traefik.enable: "true"
+      traefik.http.routers.jellyfin.rule: Host(`media.home.example`)
+      traefik.http.services.jellyfin.loadbalancer.server.port: "8096"
+
+  sonarr:
+    <<: *linuxserver
+    image: lscr.io/linuxserver/sonarr:latest
+    container_name: sonarr
+    ports:
+      - 8989:8989
+    volumes:
+      - /opt/appdata/sonarr:/config
+      - /srv/media:/media
+
+  radarr:
+    <<: *linuxserver
+    image: lscr.io/linuxserver/radarr:latest
+    container_name: radarr
+    ports:
+      - 7878:7878
+    volumes:
+      - /opt/appdata/radarr:/config
+      - /srv/media:/media
+
+  prowlarr:
+    <<: *linuxserver
+    image: lscr.io/linuxserver/prowlarr:3.2.1
+    container_name: prowlarr
+    ports:
+      - 9696:9696
+    volumes:
+      - /opt/appdata/prowlarr:/config
+
+  qbittorrent:
+    image: lscr.io/linuxserver/qbittorrent:5.3.1
+    container_name: qbittorrent
+    restart: unless-stopped
+    environment:
+      PUID: 1000
+      PGID: 1000
+      TZ: Europe/Amsterdam
+      WEBUI_PORT: 8090
+    ports:
+      - 8090:8090
+    volumes:
+      - /opt/appdata/qbittorrent:/config
+      - /srv/media:/media
+
+  seerr:
+    image: ghcr.io/seerr-team/seerr:v3.5.1
+    container_name: seerr
+    restart: unless-stopped
+    init: true
+    environment:
+      TZ: Europe/Amsterdam
+    ports:
+      - 5055:5055
+    volumes:
+      - /opt/appdata/seerr:/app/config
+    networks:
+      - default
+      - proxy
+    labels:
+      traefik.enable: "true"
+      traefik.http.routers.seerr.rule: Host(`requests.home.example`)
+
+networks:
+  proxy:
+    name: proxy
+    external: true

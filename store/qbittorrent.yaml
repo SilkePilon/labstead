@@ -1,0 +1,22 @@
+name: qBittorrent
+what: Download client for torrents
+group: Media
+link: https://www.qbittorrent.org
+docs: [https://github.com/linuxserver/docker-qbittorrent]
+memory: 512 MB
+processors: [amd64, arm64]
+also: [docker.io/qbittorrentofficial/qbittorrent-nox, ghcr.io/hotio/qbittorrent]
+services:
+  app:
+    use: linuxserver
+    image: lscr.io/linuxserver/qbittorrent:5.3.2
+    web: 8080
+    open: { torrents: { port: 6881, protocol: both, label: Torrent port, fixed: true } }
+    data: { config: /config }
+    folders: { downloads: /downloads }
+    variables: { WEBUI_PORT: 8080, TORRENTING_PORT: 6881 }
+folders:
+  downloads: { label: Download folder, like: downloads }
+offers: [download-client]
+notes:
+  - The name is admin. The first password is in the log of the app and changes at every start until it is replaced

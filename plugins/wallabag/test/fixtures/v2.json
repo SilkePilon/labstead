@@ -1,0 +1,60 @@
+{
+  "about": "wallabag, recorded 2027-01-01",
+  "calls": {
+    "GET /api/info": {
+      "appname": "PLSECRET00700061007300730077006f00720064TERCESLP",
+      "version": "2.6.19",
+      "allowed_registration": false
+    },
+    "POST /oauth/v2/token": {
+      "access_token": "secret",
+      "expires_in": 3600,
+      "token_type": "secret",
+      "scope": null,
+      "refresh_token": "secret"
+    },
+    "GET /api/entries.json?archive=0&detail=metadata&perPage=1": {
+      "page": 1,
+      "limit": 1,
+      "pages": 3,
+      "total": 3,
+      "_links": {
+        "self": {
+          "href": "http://service.example/api/entries?archive=0&sort=created&order=desc&tags=&since=0&detail=metadata&page=1&perPage=1"
+        },
+        "first": {
+          "href": "http://service.example/api/entries?archive=0&sort=created&order=desc&tags=&since=0&detail=metadata&page=1&perPage=1"
+        },
+        "last": {
+          "href": "http://service.example/api/entries?archive=0&sort=created&order=desc&tags=&since=0&detail=metadata&page=3&perPage=1"
+        },
+        "next": {
+          "href": "http://service.example/api/entries?archive=0&sort=created&order=desc&tags=&since=0&detail=metadata&page=2&perPage=1"
+        }
+      },
+      "_embedded": {
+        "items": []
+      }
+    },
+    "GET /api/entries.json?archive=1&detail=metadata&perPage=1": {
+      "page": 1,
+      "limit": 1,
+      "pages": 1,
+      "total": 0,
+      "_links": {
+        "self": {
+          "href": "http://service.example/api/entries?archive=1&sort=created&order=desc&tags=&since=0&detail=metadata&page=1&perPage=1"
+        },
+        "first": {
+          "href": "http://service.example/api/entries?archive=1&sort=created&order=desc&tags=&since=0&detail=metadata&page=1&perPage=1"
+        },
+        "last": {
+          "href": "http://service.example/api/entries?archive=1&sort=created&order=desc&tags=&since=0&detail=metadata&page=1&perPage=1"
+        }
+      },
+      "_embedded": {
+        "items": []
+      }
+    }
+  }
+}

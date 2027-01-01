@@ -1,0 +1,16 @@
+name: LubeLogger
+what: Maintenance and fuel of cars and other vehicles
+group: Home
+link: https://lubelogger.com
+docs: [https://github.com/hargata/lubelog/blob/main/docker-compose.yml]
+memory: 256 MB
+processors: [amd64, arm64]
+port: 8093
+services:
+  app:
+    image: ghcr.io/hargata/lubelogger:v1.7.7
+    web: 8080
+    data: { data: /App/data, keys: /root/.aspnet/DataProtection-Keys }
+    variables: { TZ: "{zone}" }
+notes:
+  - There is no sign-in until it is turned on in the settings

@@ -1,0 +1,73 @@
+name: Nightly
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 4 * * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: true
+
+jobs:
+  news:
+    name: Look for new commits
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    outputs:
+      found: ${{ steps.look.outputs.found }}
+    steps:
+      - name: Look at the last day
+        id: look
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ]; then
+            found=true
+          else
+            since="$(date -u -d '25 hours ago' +%Y-%m-%dT%H:%M:%SZ)"
+            found="$(gh api "repos/$GITHUB_REPOSITORY/commits?since=$since&per_page=1" --jq 'length > 0')"
+          fi
+          echo "found=$found" >> "$GITHUB_OUTPUT"
+
+  check:
+    name: Check
+    needs: news
+    if: needs.news.outputs.found == 'true'
+    uses: ./.github/workflows/check.yml
+    permissions:
+      contents: read
+
+  browser:
+    name: Browser
+    needs: news
+    if: needs.news.outputs.found == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6.1.1
+
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Install the browser
+        run: pnpm exec playwright install --with-deps --only-shell chromium
+
+      - name: Build the site
+        run: pnpm build --no-types --only site
+
+      - name: Check every screen
+        run: pnpm browser

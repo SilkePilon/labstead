@@ -1,0 +1,293 @@
+{
+  "about": "Grocy, recorded 2027-01-01",
+  "calls": {
+    "GET /api/system/info": {
+      "grocy_version": {
+        "Version": "4.7.1",
+        "ReleaseDate": "2026-09-04"
+      },
+      "php_version": "8.5.13",
+      "sqlite_version": "3.53.4",
+      "db_version": 257,
+      "os": "Linux 7.3.11-300.fc45.x86_64 #1 SMP PREEMPT_DYNAMIC Wed Dec 23 15:59:35 UTC 2026 x86_64",
+      "client": "Labstead"
+    },
+    "GET /api/chores": [
+      {
+        "id": 1,
+        "chore_id": 1,
+        "chore_name": "Water plants",
+        "last_tracked_time": null,
+        "next_estimated_execution_time": "2026-12-28 23:59:59",
+        "track_date_only": 1,
+        "next_execution_assigned_to_user_id": null,
+        "is_rescheduled": 0,
+        "is_reassigned": 0,
+        "next_execution_assigned_user": null
+      }
+    ],
+    "GET /api/tasks": [
+      {
+        "id": 1,
+        "name": "Fix the door",
+        "description": null,
+        "due_date": "2027-01-02",
+        "done": 0,
+        "done_timestamp": null,
+        "category_id": null,
+        "assigned_to_user_id": null,
+        "row_created_timestamp": "2027-01-01 12:03:35",
+        "assigned_to_user": null,
+        "category": null
+      },
+      {
+        "id": 2,
+        "name": "Some day",
+        "description": null,
+        "due_date": null,
+        "done": 0,
+        "done_timestamp": null,
+        "category_id": null,
+        "assigned_to_user_id": null,
+        "row_created_timestamp": "2027-01-01 12:03:35",
+        "assigned_to_user": null,
+        "category": null
+      }
+    ],
+    "GET /api/objects/shopping_lists": [
+      {
+        "id": 1,
+        "name": "Shopping list",
+        "description": null,
+        "row_created_timestamp": "2027-01-01 12:03:17"
+      }
+    ],
+    "GET /api/objects/shopping_list?query[]=done=0": [
+      {
+        "id": 1,
+        "product_id": 2,
+        "note": null,
+        "amount": 2,
+        "row_created_timestamp": "2027-01-01 12:03:35",
+        "shopping_list_id": 1,
+        "done": 0,
+        "qu_id": 2
+      }
+    ],
+    "GET /api/stock/volatile?due_soon_days=5": {
+      "due_products": [
+        {
+          "amount": 2,
+          "amount_aggregated": 2,
+          "value": 0,
+          "best_before_date": "2027-01-03",
+          "amount_opened": 0,
+          "amount_opened_aggregated": 0,
+          "is_aggregated_amount": 0,
+          "due_type": 1,
+          "product_id": 1,
+          "product": {
+            "id": 1,
+            "name": "Yogurt",
+            "description": null,
+            "product_group_id": null,
+            "active": 1,
+            "location_id": 2,
+            "shopping_location_id": null,
+            "qu_id_purchase": 2,
+            "qu_id_stock": 2,
+            "min_stock_amount": 0,
+            "default_best_before_days": 0,
+            "default_best_before_days_after_open": 0,
+            "default_best_before_days_after_freezing": 0,
+            "default_best_before_days_after_thawing": 0,
+            "picture_file_name": null,
+            "enable_tare_weight_handling": 0,
+            "tare_weight": 0,
+            "not_check_stock_fulfillment_for_recipes": 0,
+            "parent_product_id": null,
+            "calories": null,
+            "cumulate_min_stock_amount_of_sub_products": 0,
+            "due_type": 1,
+            "quick_consume_amount": 1,
+            "hide_on_stock_overview": 0,
+            "default_stock_label_type": 0,
+            "should_not_be_frozen": 0,
+            "treat_opened_as_out_of_stock": 1,
+            "no_own_stock": 0,
+            "default_consume_location_id": null,
+            "move_on_open": 0,
+            "row_created_timestamp": "2027-01-01 12:03:34",
+            "qu_id_consume": 2,
+            "auto_reprint_stock_label": 0,
+            "quick_open_amount": 1,
+            "qu_id_price": 2,
+            "disable_open": 0,
+            "default_purchase_price_type": 1
+          }
+        }
+      ],
+      "overdue_products": [
+        {
+          "amount": 1,
+          "amount_aggregated": 1,
+          "value": 0,
+          "best_before_date": "2026-12-31",
+          "amount_opened": 0,
+          "amount_opened_aggregated": 0,
+          "is_aggregated_amount": 0,
+          "due_type": 2,
+          "product_id": 3,
+          "product": {
+            "id": 3,
+            "name": "Chicken",
+            "description": null,
+            "product_group_id": null,
+            "active": 1,
+            "location_id": 2,
+            "shopping_location_id": null,
+            "qu_id_purchase": 2,
+            "qu_id_stock": 2,
+            "min_stock_amount": 0,
+            "default_best_before_days": 0,
+            "default_best_before_days_after_open": 0,
+            "default_best_before_days_after_freezing": 0,
+            "default_best_before_days_after_thawing": 0,
+            "picture_file_name": null,
+            "enable_tare_weight_handling": 0,
+            "tare_weight": 0,
+            "not_check_stock_fulfillment_for_recipes": 0,
+            "parent_product_id": null,
+            "calories": null,
+            "cumulate_min_stock_amount_of_sub_products": 0,
+            "due_type": 2,
+            "quick_consume_amount": 1,
+            "hide_on_stock_overview": 0,
+            "default_stock_label_type": 0,
+            "should_not_be_frozen": 0,
+            "treat_opened_as_out_of_stock": 1,
+            "no_own_stock": 0,
+            "default_consume_location_id": null,
+            "move_on_open": 0,
+            "row_created_timestamp": "2027-01-01 12:03:34",
+            "qu_id_consume": 2,
+            "auto_reprint_stock_label": 0,
+            "quick_open_amount": 1,
+            "qu_id_price": 2,
+            "disable_open": 0,
+            "default_purchase_price_type": 1
+          }
+        }
+      ],
+      "expired_products": [
+        {
+          "amount": 1,
+          "amount_aggregated": 1,
+          "value": 0,
+          "best_before_date": "2026-12-31",
+          "amount_opened": 0,
+          "amount_opened_aggregated": 0,
+          "is_aggregated_amount": 0,
+          "due_type": 2,
+          "product_id": 3,
+          "product": {
+            "id": 3,
+            "name": "Chicken",
+            "description": null,
+            "product_group_id": null,
+            "active": 1,
+            "location_id": 2,
+            "shopping_location_id": null,
+            "qu_id_purchase": 2,
+            "qu_id_stock": 2,
+            "min_stock_amount": 0,
+            "default_best_before_days": 0,
+            "default_best_before_days_after_open": 0,
+            "default_best_before_days_after_freezing": 0,
+            "default_best_before_days_after_thawing": 0,
+            "picture_file_name": null,
+            "enable_tare_weight_handling": 0,
+            "tare_weight": 0,
+            "not_check_stock_fulfillment_for_recipes": 0,
+            "parent_product_id": null,
+            "calories": null,
+            "cumulate_min_stock_amount_of_sub_products": 0,
+            "due_type": 2,
+            "quick_consume_amount": 1,
+            "hide_on_stock_overview": 0,
+            "default_stock_label_type": 0,
+            "should_not_be_frozen": 0,
+            "treat_opened_as_out_of_stock": 1,
+            "no_own_stock": 0,
+            "default_consume_location_id": null,
+            "move_on_open": 0,
+            "row_created_timestamp": "2027-01-01 12:03:34",
+            "qu_id_consume": 2,
+            "auto_reprint_stock_label": 0,
+            "quick_open_amount": 1,
+            "qu_id_price": 2,
+            "disable_open": 0,
+            "default_purchase_price_type": 1
+          }
+        }
+      ],
+      "missing_products": [
+        {
+          "id": 2,
+          "name": "Milk",
+          "amount_missing": 2,
+          "is_partly_in_stock": 0,
+          "product": {
+            "id": 2,
+            "name": "Milk",
+            "description": null,
+            "product_group_id": null,
+            "active": 1,
+            "location_id": 2,
+            "shopping_location_id": null,
+            "qu_id_purchase": 2,
+            "qu_id_stock": 2,
+            "min_stock_amount": 2,
+            "default_best_before_days": 0,
+            "default_best_before_days_after_open": 0,
+            "default_best_before_days_after_freezing": 0,
+            "default_best_before_days_after_thawing": 0,
+            "picture_file_name": null,
+            "enable_tare_weight_handling": 0,
+            "tare_weight": 0,
+            "not_check_stock_fulfillment_for_recipes": 0,
+            "parent_product_id": null,
+            "calories": null,
+            "cumulate_min_stock_amount_of_sub_products": 0,
+            "due_type": 1,
+            "quick_consume_amount": 1,
+            "hide_on_stock_overview": 0,
+            "default_stock_label_type": 0,
+            "should_not_be_frozen": 0,
+            "treat_opened_as_out_of_stock": 1,
+            "no_own_stock": 0,
+            "default_consume_location_id": null,
+            "move_on_open": 0,
+            "row_created_timestamp": "2027-01-01 12:03:34",
+            "qu_id_consume": 2,
+            "auto_reprint_stock_label": 0,
+            "quick_open_amount": 1,
+            "qu_id_price": 2,
+            "disable_open": 0,
+            "default_purchase_price_type": 1
+          }
+        }
+      ]
+    },
+    "GET /api/objects/locations": [
+      {
+        "id": 2,
+        "name": "Fridge",
+        "description": null,
+        "row_created_timestamp": "2027-01-01 12:03:15",
+        "is_freezer": 0,
+        "active": 1
+      }
+    ]
+  }
+}

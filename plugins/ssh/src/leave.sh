@@ -1,0 +1,1 @@
+$(command -v sudo || command -v doas) sh -c 'rm -f /etc/sudoers.d/labstead; if command -v userdel >/dev/null; then userdel labstead; elif command -v pw >/dev/null; then pw userdel labstead; else deluser labstead; fi; rm -rf /var/lib/labstead'

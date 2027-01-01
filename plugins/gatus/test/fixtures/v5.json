@@ -1,0 +1,358 @@
+{
+  "about": "Gatus, recorded 2027-01-01",
+  "calls": {
+    "GET /api/v1/endpoints/statuses?page=1&pageSize=1": [
+      {
+        "name": "shop",
+        "key": "_shop",
+        "results": [
+          {
+            "status": 200,
+            "hostname": "host-1",
+            "duration": 766150,
+            "conditionResults": [
+              {
+                "condition": "[STATUS] (200) == 404",
+                "success": false
+              }
+            ],
+            "success": false,
+            "timestamp": "2027-01-01T11:50:08.470216081Z"
+          }
+        ]
+      },
+      {
+        "name": "photos",
+        "group": "media",
+        "key": "media_photos",
+        "results": [
+          {
+            "status": 200,
+            "hostname": "host-1",
+            "duration": 664420,
+            "conditionResults": [
+              {
+                "condition": "[STATUS] == 200",
+                "success": true
+              },
+              {
+                "condition": "[CERTIFICATE_EXPIRATION] > 1h",
+                "success": true
+              }
+            ],
+            "success": true,
+            "timestamp": "2027-01-01T11:50:08.026488804Z"
+          }
+        ]
+      },
+      {
+        "name": "photos",
+        "group": "other",
+        "key": "other_photos",
+        "results": [
+          {
+            "status": 200,
+            "hostname": "host-1",
+            "duration": 920069,
+            "conditionResults": [
+              {
+                "condition": "[RESPONSE_TIME] < 500",
+                "success": true
+              }
+            ],
+            "success": true,
+            "timestamp": "2027-01-01T11:50:08.915529906Z"
+          }
+        ]
+      },
+      {
+        "name": "database",
+        "group": "tools",
+        "key": "tools_database",
+        "results": [
+          {
+            "hostname": "host-1",
+            "duration": 872035,
+            "conditionResults": [
+              {
+                "condition": "[CONNECTED] == true",
+                "success": true
+              }
+            ],
+            "success": true,
+            "timestamp": "2027-01-01T11:50:08.691558558Z"
+          }
+        ]
+      },
+      {
+        "name": "wiki",
+        "group": "tools",
+        "key": "tools_wiki",
+        "results": [
+          {
+            "hostname": "host-2",
+            "duration": 984592,
+            "errors": [
+              "Get \"http://host-2/\": dial tcp: lookup host-2 on 127.0.0.11:53: server misbehaving"
+            ],
+            "conditionResults": [
+              {
+                "condition": "[STATUS] (0) == 200",
+                "success": false
+              }
+            ],
+            "success": false,
+            "timestamp": "2027-01-01T11:50:08.247861805Z"
+          }
+        ]
+      }
+    ],
+    "GET /api/v1/endpoints/statuses?page=1&pageSize=30": [
+      {
+        "name": "shop",
+        "key": "_shop",
+        "results": [
+          {
+            "status": 200,
+            "hostname": "host-1",
+            "duration": 304209,
+            "conditionResults": [
+              {
+                "condition": "[STATUS] (200) == 404",
+                "success": false
+              }
+            ],
+            "success": false,
+            "timestamp": "2027-01-01T11:49:58.468978538Z"
+          },
+          {
+            "status": 200,
+            "hostname": "host-1",
+            "duration": 400309,
+            "conditionResults": [
+              {
+                "condition": "[STATUS] (200) == 404",
+                "success": false
+              }
+            ],
+            "success": false,
+            "timestamp": "2027-01-01T11:50:03.469802087Z"
+          },
+          {
+            "status": 200,
+            "hostname": "host-1",
+            "duration": 766150,
+            "conditionResults": [
+              {
+                "condition": "[STATUS] (200) == 404",
+                "success": false
+              }
+            ],
+            "success": false,
+            "timestamp": "2027-01-01T11:50:08.470216081Z"
+          }
+        ]
+      },
+      {
+        "name": "photos",
+        "group": "media",
+        "key": "media_photos",
+        "results": [
+          {
+            "status": 200,
+            "hostname": "host-1",
+            "duration": 320899,
+            "conditionResults": [
+              {
+                "condition": "[STATUS] == 200",
+                "success": true
+              },
+              {
+                "condition": "[CERTIFICATE_EXPIRATION] > 1h",
+                "success": true
+              }
+            ],
+            "success": true,
+            "timestamp": "2027-01-01T11:49:58.026044568Z"
+          },
+          {
+            "status": 200,
+            "hostname": "host-1",
+            "duration": 973634,
+            "conditionResults": [
+              {
+                "condition": "[STATUS] == 200",
+                "success": true
+              },
+              {
+                "condition": "[CERTIFICATE_EXPIRATION] > 1h",
+                "success": true
+              }
+            ],
+            "success": true,
+            "timestamp": "2027-01-01T11:50:03.02688144Z"
+          },
+          {
+            "status": 200,
+            "hostname": "host-1",
+            "duration": 664420,
+            "conditionResults": [
+              {
+                "condition": "[STATUS] == 200",
+                "success": true
+              },
+              {
+                "condition": "[CERTIFICATE_EXPIRATION] > 1h",
+                "success": true
+              }
+            ],
+            "success": true,
+            "timestamp": "2027-01-01T11:50:08.026488804Z"
+          }
+        ]
+      },
+      {
+        "name": "photos",
+        "group": "other",
+        "key": "other_photos",
+        "results": [
+          {
+            "status": 200,
+            "hostname": "host-1",
+            "duration": 358071,
+            "conditionResults": [
+              {
+                "condition": "[RESPONSE_TIME] < 500",
+                "success": true
+              }
+            ],
+            "success": true,
+            "timestamp": "2027-01-01T11:49:58.914334079Z"
+          },
+          {
+            "status": 200,
+            "hostname": "host-1",
+            "duration": 443365,
+            "conditionResults": [
+              {
+                "condition": "[RESPONSE_TIME] < 500",
+                "success": true
+              }
+            ],
+            "success": true,
+            "timestamp": "2027-01-01T11:50:03.914487948Z"
+          },
+          {
+            "status": 200,
+            "hostname": "host-1",
+            "duration": 920069,
+            "conditionResults": [
+              {
+                "condition": "[RESPONSE_TIME] < 500",
+                "success": true
+              }
+            ],
+            "success": true,
+            "timestamp": "2027-01-01T11:50:08.915529906Z"
+          }
+        ]
+      },
+      {
+        "name": "database",
+        "group": "tools",
+        "key": "tools_database",
+        "results": [
+          {
+            "hostname": "host-1",
+            "duration": 929651,
+            "conditionResults": [
+              {
+                "condition": "[CONNECTED] == true",
+                "success": true
+              }
+            ],
+            "success": true,
+            "timestamp": "2027-01-01T11:49:58.691458853Z"
+          },
+          {
+            "hostname": "host-1",
+            "duration": 2031677,
+            "conditionResults": [
+              {
+                "condition": "[CONNECTED] == true",
+                "success": true
+              }
+            ],
+            "success": true,
+            "timestamp": "2027-01-01T11:50:03.692296612Z"
+          },
+          {
+            "hostname": "host-1",
+            "duration": 872035,
+            "conditionResults": [
+              {
+                "condition": "[CONNECTED] == true",
+                "success": true
+              }
+            ],
+            "success": true,
+            "timestamp": "2027-01-01T11:50:08.691558558Z"
+          }
+        ]
+      },
+      {
+        "name": "wiki",
+        "group": "tools",
+        "key": "tools_wiki",
+        "results": [
+          {
+            "hostname": "host-2",
+            "duration": 943772,
+            "errors": [
+              "Get \"http://host-2/\": dial tcp: lookup host-2 on 127.0.0.11:53: server misbehaving"
+            ],
+            "conditionResults": [
+              {
+                "condition": "[STATUS] (0) == 200",
+                "success": false
+              }
+            ],
+            "success": false,
+            "timestamp": "2027-01-01T11:49:58.247354326Z"
+          },
+          {
+            "hostname": "host-2",
+            "duration": 749756,
+            "errors": [
+              "Get \"http://host-2/\": dial tcp: lookup host-2 on 127.0.0.11:53: server misbehaving"
+            ],
+            "conditionResults": [
+              {
+                "condition": "[STATUS] (0) == 200",
+                "success": false
+              }
+            ],
+            "success": false,
+            "timestamp": "2027-01-01T11:50:03.247188897Z"
+          },
+          {
+            "hostname": "host-2",
+            "duration": 984592,
+            "errors": [
+              "Get \"http://host-2/\": dial tcp: lookup host-2 on 127.0.0.11:53: server misbehaving"
+            ],
+            "conditionResults": [
+              {
+                "condition": "[STATUS] (0) == 200",
+                "success": false
+              }
+            ],
+            "success": false,
+            "timestamp": "2027-01-01T11:50:08.247861805Z"
+          }
+        ]
+      }
+    ],
+    "GET /metrics": "gatus_results_certificate_expiration_seconds{group=\"media\",key=\"media_photos\",name=\"photos\",type=\"HTTP\"} 43158.97353816\ngatus_results_endpoint_success{group=\"\",key=\"_shop\",name=\"shop\",type=\"HTTP\"} 0\ngatus_results_endpoint_success{group=\"media\",key=\"media_photos\",name=\"photos\",type=\"HTTP\"} 1\ngatus_results_endpoint_success{group=\"other\",key=\"other_photos\",name=\"photos\",type=\"HTTP\"} 1\ngatus_results_endpoint_success{group=\"tools\",key=\"tools_database\",name=\"database\",type=\"TCP\"} 1\ngatus_results_endpoint_success{group=\"tools\",key=\"tools_wiki\",name=\"wiki\",type=\"HTTP\"} 0\n"
+  }
+}

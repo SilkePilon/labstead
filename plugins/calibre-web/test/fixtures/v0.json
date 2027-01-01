@@ -1,0 +1,28 @@
+{
+  "about": "Calibre-Web, recorded 2027-01-01",
+  "calls": {
+    "GET /opds/stats": {
+      "authors": 2,
+      "books": 4,
+      "categories": 0,
+      "series": 0
+    },
+    "GET /login": "<html><head><title>Calibre-Web | Login</title></head><body><form method=\"POST\" role=\"form\"><input type=\"hidden\" name=\"csrf_token\" value=\"a&#34;b\"><input type=\"text\" id=\"username\" name=\"username\"><input type=\"password\" id=\"password\" name=\"password\"></form></body></html>",
+    "POST /login": "<html><head><title>Calibre-Web | Books</title></head><body></body></html>",
+    "GET /stats": "<table><tr><th>Python</th><td>3.12.3</td></tr><tr>\n          <th>Calibre Web</th>\n          <td>0.6.28 - c9b2e581bca0dc0825241fdfc46221fd941d9d35 - 2026-12-13T06:58:12+01:00</td>\n        </tr></table>",
+    "GET /ajax/emailstat": [
+      {
+        "error": null,
+        "is_cancellable": false,
+        "progress": "100 %",
+        "runtime": " 0s",
+        "starttime": "1/1/27, 11:56\u202fAM",
+        "stat": 3,
+        "status": "Finished",
+        "taskMessage": "Upload: File <a href=\"/book/4\">Test book</a> uploaded",
+        "task_id": "31dbf951-5ad7-4869-b7ca-b376292b820e",
+        "user": "alex"
+      }
+    ]
+  }
+}

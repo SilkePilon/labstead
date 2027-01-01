@@ -1,0 +1,29 @@
+name: Plex
+what: Films, series and music on every screen, with a Plex account
+group: Media
+link: https://www.plex.tv
+docs: [https://github.com/linuxserver/docker-plex]
+memory: 1 GB
+processors: [amd64, arm64]
+also: [docker.io/plexinc/pms-docker]
+services:
+  app:
+    use: linuxserver
+    image: lscr.io/linuxserver/plex:1.43.6
+    web: 32400
+    data: { config: { path: /config, size: 20 GB } }
+    folders: { movies: { path: /movies, readOnly: true }, series: { path: /tv, readOnly: true } }
+    devices: { gpu: /dev/dri }
+    variables: { VERSION: docker, PLEX_CLAIM: "{ask.claim}" }
+    health: { path: /identity }
+ask:
+  claim: { label: Claim code, type: secret, optional: true, what: From plex.tv/claim. It is valid for 4 minutes }
+folders:
+  movies: { label: Movie folder, like: movies }
+  series: { label: Series folder, like: series }
+devices:
+  gpu: { label: Video card, path: /dev/dri, optional: true, what: Converts video with the graphics of the machine. Needs Plex Pass }
+offers: [media-server, plex]
+notes:
+  - Without a claim code, the first setup only works from the same network
+  - The page is at /web

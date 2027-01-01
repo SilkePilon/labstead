@@ -1,0 +1,181 @@
+{
+  "info": "1.1.4",
+  "source": "https://github.com/github/rest-api-description",
+  "calls": {
+    "GET /user": {
+      "query": []
+    },
+    "GET /user/repos": {
+      "query": ["visibility", "affiliation", "type", "sort", "direction", "per_page", "page", "since", "before"]
+    },
+    "GET /repos/{owner}/{repo}": {
+      "query": []
+    },
+    "GET /repos/{owner}/{repo}/git/trees/{tree_sha}": {
+      "query": ["recursive"]
+    },
+    "GET /repos/{owner}/{repo}/contents/{path}": {
+      "query": ["ref"]
+    },
+    "GET /repos/{owner}/{repo}/commits": {
+      "query": ["sha", "path", "author", "committer", "since", "until", "per_page", "page"]
+    },
+    "GET /repos/{owner}/{repo}/commits/{ref}": {
+      "query": ["page", "per_page"]
+    },
+    "GET /repos/{owner}/{repo}/git/ref/{ref}": {
+      "query": []
+    },
+    "GET /repos/{owner}/{repo}/git/commits/{commit_sha}": {
+      "query": []
+    },
+    "POST /repos/{owner}/{repo}/git/trees": {
+      "query": [],
+      "body": {
+        "tree": [
+          {
+            "path": "string",
+            "mode": "string",
+            "type": "string",
+            "sha": "string",
+            "content": "string"
+          }
+        ],
+        "base_tree": "string"
+      },
+      "required": ["tree"]
+    },
+    "POST /repos/{owner}/{repo}/git/commits": {
+      "query": [],
+      "body": {
+        "message": "string",
+        "tree": "string",
+        "parents": ["string"],
+        "author": {
+          "name": "string",
+          "email": "string",
+          "date": "string"
+        },
+        "committer": {
+          "name": "string",
+          "email": "string",
+          "date": "string"
+        },
+        "signature": "string"
+      },
+      "required": ["message", "tree"]
+    },
+    "PATCH /repos/{owner}/{repo}/git/refs/{ref}": {
+      "query": [],
+      "body": {
+        "sha": "string",
+        "force": "boolean"
+      },
+      "required": ["sha"]
+    },
+    "POST /repos/{owner}/{repo}/git/refs": {
+      "query": [],
+      "body": {
+        "ref": "string",
+        "sha": "string"
+      },
+      "required": ["ref", "sha"]
+    },
+    "DELETE /repos/{owner}/{repo}/git/refs/{ref}": {
+      "query": []
+    },
+    "POST /repos/{owner}/{repo}/pulls": {
+      "query": [],
+      "body": {
+        "title": "string",
+        "head": "string",
+        "head_repo": "string",
+        "base": "string",
+        "body": "string",
+        "maintainer_can_modify": "boolean",
+        "draft": "boolean",
+        "issue": "integer"
+      },
+      "required": ["head", "base"]
+    },
+    "GET /repos/{owner}/{repo}/pulls": {
+      "query": ["state", "head", "base", "sort", "direction", "per_page", "page"]
+    },
+    "GET /repos/{owner}/{repo}/pulls/{pull_number}": {
+      "query": []
+    },
+    "PATCH /repos/{owner}/{repo}/pulls/{pull_number}": {
+      "query": [],
+      "body": {
+        "title": "string",
+        "body": "string",
+        "state": "string",
+        "base": "string",
+        "maintainer_can_modify": "boolean"
+      },
+      "required": []
+    },
+    "PUT /repos/{owner}/{repo}/pulls/{pull_number}/merge": {
+      "query": [],
+      "body": {
+        "commit_title": "string",
+        "commit_message": "string",
+        "sha": "string",
+        "merge_method": "string"
+      },
+      "required": []
+    },
+    "GET /repos/{owner}/{repo}/commits/{ref}/check-runs": {
+      "query": ["check_name", "status", "filter", "per_page", "page", "app_id"]
+    },
+    "GET /repos/{owner}/{repo}/commits/{ref}/status": {
+      "query": ["per_page", "page"]
+    },
+    "GET /repos/{owner}/{repo}/actions/runs": {
+      "query": [
+        "actor",
+        "branch",
+        "event",
+        "status",
+        "per_page",
+        "page",
+        "created",
+        "exclude_pull_requests",
+        "check_suite_id",
+        "head_sha"
+      ]
+    },
+    "POST /repos/{owner}/{repo}/actions/runs/{run_id}/rerun": {
+      "query": [],
+      "body": {
+        "enable_debug_logging": "boolean"
+      },
+      "required": []
+    },
+    "POST /repos/{owner}/{repo}/actions/runs/{run_id}/rerun-failed-jobs": {
+      "query": [],
+      "body": {
+        "enable_debug_logging": "boolean"
+      },
+      "required": []
+    },
+    "POST /repos/{owner}/{repo}/actions/runs/{run_id}/cancel": {
+      "query": []
+    },
+    "GET /repos/{owner}/{repo}/releases": {
+      "query": ["per_page", "page"]
+    },
+    "PUT /repos/{owner}/{repo}/contents/{path}": {
+      "query": [],
+      "body": {
+        "message": "string",
+        "content": "string",
+        "sha": "string",
+        "branch": "string",
+        "committer": "object",
+        "author": "object"
+      },
+      "required": ["message", "content"]
+    }
+  }
+}

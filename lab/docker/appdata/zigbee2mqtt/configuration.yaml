@@ -1,0 +1,14 @@
+version: 5
+homeassistant:
+  enabled: true
+frontend:
+  enabled: true
+  port: 8080
+mqtt:
+  base_topic: zigbee2mqtt
+  server: mqtt://10.77.0.10:1883
+  user: alex
+  password: "@MQTT_PASSWORD@"
+serial:
+  port: /dev/ttyACM0
+  adapter: ember

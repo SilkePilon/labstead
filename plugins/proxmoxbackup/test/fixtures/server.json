@@ -1,0 +1,103 @@
+{
+  "about": "Proxmox Backup Server, recorded 2027-01-01",
+  "calls": {
+    "GET /api2/json/version": {
+      "data": {
+        "release": "16",
+        "repoid": "3658e48486c8f1d3a811c8c7b14f3815714758b9",
+        "version": "4.2"
+      }
+    },
+    "GET /api2/json/nodes/localhost/status": {
+      "data": {
+        "boot-info": {
+          "mode": "legacy-bios",
+          "secureboot": false
+        },
+        "cpu": 0.125,
+        "cpuinfo": {
+          "cpus": 4,
+          "model": "Intel(R) N100",
+          "sockets": 1
+        },
+        "current-kernel": {
+          "machine": "x86_64",
+          "release": "7.0.14-37-pve",
+          "sysname": "Linux",
+          "version": "#1 SMP"
+        },
+        "kversion": "Linux 7.0.14-37-pve",
+        "loadavg": [
+          0.1,
+          0.2,
+          0.1
+        ],
+        "memory": {
+          "free": 6000000000,
+          "total": 8000000000,
+          "used": 2000000000
+        },
+        "root": {
+          "avail": 80000000000,
+          "total": 100000000000,
+          "used": 20000000000
+        },
+        "swap": {
+          "free": 0,
+          "total": 0,
+          "used": 0
+        },
+        "uptime": 86400,
+        "wait": 0.00625
+      }
+    },
+    "GET /api2/json/status/datastore-usage": {
+      "data": [
+        {
+          "avail": 1500000000000,
+          "backend-type": "filesystem",
+          "gc-status": {
+            "disk-bytes": 0,
+            "disk-chunks": 0,
+            "index-data-bytes": 0,
+            "index-file-count": 0,
+            "pending-bytes": 0,
+            "pending-chunks": 0,
+            "removed-bad": 0,
+            "removed-bytes": 0,
+            "removed-chunks": 0,
+            "still-bad": 0,
+            "upid": null
+          },
+          "history-delta": 1800,
+          "history-start": 1796187600,
+          "mount-status": "nonremovable",
+          "store": "main",
+          "total": 2000000000000,
+          "used": 500000000000
+        },
+        {
+          "store": "offsite",
+          "error": "datastore is not mounted"
+        }
+      ]
+    },
+    "GET /api2/json/admin/datastore/main/rrd": {
+      "data": [
+        {
+          "time": 1798770000,
+          "used": 400000000000.0,
+          "total": 2000000000000.0
+        },
+        {
+          "time": 1798770060
+        },
+        {
+          "time": 1798770120,
+          "used": 500000000000.0,
+          "total": 2000000000000.0
+        }
+      ]
+    }
+  }
+}

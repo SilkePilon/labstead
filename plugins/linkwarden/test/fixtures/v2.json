@@ -1,0 +1,65 @@
+{
+  "about": "Linkwarden, recorded 2027-01-01",
+  "calls": {
+    "GET /api/v1/config": {
+      "response": {
+        "DISABLE_REGISTRATION": null,
+        "ADMIN": null,
+        "RSS_POLLING_INTERVAL_MINUTES": null,
+        "EMAIL_PROVIDER": null,
+        "MAX_FILE_BUFFER": null,
+        "USER_CONTENT_DOMAIN": null,
+        "AI_ENABLED": null,
+        "INSTANCE_VERSION": "v2.18.0",
+        "STRIPE_ENABLED": null,
+        "STRIPE_BILLING_PORTAL_URL": null,
+        "TRIAL_PERIOD_DAYS": null,
+        "REQUIRE_CC": null,
+        "DEMO": null,
+        "DEMO_USERNAME": null,
+        "DEMO_PASSWORD": null,
+        "GOOGLE_ENABLED": null,
+        "POSTHOG_KEY": null,
+        "POSTHOG_HOST": null
+      }
+    },
+    "GET /api/v1/collections": {
+      "response": [
+        {
+          "id": 1,
+          "name": "Unorganized",
+          "description": "",
+          "icon": null,
+          "iconWeight": null,
+          "color": "#0ea5e9",
+          "parentId": null,
+          "isPublic": false,
+          "ownerId": 1,
+          "createdById": 1,
+          "createdAt": "2027-01-01T11:55:05.541Z",
+          "updatedAt": "2027-01-01T11:55:05.541Z",
+          "parent": null,
+          "members": [],
+          "_count": {
+            "links": 3
+          }
+        }
+      ]
+    },
+    "GET /api/v1/worker": {
+      "data": {
+        "link": {
+          "pending": 0,
+          "done": 0,
+          "failed": 3
+        },
+        "search": {
+          "pending": 3,
+          "done": 0
+        }
+      },
+      "success": true,
+      "message": "Worker stats fetched successfully."
+    }
+  }
+}

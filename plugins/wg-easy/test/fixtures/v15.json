@@ -1,0 +1,121 @@
+{
+  "about": "wg-easy, recorded 2027-01-01",
+  "calls": {
+    "GET /api/session": {
+      "$status": 401,
+      "$headers": {
+        "content-type": "application/json"
+      },
+      "$body": {
+        "error": true,
+        "url": "http://service.example:51821/api/session",
+        "statusCode": 401,
+        "statusMessage": "Not authenticated",
+        "message": "Not authenticated"
+      }
+    },
+    "GET /api/client": [
+      {
+        "id": 2,
+        "userId": 1,
+        "interfaceId": "wg0",
+        "name": "laptop",
+        "ipv4Address": "192.0.2.1",
+        "ipv6Address": "2001:db8::1",
+        "preUp": "",
+        "postUp": "",
+        "preDown": "",
+        "postDown": "",
+        "publicKey": "ttCC2JjSpjdbJXTYzAd+pwRPUAkKEoghX0BdVVfmXW4=",
+        "expiresAt": null,
+        "allowedIps": null,
+        "serverAllowedIps": [],
+        "firewallIps": null,
+        "persistentKeepalive": 0,
+        "mtu": 1420,
+        "jC": 7,
+        "jMin": 10,
+        "jMax": 1000,
+        "i1": null,
+        "i2": null,
+        "i3": null,
+        "i4": null,
+        "i5": null,
+        "contentPaddingAddition": null,
+        "rekeyAfterTime": null,
+        "rekeyTimeout": null,
+        "rejectAfterTime": null,
+        "keepaliveTimeout": null,
+        "maxHandshakeAttempts": null,
+        "disableCookies": null,
+        "dns": null,
+        "serverEndpoint": null,
+        "enabled": true,
+        "createdAt": "2027-01-01T07:29:34.000Z",
+        "updatedAt": "2027-01-01T07:29:34.000Z",
+        "oneTimeLink": null,
+        "latestHandshakeAt": null,
+        "endpoint": null,
+        "transferRx": 0,
+        "transferTx": 0
+      },
+      {
+        "id": 1,
+        "userId": 1,
+        "interfaceId": "wg0",
+        "name": "sams-phone",
+        "ipv4Address": "192.0.2.2",
+        "ipv6Address": "2001:db8::2",
+        "preUp": "",
+        "postUp": "",
+        "preDown": "",
+        "postDown": "",
+        "publicKey": "Q/UuxfZkFZ3aBZ77qZaXAs09YHez23tpcg3r9IVLXW8=",
+        "expiresAt": null,
+        "allowedIps": null,
+        "serverAllowedIps": [],
+        "firewallIps": null,
+        "persistentKeepalive": 0,
+        "mtu": 1420,
+        "jC": 7,
+        "jMin": 10,
+        "jMax": 1000,
+        "i1": null,
+        "i2": null,
+        "i3": null,
+        "i4": null,
+        "i5": null,
+        "contentPaddingAddition": null,
+        "rekeyAfterTime": null,
+        "rekeyTimeout": null,
+        "rejectAfterTime": null,
+        "keepaliveTimeout": null,
+        "maxHandshakeAttempts": null,
+        "disableCookies": null,
+        "dns": null,
+        "serverEndpoint": null,
+        "enabled": true,
+        "createdAt": "2027-01-01T07:29:33.000Z",
+        "updatedAt": "2027-01-01T07:29:33.000Z",
+        "oneTimeLink": null,
+        "latestHandshakeAt": "2027-01-01T07:30:46.000Z",
+        "endpoint": "192.0.2.3:50946",
+        "transferRx": 308,
+        "transferTx": 220
+      }
+    ],
+    "GET /api/information": {
+      "$status": 500,
+      "$headers": {
+        "content-type": "application/json"
+      },
+      "$body": {
+        "error": true,
+        "url": "http://service.example:51821/api/information",
+        "statusCode": 500,
+        "statusMessage": "Failed to fetch latest release",
+        "message": "Failed to fetch latest release"
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+name: Immich
+what: Photos and videos from phones, with search and albums
+group: Media
+link: https://immich.app
+docs: [https://docs.immich.app/install/docker-compose]
+memory: 6 GB
+processors: [amd64, arm64]
+services:
+  app:
+    image: ghcr.io/immich-app/immich-server:v4.0.1
+    web: 2283
+    folders: { photos: /data }
+    variables:
+      TZ: "{zone}"
+      DB_HOSTNAME: database
+      DB_USERNAME: app
+      DB_DATABASE_NAME: app
+      DB_PASSWORD: "{secret.database}"
+      REDIS_HOSTNAME: cache
+      IMMICH_MACHINE_LEARNING_URL: http://learning:3003
+    health: { path: /api/server/ping }
+    needs: [database, cache]
+  learning:
+    image: ghcr.io/immich-app/immich-machine-learning:v4.0.1
+    inner: [3003]
+    data: { models: { path: /cache, size: 10 GB } }
+  cache: { use: valkey }
+  database:
+    use: postgres
+    image: ghcr.io/immich-app/postgres:19-vectorchord1.5.0
+    data: { data: /var/lib/postgresql/data }
+    variables: { POSTGRES_INITDB_ARGS: --data-checksums }
+    sharedMemory: 128 MB
+secrets: { database: {} }
+folders:
+  photos: { label: Photo folder, like: photos, what: Immich keeps all photos and videos in this folder }
+notes:
+  - The first person who opens the page makes the administrator account

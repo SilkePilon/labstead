@@ -1,0 +1,2572 @@
+{
+ "about": "Scrutiny, recorded 2027-01-01",
+ "calls": {
+  "GET /api/summary": {
+   "$list": [
+    {
+     "data": {
+      "summary": {
+       "25b69313-beae-5849-8af4-bf6986ab425c": {
+        "device": {
+         "archived": false,
+         "CreatedAt": "2027-01-01T11:35:29.01858892Z",
+         "UpdatedAt": "2027-01-01T11:35:29.37491513Z",
+         "DeletedAt": null,
+         "wwn": "2o4380493101545155",
+         "device_name": "sda",
+         "device_uuid": "",
+         "device_serial_id": "",
+         "device_label": "",
+         "manufacturer": "",
+         "model_name": "Seagate IronWolf 8TB",
+         "interface_type": "",
+         "interface_speed": "",
+         "serial_number": "BA-AEE-1066",
+         "firmware": "81.00A81",
+         "rotational_speed": 7200,
+         "capacity": 8001563222016,
+         "form_factor": "",
+         "smart_support": false,
+         "device_protocol": "ATA",
+         "device_type": "sat",
+         "label": "Bay 1",
+         "host_id": "lax",
+         "friendly_name": "",
+         "device_status": 0,
+         "scrutiny_uuid": "89b59730-adfc-0133-0cb4-af9771ab017b"
+        },
+        "smart": {
+         "collector_date": "2027-01-01T11:34:29Z",
+         "temp": 32,
+         "power_on_hours": 1730
+        }
+       },
+       "49b5bf2e-31a4-54a1-9aac-5046fe335370": {
+        "device": {
+         "archived": false,
+         "CreatedAt": "2027-01-01T11:35:29.124799553Z",
+         "UpdatedAt": "2027-01-01T11:35:31.022541888Z",
+         "DeletedAt": null,
+         "wwn": "",
+         "device_name": "nvme1",
+         "device_uuid": "",
+         "device_serial_id": "",
+         "device_label": "",
+         "manufacturer": "",
+         "model_name": "Old NVMe 256GB",
+         "interface_type": "",
+         "interface_speed": "",
+         "serial_number": "CF-ACAB-0925",
+         "firmware": "2B2QEXE7",
+         "rotational_speed": 0,
+         "capacity": 256060514304,
+         "form_factor": "",
+         "smart_support": false,
+         "device_protocol": "NVMe",
+         "device_type": "nvme",
+         "label": "",
+         "host_id": "ykwn",
+         "friendly_name": "",
+         "device_status": 2,
+         "scrutiny_uuid": "31d6cb9c-28c5-61c4-1cec-4335cd005358"
+        },
+        "smart": {
+         "collector_date": "2027-01-01T11:34:30Z",
+         "temp": 35,
+         "power_on_hours": 12798
+        }
+       },
+       "6ef5d3fe-277a-53a2-9334-44f2516fac74": {
+        "device": {
+         "archived": false,
+         "CreatedAt": "2027-01-01T11:35:29.045885152Z",
+         "UpdatedAt": "2027-01-01T11:35:29.495967455Z",
+         "DeletedAt": null,
+         "wwn": "5h7616890294132682",
+         "device_name": "sdb",
+         "device_uuid": "",
+         "device_serial_id": "",
+         "device_label": "",
+         "manufacturer": "",
+         "model_name": "Samsung SSD 860 EVO 500GB",
+         "interface_type": "",
+         "interface_speed": "",
+         "serial_number": "BD-CEF-0280",
+         "firmware": "DXT06B0Q",
+         "rotational_speed": 0,
+         "capacity": 500107862016,
+         "form_factor": "",
+         "smart_support": false,
+         "device_protocol": "ATA",
+         "device_type": "sat",
+         "label": "",
+         "host_id": "lax",
+         "friendly_name": "",
+         "device_status": 2,
+         "scrutiny_uuid": "9bc8c1ae-191b-12c7-3359-11c6640add20"
+        },
+        "smart": {
+         "collector_date": "2027-01-01T11:34:29Z",
+         "temp": 33,
+         "power_on_hours": 19497
+        }
+       },
+       "b80bbd8e-7382-5144-80dd-6bba453a5c9d": {
+        "device": {
+         "archived": false,
+         "CreatedAt": "2027-01-01T11:35:29.177872256Z",
+         "UpdatedAt": "2027-01-01T11:35:29.177872256Z",
+         "DeletedAt": null,
+         "wwn": "9h4608299509998991",
+         "device_name": "sde",
+         "device_uuid": "",
+         "device_serial_id": "",
+         "device_label": "",
+         "manufacturer": "",
+         "model_name": "New disk",
+         "interface_type": "",
+         "interface_speed": "",
+         "serial_number": "FC-DED-7470",
+         "firmware": "",
+         "rotational_speed": 7200,
+         "capacity": 2000398934016,
+         "form_factor": "",
+         "smart_support": false,
+         "device_protocol": "ATA",
+         "device_type": "sat",
+         "label": "",
+         "host_id": "lax",
+         "friendly_name": "",
+         "device_status": 0,
+         "scrutiny_uuid": "f51fce3d-4778-5208-97bc-9cea582d3d3b"
+        }
+       },
+       "d42c5a7c-08ab-5028-bbd2-8350e05902ee": {
+        "device": {
+         "archived": false,
+         "CreatedAt": "2027-01-01T11:35:29.097984889Z",
+         "UpdatedAt": "2027-01-01T11:35:30.851316428Z",
+         "DeletedAt": null,
+         "wwn": "",
+         "device_name": "nvme0",
+         "device_uuid": "",
+         "device_serial_id": "",
+         "device_label": "",
+         "manufacturer": "",
+         "model_name": "Samsung SSD 990 PRO 1TB",
+         "interface_type": "",
+         "interface_speed": "",
+         "serial_number": "ED-DACA-7304",
+         "firmware": "002C",
+         "rotational_speed": 0,
+         "capacity": 1000204886016,
+         "form_factor": "",
+         "smart_support": false,
+         "device_protocol": "NVMe",
+         "device_type": "nvme",
+         "label": "",
+         "host_id": "ykwn",
+         "friendly_name": "",
+         "device_status": 0,
+         "scrutiny_uuid": "d65c4f7a-65fb-0768-dfb5-7567a93878fe"
+        },
+        "smart": {
+         "collector_date": "2027-01-01T11:34:30Z",
+         "temp": 36,
+         "power_on_hours": 2401
+        }
+       },
+       "e8ed13d4-e853-5d1d-acf7-09206a4e22e2": {
+        "device": {
+         "archived": false,
+         "CreatedAt": "2027-01-01T11:35:29.151049148Z",
+         "UpdatedAt": "2027-01-01T11:35:31.212426745Z",
+         "DeletedAt": null,
+         "wwn": "1y9504280437448010",
+         "device_name": "sdd",
+         "device_uuid": "",
+         "device_serial_id": "",
+         "device_label": "",
+         "manufacturer": "",
+         "model_name": "Seagate Exos SAS",
+         "interface_type": "",
+         "interface_speed": "",
+         "serial_number": "CD-EAA-5528",
+         "firmware": "",
+         "rotational_speed": 7200,
+         "capacity": 4000787030016,
+         "form_factor": "",
+         "smart_support": false,
+         "device_protocol": "SCSI",
+         "device_type": "sat",
+         "label": "",
+         "host_id": "lax",
+         "friendly_name": "",
+         "device_status": 2,
+         "scrutiny_uuid": "e5ff04e2-f945-7d5c-ada3-69234b5d27b5"
+        },
+        "smart": {
+         "collector_date": "2027-01-01T11:34:31Z",
+         "temp": 34,
+         "power_on_hours": 43549
+        }
+       },
+       "e9d2d97c-ad55-58ce-906f-a31a8b341651": {
+        "device": {
+         "archived": false,
+         "CreatedAt": "2027-01-01T11:35:29.071895769Z",
+         "UpdatedAt": "2027-01-01T11:35:30.744677202Z",
+         "DeletedAt": null,
+         "wwn": "1v3262527040270078",
+         "device_name": "sdc",
+         "device_uuid": "",
+         "device_serial_id": "",
+         "device_label": "",
+         "manufacturer": "",
+         "model_name": "WD Red 4TB",
+         "interface_type": "",
+         "interface_speed": "",
+         "serial_number": "CA-EFE-9115",
+         "firmware": "MS1OA650",
+         "rotational_speed": 5400,
+         "capacity": 4000787030016,
+         "form_factor": "",
+         "smart_support": false,
+         "device_protocol": "ATA",
+         "device_type": "sat",
+         "label": "",
+         "host_id": "lax",
+         "friendly_name": "",
+         "device_status": 3,
+         "scrutiny_uuid": "b9e0e22a-ad34-62de-160d-d33f8a913182"
+        },
+        "smart": {
+         "collector_date": "2027-01-01T11:34:30Z",
+         "temp": 25,
+         "power_on_hours": 65592
+        }
+       }
+      }
+     },
+     "success": true
+    },
+    {
+     "data": {
+      "summary": {
+       "25b69313-beae-5849-8af4-bf6986ab425c": {
+        "device": {
+         "archived": false,
+         "CreatedAt": "2027-01-01T11:35:29.01858892Z",
+         "UpdatedAt": "2027-01-01T11:35:29.37491513Z",
+         "DeletedAt": null,
+         "wwn": "2o4380493101545155",
+         "device_name": "sda",
+         "device_uuid": "",
+         "device_serial_id": "",
+         "device_label": "",
+         "manufacturer": "",
+         "model_name": "Seagate IronWolf 8TB",
+         "interface_type": "",
+         "interface_speed": "",
+         "serial_number": "BA-AEE-1066",
+         "firmware": "81.00A81",
+         "rotational_speed": 7200,
+         "capacity": 8001563222016,
+         "form_factor": "",
+         "smart_support": false,
+         "device_protocol": "ATA",
+         "device_type": "sat",
+         "label": "Bay 1",
+         "host_id": "lax",
+         "friendly_name": "",
+         "device_status": 0,
+         "scrutiny_uuid": "89b59730-adfc-0133-0cb4-af9771ab017b"
+        },
+        "smart": {
+         "collector_date": "2027-01-01T11:34:29Z",
+         "temp": 32,
+         "power_on_hours": 1730
+        }
+       },
+       "49b5bf2e-31a4-54a1-9aac-5046fe335370": {
+        "device": {
+         "archived": false,
+         "CreatedAt": "2027-01-01T11:35:29.124799553Z",
+         "UpdatedAt": "2027-01-01T11:35:31.022541888Z",
+         "DeletedAt": null,
+         "wwn": "",
+         "device_name": "nvme1",
+         "device_uuid": "",
+         "device_serial_id": "",
+         "device_label": "",
+         "manufacturer": "",
+         "model_name": "Old NVMe 256GB",
+         "interface_type": "",
+         "interface_speed": "",
+         "serial_number": "CF-ACAB-0925",
+         "firmware": "2B2QEXE7",
+         "rotational_speed": 0,
+         "capacity": 256060514304,
+         "form_factor": "",
+         "smart_support": false,
+         "device_protocol": "NVMe",
+         "device_type": "nvme",
+         "label": "",
+         "host_id": "ykwn",
+         "friendly_name": "",
+         "device_status": 2,
+         "scrutiny_uuid": "31d6cb9c-28c5-61c4-1cec-4335cd005358"
+        },
+        "smart": {
+         "collector_date": "2027-01-01T11:34:30Z",
+         "temp": 35,
+         "power_on_hours": 12798
+        }
+       },
+       "6ef5d3fe-277a-53a2-9334-44f2516fac74": {
+        "device": {
+         "archived": false,
+         "CreatedAt": "2027-01-01T11:35:29.045885152Z",
+         "UpdatedAt": "2027-01-01T11:35:29.495967455Z",
+         "DeletedAt": null,
+         "wwn": "5h7616890294132682",
+         "device_name": "sdb",
+         "device_uuid": "",
+         "device_serial_id": "",
+         "device_label": "",
+         "manufacturer": "",
+         "model_name": "Samsung SSD 860 EVO 500GB",
+         "interface_type": "",
+         "interface_speed": "",
+         "serial_number": "BD-CEF-0280",
+         "firmware": "DXT06B0Q",
+         "rotational_speed": 0,
+         "capacity": 500107862016,
+         "form_factor": "",
+         "smart_support": false,
+         "device_protocol": "ATA",
+         "device_type": "sat",
+         "label": "",
+         "host_id": "lax",
+         "friendly_name": "",
+         "device_status": 2,
+         "scrutiny_uuid": "9bc8c1ae-191b-12c7-3359-11c6640add20"
+        },
+        "smart": {
+         "collector_date": "2027-01-01T11:34:29Z",
+         "temp": 33,
+         "power_on_hours": 19497
+        }
+       },
+       "b80bbd8e-7382-5144-80dd-6bba453a5c9d": {
+        "device": {
+         "archived": false,
+         "CreatedAt": "2027-01-01T11:35:29.177872256Z",
+         "UpdatedAt": "2027-01-01T11:35:29.177872256Z",
+         "DeletedAt": null,
+         "wwn": "9h4608299509998991",
+         "device_name": "sde",
+         "device_uuid": "",
+         "device_serial_id": "",
+         "device_label": "",
+         "manufacturer": "",
+         "model_name": "New disk",
+         "interface_type": "",
+         "interface_speed": "",
+         "serial_number": "FC-DED-7470",
+         "firmware": "",
+         "rotational_speed": 7200,
+         "capacity": 2000398934016,
+         "form_factor": "",
+         "smart_support": false,
+         "device_protocol": "ATA",
+         "device_type": "sat",
+         "label": "",
+         "host_id": "lax",
+         "friendly_name": "",
+         "device_status": 0,
+         "scrutiny_uuid": "f51fce3d-4778-5208-97bc-9cea582d3d3b"
+        }
+       },
+       "d42c5a7c-08ab-5028-bbd2-8350e05902ee": {
+        "device": {
+         "archived": false,
+         "CreatedAt": "2027-01-01T11:35:29.097984889Z",
+         "UpdatedAt": "2027-01-01T11:35:30.851316428Z",
+         "DeletedAt": null,
+         "wwn": "",
+         "device_name": "nvme0",
+         "device_uuid": "",
+         "device_serial_id": "",
+         "device_label": "",
+         "manufacturer": "",
+         "model_name": "Samsung SSD 990 PRO 1TB",
+         "interface_type": "",
+         "interface_speed": "",
+         "serial_number": "ED-DACA-7304",
+         "firmware": "002C",
+         "rotational_speed": 0,
+         "capacity": 1000204886016,
+         "form_factor": "",
+         "smart_support": false,
+         "device_protocol": "NVMe",
+         "device_type": "nvme",
+         "label": "",
+         "host_id": "ykwn",
+         "friendly_name": "",
+         "device_status": 0,
+         "scrutiny_uuid": "d65c4f7a-65fb-0768-dfb5-7567a93878fe"
+        },
+        "smart": {
+         "collector_date": "2027-01-01T11:34:30Z",
+         "temp": 36,
+         "power_on_hours": 2401
+        }
+       },
+       "e8ed13d4-e853-5d1d-acf7-09206a4e22e2": {
+        "device": {
+         "archived": false,
+         "CreatedAt": "2027-01-01T11:35:29.151049148Z",
+         "UpdatedAt": "2027-01-01T11:35:31.212426745Z",
+         "DeletedAt": null,
+         "wwn": "1y9504280437448010",
+         "device_name": "sdd",
+         "device_uuid": "",
+         "device_serial_id": "",
+         "device_label": "",
+         "manufacturer": "",
+         "model_name": "Seagate Exos SAS",
+         "interface_type": "",
+         "interface_speed": "",
+         "serial_number": "CD-EAA-5528",
+         "firmware": "",
+         "rotational_speed": 7200,
+         "capacity": 4000787030016,
+         "form_factor": "",
+         "smart_support": false,
+         "device_protocol": "SCSI",
+         "device_type": "sat",
+         "label": "",
+         "host_id": "lax",
+         "friendly_name": "",
+         "device_status": 2,
+         "scrutiny_uuid": "e5ff04e2-f945-7d5c-ada3-69234b5d27b5"
+        },
+        "smart": {
+         "collector_date": "2027-01-01T11:34:31Z",
+         "temp": 34,
+         "power_on_hours": 43549
+        }
+       },
+       "e9d2d97c-ad55-58ce-906f-a31a8b341651": {
+        "device": {
+         "archived": false,
+         "CreatedAt": "2027-01-01T11:35:29.071895769Z",
+         "UpdatedAt": "2027-01-01T11:35:30.744677202Z",
+         "DeletedAt": null,
+         "wwn": "1v3262527040270078",
+         "device_name": "sdc",
+         "device_uuid": "",
+         "device_serial_id": "",
+         "device_label": "",
+         "manufacturer": "",
+         "model_name": "WD Red 4TB",
+         "interface_type": "",
+         "interface_speed": "",
+         "serial_number": "CA-EFE-9115",
+         "firmware": "MS1OA650",
+         "rotational_speed": 5400,
+         "capacity": 4000787030016,
+         "form_factor": "",
+         "smart_support": false,
+         "device_protocol": "ATA",
+         "device_type": "sat",
+         "label": "",
+         "host_id": "lax",
+         "friendly_name": "",
+         "device_status": 3,
+         "scrutiny_uuid": "b9e0e22a-ad34-62de-160d-d33f8a913182"
+        },
+        "smart": {
+         "collector_date": "2027-01-01T11:34:30Z",
+         "temp": 25,
+         "power_on_hours": 65592
+        }
+       }
+      }
+     },
+     "success": true
+    }
+   ]
+  },
+  "GET /api/version": "<!DOCTYPE html><html lang=\"en\"><head>\n        <meta charset=\"utf-8\">\n        <title>scrutiny</title>\n\n        <script>\n            document.write(`<base href=\"${window.location.pathname.split('/web').slice(0, 1)[0]}/web/\"/>`);\n        </script>\n\n        <meta name=\"viewport\" content=\"width=device-width, height=device-height, initial-scale=1.0, minimum-scale=1.0\">\n\n        <!-- Favicon -->\n        <link rel=\"apple-touch-icon\" sizes=\"57x57\" href=\"apple-icon-57x57.png\">\n        <link rel=\"apple-touch-icon\" sizes=\"60x60\" href=\"apple-icon-60x60.png\">\n        <link rel=\"apple-touch-icon\" sizes=\"72x72\" href=\"apple-icon-72x72.png\">\n        <link rel=\"apple-touch-icon\" sizes=\"76x76\" href=\"apple-icon-76x76.png\">\n        <link rel=\"apple-touch-icon\" sizes=\"114x114\" href=\"apple-icon-114x114.png\">\n        <link rel=\"apple-touch-icon\" sizes=\"120x120\" href=\"apple-icon-120x120.png\">\n        <link rel=\"apple-touch-icon\" sizes=\"144x144\" href=\"apple-icon-144x144.png\">\n        <link rel=\"apple-touch-icon\" sizes=\"152x152\" href=\"apple-icon-152x152.png\">\n        <link rel=\"apple-touch-icon\" sizes=\"180x180\" href=\"apple-icon-180x180.png\">\n        <link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"android-icon-192x192.png\">\n        <link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"favicon-32x32.png\">\n        <link rel=\"icon\" type=\"image/png\" sizes=\"96x96\" href=\"favicon-96x96.png\">\n        <link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"favicon-16x16.png\">\n        <link rel=\"manifest\" href=\"./manifest.json\" crossorigin=\"use-credentials\">\n        <meta name=\"msapplication-TileColor\" content=\"#ffffff\">\n        <meta name=\"msapplication-TileImage\" content=\"ms-icon-144x144.png\">\n        <meta name=\"theme-color\" content=\"#ffffff\">\n\n\n        <!-- Fonts -->\n        <link href=\"assets/fonts/roboto/roboto.css\" rel=\"stylesheet\" media=\"print\" onload=\"this.media='all'\"><noscript><link rel=\"stylesheet\" href=\"assets/fonts/roboto/roboto.css\"></noscript>\n\n        <link href=\"assets/fonts/ibm-plex-mono/ibm-plex-mono.css\" rel=\"stylesheet\" media=\"print\" onload=\"this.media='all'\"><noscript><link rel=\"stylesheet\" href=\"assets/fonts/ibm-plex-mono/ibm-plex-mono.css\"></noscript>\n\n        <link href=\"assets/fonts/inter/inter.css\" rel=\"stylesheet\" media=\"print\" onload=\"this.media='all'\"><noscript><link rel=\"stylesheet\" href=\"assets/fonts/inter/inter.css\"></noscript>\n\n        <!-- Icon Fonts -->\n        <link href=\"assets/fonts/material-icons/material-icons.css\" rel=\"stylesheet\" media=\"print\" onload=\"this.media='all'\"><noscript><link rel=\"stylesheet\" href=\"assets/fonts/material-icons/material-icons.css\"></noscript>\n\n        <!-- Splash screen styles -->\n        <style>\n            body treo-splash-screen {\n                display: flex;\n                flex-direction: column;\n                align-items: center;\n                justify-content: center;\n                position: fixed;\n                top: 0;\n                left: 0;\n                right: 0;\n                bottom: 0;\n                background-color: #1A202E;\n                color: #FBFDFE;\n                z-index: 999999;\n                pointer-events: none;\n                opacity: 1;\n                visibility: visible;\n                transition: opacity 400ms cubic-bezier(0.4, 0, 0.2, 1);\n            }\n\n            body treo-splash-screen img {\n                width: 120px;\n                max-width: 120px;\n            }\n\n            body treo-splash-screen .spinner {\n                display: flex;\n                align-items: center;\n                justify-content: space-between;\n                margin-top: 40px;\n                width: 56px;\n            }\n\n            body treo-splash-screen .spinner > div {\n                width: 12px;\n                height: 12px;\n                background-color: #F50057;\n                border-radius: 100%;\n                display: inline-block;\n                -webkit-animation: treo-bouncedelay 1s infinite ease-in-out both;\n                animation: treo-bouncedelay 1s infinite ease-in-out both;\n            }\n\n            body treo-splash-screen .spinner .bounce1 {\n                -webkit-animation-delay: -0.32s;\n                animation-delay: -0.32s;\n            }\n\n            body treo-splash-screen .spinner .bounce2 {\n                -webkit-animation-delay: -0.16s;\n                animation-delay: -0.16s;\n            }\n\n            @-webkit-keyframes treo-bouncedelay {\n                0%, 80%, 100% {\n                    -webkit-transform: scale(0)\n                }\n                40% {\n                    -webkit-transform: scale(1.0)\n                }\n            }\n\n            @keyframes treo-bouncedelay {\n                0%, 80%, 100% {\n                    -webkit-transform: scale(0);\n                    transform: scale(0);\n                }\n                40% {\n                    -webkit-transform: scale(1.0);\n                    transform: scale(1.0);\n                }\n            }\n\n            body:not(.treo-splash-screen-hidden) {\n                overflow: hidden;\n            }\n\n            body.treo-splash-screen-hidden treo-splash-screen {\n                visibility: hidden;\n                opacity: 0;\n            }\n        </style>\n\n    <style>@charset \"UTF-8\";html{line-height:1.15;-webkit-text-size-adjust:100%}body{margin:0}img{border-style:none}html{box-sizing:border-box;font-family:sans-serif}*,*:before,*:after{box-sizing:inherit}html{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,Noto Sans,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",Segoe UI Symbol,\"Noto Color Emoji\";line-height:1.5}*,*:before,*:after{border-width:0;border-style:solid}img{border-style:solid}img{display:block;vertical-align:middle}img{max-width:100%;height:auto}*{text-rendering:optimizeLegibility;-o-text-rendering:optimizeLegibility;-ms-text-rendering:optimizeLegibility;-moz-text-rendering:optimizeLegibility;-webkit-text-rendering:optimizeLegibility;-webkit-tap-highlight-color:transparent}*:focus{outline:none!important}html,body{display:flex;flex-direction:column;flex:1 1 auto;width:100%;min-height:100%;-webkit-font-smoothing:auto;-moz-osx-font-smoothing:auto}img{width:100%;vertical-align:top}html{font-size:16px}body{font-size:.875rem;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,Noto Sans,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",Segoe UI Symbol,\"Noto Color Emoji\"}.treo-theme-light{color:#27303f;background-color:#f1f5f9}.treo-theme-light *,.treo-theme-light *:before,.treo-theme-light *:after{border-color:#e2e8f0}</style><link rel=\"stylesheet\" href=\"styles.ebe2a559042b9da6.css\" media=\"print\" onload=\"this.media='all'\"><noscript><link rel=\"stylesheet\" href=\"styles.ebe2a559042b9da6.css\"></noscript></head>\n\n    <body class=\"treo-theme-light\">\n\n        <!-- Splash screen -->\n        <treo-splash-screen>\n            <img src=\"assets/images/logo/scrutiny-logo-white.svg\" alt=\"Scrutiny logo\">\n            <div class=\"spinner\">\n                <div class=\"bounce1\"></div>\n                <div class=\"bounce2\"></div>\n                <div class=\"bounce3\"></div>\n            </div>\n        </treo-splash-screen>\n\n        <!-- App root -->\n        <app-root></app-root>\n\n    <script src=\"runtime.b0b27b018bbb829f.js\" type=\"module\"></script><script src=\"polyfills.79a033ed2da1aef5.js\" type=\"module\"></script><script src=\"main.290fa02506d4f29b.js\" type=\"module\"></script>\n\n\n</body></html>",
+  "GET /api/settings": {
+   "settings": {
+    "theme": "system",
+    "layout": "material",
+    "dashboard_display": "name",
+    "dashboard_sort": "status",
+    "temperature_unit": "celsius",
+    "file_size_si_units": false,
+    "line_stroke": "smooth",
+    "dashboard_temperature_duration": "week",
+    "powered_on_hours_unit": "humanize",
+    "collector": {
+     "discard_sct_temp_history": false
+    },
+    "metrics": {
+     "notify_level": 2,
+     "status_filter_attributes": 0,
+     "status_threshold": 3,
+     "repeat_notifications": true
+    }
+   },
+   "success": true
+  },
+  "GET /api/device/25b69313-beae-5849-8af4-bf6986ab425c/details?duration_key=week": {
+   "data": {
+    "device": {
+     "archived": false,
+     "CreatedAt": "2027-01-01T11:35:29.01858892Z",
+     "UpdatedAt": "2027-01-01T11:35:29.37491513Z",
+     "DeletedAt": null,
+     "wwn": "2o4380493101545155",
+     "device_name": "sda",
+     "device_uuid": "",
+     "device_serial_id": "",
+     "device_label": "",
+     "manufacturer": "",
+     "model_name": "Seagate IronWolf 8TB",
+     "interface_type": "",
+     "interface_speed": "",
+     "serial_number": "BA-AEE-1066",
+     "firmware": "81.00A81",
+     "rotational_speed": 7200,
+     "capacity": 8001563222016,
+     "form_factor": "",
+     "smart_support": false,
+     "device_protocol": "ATA",
+     "device_type": "sat",
+     "label": "Bay 1",
+     "host_id": "lax",
+     "friendly_name": "",
+     "device_status": 0,
+     "scrutiny_uuid": "89b59730-adfc-0133-0cb4-af9771ab017b"
+    },
+    "smart_results": [
+     {
+      "date": "2027-01-01T11:36:58.825695423Z",
+      "device_wwn": "",
+      "scrutiny_uuid": "89b59730-adfc-0133-0cb4-af9771ab017b",
+      "device_protocol": "ATA",
+      "temp": 32,
+      "power_on_hours": 1730,
+      "power_cycle_count": 9,
+      "attrs": {
+       "1": {
+        "attribute_id": 1,
+        "value": 100,
+        "thresh": 1,
+        "worst": 100,
+        "raw_value": 0,
+        "raw_string": "0",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0
+       },
+       "2": {
+        "attribute_id": 2,
+        "value": 135,
+        "thresh": 54,
+        "worst": 135,
+        "raw_value": 108,
+        "raw_string": "108",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0
+       },
+       "3": {
+        "attribute_id": 3,
+        "value": 81,
+        "thresh": 1,
+        "worst": 81,
+        "raw_value": 30089675132,
+        "raw_string": "380 (Average 380)",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 2,
+        "status_reason": "Observed Failure Rate for Non-Critical Attribute is greater than 10%",
+        "failure_rate": 0.11452195377351217
+       },
+       "4": {
+        "attribute_id": 4,
+        "value": 100,
+        "thresh": 0,
+        "worst": 100,
+        "raw_value": 9,
+        "raw_string": "9",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0,
+        "failure_rate": 0.01989335424860646
+       },
+       "5": {
+        "attribute_id": 5,
+        "value": 100,
+        "thresh": 1,
+        "worst": 100,
+        "raw_value": 0,
+        "raw_string": "0",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0,
+        "failure_rate": 0.025169175350572493
+       },
+       "7": {
+        "attribute_id": 7,
+        "value": 100,
+        "thresh": 1,
+        "worst": 100,
+        "raw_value": 0,
+        "raw_string": "0",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0
+       },
+       "8": {
+        "attribute_id": 8,
+        "value": 133,
+        "thresh": 20,
+        "worst": 133,
+        "raw_value": 18,
+        "raw_string": "18",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0
+       },
+       "9": {
+        "attribute_id": 9,
+        "value": 100,
+        "thresh": 0,
+        "worst": 100,
+        "raw_value": 1730,
+        "raw_string": "1730",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0
+       },
+       "10": {
+        "attribute_id": 10,
+        "value": 100,
+        "thresh": 1,
+        "worst": 100,
+        "raw_value": 0,
+        "raw_string": "0",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0,
+        "failure_rate": 0.05459827163896099
+       },
+       "12": {
+        "attribute_id": 12,
+        "value": 100,
+        "thresh": 0,
+        "worst": 100,
+        "raw_value": 9,
+        "raw_string": "9",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0
+       },
+       "22": {
+        "attribute_id": 22,
+        "value": 100,
+        "thresh": 25,
+        "worst": 100,
+        "raw_value": 100,
+        "raw_string": "100",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0
+       },
+       "192": {
+        "attribute_id": 192,
+        "value": 100,
+        "thresh": 0,
+        "worst": 100,
+        "raw_value": 329,
+        "raw_string": "329",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0,
+        "failure_rate": 0.01634692899031039
+       },
+       "193": {
+        "attribute_id": 193,
+        "value": 100,
+        "thresh": 0,
+        "worst": 100,
+        "raw_value": 329,
+        "raw_string": "329",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0
+       },
+       "194": {
+        "attribute_id": 194,
+        "value": 51,
+        "thresh": 0,
+        "worst": 51,
+        "raw_value": 163210330144,
+        "raw_string": "32 (Min/Max 24/38)",
+        "when_failed": "",
+        "transformed_value": 32,
+        "status": 0
+       },
+       "196": {
+        "attribute_id": 196,
+        "value": 100,
+        "thresh": 0,
+        "worst": 100,
+        "raw_value": 0,
+        "raw_string": "0",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0,
+        "failure_rate": 0.007389855800729792
+       },
+       "197": {
+        "attribute_id": 197,
+        "value": 100,
+        "thresh": 0,
+        "worst": 100,
+        "raw_value": 0,
+        "raw_string": "0",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0,
+        "failure_rate": 0.025540791394761345
+       },
+       "198": {
+        "attribute_id": 198,
+        "value": 100,
+        "thresh": 0,
+        "worst": 100,
+        "raw_value": 0,
+        "raw_string": "0",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0,
+        "failure_rate": 0.028675322159886437
+       },
+       "199": {
+        "attribute_id": 199,
+        "value": 100,
+        "thresh": 0,
+        "worst": 100,
+        "raw_value": 0,
+        "raw_string": "0",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0,
+        "failure_rate": 0.04068379316116366
+       }
+      },
+      "Status": 0
+     }
+    ]
+   },
+   "metadata": {
+    "1": {
+     "display_name": "Alex"
+    },
+    "2": {
+     "display_name": "Sam"
+    },
+    "3": {
+     "display_name": "Robin"
+    },
+    "4": {
+     "display_name": "Kim"
+    },
+    "5": {
+     "display_name": "Charlie"
+    },
+    "6": {
+     "display_name": "Jamie"
+    },
+    "7": {
+     "display_name": "Morgan"
+    },
+    "8": {
+     "display_name": "Riley"
+    },
+    "9": {
+     "display_name": "Alex"
+    },
+    "10": {
+     "display_name": "Sam"
+    },
+    "11": {
+     "display_name": "Robin"
+    },
+    "12": {
+     "display_name": "Kim"
+    },
+    "13": {
+     "display_name": "Charlie"
+    },
+    "22": {
+     "display_name": "Jamie"
+    },
+    "170": {
+     "display_name": "Morgan"
+    },
+    "171": {
+     "display_name": "Riley"
+    },
+    "172": {
+     "display_name": "Alex"
+    },
+    "173": {
+     "display_name": "Sam"
+    },
+    "174": {
+     "display_name": "Robin"
+    },
+    "175": {
+     "display_name": "Kim"
+    },
+    "176": {
+     "display_name": "Charlie"
+    },
+    "177": {
+     "display_name": "Jamie"
+    },
+    "179": {
+     "display_name": "Morgan"
+    },
+    "180": {
+     "display_name": "Riley"
+    },
+    "181": {
+     "display_name": "Alex"
+    },
+    "182": {
+     "display_name": "Charlie"
+    },
+    "183": {
+     "display_name": "Sam"
+    },
+    "184": {
+     "display_name": "Robin"
+    },
+    "185": {
+     "display_name": "Kim"
+    },
+    "186": {
+     "display_name": "Charlie"
+    },
+    "187": {
+     "display_name": "Jamie"
+    },
+    "188": {
+     "display_name": "Morgan"
+    },
+    "189": {
+     "display_name": "Riley"
+    },
+    "190": {
+     "display_name": "Alex"
+    },
+    "191": {
+     "display_name": "Sam"
+    },
+    "192": {
+     "display_name": "Robin"
+    },
+    "193": {
+     "display_name": "Kim"
+    },
+    "194": {
+     "display_name": "Charlie"
+    },
+    "195": {
+     "display_name": "Jamie"
+    },
+    "196": {
+     "display_name": "Morgan"
+    },
+    "197": {
+     "display_name": "Riley"
+    },
+    "198": {
+     "display_name": "Alex"
+    },
+    "199": {
+     "display_name": "Sam"
+    },
+    "200": {
+     "display_name": "Robin"
+    },
+    "201": {
+     "display_name": "Charlie"
+    },
+    "202": {
+     "display_name": "Kim"
+    },
+    "203": {
+     "display_name": "Charlie"
+    },
+    "204": {
+     "display_name": "Jamie"
+    },
+    "205": {
+     "display_name": "Morgan"
+    },
+    "206": {
+     "display_name": "Riley"
+    },
+    "207": {
+     "display_name": "Alex"
+    },
+    "208": {
+     "display_name": "Sam"
+    },
+    "209": {
+     "display_name": "Robin"
+    },
+    "210": {
+     "display_name": "Kim"
+    },
+    "211": {
+     "display_name": "Kim"
+    },
+    "212": {
+     "display_name": "Charlie"
+    },
+    "220": {
+     "display_name": "Jamie"
+    },
+    "221": {
+     "display_name": "Morgan"
+    },
+    "222": {
+     "display_name": "Riley"
+    },
+    "223": {
+     "display_name": "Alex"
+    },
+    "224": {
+     "display_name": "Sam"
+    },
+    "225": {
+     "display_name": "Robin"
+    },
+    "226": {
+     "display_name": "Kim"
+    },
+    "227": {
+     "display_name": "Charlie"
+    },
+    "228": {
+     "display_name": "Jamie"
+    },
+    "230": {
+     "display_name": "Morgan"
+    },
+    "231": {
+     "display_name": "Riley"
+    },
+    "232": {
+     "display_name": "Alex"
+    },
+    "233": {
+     "display_name": "Sam"
+    },
+    "234": {
+     "display_name": "Robin"
+    },
+    "235": {
+     "display_name": "Kim"
+    },
+    "240": {
+     "display_name": "Charlie"
+    },
+    "241": {
+     "display_name": "Jamie"
+    },
+    "242": {
+     "display_name": "Morgan"
+    },
+    "243": {
+     "display_name": "Riley"
+    },
+    "244": {
+     "display_name": "Alex"
+    },
+    "249": {
+     "display_name": "Sam"
+    },
+    "250": {
+     "display_name": "Robin"
+    },
+    "251": {
+     "display_name": "Kim"
+    },
+    "252": {
+     "display_name": "Charlie"
+    },
+    "254": {
+     "display_name": "Jamie"
+    }
+   },
+   "success": true
+  },
+  "GET /api/device/49b5bf2e-31a4-54a1-9aac-5046fe335370/details?duration_key=week": {
+   "data": {
+    "device": {
+     "archived": false,
+     "CreatedAt": "2027-01-01T11:35:29.124799553Z",
+     "UpdatedAt": "2027-01-01T11:35:31.022541888Z",
+     "DeletedAt": null,
+     "wwn": "",
+     "device_name": "nvme1",
+     "device_uuid": "",
+     "device_serial_id": "",
+     "device_label": "",
+     "manufacturer": "",
+     "model_name": "Old NVMe 256GB",
+     "interface_type": "",
+     "interface_speed": "",
+     "serial_number": "CF-ACAB-0925",
+     "firmware": "2B2QEXE7",
+     "rotational_speed": 0,
+     "capacity": 256060514304,
+     "form_factor": "",
+     "smart_support": false,
+     "device_protocol": "NVMe",
+     "device_type": "nvme",
+     "label": "",
+     "host_id": "ykwn",
+     "friendly_name": "",
+     "device_status": 2,
+     "scrutiny_uuid": "31d6cb9c-28c5-61c4-1cec-4335cd005358"
+    },
+    "smart_results": [
+     {
+      "date": "2027-01-01T11:36:58.829923739Z",
+      "device_wwn": "",
+      "scrutiny_uuid": "31d6cb9c-28c5-61c4-1cec-4335cd005358",
+      "device_protocol": "NVMe",
+      "temp": 35,
+      "power_on_hours": 12798,
+      "power_cycle_count": 25,
+      "total_bytes_read": 8794518528000,
+      "total_bytes_written": 33588269056000,
+      "attrs": {
+       "available_spare": {
+        "attribute_id": "available_spare",
+        "value": 99,
+        "thresh": 10,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "controller_busy_time": {
+        "attribute_id": "controller_busy_time",
+        "value": 7601,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "critical_comp_time": {
+        "attribute_id": "critical_comp_time",
+        "value": 0,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "critical_warning": {
+        "attribute_id": "critical_warning",
+        "value": 0,
+        "thresh": 0,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "data_units_read": {
+        "attribute_id": "data_units_read",
+        "value": 17176794,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "data_units_written": {
+        "attribute_id": "data_units_written",
+        "value": 65602088,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "host_reads": {
+        "attribute_id": "host_reads",
+        "value": 118020838,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "host_writes": {
+        "attribute_id": "host_writes",
+        "value": 874050000,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "media_errors": {
+        "attribute_id": "media_errors",
+        "value": 7,
+        "thresh": 0,
+        "transformed_value": 0,
+        "status": 4,
+        "status_reason": "Attribute is failing recommended SMART threshold"
+       },
+       "num_err_log_entries": {
+        "attribute_id": "num_err_log_entries",
+        "value": 62,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "percentage_used": {
+        "attribute_id": "percentage_used",
+        "value": 3,
+        "thresh": 100,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "power_cycles": {
+        "attribute_id": "power_cycles",
+        "value": 25,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "power_on_hours": {
+        "attribute_id": "power_on_hours",
+        "value": 12798,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "temperature": {
+        "attribute_id": "temperature",
+        "value": 35,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "unsafe_shutdowns": {
+        "attribute_id": "unsafe_shutdowns",
+        "value": 10,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "warning_temp_time": {
+        "attribute_id": "warning_temp_time",
+        "value": 0,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       }
+      },
+      "Status": 0
+     }
+    ]
+   },
+   "metadata": {
+    "available_spare": {
+     "display_name": "Morgan"
+    },
+    "controller_busy_time": {
+     "display_name": "Riley"
+    },
+    "critical_comp_time": {
+     "display_name": "Alex"
+    },
+    "critical_warning": {
+     "display_name": "Sam"
+    },
+    "data_units_read": {
+     "display_name": "Robin"
+    },
+    "data_units_written": {
+     "display_name": "Kim"
+    },
+    "host_reads": {
+     "display_name": "Charlie"
+    },
+    "host_writes": {
+     "display_name": "Jamie"
+    },
+    "media_errors": {
+     "display_name": "Morgan"
+    },
+    "num_err_log_entries": {
+     "display_name": "Riley"
+    },
+    "percentage_used": {
+     "display_name": "Alex"
+    },
+    "power_cycles": {
+     "display_name": "Sam"
+    },
+    "power_on_hours": {
+     "display_name": "Robin"
+    },
+    "temperature": {
+     "display_name": "Charlie"
+    },
+    "unsafe_shutdowns": {
+     "display_name": "Kim"
+    },
+    "warning_temp_time": {
+     "display_name": "Charlie"
+    }
+   },
+   "success": true
+  },
+  "GET /api/device/6ef5d3fe-277a-53a2-9334-44f2516fac74/details?duration_key=week": {
+   "data": {
+    "device": {
+     "archived": false,
+     "CreatedAt": "2027-01-01T11:35:29.045885152Z",
+     "UpdatedAt": "2027-01-01T11:35:29.495967455Z",
+     "DeletedAt": null,
+     "wwn": "5h7616890294132682",
+     "device_name": "sdb",
+     "device_uuid": "",
+     "device_serial_id": "",
+     "device_label": "",
+     "manufacturer": "",
+     "model_name": "Samsung SSD 860 EVO 500GB",
+     "interface_type": "",
+     "interface_speed": "",
+     "serial_number": "BD-CEF-0280",
+     "firmware": "DXT06B0Q",
+     "rotational_speed": 0,
+     "capacity": 500107862016,
+     "form_factor": "",
+     "smart_support": false,
+     "device_protocol": "ATA",
+     "device_type": "sat",
+     "label": "",
+     "host_id": "lax",
+     "friendly_name": "",
+     "device_status": 2,
+     "scrutiny_uuid": "9bc8c1ae-191b-12c7-3359-11c6640add20"
+    },
+    "smart_results": [
+     {
+      "date": "2027-01-01T11:36:58.829932257Z",
+      "device_wwn": "",
+      "scrutiny_uuid": "9bc8c1ae-191b-12c7-3359-11c6640add20",
+      "device_protocol": "ATA",
+      "temp": 33,
+      "power_on_hours": 19497,
+      "power_cycle_count": 4169,
+      "attrs": {
+       "5": {
+        "attribute_id": 5,
+        "value": 100,
+        "thresh": 10,
+        "worst": 100,
+        "raw_value": 0,
+        "raw_string": "0",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0,
+        "failure_rate": 0.025169175350572493
+       },
+       "9": {
+        "attribute_id": 9,
+        "value": 96,
+        "thresh": 0,
+        "worst": 96,
+        "raw_value": 19497,
+        "raw_string": "19497",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0
+       },
+       "12": {
+        "attribute_id": 12,
+        "value": 95,
+        "thresh": 0,
+        "worst": 95,
+        "raw_value": 4169,
+        "raw_string": "4169",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0
+       },
+       "177": {
+        "attribute_id": 177,
+        "value": 98,
+        "thresh": 0,
+        "worst": 98,
+        "raw_value": 14,
+        "raw_string": "14",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0
+       },
+       "179": {
+        "attribute_id": 179,
+        "value": 100,
+        "thresh": 10,
+        "worst": 100,
+        "raw_value": 0,
+        "raw_string": "0",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0
+       },
+       "181": {
+        "attribute_id": 181,
+        "value": 100,
+        "thresh": 10,
+        "worst": 100,
+        "raw_value": 0,
+        "raw_string": "0",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0
+       },
+       "182": {
+        "attribute_id": 182,
+        "value": 100,
+        "thresh": 10,
+        "worst": 100,
+        "raw_value": 0,
+        "raw_string": "0",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0
+       },
+       "183": {
+        "attribute_id": 183,
+        "value": 100,
+        "thresh": 10,
+        "worst": 100,
+        "raw_value": 0,
+        "raw_string": "0",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0,
+        "failure_rate": 0.09084549203210031
+       },
+       "187": {
+        "attribute_id": 187,
+        "value": 100,
+        "thresh": 0,
+        "worst": 100,
+        "raw_value": 0,
+        "raw_string": "0",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0,
+        "failure_rate": 0.028130798308190524
+       },
+       "190": {
+        "attribute_id": 190,
+        "value": 67,
+        "thresh": 0,
+        "worst": 44,
+        "raw_value": 33,
+        "raw_string": "33",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0
+       },
+       "195": {
+        "attribute_id": 195,
+        "value": 200,
+        "thresh": 0,
+        "worst": 200,
+        "raw_value": 0,
+        "raw_string": "0",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0
+       },
+       "199": {
+        "attribute_id": 199,
+        "value": 99,
+        "thresh": 0,
+        "worst": 99,
+        "raw_value": 108,
+        "raw_string": "108",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 4,
+        "status_reason": "Observed Failure Rate for Non-Critical Attribute is greater than 20%",
+        "failure_rate": 0.22336578581363
+       },
+       "235": {
+        "attribute_id": 235,
+        "value": 99,
+        "thresh": 0,
+        "worst": 99,
+        "raw_value": 3583,
+        "raw_string": "3583",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0
+       },
+       "241": {
+        "attribute_id": 241,
+        "value": 99,
+        "thresh": 0,
+        "worst": 99,
+        "raw_value": 10935822505,
+        "raw_string": "10935822505",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0
+       }
+      },
+      "Status": 0
+     }
+    ]
+   },
+   "metadata": {
+    "1": {
+     "display_name": "Alex"
+    },
+    "2": {
+     "display_name": "Sam"
+    },
+    "3": {
+     "display_name": "Robin"
+    },
+    "4": {
+     "display_name": "Kim"
+    },
+    "5": {
+     "display_name": "Charlie"
+    },
+    "6": {
+     "display_name": "Jamie"
+    },
+    "7": {
+     "display_name": "Morgan"
+    },
+    "8": {
+     "display_name": "Riley"
+    },
+    "9": {
+     "display_name": "Alex"
+    },
+    "10": {
+     "display_name": "Sam"
+    },
+    "11": {
+     "display_name": "Robin"
+    },
+    "12": {
+     "display_name": "Kim"
+    },
+    "13": {
+     "display_name": "Charlie"
+    },
+    "22": {
+     "display_name": "Jamie"
+    },
+    "170": {
+     "display_name": "Morgan"
+    },
+    "171": {
+     "display_name": "Riley"
+    },
+    "172": {
+     "display_name": "Alex"
+    },
+    "173": {
+     "display_name": "Sam"
+    },
+    "174": {
+     "display_name": "Robin"
+    },
+    "175": {
+     "display_name": "Kim"
+    },
+    "176": {
+     "display_name": "Charlie"
+    },
+    "177": {
+     "display_name": "Jamie"
+    },
+    "179": {
+     "display_name": "Morgan"
+    },
+    "180": {
+     "display_name": "Riley"
+    },
+    "181": {
+     "display_name": "Alex"
+    },
+    "182": {
+     "display_name": "Charlie"
+    },
+    "183": {
+     "display_name": "Sam"
+    },
+    "184": {
+     "display_name": "Robin"
+    },
+    "185": {
+     "display_name": "Kim"
+    },
+    "186": {
+     "display_name": "Charlie"
+    },
+    "187": {
+     "display_name": "Jamie"
+    },
+    "188": {
+     "display_name": "Morgan"
+    },
+    "189": {
+     "display_name": "Riley"
+    },
+    "190": {
+     "display_name": "Alex"
+    },
+    "191": {
+     "display_name": "Sam"
+    },
+    "192": {
+     "display_name": "Robin"
+    },
+    "193": {
+     "display_name": "Kim"
+    },
+    "194": {
+     "display_name": "Charlie"
+    },
+    "195": {
+     "display_name": "Jamie"
+    },
+    "196": {
+     "display_name": "Morgan"
+    },
+    "197": {
+     "display_name": "Riley"
+    },
+    "198": {
+     "display_name": "Alex"
+    },
+    "199": {
+     "display_name": "Sam"
+    },
+    "200": {
+     "display_name": "Robin"
+    },
+    "201": {
+     "display_name": "Charlie"
+    },
+    "202": {
+     "display_name": "Kim"
+    },
+    "203": {
+     "display_name": "Charlie"
+    },
+    "204": {
+     "display_name": "Jamie"
+    },
+    "205": {
+     "display_name": "Morgan"
+    },
+    "206": {
+     "display_name": "Riley"
+    },
+    "207": {
+     "display_name": "Alex"
+    },
+    "208": {
+     "display_name": "Sam"
+    },
+    "209": {
+     "display_name": "Robin"
+    },
+    "210": {
+     "display_name": "Kim"
+    },
+    "211": {
+     "display_name": "Kim"
+    },
+    "212": {
+     "display_name": "Charlie"
+    },
+    "220": {
+     "display_name": "Jamie"
+    },
+    "221": {
+     "display_name": "Morgan"
+    },
+    "222": {
+     "display_name": "Riley"
+    },
+    "223": {
+     "display_name": "Alex"
+    },
+    "224": {
+     "display_name": "Sam"
+    },
+    "225": {
+     "display_name": "Robin"
+    },
+    "226": {
+     "display_name": "Kim"
+    },
+    "227": {
+     "display_name": "Charlie"
+    },
+    "228": {
+     "display_name": "Jamie"
+    },
+    "230": {
+     "display_name": "Morgan"
+    },
+    "231": {
+     "display_name": "Riley"
+    },
+    "232": {
+     "display_name": "Alex"
+    },
+    "233": {
+     "display_name": "Sam"
+    },
+    "234": {
+     "display_name": "Robin"
+    },
+    "235": {
+     "display_name": "Kim"
+    },
+    "240": {
+     "display_name": "Charlie"
+    },
+    "241": {
+     "display_name": "Jamie"
+    },
+    "242": {
+     "display_name": "Morgan"
+    },
+    "243": {
+     "display_name": "Riley"
+    },
+    "244": {
+     "display_name": "Alex"
+    },
+    "249": {
+     "display_name": "Sam"
+    },
+    "250": {
+     "display_name": "Robin"
+    },
+    "251": {
+     "display_name": "Kim"
+    },
+    "252": {
+     "display_name": "Charlie"
+    },
+    "254": {
+     "display_name": "Jamie"
+    }
+   },
+   "success": true
+  },
+  "GET /api/device/d42c5a7c-08ab-5028-bbd2-8350e05902ee/details?duration_key=week": {
+   "data": {
+    "device": {
+     "archived": false,
+     "CreatedAt": "2027-01-01T11:35:29.097984889Z",
+     "UpdatedAt": "2027-01-01T11:35:30.851316428Z",
+     "DeletedAt": null,
+     "wwn": "",
+     "device_name": "nvme0",
+     "device_uuid": "",
+     "device_serial_id": "",
+     "device_label": "",
+     "manufacturer": "",
+     "model_name": "Samsung SSD 990 PRO 1TB",
+     "interface_type": "",
+     "interface_speed": "",
+     "serial_number": "ED-DACA-7304",
+     "firmware": "002C",
+     "rotational_speed": 0,
+     "capacity": 1000204886016,
+     "form_factor": "",
+     "smart_support": false,
+     "device_protocol": "NVMe",
+     "device_type": "nvme",
+     "label": "",
+     "host_id": "ykwn",
+     "friendly_name": "",
+     "device_status": 0,
+     "scrutiny_uuid": "d65c4f7a-65fb-0768-dfb5-7567a93878fe"
+    },
+    "smart_results": [
+     {
+      "date": "2027-01-01T11:36:58.829950087Z",
+      "device_wwn": "",
+      "scrutiny_uuid": "d65c4f7a-65fb-0768-dfb5-7567a93878fe",
+      "device_protocol": "NVMe",
+      "temp": 36,
+      "power_on_hours": 2401,
+      "power_cycle_count": 266,
+      "total_bytes_read": 4870071808000,
+      "total_bytes_written": 3979996672000,
+      "attrs": {
+       "available_spare": {
+        "attribute_id": "available_spare",
+        "value": 100,
+        "thresh": 10,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "controller_busy_time": {
+        "attribute_id": "controller_busy_time",
+        "value": 3060,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "critical_comp_time": {
+        "attribute_id": "critical_comp_time",
+        "value": 0,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "critical_warning": {
+        "attribute_id": "critical_warning",
+        "value": 0,
+        "thresh": 0,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "data_units_read": {
+        "attribute_id": "data_units_read",
+        "value": 9511859,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "data_units_written": {
+        "attribute_id": "data_units_written",
+        "value": 7773431,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "host_reads": {
+        "attribute_id": "host_reads",
+        "value": 111303174,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "host_writes": {
+        "attribute_id": "host_writes",
+        "value": 83170961,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "media_errors": {
+        "attribute_id": "media_errors",
+        "value": 0,
+        "thresh": 0,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "num_err_log_entries": {
+        "attribute_id": "num_err_log_entries",
+        "value": 0,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "percentage_used": {
+        "attribute_id": "percentage_used",
+        "value": 0,
+        "thresh": 100,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "power_cycles": {
+        "attribute_id": "power_cycles",
+        "value": 266,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "power_on_hours": {
+        "attribute_id": "power_on_hours",
+        "value": 2401,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "temperature": {
+        "attribute_id": "temperature",
+        "value": 36,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "unsafe_shutdowns": {
+        "attribute_id": "unsafe_shutdowns",
+        "value": 43,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "warning_temp_time": {
+        "attribute_id": "warning_temp_time",
+        "value": 0,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       }
+      },
+      "Status": 0
+     }
+    ]
+   },
+   "metadata": {
+    "available_spare": {
+     "display_name": "Morgan"
+    },
+    "controller_busy_time": {
+     "display_name": "Riley"
+    },
+    "critical_comp_time": {
+     "display_name": "Alex"
+    },
+    "critical_warning": {
+     "display_name": "Sam"
+    },
+    "data_units_read": {
+     "display_name": "Robin"
+    },
+    "data_units_written": {
+     "display_name": "Kim"
+    },
+    "host_reads": {
+     "display_name": "Charlie"
+    },
+    "host_writes": {
+     "display_name": "Jamie"
+    },
+    "media_errors": {
+     "display_name": "Morgan"
+    },
+    "num_err_log_entries": {
+     "display_name": "Riley"
+    },
+    "percentage_used": {
+     "display_name": "Alex"
+    },
+    "power_cycles": {
+     "display_name": "Sam"
+    },
+    "power_on_hours": {
+     "display_name": "Robin"
+    },
+    "temperature": {
+     "display_name": "Charlie"
+    },
+    "unsafe_shutdowns": {
+     "display_name": "Kim"
+    },
+    "warning_temp_time": {
+     "display_name": "Charlie"
+    }
+   },
+   "success": true
+  },
+  "GET /api/device/e8ed13d4-e853-5d1d-acf7-09206a4e22e2/details?duration_key=week": {
+   "data": {
+    "device": {
+     "archived": false,
+     "CreatedAt": "2027-01-01T11:35:29.151049148Z",
+     "UpdatedAt": "2027-01-01T11:35:31.212426745Z",
+     "DeletedAt": null,
+     "wwn": "1y9504280437448010",
+     "device_name": "sdd",
+     "device_uuid": "",
+     "device_serial_id": "",
+     "device_label": "",
+     "manufacturer": "",
+     "model_name": "Seagate Exos SAS",
+     "interface_type": "",
+     "interface_speed": "",
+     "serial_number": "CD-EAA-5528",
+     "firmware": "",
+     "rotational_speed": 7200,
+     "capacity": 4000787030016,
+     "form_factor": "",
+     "smart_support": false,
+     "device_protocol": "SCSI",
+     "device_type": "sat",
+     "label": "",
+     "host_id": "lax",
+     "friendly_name": "",
+     "device_status": 2,
+     "scrutiny_uuid": "e5ff04e2-f945-7d5c-ada3-69234b5d27b5"
+    },
+    "smart_results": [
+     {
+      "date": "2027-01-01T11:36:58.852837179Z",
+      "device_wwn": "",
+      "scrutiny_uuid": "e5ff04e2-f945-7d5c-ada3-69234b5d27b5",
+      "device_protocol": "SCSI",
+      "temp": 34,
+      "power_on_hours": 43549,
+      "power_cycle_count": 0,
+      "total_bytes_read": 176987332000000,
+      "total_bytes_written": 86472611000000,
+      "attrs": {
+       "read_correction_algorithm_invocations": {
+        "attribute_id": "read_correction_algorithm_invocations",
+        "value": 0,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "read_errors_corrected_by_eccdelayed": {
+        "attribute_id": "read_errors_corrected_by_eccdelayed",
+        "value": 0,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "read_errors_corrected_by_eccfast": {
+        "attribute_id": "read_errors_corrected_by_eccfast",
+        "value": 300357663,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "read_errors_corrected_by_rereads_rewrites": {
+        "attribute_id": "read_errors_corrected_by_rereads_rewrites",
+        "value": 0,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "read_total_errors_corrected": {
+        "attribute_id": "read_total_errors_corrected",
+        "value": 300357663,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "read_total_uncorrected_errors": {
+        "attribute_id": "read_total_uncorrected_errors",
+        "value": 0,
+        "thresh": 10,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "scsi_grown_defect_list": {
+        "attribute_id": "scsi_grown_defect_list",
+        "value": 56,
+        "thresh": 40,
+        "transformed_value": 0,
+        "status": 4,
+        "status_reason": "Attribute is much larger than zero"
+       },
+       "write_correction_algorithm_invocations": {
+        "attribute_id": "write_correction_algorithm_invocations",
+        "value": 0,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "write_errors_corrected_by_eccdelayed": {
+        "attribute_id": "write_errors_corrected_by_eccdelayed",
+        "value": 0,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "write_errors_corrected_by_eccfast": {
+        "attribute_id": "write_errors_corrected_by_eccfast",
+        "value": 0,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "write_errors_corrected_by_rereads_rewrites": {
+        "attribute_id": "write_errors_corrected_by_rereads_rewrites",
+        "value": 0,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "write_total_errors_corrected": {
+        "attribute_id": "write_total_errors_corrected",
+        "value": 0,
+        "thresh": -1,
+        "transformed_value": 0,
+        "status": 0
+       },
+       "write_total_uncorrected_errors": {
+        "attribute_id": "write_total_uncorrected_errors",
+        "value": 0,
+        "thresh": 10,
+        "transformed_value": 0,
+        "status": 0
+       }
+      },
+      "Status": 0
+     }
+    ]
+   },
+   "metadata": {
+    "read_correction_algorithm_invocations": {
+     "display_name": "Jamie"
+    },
+    "read_errors_corrected_by_eccdelayed": {
+     "display_name": "Morgan"
+    },
+    "read_errors_corrected_by_eccfast": {
+     "display_name": "Riley"
+    },
+    "read_errors_corrected_by_rereads_rewrites": {
+     "display_name": "Alex"
+    },
+    "read_total_errors_corrected": {
+     "display_name": "Sam"
+    },
+    "read_total_uncorrected_errors": {
+     "display_name": "Robin"
+    },
+    "scsi_grown_defect_list": {
+     "display_name": "Kim"
+    },
+    "write_correction_algorithm_invocations": {
+     "display_name": "Charlie"
+    },
+    "write_errors_corrected_by_eccdelayed": {
+     "display_name": "Jamie"
+    },
+    "write_errors_corrected_by_eccfast": {
+     "display_name": "Morgan"
+    },
+    "write_errors_corrected_by_rereads_rewrites": {
+     "display_name": "Riley"
+    },
+    "write_total_errors_corrected": {
+     "display_name": "Alex"
+    },
+    "write_total_uncorrected_errors": {
+     "display_name": "Sam"
+    }
+   },
+   "success": true
+  },
+  "GET /api/device/e9d2d97c-ad55-58ce-906f-a31a8b341651/details?duration_key=week": {
+   "data": {
+    "device": {
+     "archived": false,
+     "CreatedAt": "2027-01-01T11:35:29.071895769Z",
+     "UpdatedAt": "2027-01-01T11:35:30.744677202Z",
+     "DeletedAt": null,
+     "wwn": "1v3262527040270078",
+     "device_name": "sdc",
+     "device_uuid": "",
+     "device_serial_id": "",
+     "device_label": "",
+     "manufacturer": "",
+     "model_name": "WD Red 4TB",
+     "interface_type": "",
+     "interface_speed": "",
+     "serial_number": "CA-EFE-9115",
+     "firmware": "MS1OA650",
+     "rotational_speed": 5400,
+     "capacity": 4000787030016,
+     "form_factor": "",
+     "smart_support": false,
+     "device_protocol": "ATA",
+     "device_type": "sat",
+     "label": "",
+     "host_id": "lax",
+     "friendly_name": "",
+     "device_status": 3,
+     "scrutiny_uuid": "b9e0e22a-ad34-62de-160d-d33f8a913182"
+    },
+    "smart_results": [
+     {
+      "date": "2027-01-01T11:36:58.853913088Z",
+      "device_wwn": "",
+      "scrutiny_uuid": "b9e0e22a-ad34-62de-160d-d33f8a913182",
+      "device_protocol": "ATA",
+      "temp": 25,
+      "power_on_hours": 65592,
+      "power_cycle_count": 86,
+      "attrs": {
+       "1": {
+        "attribute_id": 1,
+        "value": 100,
+        "thresh": 16,
+        "worst": 100,
+        "raw_value": 0,
+        "raw_string": "0",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0
+       },
+       "2": {
+        "attribute_id": 2,
+        "value": 136,
+        "thresh": 54,
+        "worst": 136,
+        "raw_value": 91,
+        "raw_string": "91",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0
+       },
+       "3": {
+        "attribute_id": 3,
+        "value": 125,
+        "thresh": 24,
+        "worst": 125,
+        "raw_value": 17192124596,
+        "raw_string": "180 (Average 187)",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0,
+        "failure_rate": 0.009100406705780476
+       },
+       "4": {
+        "attribute_id": 4,
+        "value": 100,
+        "thresh": 0,
+        "worst": 100,
+        "raw_value": 86,
+        "raw_string": "86",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 2,
+        "status_reason": "Observed Failure Rate for Non-Critical Attribute is greater than 10%",
+        "failure_rate": 0.12262136155304391
+       },
+       "5": {
+        "attribute_id": 5,
+        "value": 1,
+        "thresh": 5,
+        "worst": 1,
+        "raw_value": 1975,
+        "raw_string": "1975",
+        "when_failed": "now",
+        "transformed_value": 0,
+        "status": 1,
+        "status_reason": "Attribute is failing manufacturer SMART threshold"
+       },
+       "7": {
+        "attribute_id": 7,
+        "value": 100,
+        "thresh": 67,
+        "worst": 100,
+        "raw_value": 0,
+        "raw_string": "0",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0
+       },
+       "8": {
+        "attribute_id": 8,
+        "value": 118,
+        "thresh": 20,
+        "worst": 118,
+        "raw_value": 33,
+        "raw_string": "33",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0
+       },
+       "9": {
+        "attribute_id": 9,
+        "value": 91,
+        "thresh": 0,
+        "worst": 91,
+        "raw_value": 65592,
+        "raw_string": "65592",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0
+       },
+       "10": {
+        "attribute_id": 10,
+        "value": 100,
+        "thresh": 60,
+        "worst": 100,
+        "raw_value": 0,
+        "raw_string": "0",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0,
+        "failure_rate": 0.05459827163896099
+       },
+       "12": {
+        "attribute_id": 12,
+        "value": 100,
+        "thresh": 0,
+        "worst": 100,
+        "raw_value": 86,
+        "raw_string": "86",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0
+       },
+       "192": {
+        "attribute_id": 192,
+        "value": 95,
+        "thresh": 0,
+        "worst": 95,
+        "raw_value": 6244,
+        "raw_string": "6244",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0
+       },
+       "193": {
+        "attribute_id": 193,
+        "value": 95,
+        "thresh": 0,
+        "worst": 95,
+        "raw_value": 6244,
+        "raw_string": "6244",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0
+       },
+       "194": {
+        "attribute_id": 194,
+        "value": 240,
+        "thresh": 0,
+        "worst": 240,
+        "raw_value": 167504969753,
+        "raw_string": "25 (Min/Max 19/39)",
+        "when_failed": "",
+        "transformed_value": 25,
+        "status": 0
+       },
+       "196": {
+        "attribute_id": 196,
+        "value": 1,
+        "thresh": 0,
+        "worst": 1,
+        "raw_value": 3831,
+        "raw_string": "3831",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 2,
+        "status_reason": "Could not determine Observed Failure Rate for Critical Attribute"
+       },
+       "197": {
+        "attribute_id": 197,
+        "value": 100,
+        "thresh": 0,
+        "worst": 100,
+        "raw_value": 8,
+        "raw_string": "8",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 4,
+        "status_reason": "Observed Failure Rate for Critical Attribute is greater than 10%",
+        "failure_rate": 0.6108100007493069
+       },
+       "198": {
+        "attribute_id": 198,
+        "value": 100,
+        "thresh": 0,
+        "worst": 100,
+        "raw_value": 0,
+        "raw_string": "0",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0,
+        "failure_rate": 0.028675322159886437
+       },
+       "199": {
+        "attribute_id": 199,
+        "value": 200,
+        "thresh": 0,
+        "worst": 200,
+        "raw_value": 0,
+        "raw_string": "0",
+        "when_failed": "",
+        "transformed_value": 0,
+        "status": 0,
+        "failure_rate": 0.04068379316116366
+       }
+      },
+      "Status": 0
+     }
+    ]
+   },
+   "metadata": {
+    "1": {
+     "display_name": "Alex"
+    },
+    "2": {
+     "display_name": "Sam"
+    },
+    "3": {
+     "display_name": "Robin"
+    },
+    "4": {
+     "display_name": "Kim"
+    },
+    "5": {
+     "display_name": "Charlie"
+    },
+    "6": {
+     "display_name": "Jamie"
+    },
+    "7": {
+     "display_name": "Morgan"
+    },
+    "8": {
+     "display_name": "Riley"
+    },
+    "9": {
+     "display_name": "Alex"
+    },
+    "10": {
+     "display_name": "Sam"
+    },
+    "11": {
+     "display_name": "Robin"
+    },
+    "12": {
+     "display_name": "Kim"
+    },
+    "13": {
+     "display_name": "Charlie"
+    },
+    "22": {
+     "display_name": "Jamie"
+    },
+    "170": {
+     "display_name": "Morgan"
+    },
+    "171": {
+     "display_name": "Riley"
+    },
+    "172": {
+     "display_name": "Alex"
+    },
+    "173": {
+     "display_name": "Sam"
+    },
+    "174": {
+     "display_name": "Robin"
+    },
+    "175": {
+     "display_name": "Kim"
+    },
+    "176": {
+     "display_name": "Charlie"
+    },
+    "177": {
+     "display_name": "Jamie"
+    },
+    "179": {
+     "display_name": "Morgan"
+    },
+    "180": {
+     "display_name": "Riley"
+    },
+    "181": {
+     "display_name": "Alex"
+    },
+    "182": {
+     "display_name": "Charlie"
+    },
+    "183": {
+     "display_name": "Sam"
+    },
+    "184": {
+     "display_name": "Robin"
+    },
+    "185": {
+     "display_name": "Kim"
+    },
+    "186": {
+     "display_name": "Charlie"
+    },
+    "187": {
+     "display_name": "Jamie"
+    },
+    "188": {
+     "display_name": "Morgan"
+    },
+    "189": {
+     "display_name": "Riley"
+    },
+    "190": {
+     "display_name": "Alex"
+    },
+    "191": {
+     "display_name": "Sam"
+    },
+    "192": {
+     "display_name": "Robin"
+    },
+    "193": {
+     "display_name": "Kim"
+    },
+    "194": {
+     "display_name": "Charlie"
+    },
+    "195": {
+     "display_name": "Jamie"
+    },
+    "196": {
+     "display_name": "Morgan"
+    },
+    "197": {
+     "display_name": "Riley"
+    },
+    "198": {
+     "display_name": "Alex"
+    },
+    "199": {
+     "display_name": "Sam"
+    },
+    "200": {
+     "display_name": "Robin"
+    },
+    "201": {
+     "display_name": "Charlie"
+    },
+    "202": {
+     "display_name": "Kim"
+    },
+    "203": {
+     "display_name": "Charlie"
+    },
+    "204": {
+     "display_name": "Jamie"
+    },
+    "205": {
+     "display_name": "Morgan"
+    },
+    "206": {
+     "display_name": "Riley"
+    },
+    "207": {
+     "display_name": "Alex"
+    },
+    "208": {
+     "display_name": "Sam"
+    },
+    "209": {
+     "display_name": "Robin"
+    },
+    "210": {
+     "display_name": "Kim"
+    },
+    "211": {
+     "display_name": "Kim"
+    },
+    "212": {
+     "display_name": "Charlie"
+    },
+    "220": {
+     "display_name": "Jamie"
+    },
+    "221": {
+     "display_name": "Morgan"
+    },
+    "222": {
+     "display_name": "Riley"
+    },
+    "223": {
+     "display_name": "Alex"
+    },
+    "224": {
+     "display_name": "Sam"
+    },
+    "225": {
+     "display_name": "Robin"
+    },
+    "226": {
+     "display_name": "Kim"
+    },
+    "227": {
+     "display_name": "Charlie"
+    },
+    "228": {
+     "display_name": "Jamie"
+    },
+    "230": {
+     "display_name": "Morgan"
+    },
+    "231": {
+     "display_name": "Riley"
+    },
+    "232": {
+     "display_name": "Alex"
+    },
+    "233": {
+     "display_name": "Sam"
+    },
+    "234": {
+     "display_name": "Robin"
+    },
+    "235": {
+     "display_name": "Kim"
+    },
+    "240": {
+     "display_name": "Charlie"
+    },
+    "241": {
+     "display_name": "Jamie"
+    },
+    "242": {
+     "display_name": "Morgan"
+    },
+    "243": {
+     "display_name": "Riley"
+    },
+    "244": {
+     "display_name": "Alex"
+    },
+    "249": {
+     "display_name": "Sam"
+    },
+    "250": {
+     "display_name": "Robin"
+    },
+    "251": {
+     "display_name": "Kim"
+    },
+    "252": {
+     "display_name": "Charlie"
+    },
+    "254": {
+     "display_name": "Jamie"
+    }
+   },
+   "success": true
+  }
+ }
+}

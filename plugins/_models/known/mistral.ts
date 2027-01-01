@@ -1,0 +1,47 @@
+import type { Known } from '../offer.ts';
+
+export default {
+  at: '2027-01-01',
+  models: {
+    'codestral-2508': { name: 'Codestral 25.08', since: '2025-07-30', price: [0.3, 0.9, 0.03], old: true },
+    'codestral-latest': { name: 'Codestral (latest)', since: '2024-05-29', price: [0.3, 0.9, 0.03], old: true },
+    'deepseek-v4-1-flash-1017': {
+      name: 'DeepSeek V4.1 Flash 1017',
+      since: '2026-10-17',
+      price: [0.3, 1.2, 0.007],
+      early: true,
+    },
+    'magistral-medium-latest': {
+      name: 'Magistral Medium (latest)',
+      since: '2026-04-28',
+      price: [1.5, 7.5, 0.15],
+      old: true,
+    },
+    'ministral-14b-2512': { name: 'Ministral 3 14B', since: '2025-12-02', price: [0.2, 0.2, 0.02] },
+    'ministral-14b-latest': { name: 'Ministral 3 14B (latest)', since: '2025-12-02', price: [0.2, 0.2, 0.02] },
+    'ministral-3b-2512': { name: 'Ministral 3 3B', since: '2025-12-02', price: [0.1, 0.1, 0.01] },
+    'ministral-3b-latest': { name: 'Ministral 3 3B (latest)', since: '2025-12-02', price: [0.1, 0.1, 0.01] },
+    'ministral-8b-2512': { name: 'Ministral 3 8B', since: '2025-12-02', price: [0.15, 0.15, 0.015] },
+    'ministral-8b-latest': { name: 'Ministral 3 8B (latest)', since: '2025-12-02', price: [0.15, 0.15, 0.015] },
+    'mistral-5-flash': { name: 'Mistral 5 Flash', since: '2026-12-17', price: [0.21, 0.6, 0.025], early: true },
+    'mistral-5-nano': { name: 'Mistral 5 Nano', since: '2026-12-17', price: [0.105, 0.3, 0.0125], early: true },
+    'mistral-large-2512': { name: 'Mistral Large 3', since: '2025-12-02', price: [0.5, 1.5, 0.05], old: true },
+    'mistral-large-4': { name: 'Mistral Large 4', since: '2026-10-05', price: [0.7, 2.1, 0.07] },
+    'mistral-large-latest': { name: 'Mistral Large (latest)', since: '2026-10-05', price: [0.7, 2.1, 0.07] },
+    'mistral-medium-2604': { name: 'Mistral Medium 3.5', since: '2026-04-28', price: [1.5, 7.5, 0.15], old: true },
+    'mistral-medium-latest': {
+      name: 'Mistral Medium (latest)',
+      since: '2026-04-28',
+      price: [1.5, 7.5, 0.15],
+      old: true,
+    },
+    'mistral-small-2603': { name: 'Mistral Small 4', since: '2026-03-16', price: [0.15, 0.6, 0.015] },
+    'mistral-small-latest': { name: 'Mistral Small (latest)', since: '2026-03-16', price: [0.15, 0.6, 0.015] },
+    'voxtral-small-2507': { name: 'Voxtral Small', since: '2025-07-15', price: [0.1, 0.3, 0.01] },
+    'voxtral-small-latest': { name: 'Voxtral Small (latest)', since: '2025-07-15', price: [0.1, 0.3, 0.01] },
+    'zai-glm-5-3': { name: 'GLM-5.3', since: '2026-08-14', price: [1.4, 4.4, 0.14] },
+    'zai-glm-5-3-flash': { name: 'GLM-5.3-Flash', since: '2026-08-26', price: [0.15, 0.5, 0.03] },
+    'zai-glm-5-4': { name: 'GLM-5.4', since: '2026-11-23', price: [1.4, 4.4, 0.18] },
+  },
+  without: ['mistral-embed', 'voxtral-mini-latest', 'voxtral-mini-tts-latest'],
+} satisfies Known as Known;

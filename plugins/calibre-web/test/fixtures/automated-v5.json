@@ -1,0 +1,63 @@
+{
+  "about": "Calibre-Web, recorded 2027-01-01",
+  "calls": {
+    "GET /opds/stats": {
+      "books": 1,
+      "authors": 1,
+      "categories": 0,
+      "series": 0
+    },
+    "GET /api/v1/auth/csrf": {
+      "csrf_token": "secret"
+    },
+    "POST /api/v1/auth/login": {
+      "name": "alex"
+    },
+    "GET /api/v1/admin/info": {
+      "packages": {
+        "calibre": "9.21.0",
+        "calibre_web_automated": "v5.0.0",
+        "kepubify": "v4.0.4"
+      }
+    },
+    "GET /api/v1/tasks": {
+      "items": []
+    },
+    "GET /api/v1/cwa/status": {
+      "convert_library": "idle",
+      "duplicate_scan_running": false,
+      "epub_fixer": "idle",
+      "ingest": {
+        "detail": "",
+        "filename": "",
+        "retry_queue_size": 0,
+        "state": "idle",
+        "timestamp": ""
+      },
+      "services": {
+        "code": 0,
+        "ingest": true,
+        "message": "\u2705 All Monitoring Services are running as intended! \ud83d\udc4d",
+        "metadata_change_detector": true,
+        "mode": "worker",
+        "ok": true,
+        "worker": {
+          "alive": true,
+          "jobs_done": 8,
+          "pid": 1147,
+          "services": [
+            "auto-zipper",
+            "import-settler",
+            "ingest-watcher",
+            "metadata-change-watcher",
+            "originals-watcher",
+            "page-count-scheduler",
+            "web-stories"
+          ],
+          "started_at": 1798804762.749792,
+          "starting": false
+        }
+      }
+    }
+  }
+}

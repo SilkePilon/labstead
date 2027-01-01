@@ -1,0 +1,40 @@
+id: my-service
+name: My service
+what: State and version
+about: Shows if the service runs, and restarts it.
+group: Other
+icon: package
+
+connect:
+  fields:
+    address: { type: address, example: "http://192.0.2.10:8080" }
+    key: { type: secret, label: API key }
+  headers:
+    Authorization: Bearer {key}
+  guide:
+    get: Create API key
+    steps:
+      - Open *Settings*, then *API keys*
+      - Select *New key* and copy it
+    access: Read only
+    docs: https://example.com/
+  test:
+    get: /api/status
+    version: .version
+
+collect:
+  status:
+    every: 30s
+    get: /api/status
+    items:
+      app:
+        id: my-service
+        name: My service
+        state: .healthy | map true=running else=down
+        version: .version
+        since: .startedAt
+
+actions:
+  restart:
+    on: app
+    post: /api/restart

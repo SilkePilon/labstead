@@ -1,0 +1,792 @@
+{
+  "about": "Komga, recorded 2027-01-01",
+  "calls": {
+    "GET /api/v1/claim": {
+      "isClaimed": true
+    },
+    "GET /api/v2/users/me": {
+      "id": "0SQ5MKBR3M29R",
+      "email": "alex@home.example",
+      "roles": [
+        "ADMIN",
+        "FILE_DOWNLOAD",
+        "KOBO_SYNC",
+        "KOREADER_SYNC",
+        "PAGE_STREAMING",
+        "USER"
+      ],
+      "sharedAllLibraries": true,
+      "sharedLibrariesIds": [],
+      "labelsAllow": [],
+      "labelsExclude": []
+    },
+    "GET /actuator/info": {
+      "git": {
+        "branch": "master",
+        "commit": {
+          "id": "a44a22f",
+          "time": "2026-12-08T05:58:31Z"
+        }
+      },
+      "build": {
+        "artifact": "komga",
+        "name": "komga",
+        "version": "1.30.3",
+        "group": "komga"
+      },
+      "java": {
+        "version": "192.0.2.1",
+        "vendor": {
+          "name": "Eclipse Adoptium",
+          "version": "Temurin-192.0.2.1+2"
+        },
+        "runtime": {
+          "name": "OpenJDK Runtime Environment",
+          "version": "192.0.2.1+2-LTS"
+        },
+        "jvm": {
+          "name": "OpenJDK 64-Bit Server VM",
+          "vendor": "Eclipse Adoptium",
+          "version": "192.0.2.1+2-LTS"
+        }
+      },
+      "os": {
+        "name": "Linux",
+        "version": "7.3.11-300.fc45.x86_64",
+        "arch": "amd64"
+      }
+    },
+    "GET /api/v1/libraries": [
+      {
+        "id": "0SQ5MKD7KMBBN",
+        "name": "Comics",
+        "root": "/data",
+        "importComicInfoBook": true,
+        "importComicInfoSeries": true,
+        "importComicInfoCollection": true,
+        "importComicInfoReadList": true,
+        "importComicInfoSeriesAppendVolume": true,
+        "importEpubBook": true,
+        "importEpubSeries": true,
+        "importMylarSeries": true,
+        "importLocalArtwork": true,
+        "importBarcodeIsbn": false,
+        "scanForceModifiedTime": false,
+        "scanInterval": "DAILY",
+        "scanOnStartup": false,
+        "scanCbx": true,
+        "scanPdf": true,
+        "scanEpub": true,
+        "scanDirectoryExclusions": [],
+        "repairExtensions": false,
+        "convertToCbz": false,
+        "emptyTrashAfterScan": false,
+        "seriesCover": "FIRST",
+        "hashFiles": true,
+        "hashPages": false,
+        "hashKoreader": false,
+        "analyzeDimensions": true,
+        "oneshotsDirectory": null,
+        "unavailable": false
+      }
+    ],
+    "GET /actuator/metrics/komga.series": {
+      "name": "komga.series",
+      "description": "The number of series",
+      "baseUnit": "count",
+      "measurements": [
+        {
+          "statistic": "VALUE",
+          "value": 2
+        }
+      ],
+      "availableTags": [
+        {
+          "tag": "library",
+          "values": [
+            "0SQ5MKD7KMBBN"
+          ]
+        }
+      ]
+    },
+    "GET /actuator/metrics/komga.books": {
+      "name": "komga.books",
+      "description": "The number of books",
+      "baseUnit": "count",
+      "measurements": [
+        {
+          "statistic": "VALUE",
+          "value": 4
+        }
+      ],
+      "availableTags": [
+        {
+          "tag": "library",
+          "values": [
+            "0SQ5MKD7KMBBN"
+          ]
+        }
+      ]
+    },
+    "GET /api/v2/users": [
+      {
+        "id": "0SQ5MKBR3M29R",
+        "email": "alex@home.example",
+        "roles": [
+          "ADMIN",
+          "FILE_DOWNLOAD",
+          "KOBO_SYNC",
+          "KOREADER_SYNC",
+          "PAGE_STREAMING",
+          "USER"
+        ],
+        "sharedAllLibraries": true,
+        "sharedLibrariesIds": [],
+        "labelsAllow": [],
+        "labelsExclude": []
+      }
+    ],
+    "POST /api/v1/books/list?size=3": {
+      "$list": [
+        {
+          "content": [
+            {
+              "id": "0SQ5MKDCFM46D",
+              "seriesId": "0SQ5MKDC7ME7R",
+              "seriesTitle": "Pepper Example",
+              "libraryId": "0SQ5MKD7KMBBN",
+              "name": "Pepper Example v03",
+              "url": "/data/Pepper Example/Pepper Example v03.cbz",
+              "number": 3,
+              "created": "2027-01-01T12:28:45Z",
+              "lastModified": "2027-01-01T12:29:32Z",
+              "fileLastModified": "2027-01-01T12:28:25Z",
+              "sizeBytes": 9,
+              "size": "9 B",
+              "media": {
+                "status": "UNSUPPORTED",
+                "mediaType": "text/plain",
+                "pagesCount": 0,
+                "comment": "ERR_1001",
+                "epubDivinaCompatible": false,
+                "epubIsKepub": false,
+                "mediaProfile": ""
+              },
+              "metadata": {
+                "title": "Pepper Example v03",
+                "titleLock": false,
+                "summary": "",
+                "summaryLock": false,
+                "number": "3",
+                "numberLock": false,
+                "numberSort": 3,
+                "numberSortLock": false,
+                "releaseDate": null,
+                "releaseDateLock": false,
+                "authors": [],
+                "authorsLock": false,
+                "notableEntities": [],
+                "notableEntitiesLock": false,
+                "tags": [],
+                "tagsLock": false,
+                "isbn": "",
+                "isbnLock": false,
+                "links": [],
+                "linksLock": false,
+                "created": "2027-01-01T12:28:45Z",
+                "lastModified": "2027-01-01T12:29:32Z"
+              },
+              "readProgress": null,
+              "deleted": false,
+              "fileHash": "91f51a5e998e3efa48e988ed995d7883",
+              "oneshot": false
+            }
+          ],
+          "pageable": {
+            "pageNumber": 0,
+            "pageSize": 3,
+            "sort": {
+              "empty": true,
+              "sorted": false,
+              "unsorted": true
+            },
+            "offset": 0,
+            "paged": true,
+            "unpaged": false
+          },
+          "totalElements": 1,
+          "totalPages": 1,
+          "last": true,
+          "size": 3,
+          "number": 0,
+          "numberOfElements": 1,
+          "sort": {
+            "empty": true,
+            "sorted": false,
+            "unsorted": true
+          },
+          "first": true,
+          "empty": false
+        },
+        {
+          "content": [
+            {
+              "id": "0SQ5MKDCFM46C",
+              "seriesId": "0SQ5MKDC7ME7R",
+              "seriesTitle": "Pepper Example",
+              "libraryId": "0SQ5MKD7KMBBN",
+              "name": "Pepper Example v02",
+              "url": "/data/Pepper Example/Pepper Example v02.cbz",
+              "number": 2,
+              "created": "2027-01-01T12:28:45Z",
+              "lastModified": "2027-01-01T12:29:32Z",
+              "fileLastModified": "2027-01-01T12:28:25Z",
+              "sizeBytes": 102856,
+              "size": "100.4 KiB",
+              "media": {
+                "status": "READY",
+                "mediaType": "application/zip",
+                "pagesCount": 4,
+                "comment": "",
+                "epubDivinaCompatible": false,
+                "epubIsKepub": false,
+                "mediaProfile": "DIVINA"
+              },
+              "metadata": {
+                "title": "Pepper Example v02",
+                "titleLock": false,
+                "summary": "",
+                "summaryLock": false,
+                "number": "2",
+                "numberLock": false,
+                "numberSort": 2,
+                "numberSortLock": false,
+                "releaseDate": null,
+                "releaseDateLock": false,
+                "authors": [],
+                "authorsLock": false,
+                "notableEntities": [],
+                "notableEntitiesLock": false,
+                "tags": [],
+                "tagsLock": false,
+                "isbn": "",
+                "isbnLock": false,
+                "links": [],
+                "linksLock": false,
+                "created": "2027-01-01T12:28:45Z",
+                "lastModified": "2027-01-01T12:29:32Z"
+              },
+              "readProgress": null,
+              "deleted": true,
+              "fileHash": "ca2dd89965528c10f6e9a533de5483e0",
+              "oneshot": false
+            }
+          ],
+          "pageable": {
+            "pageNumber": 0,
+            "pageSize": 3,
+            "sort": {
+              "empty": true,
+              "sorted": false,
+              "unsorted": true
+            },
+            "offset": 0,
+            "paged": true,
+            "unpaged": false
+          },
+          "totalElements": 1,
+          "totalPages": 1,
+          "last": true,
+          "size": 3,
+          "number": 0,
+          "numberOfElements": 1,
+          "sort": {
+            "empty": true,
+            "sorted": false,
+            "unsorted": true
+          },
+          "first": true,
+          "empty": false
+        }
+      ]
+    },
+    "GET /api/v1/books?deleted=false&size=40&sort=createdDate,desc": {
+      "content": [
+        {
+          "id": "0SQ5MKDCKM5ZX",
+          "seriesId": "0SQ5MKDCKM5ZW",
+          "seriesTitle": "Moss Example",
+          "libraryId": "0SQ5MKD7KMBBN",
+          "name": "Moss Example v01",
+          "url": "/data/Moss Example/Moss Example v01.cbz",
+          "number": 1,
+          "created": "2027-01-01T12:28:45Z",
+          "lastModified": "2027-01-01T12:28:53Z",
+          "fileLastModified": "2027-01-01T12:28:25Z",
+          "sizeBytes": 102856,
+          "size": "100.4 KiB",
+          "media": {
+            "status": "READY",
+            "mediaType": "application/zip",
+            "pagesCount": 4,
+            "comment": "",
+            "epubDivinaCompatible": false,
+            "epubIsKepub": false,
+            "mediaProfile": "DIVINA"
+          },
+          "metadata": {
+            "title": "Moss Example v01",
+            "titleLock": false,
+            "summary": "",
+            "summaryLock": false,
+            "number": "1",
+            "numberLock": false,
+            "numberSort": 1,
+            "numberSortLock": false,
+            "releaseDate": null,
+            "releaseDateLock": false,
+            "authors": [],
+            "authorsLock": false,
+            "notableEntities": [],
+            "notableEntitiesLock": false,
+            "tags": [],
+            "tagsLock": false,
+            "isbn": "",
+            "isbnLock": false,
+            "links": [],
+            "linksLock": false,
+            "created": "2027-01-01T12:28:45Z",
+            "lastModified": "2027-01-01T12:28:53Z"
+          },
+          "readProgress": null,
+          "deleted": false,
+          "fileHash": "ca2dd89965528c10f6e9a533de5483e0",
+          "oneshot": false
+        },
+        {
+          "id": "0SQ5MKDCFM46D",
+          "seriesId": "0SQ5MKDC7ME7R",
+          "seriesTitle": "Pepper Example",
+          "libraryId": "0SQ5MKD7KMBBN",
+          "name": "Pepper Example v03",
+          "url": "/data/Pepper Example/Pepper Example v03.cbz",
+          "number": 3,
+          "created": "2027-01-01T12:28:45Z",
+          "lastModified": "2027-01-01T12:29:32Z",
+          "fileLastModified": "2027-01-01T12:28:25Z",
+          "sizeBytes": 9,
+          "size": "9 B",
+          "media": {
+            "status": "UNSUPPORTED",
+            "mediaType": "text/plain",
+            "pagesCount": 0,
+            "comment": "ERR_1001",
+            "epubDivinaCompatible": false,
+            "epubIsKepub": false,
+            "mediaProfile": ""
+          },
+          "metadata": {
+            "title": "Pepper Example v03",
+            "titleLock": false,
+            "summary": "",
+            "summaryLock": false,
+            "number": "3",
+            "numberLock": false,
+            "numberSort": 3,
+            "numberSortLock": false,
+            "releaseDate": null,
+            "releaseDateLock": false,
+            "authors": [],
+            "authorsLock": false,
+            "notableEntities": [],
+            "notableEntitiesLock": false,
+            "tags": [],
+            "tagsLock": false,
+            "isbn": "",
+            "isbnLock": false,
+            "links": [],
+            "linksLock": false,
+            "created": "2027-01-01T12:28:45Z",
+            "lastModified": "2027-01-01T12:29:32Z"
+          },
+          "readProgress": null,
+          "deleted": false,
+          "fileHash": "91f51a5e998e3efa48e988ed995d7883",
+          "oneshot": false
+        },
+        {
+          "id": "0SQ5MKDCFM46C",
+          "seriesId": "0SQ5MKDC7ME7R",
+          "seriesTitle": "Pepper Example",
+          "libraryId": "0SQ5MKD7KMBBN",
+          "name": "Pepper Example v02",
+          "url": "/data/Pepper Example/Pepper Example v02.cbz",
+          "number": 2,
+          "created": "2027-01-01T12:28:45Z",
+          "lastModified": "2027-01-01T12:29:32Z",
+          "fileLastModified": "2027-01-01T12:28:25Z",
+          "sizeBytes": 102856,
+          "size": "100.4 KiB",
+          "media": {
+            "status": "READY",
+            "mediaType": "application/zip",
+            "pagesCount": 4,
+            "comment": "",
+            "epubDivinaCompatible": false,
+            "epubIsKepub": false,
+            "mediaProfile": "DIVINA"
+          },
+          "metadata": {
+            "title": "Pepper Example v02",
+            "titleLock": false,
+            "summary": "",
+            "summaryLock": false,
+            "number": "2",
+            "numberLock": false,
+            "numberSort": 2,
+            "numberSortLock": false,
+            "releaseDate": null,
+            "releaseDateLock": false,
+            "authors": [],
+            "authorsLock": false,
+            "notableEntities": [],
+            "notableEntitiesLock": false,
+            "tags": [],
+            "tagsLock": false,
+            "isbn": "",
+            "isbnLock": false,
+            "links": [],
+            "linksLock": false,
+            "created": "2027-01-01T12:28:45Z",
+            "lastModified": "2027-01-01T12:29:32Z"
+          },
+          "readProgress": null,
+          "deleted": true,
+          "fileHash": "ca2dd89965528c10f6e9a533de5483e0",
+          "oneshot": false
+        },
+        {
+          "id": "0SQ5MKDCBME9T",
+          "seriesId": "0SQ5MKDC7ME7R",
+          "seriesTitle": "Pepper Example",
+          "libraryId": "0SQ5MKD7KMBBN",
+          "name": "Pepper Example v01",
+          "url": "/data/Pepper Example/Pepper Example v01.cbz",
+          "number": 1,
+          "created": "2027-01-01T12:28:45Z",
+          "lastModified": "2027-01-01T12:29:32Z",
+          "fileLastModified": "2027-01-01T12:28:25Z",
+          "sizeBytes": 102856,
+          "size": "100.4 KiB",
+          "media": {
+            "status": "READY",
+            "mediaType": "application/zip",
+            "pagesCount": 4,
+            "comment": "",
+            "epubDivinaCompatible": false,
+            "epubIsKepub": false,
+            "mediaProfile": "DIVINA"
+          },
+          "metadata": {
+            "title": "Pepper Example v01",
+            "titleLock": false,
+            "summary": "",
+            "summaryLock": false,
+            "number": "1",
+            "numberLock": false,
+            "numberSort": 1,
+            "numberSortLock": false,
+            "releaseDate": null,
+            "releaseDateLock": false,
+            "authors": [],
+            "authorsLock": false,
+            "notableEntities": [],
+            "notableEntitiesLock": false,
+            "tags": [],
+            "tagsLock": false,
+            "isbn": "",
+            "isbnLock": false,
+            "links": [],
+            "linksLock": false,
+            "created": "2027-01-01T12:28:45Z",
+            "lastModified": "2027-01-01T12:29:32Z"
+          },
+          "readProgress": null,
+          "deleted": false,
+          "fileHash": "ca2dd89965528c10f6e9a533de5483e0",
+          "oneshot": false
+        }
+      ],
+      "pageable": {
+        "pageNumber": 0,
+        "pageSize": 40,
+        "sort": {
+          "empty": false,
+          "sorted": true,
+          "unsorted": false
+        },
+        "offset": 0,
+        "paged": true,
+        "unpaged": false
+      },
+      "totalElements": 4,
+      "totalPages": 1,
+      "last": true,
+      "size": 40,
+      "number": 0,
+      "numberOfElements": 4,
+      "sort": {
+        "empty": false,
+        "sorted": true,
+        "unsorted": false
+      },
+      "first": true,
+      "empty": false
+    },
+    "GET /actuator/metrics/komga.books.filesize?tag=library:0SQ5MKD7KMBBN": {
+      "name": "komga.books.filesize",
+      "description": "The cumulated filesize of books",
+      "baseUnit": "bytes",
+      "measurements": [
+        {
+          "statistic": "VALUE",
+          "value": 308577
+        }
+      ],
+      "availableTags": []
+    },
+    "GET /api/v1/books?library_id=0SQ5MKD7KMBBN&size=100&sort=fileSize,desc": {
+      "content": [
+        {
+          "id": "0SQ5MKDCBME9T",
+          "seriesId": "0SQ5MKDC7ME7R",
+          "seriesTitle": "Pepper Example",
+          "libraryId": "0SQ5MKD7KMBBN",
+          "name": "Pepper Example v01",
+          "url": "/data/Pepper Example/Pepper Example v01.cbz",
+          "number": 1,
+          "created": "2027-01-01T12:28:45Z",
+          "lastModified": "2027-01-01T12:29:32Z",
+          "fileLastModified": "2027-01-01T12:28:25Z",
+          "sizeBytes": 102856,
+          "size": "100.4 KiB",
+          "media": {
+            "status": "READY",
+            "mediaType": "application/zip",
+            "pagesCount": 4,
+            "comment": "",
+            "epubDivinaCompatible": false,
+            "epubIsKepub": false,
+            "mediaProfile": "DIVINA"
+          },
+          "metadata": {
+            "title": "Pepper Example v01",
+            "titleLock": false,
+            "summary": "",
+            "summaryLock": false,
+            "number": "1",
+            "numberLock": false,
+            "numberSort": 1,
+            "numberSortLock": false,
+            "releaseDate": null,
+            "releaseDateLock": false,
+            "authors": [],
+            "authorsLock": false,
+            "notableEntities": [],
+            "notableEntitiesLock": false,
+            "tags": [],
+            "tagsLock": false,
+            "isbn": "",
+            "isbnLock": false,
+            "links": [],
+            "linksLock": false,
+            "created": "2027-01-01T12:28:45Z",
+            "lastModified": "2027-01-01T12:29:32Z"
+          },
+          "readProgress": null,
+          "deleted": false,
+          "fileHash": "ca2dd89965528c10f6e9a533de5483e0",
+          "oneshot": false
+        },
+        {
+          "id": "0SQ5MKDCFM46C",
+          "seriesId": "0SQ5MKDC7ME7R",
+          "seriesTitle": "Pepper Example",
+          "libraryId": "0SQ5MKD7KMBBN",
+          "name": "Pepper Example v02",
+          "url": "/data/Pepper Example/Pepper Example v02.cbz",
+          "number": 2,
+          "created": "2027-01-01T12:28:45Z",
+          "lastModified": "2027-01-01T12:29:32Z",
+          "fileLastModified": "2027-01-01T12:28:25Z",
+          "sizeBytes": 102856,
+          "size": "100.4 KiB",
+          "media": {
+            "status": "READY",
+            "mediaType": "application/zip",
+            "pagesCount": 4,
+            "comment": "",
+            "epubDivinaCompatible": false,
+            "epubIsKepub": false,
+            "mediaProfile": "DIVINA"
+          },
+          "metadata": {
+            "title": "Pepper Example v02",
+            "titleLock": false,
+            "summary": "",
+            "summaryLock": false,
+            "number": "2",
+            "numberLock": false,
+            "numberSort": 2,
+            "numberSortLock": false,
+            "releaseDate": null,
+            "releaseDateLock": false,
+            "authors": [],
+            "authorsLock": false,
+            "notableEntities": [],
+            "notableEntitiesLock": false,
+            "tags": [],
+            "tagsLock": false,
+            "isbn": "",
+            "isbnLock": false,
+            "links": [],
+            "linksLock": false,
+            "created": "2027-01-01T12:28:45Z",
+            "lastModified": "2027-01-01T12:29:32Z"
+          },
+          "readProgress": null,
+          "deleted": true,
+          "fileHash": "ca2dd89965528c10f6e9a533de5483e0",
+          "oneshot": false
+        },
+        {
+          "id": "0SQ5MKDCKM5ZX",
+          "seriesId": "0SQ5MKDCKM5ZW",
+          "seriesTitle": "Moss Example",
+          "libraryId": "0SQ5MKD7KMBBN",
+          "name": "Moss Example v01",
+          "url": "/data/Moss Example/Moss Example v01.cbz",
+          "number": 1,
+          "created": "2027-01-01T12:28:45Z",
+          "lastModified": "2027-01-01T12:28:53Z",
+          "fileLastModified": "2027-01-01T12:28:25Z",
+          "sizeBytes": 102856,
+          "size": "100.4 KiB",
+          "media": {
+            "status": "READY",
+            "mediaType": "application/zip",
+            "pagesCount": 4,
+            "comment": "",
+            "epubDivinaCompatible": false,
+            "epubIsKepub": false,
+            "mediaProfile": "DIVINA"
+          },
+          "metadata": {
+            "title": "Moss Example v01",
+            "titleLock": false,
+            "summary": "",
+            "summaryLock": false,
+            "number": "1",
+            "numberLock": false,
+            "numberSort": 1,
+            "numberSortLock": false,
+            "releaseDate": null,
+            "releaseDateLock": false,
+            "authors": [],
+            "authorsLock": false,
+            "notableEntities": [],
+            "notableEntitiesLock": false,
+            "tags": [],
+            "tagsLock": false,
+            "isbn": "",
+            "isbnLock": false,
+            "links": [],
+            "linksLock": false,
+            "created": "2027-01-01T12:28:45Z",
+            "lastModified": "2027-01-01T12:28:53Z"
+          },
+          "readProgress": null,
+          "deleted": false,
+          "fileHash": "ca2dd89965528c10f6e9a533de5483e0",
+          "oneshot": false
+        },
+        {
+          "id": "0SQ5MKDCFM46D",
+          "seriesId": "0SQ5MKDC7ME7R",
+          "seriesTitle": "Pepper Example",
+          "libraryId": "0SQ5MKD7KMBBN",
+          "name": "Pepper Example v03",
+          "url": "/data/Pepper Example/Pepper Example v03.cbz",
+          "number": 3,
+          "created": "2027-01-01T12:28:45Z",
+          "lastModified": "2027-01-01T12:29:32Z",
+          "fileLastModified": "2027-01-01T12:28:25Z",
+          "sizeBytes": 9,
+          "size": "9 B",
+          "media": {
+            "status": "UNSUPPORTED",
+            "mediaType": "text/plain",
+            "pagesCount": 0,
+            "comment": "ERR_1001",
+            "epubDivinaCompatible": false,
+            "epubIsKepub": false,
+            "mediaProfile": ""
+          },
+          "metadata": {
+            "title": "Pepper Example v03",
+            "titleLock": false,
+            "summary": "",
+            "summaryLock": false,
+            "number": "3",
+            "numberLock": false,
+            "numberSort": 3,
+            "numberSortLock": false,
+            "releaseDate": null,
+            "releaseDateLock": false,
+            "authors": [],
+            "authorsLock": false,
+            "notableEntities": [],
+            "notableEntitiesLock": false,
+            "tags": [],
+            "tagsLock": false,
+            "isbn": "",
+            "isbnLock": false,
+            "links": [],
+            "linksLock": false,
+            "created": "2027-01-01T12:28:45Z",
+            "lastModified": "2027-01-01T12:29:32Z"
+          },
+          "readProgress": null,
+          "deleted": false,
+          "fileHash": "91f51a5e998e3efa48e988ed995d7883",
+          "oneshot": false
+        }
+      ],
+      "pageable": {
+        "pageNumber": 0,
+        "pageSize": 100,
+        "sort": {
+          "empty": false,
+          "sorted": true,
+          "unsorted": false
+        },
+        "offset": 0,
+        "paged": true,
+        "unpaged": false
+      },
+      "totalElements": 4,
+      "totalPages": 1,
+      "last": true,
+      "size": 100,
+      "number": 0,
+      "numberOfElements": 4,
+      "sort": {
+        "empty": false,
+        "sorted": true,
+        "unsorted": false
+      },
+      "first": true,
+      "empty": false
+    }
+  }
+}

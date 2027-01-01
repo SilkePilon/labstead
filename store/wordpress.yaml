@@ -1,0 +1,19 @@
+name: WordPress
+what: Websites and blogs
+group: Other
+link: https://wordpress.org
+docs: [https://hub.docker.com/_/wordpress]
+memory: 512 MB
+processors: [amd64, arm64]
+port: 8097
+services:
+  app:
+    image: public.ecr.aws/docker/library/wordpress:7.2.0
+    web: 80
+    data: { data: { path: /var/www/html, size: 20 GB } }
+    variables: { WORDPRESS_DB_HOST: database, WORDPRESS_DB_NAME: app, WORDPRESS_DB_USER: app, WORDPRESS_DB_PASSWORD: "{secret.database}" }
+    needs: [database]
+  database: { use: mariadb }
+secrets: { database: {} }
+notes:
+  - The first page makes the site and the account

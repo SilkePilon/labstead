@@ -1,0 +1,30 @@
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: photo-index
+spec:
+  schedule: "*/5 * * * *"
+  concurrencyPolicy: Forbid
+  successfulJobsHistoryLimit: 3
+  failedJobsHistoryLimit: 3
+  jobTemplate:
+    spec:
+      backoffLimit: 0
+      template:
+        spec:
+          restartPolicy: Never
+          containers:
+            - name: photo-index
+              image: public.ecr.aws/docker/library/busybox:1.37
+              command:
+                - sh
+                - -c
+                - |
+                  minute=$(date +%M | sed 's/^0//')
+                  echo "level=info msg=\"indexing\" folder=/photos"
+                  sleep 3
+                  if [ $((minute / 5 % 3)) -eq 0 ]; then
+                    echo "level=error msg=\"folder is locked\" folder=/photos" >&2
+                    exit 1
+                  fi
+                  echo "level=info msg=\"done\" photos=1284"

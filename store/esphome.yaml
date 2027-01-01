@@ -1,0 +1,15 @@
+name: ESPHome
+what: Makes and updates firmware for small smart devices
+group: Home
+link: https://esphome.io
+docs: [https://esphome.io/guides/getting_started_command_line/]
+memory: 1 GB
+processors: [amd64, arm64]
+services:
+  app:
+    image: ghcr.io/esphome/esphome:2026.12.3
+    web: 6052
+    data: { config: { path: /config, size: 10 GB } }
+    variables: { TZ: "{zone}", USERNAME: admin, PASSWORD: "{secret.admin}", ESPHOME_DASHBOARD_USE_PING: true }
+secrets:
+  admin: { label: Password, length: 20, what: The name to sign in with is admin }

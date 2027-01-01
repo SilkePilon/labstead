@@ -1,0 +1,16 @@
+name: changedetection.io
+what: Tells when a web page changes, such as a price
+group: Metrics
+link: https://changedetection.io
+docs: [https://github.com/dgtlmoon/changedetection.io/blob/master/docker-compose.yml]
+memory: 512 MB
+processors: [amd64, arm64, arm]
+also: [lscr.io/linuxserver/changedetection.io]
+services:
+  app:
+    image: ghcr.io/dgtlmoon/changedetection.io:0.71.5
+    web: 5000
+    data: { data: /datastore }
+    variables: { BASE_URL: "{address}", TZ: "{zone}" }
+notes:
+  - There is no sign-in until a password is set in the settings

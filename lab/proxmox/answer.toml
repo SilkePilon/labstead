@@ -1,0 +1,18 @@
+[global]
+keyboard = "en-us"
+country = "nl"
+fqdn = "pve.home.example"
+mailto = "alex@example.com"
+timezone = "Europe/Amsterdam"
+root-password = "@ROOT_PASSWORD@"
+root-ssh-keys = ["@PUBLIC_KEY@"]
+reboot-mode = "power-off"
+
+[network]
+source = "from-dhcp"
+
+[disk-setup]
+filesystem = "ext4"
+disk-list = ["vda"]
+lvm.swapsize = 1
+lvm.maxroot = 14

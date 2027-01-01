@@ -1,0 +1,490 @@
+{
+  "about": "Traefik, recorded 2027-01-01",
+  "calls": {
+    "GET /api/version": {
+      "Version": "2.11.67",
+      "Codename": "mimolette",
+      "startDate": "2027-01-01T09:06:57.543816504Z"
+    },
+    "GET /api/rawdata": {
+      "routers": {
+        "api@internal": {
+          "entryPoints": [
+            "traefik"
+          ],
+          "service": "api@internal",
+          "rule": "PathPrefix(`/api`)",
+          "priority": 9223372036854776000,
+          "status": "enabled",
+          "using": [
+            "traefik"
+          ]
+        },
+        "broken@file": {
+          "entryPoints": [
+            "web"
+          ],
+          "service": "nowhere",
+          "rule": "Host(`broken.home.example`)",
+          "error": [
+            "the service \"nowhere@file\" does not exist"
+          ],
+          "status": "disabled",
+          "using": [
+            "web"
+          ]
+        },
+        "dashboard@internal": {
+          "entryPoints": [
+            "traefik"
+          ],
+          "middlewares": [
+            "dashboard_redirect@internal",
+            "dashboard_stripprefix@internal"
+          ],
+          "service": "dashboard@internal",
+          "rule": "PathPrefix(`/`)",
+          "priority": 9223372036854776000,
+          "status": "enabled",
+          "using": [
+            "traefik"
+          ]
+        },
+        "dead@file": {
+          "entryPoints": [
+            "web"
+          ],
+          "service": "dead",
+          "rule": "Host(`dead.home.example`)",
+          "status": "enabled",
+          "using": [
+            "web"
+          ]
+        },
+        "guarded@file": {
+          "entryPoints": [
+            "web"
+          ],
+          "middlewares": [
+            "login@file"
+          ],
+          "service": "api@internal",
+          "rule": "PathPrefix(`/api`)",
+          "status": "enabled",
+          "using": [
+            "web"
+          ]
+        },
+        "photos@file": {
+          "entryPoints": [
+            "websecure"
+          ],
+          "middlewares": [
+            "login@file"
+          ],
+          "service": "web",
+          "rule": "Host(`photos.home.example`)",
+          "tls": {},
+          "status": "enabled",
+          "using": [
+            "websecure"
+          ]
+        },
+        "ping@internal": {
+          "entryPoints": [
+            "traefik"
+          ],
+          "service": "ping@internal",
+          "rule": "PathPrefix(`/ping`)",
+          "priority": 9223372036854776000,
+          "status": "enabled",
+          "using": [
+            "traefik"
+          ]
+        },
+        "prometheus@internal": {
+          "entryPoints": [
+            "traefik"
+          ],
+          "service": "prometheus@internal",
+          "rule": "PathPrefix(`/metrics`)",
+          "priority": 9223372036854776000,
+          "status": "enabled",
+          "using": [
+            "traefik"
+          ]
+        },
+        "secured@file": {
+          "entryPoints": [
+            "web"
+          ],
+          "middlewares": [
+            "login@file"
+          ],
+          "service": "api@internal",
+          "rule": "Host(`api.home.example`)",
+          "status": "enabled",
+          "using": [
+            "web"
+          ]
+        },
+        "shop@file": {
+          "entryPoints": [
+            "web"
+          ],
+          "middlewares": [
+            "safe@file"
+          ],
+          "service": "half",
+          "rule": "Host(`shop.home.example`) && PathPrefix(`/api`)",
+          "status": "enabled",
+          "using": [
+            "web"
+          ]
+        },
+        "websecure-shop@file": {
+          "entryPoints": [
+            "websecure"
+          ],
+          "middlewares": [
+            "safe@file"
+          ],
+          "service": "half",
+          "rule": "Host(`shop.home.example`) && PathPrefix(`/api`)",
+          "tls": {},
+          "status": "enabled",
+          "using": [
+            "websecure"
+          ]
+        },
+        "wiki@file": {
+          "entryPoints": [
+            "web"
+          ],
+          "middlewares": [
+            "sso@file"
+          ],
+          "service": "web",
+          "rule": "Host(`wiki.home.example`) || Host(`docs.home.example`)",
+          "status": "enabled",
+          "using": [
+            "web"
+          ]
+        }
+      },
+      "middlewares": {
+        "dashboard_redirect@internal": {
+          "redirectRegex": {
+            "regex": "^(http:\\/\\/(\\[[\\w:.]+\\]|[\\w\\._-]+)(:\\d+)?)\\/$",
+            "replacement": "${1}/dashboard/",
+            "permanent": true
+          },
+          "status": "enabled",
+          "usedBy": [
+            "dashboard@internal"
+          ]
+        },
+        "dashboard_stripprefix@internal": {
+          "stripPrefix": {
+            "prefixes": [
+              "/dashboard/",
+              "/dashboard"
+            ]
+          },
+          "status": "enabled",
+          "usedBy": [
+            "dashboard@internal"
+          ]
+        },
+        "headers@file": {
+          "headers": {
+            "frameDeny": true
+          },
+          "status": "enabled"
+        },
+        "login@file": {
+          "basicAuth": {
+            "users": [
+              "alex:removed"
+            ]
+          },
+          "status": "enabled",
+          "usedBy": [
+            "guarded@file",
+            "photos@file",
+            "secured@file"
+          ]
+        },
+        "safe@file": {
+          "chain": {
+            "middlewares": [
+              "headers@file",
+              "login@file"
+            ]
+          },
+          "status": "enabled",
+          "usedBy": [
+            "shop@file",
+            "websecure-shop@file"
+          ]
+        },
+        "sso@file": {
+          "forwardAuth": {
+            "address": "http://auth.home.example/"
+          },
+          "status": "enabled",
+          "usedBy": [
+            "wiki@file"
+          ]
+        }
+      },
+      "services": {
+        "api@internal": {
+          "status": "enabled",
+          "usedBy": [
+            "api@internal",
+            "guarded@file",
+            "secured@file"
+          ]
+        },
+        "dashboard@internal": {
+          "status": "enabled",
+          "usedBy": [
+            "dashboard@internal"
+          ]
+        },
+        "dead@file": {
+          "loadBalancer": {
+            "servers": [
+              {
+                "url": "http://gone.home.example:80"
+              }
+            ],
+            "healthCheck": {
+              "path": "/",
+              "interval": "5s",
+              "timeout": "2s",
+              "followRedirects": true
+            },
+            "passHostHeader": true
+          },
+          "status": "enabled",
+          "usedBy": [
+            "dead@file"
+          ],
+          "serverStatus": {
+            "http://gone.home.example:80": "DOWN"
+          }
+        },
+        "half@file": {
+          "loadBalancer": {
+            "servers": [
+              {
+                "url": "http://web.home.example:80"
+              },
+              {
+                "url": "http://gone.home.example:80"
+              }
+            ],
+            "healthCheck": {
+              "path": "/",
+              "interval": "5s",
+              "timeout": "2s",
+              "followRedirects": true
+            },
+            "passHostHeader": true
+          },
+          "status": "enabled",
+          "usedBy": [
+            "shop@file",
+            "websecure-shop@file"
+          ],
+          "serverStatus": {
+            "http://gone.home.example:80": "DOWN",
+            "http://web.home.example:80": "UP"
+          }
+        },
+        "noop@internal": {
+          "status": "enabled"
+        },
+        "ping@internal": {
+          "status": "enabled",
+          "usedBy": [
+            "ping@internal"
+          ]
+        },
+        "prometheus@internal": {
+          "status": "enabled",
+          "usedBy": [
+            "prometheus@internal"
+          ]
+        },
+        "web@file": {
+          "loadBalancer": {
+            "servers": [
+              {
+                "url": "http://web.home.example:80"
+              }
+            ],
+            "passHostHeader": true
+          },
+          "status": "enabled",
+          "usedBy": [
+            "photos@file",
+            "wiki@file"
+          ],
+          "serverStatus": {
+            "http://web.home.example:80": "UP"
+          }
+        }
+      },
+      "tcpRouters": {
+        "db@file": {
+          "entryPoints": [
+            "postgres"
+          ],
+          "service": "db",
+          "rule": "HostSNI(`*`)",
+          "status": "enabled",
+          "using": [
+            "postgres"
+          ]
+        }
+      },
+      "tcpServices": {
+        "db@file": {
+          "loadBalancer": {
+            "terminationDelay": 100,
+            "servers": [
+              {
+                "address": "web.home.example:80"
+              }
+            ]
+          },
+          "status": "enabled",
+          "usedBy": [
+            "db@file"
+          ]
+        }
+      }
+    },
+    "GET /api/entrypoints?per_page=100": [
+      {
+        "address": ":5432",
+        "transport": {
+          "lifeCycle": {
+            "graceTimeOut": "10s"
+          },
+          "respondingTimeouts": {
+            "readTimeout": "1m0s",
+            "idleTimeout": "3m0s"
+          }
+        },
+        "forwardedHeaders": {},
+        "http": {
+          "sanitizePath": true,
+          "maxHeaderBytes": 1048576,
+          "maxHeaderValueCount": 500
+        },
+        "http2": {
+          "maxConcurrentStreams": 250
+        },
+        "udp": {
+          "timeout": "3s"
+        },
+        "name": "postgres"
+      },
+      {
+        "address": ":8080",
+        "transport": {
+          "lifeCycle": {
+            "graceTimeOut": "10s"
+          },
+          "respondingTimeouts": {
+            "readTimeout": "1m0s",
+            "idleTimeout": "3m0s"
+          }
+        },
+        "forwardedHeaders": {},
+        "http": {
+          "sanitizePath": true,
+          "maxHeaderBytes": 1048576,
+          "maxHeaderValueCount": 500
+        },
+        "http2": {
+          "maxConcurrentStreams": 250
+        },
+        "udp": {
+          "timeout": "3s"
+        },
+        "name": "traefik"
+      },
+      {
+        "address": ":80",
+        "transport": {
+          "lifeCycle": {
+            "graceTimeOut": "10s"
+          },
+          "respondingTimeouts": {
+            "readTimeout": "1m0s",
+            "idleTimeout": "3m0s"
+          }
+        },
+        "forwardedHeaders": {},
+        "http": {
+          "sanitizePath": true,
+          "maxHeaderBytes": 1048576,
+          "maxHeaderValueCount": 500
+        },
+        "http2": {
+          "maxConcurrentStreams": 250
+        },
+        "udp": {
+          "timeout": "3s"
+        },
+        "name": "web"
+      },
+      {
+        "address": ":443",
+        "transport": {
+          "lifeCycle": {
+            "graceTimeOut": "10s"
+          },
+          "respondingTimeouts": {
+            "readTimeout": "1m0s",
+            "idleTimeout": "3m0s"
+          }
+        },
+        "forwardedHeaders": {},
+        "http": {
+          "tls": {},
+          "sanitizePath": true,
+          "maxHeaderBytes": 1048576,
+          "maxHeaderValueCount": 500
+        },
+        "http2": {
+          "maxConcurrentStreams": 250
+        },
+        "udp": {
+          "timeout": "3s"
+        },
+        "name": "websecure"
+      }
+    ],
+    "GET /metrics": {
+      "$status": 200,
+      "$headers": {
+        "content-type": "text/plain; version=0.0.4; charset=utf-8; escaping=underscores"
+      },
+      "$body": {
+        "$chunks": [
+          "# TYPE traefik_router_requests_total counter\ntraefik_router_requests_total{code=\"200\",method=\"GET\",protocol=\"http\",router=\"api@internal\",service=\"api@internal\"} 9\ntraefik_router_requests_total{code=\"200\",method=\"GET\",protocol=\"http\",router=\"prometheus@internal\",service=\"prometheus@internal\"} 2\ntraefik_router_requests_total{code=\"401\",method=\"GET\",protocol=\"http\",router=\"shop@file\",service=\"half@file\"} 1\ntraefik_router_requests_total{code=\"404\",method=\"GET\",protocol=\"http\",router=\"api@internal\",service=\"api@internal\"} 3\ntraefik_router_requests_total{code=\"503\",method=\"GET\",protocol=\"http\",router=\"dead@file\",service=\"dead@file\"} 1\n"
+        ]
+      }
+    },
+    "GET /api/certificates?per_page=1000": {
+      "$status": 404,
+      "$body": "404 page not found\n"
+    }
+  }
+}

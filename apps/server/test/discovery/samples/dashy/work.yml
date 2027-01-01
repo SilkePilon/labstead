@@ -1,0 +1,8 @@
+pageInfo:
+  title: Work
+sections:
+  - name: Development
+    items:
+      - title: Forgejo
+        icon: hl-forgejo
+        url: https://git.home.example

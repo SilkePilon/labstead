@@ -1,0 +1,226 @@
+{
+  "about": "Pocket ID, recorded 2027-01-01",
+  "calls": {
+    "GET /api/admin/users?pagination[limit]=1&pagination[page]=1&sort[column]=username&sort[direction]=asc": {
+      "data": [
+        {
+          "id": "384637e2-ce04-401d-a8f4-c98f6c29a7fa",
+          "username": "Alex",
+          "email": "alex@example.com",
+          "emailVerified": false,
+          "firstName": "Alex",
+          "lastName": "",
+          "displayName": "Alex",
+          "isAdmin": false,
+          "locale": null,
+          "customClaims": [],
+          "userGroups": [],
+          "ldapId": null,
+          "disabled": false,
+          "emailUnconfirmed": false
+        }
+      ],
+      "pagination": {
+        "totalPages": 3,
+        "totalItems": 3,
+        "currentPage": 1,
+        "itemsPerPage": 1
+      }
+    },
+    "GET /api/admin/audit-logs?pagination[limit]=1&pagination[page]=1&sort[column]=createdAt&sort[direction]=desc": {
+      "data": [
+        {
+          "id": "f926d40d-9272-4e2d-b40b-439d10d32268",
+          "createdAt": "2027-01-01T12:30:07Z",
+          "event": "TOKEN_SIGN_IN",
+          "ipAddress": "192.0.2.1",
+          "country": "Internal Network",
+          "city": "Somewhere",
+          "device": "curl",
+          "userID": "963796cd-660f-4f19-a2b9-6994d55a7487",
+          "username": "Sam",
+          "actorType": "user",
+          "actorID": "963796cd-660f-4f19-a2b9-6994d55a7487",
+          "actorName": "sam",
+          "data": {}
+        }
+      ],
+      "pagination": {
+        "totalPages": 16,
+        "totalItems": 16,
+        "currentPage": 1,
+        "itemsPerPage": 1
+      }
+    },
+    "GET /api/version/current": {
+      "currentVersion": "3.6.0"
+    },
+    "PATCH /api/admin/users/00000000-0000-4000-8000-000000000000": {
+      "$status": 404,
+      "$headers": {
+        "content-type": "application/problem+json"
+      },
+      "$body": {
+        "title": "Not Found",
+        "status": 404,
+        "detail": "User not found",
+        "code": "user_not_found",
+        "request_id": "64cf2fee-473e-49de-801e-25654e2ccc9e"
+      }
+    },
+    "GET /api/admin/users?filters[disabled]=false&pagination[limit]=1&pagination[page]=1&sort[column]=username&sort[direction]=asc": {
+      "data": [
+        {
+          "id": "384637e2-ce04-401d-a8f4-c98f6c29a7fa",
+          "username": "Alex",
+          "email": "alex@example.com",
+          "emailVerified": false,
+          "firstName": "Alex",
+          "lastName": "",
+          "displayName": "Alex",
+          "isAdmin": false,
+          "locale": null,
+          "customClaims": [],
+          "userGroups": [],
+          "ldapId": null,
+          "disabled": false,
+          "emailUnconfirmed": false
+        }
+      ],
+      "pagination": {
+        "totalPages": 2,
+        "totalItems": 2,
+        "currentPage": 1,
+        "itemsPerPage": 1
+      }
+    },
+    "GET /api/admin/audit-logs?filters[event]=REMOTE_SIGN_IN&filters[event]=SIGN_IN&filters[event]=TOKEN_SIGN_IN&pagination[limit]=100&pagination[page]=1&sort[column]=createdAt&sort[direction]=desc": {
+      "data": [
+        {
+          "id": "f926d40d-9272-4e2d-b40b-439d10d32268",
+          "createdAt": "2027-01-01T12:30:07Z",
+          "event": "TOKEN_SIGN_IN",
+          "ipAddress": "192.0.2.1",
+          "country": "Internal Network",
+          "city": "Somewhere",
+          "device": "curl",
+          "userID": "963796cd-660f-4f19-a2b9-6994d55a7487",
+          "username": "Sam",
+          "actorType": "user",
+          "actorID": "963796cd-660f-4f19-a2b9-6994d55a7487",
+          "actorName": "sam",
+          "data": {}
+        },
+        {
+          "id": "8d5d8461-1d42-49ae-8923-47055f73b13a",
+          "createdAt": "2027-01-01T12:30:06Z",
+          "event": "TOKEN_SIGN_IN",
+          "ipAddress": "192.0.2.1",
+          "country": "Internal Network",
+          "city": "Somewhere",
+          "device": "curl",
+          "userID": "384637e2-ce04-401d-a8f4-c98f6c29a7fa",
+          "username": "Alex",
+          "actorType": "user",
+          "actorID": "384637e2-ce04-401d-a8f4-c98f6c29a7fa",
+          "actorName": "alex",
+          "data": {}
+        },
+        {
+          "id": "e56f64e2-8b61-4c76-8246-8220742b066c",
+          "createdAt": "2027-01-01T12:30:06Z",
+          "event": "TOKEN_SIGN_IN",
+          "ipAddress": "192.0.2.1",
+          "country": "Internal Network",
+          "city": "Somewhere",
+          "device": "curl",
+          "userID": "384637e2-ce04-401d-a8f4-c98f6c29a7fa",
+          "username": "Alex",
+          "actorType": "user",
+          "actorID": "384637e2-ce04-401d-a8f4-c98f6c29a7fa",
+          "actorName": "alex",
+          "data": {}
+        }
+      ],
+      "pagination": {
+        "totalPages": 1,
+        "totalItems": 3,
+        "currentPage": 1,
+        "itemsPerPage": 100
+      }
+    },
+    "GET /api/admin/audit-logs?filters[event]=REMOTE_SIGN_IN&filters[event]=SIGN_IN&filters[event]=TOKEN_SIGN_IN&pagination[limit]=1&pagination[page]=1&sort[column]=createdAt&sort[direction]=desc": {
+      "data": [
+        {
+          "id": "f926d40d-9272-4e2d-b40b-439d10d32268",
+          "createdAt": "2027-01-01T12:30:07Z",
+          "event": "TOKEN_SIGN_IN",
+          "ipAddress": "192.0.2.1",
+          "country": "Internal Network",
+          "city": "Somewhere",
+          "device": "curl",
+          "userID": "963796cd-660f-4f19-a2b9-6994d55a7487",
+          "username": "Sam",
+          "actorType": "user",
+          "actorID": "963796cd-660f-4f19-a2b9-6994d55a7487",
+          "actorName": "sam",
+          "data": {}
+        }
+      ],
+      "pagination": {
+        "totalPages": 3,
+        "totalItems": 3,
+        "currentPage": 1,
+        "itemsPerPage": 1
+      }
+    },
+    "GET /api/admin/clients?pagination[limit]=100&pagination[page]=1&sort[column]=name&sort[direction]=asc": {
+      "data": [
+        {
+          "id": "fcbca905-795f-423c-ba5a-ad6d2de6b2b4",
+          "name": "Photos",
+          "hasLogo": false,
+          "hasDarkLogo": false,
+          "launchURL": "https://photos.home.example",
+          "requiresReauthentication": false,
+          "clientType": "standard",
+          "notes": "",
+          "callbackURLs": [
+            "https://photos.home.example/callback"
+          ],
+          "logoutCallbackURLs": [],
+          "backchannelLogoutURL": "",
+          "isPublic": false,
+          "pkceEnabled": false,
+          "requiresPushedAuthorizationRequests": false,
+          "skipConsent": false,
+          "deviceCodeEnabled": true,
+          "tokenSigningAlg": "",
+          "credentials": {
+            "secrets": [
+              {
+                "id": "2200e74e-9d62-4748-ab87-e981026f9b7d",
+                "prefix": "pid_cs_ZdRG",
+                "createdAt": "2027-01-01T12:29:23.053861218Z",
+                "expiresAt": null,
+                "isActive": true
+              }
+            ]
+          },
+          "isGroupRestricted": false,
+          "accessTokenDurationMinutes": 60,
+          "refreshTokenDurationMinutes": 43200,
+          "claimMappingPolicyId": "",
+          "disabled": false,
+          "allowedUserGroups": []
+        }
+      ],
+      "pagination": {
+        "totalPages": 1,
+        "totalItems": 1,
+        "currentPage": 1,
+        "itemsPerPage": 100
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+name: Memos
+what: Short notes, written as quickly as a message
+group: Other
+link: https://usememos.com
+docs: [https://usememos.com/docs/deploy/docker]
+memory: 128 MB
+processors: [amd64, arm64, arm]
+also: [docker.io/neosmemo/memos]
+services:
+  app:
+    image: ghcr.io/usememos/memos:26.11.3
+    web: 5230
+    data: { data: /var/opt/memos }
+    variables: { MEMOS_UID: "{user}", MEMOS_GID: "{group}", TZ: "{zone}" }
+    health: { path: /healthz }
+notes:
+  - The first page makes the administrator account

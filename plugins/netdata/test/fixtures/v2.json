@@ -1,0 +1,511 @@
+{
+ "about": "Netdata, recorded 2027-01-01",
+ "calls": {
+  "GET /api/v1/info": {
+   "version": "v2.13.2",
+   "uid": "1c846950-dcb3-481f-a401-2975f7c7e04c",
+   "mirrored_hosts": [
+    "mini",
+    "nas"
+   ]
+  },
+  "GET /api/v2/nodes": {
+   "$list": [
+    {
+     "api": 2,
+     "nodes": [
+      {
+       "mg": "1c846950-dcb3-481f-a401-2975f7c7e04c",
+       "nm": "mini",
+       "ni": 0,
+       "v": "v2.13.2",
+       "labels": {
+        "_system_cpu_model": "Intel(R) N100",
+        "_hw_product_type": "mini",
+        "_hw_product_name": "Mini PC",
+        "_is_ephemeral": "false"
+       },
+       "hw": {
+        "architecture": "x86_64",
+        "cpus": "4",
+        "memory": "16777216000",
+        "virtualization": "none",
+        "container": "docker"
+       },
+       "os": {
+        "id": "debian",
+        "nm": "Debian GNU/Linux",
+        "v": "13",
+        "kernel": {
+         "nm": "Linux",
+         "v": "6.12.63"
+        }
+       },
+       "state": "reachable"
+      },
+      {
+       "mg": "8980d05c-8907-422d-805b-a685280745e8",
+       "nm": "nas",
+       "ni": 1,
+       "v": "v2.13.2",
+       "labels": {},
+       "hw": {
+        "architecture": "x86_64",
+        "cpus": "4",
+        "memory": "16777216000",
+        "virtualization": "none",
+        "container": "docker"
+       },
+       "os": {
+        "id": "debian",
+        "nm": "Debian GNU/Linux",
+        "v": "13",
+        "kernel": {
+         "nm": "Linux",
+         "v": "6.12.63"
+        }
+       },
+       "state": "reachable"
+      }
+     ]
+    },
+    {
+     "api": 2,
+     "nodes": [
+      {
+       "mg": "1c846950-dcb3-481f-a401-2975f7c7e04c",
+       "nm": "mini",
+       "ni": 0,
+       "v": "v2.13.2",
+       "labels": {
+        "_system_cpu_model": "Intel(R) N100",
+        "_hw_product_type": "mini",
+        "_hw_product_name": "Mini PC",
+        "_is_ephemeral": "false"
+       },
+       "hw": {
+        "architecture": "x86_64",
+        "cpus": "4",
+        "memory": "16777216000",
+        "virtualization": "none",
+        "container": "docker"
+       },
+       "os": {
+        "id": "debian",
+        "nm": "Debian GNU/Linux",
+        "v": "13",
+        "kernel": {
+         "nm": "Linux",
+         "v": "6.12.63"
+        }
+       },
+       "state": "reachable"
+      },
+      {
+       "mg": "8980d05c-8907-422d-805b-a685280745e8",
+       "nm": "nas",
+       "ni": 1,
+       "v": "v2.13.2",
+       "labels": {},
+       "hw": {
+        "architecture": "x86_64",
+        "cpus": "4",
+        "memory": "16777216000",
+        "virtualization": "none",
+        "container": "docker"
+       },
+       "os": {
+        "id": "debian",
+        "nm": "Debian GNU/Linux",
+        "v": "13",
+        "kernel": {
+         "nm": "Linux",
+         "v": "6.12.63"
+        }
+       },
+       "state": "reachable"
+      }
+     ]
+    }
+   ]
+  },
+  "GET /api/v2/data?after=-60&aggregation=sum&format=json2&group_by=node,dimension,label&group_by_label=filesystem,mount_point&options=minify|unaligned&points=1&scope_contexts=disk.space": {
+   "result": {
+    "labels": [
+     "time",
+     "avail,overlay,/,1c846950-dcb3-481f-a401-2975f7c7e04c",
+     "used,overlay,/,1c846950-dcb3-481f-a401-2975f7c7e04c",
+     "reserved for root,overlay,/,1c846950-dcb3-481f-a401-2975f7c7e04c",
+     "avail,overlay,/,8980d05c-8907-422d-805b-a685280745e8",
+     "used,overlay,/,8980d05c-8907-422d-805b-a685280745e8",
+     "reserved for root,overlay,/,8980d05c-8907-422d-805b-a685280745e8"
+    ],
+    "point": {
+     "value": 0,
+     "arp": 1,
+     "pa": 2
+    },
+    "data": [
+     [
+      1798804299,
+      [
+       237.6008865,
+       0,
+       0
+      ],
+      [
+       704.551075,
+       0,
+       0
+      ],
+      [
+       9.1302613,
+       0,
+       0
+      ],
+      [
+       237.601815,
+       0,
+       0
+      ],
+      [
+       704.5500633,
+       0,
+       0
+      ],
+      [
+       9.1303482,
+       0,
+       0
+      ]
+     ]
+    ]
+   }
+  },
+  "GET /api/v2/data?after=-60&aggregation=max&format=json2&group_by=node&options=minify|unaligned&points=1&scope_contexts=system.uptime": {
+   "result": {
+    "labels": [
+     "time",
+     "1c846950-dcb3-481f-a401-2975f7c7e04c",
+     "8980d05c-8907-422d-805b-a685280745e8"
+    ],
+    "point": {
+     "value": 0,
+     "arp": 1,
+     "pa": 2
+    },
+    "data": [
+     [
+      1798804299,
+      [
+       89337.73,
+       0,
+       0
+      ],
+      [
+       89333.6703333,
+       0,
+       0
+      ]
+     ]
+    ]
+   }
+  },
+  "GET /api/v2/data?after=-60&aggregation=max&format=json2&group_by=node&options=minify|unaligned&points=1&scope_contexts=system.hw.sensor.temperature.input&scope_labels=driver:coretemp|driver:k10temp|driver:zenpower|driver:cpu_thermal|driver:scpi_sensors|driver:acpitz": {
+   "result": {
+    "labels": [
+     "time",
+     "1c846950-dcb3-481f-a401-2975f7c7e04c"
+    ],
+    "point": {
+     "value": 0,
+     "arp": 1,
+     "pa": 2
+    },
+    "data": [
+     [
+      1798804299,
+      [
+       81.1764706,
+       0,
+       0
+      ]
+     ]
+    ]
+   }
+  },
+  "GET /api/v2/data?after=-15&aggregation=sum&format=json2&group_by=node,context,dimension&options=minify|unaligned&points=1&scope_contexts=system.cpu|system.load|system.ram|mem.swap|system.net": {
+   "result": {
+    "labels": [
+     "time",
+     "guest_nice,1c846950-dcb3-481f-a401-2975f7c7e04c,system.cpu",
+     "guest,1c846950-dcb3-481f-a401-2975f7c7e04c,system.cpu",
+     "steal,1c846950-dcb3-481f-a401-2975f7c7e04c,system.cpu",
+     "softirq,1c846950-dcb3-481f-a401-2975f7c7e04c,system.cpu",
+     "irq,1c846950-dcb3-481f-a401-2975f7c7e04c,system.cpu",
+     "user,1c846950-dcb3-481f-a401-2975f7c7e04c,system.cpu",
+     "system,1c846950-dcb3-481f-a401-2975f7c7e04c,system.cpu",
+     "nice,1c846950-dcb3-481f-a401-2975f7c7e04c,system.cpu",
+     "iowait,1c846950-dcb3-481f-a401-2975f7c7e04c,system.cpu",
+     "load1,1c846950-dcb3-481f-a401-2975f7c7e04c,system.load",
+     "load5,1c846950-dcb3-481f-a401-2975f7c7e04c,system.load",
+     "load15,1c846950-dcb3-481f-a401-2975f7c7e04c,system.load",
+     "free,1c846950-dcb3-481f-a401-2975f7c7e04c,system.ram",
+     "used,1c846950-dcb3-481f-a401-2975f7c7e04c,system.ram",
+     "cached,1c846950-dcb3-481f-a401-2975f7c7e04c,system.ram",
+     "buffers,1c846950-dcb3-481f-a401-2975f7c7e04c,system.ram",
+     "free,1c846950-dcb3-481f-a401-2975f7c7e04c,mem.swap",
+     "used,1c846950-dcb3-481f-a401-2975f7c7e04c,mem.swap",
+     "received,1c846950-dcb3-481f-a401-2975f7c7e04c,system.net",
+     "sent,1c846950-dcb3-481f-a401-2975f7c7e04c,system.net",
+     "received,8980d05c-8907-422d-805b-a685280745e8,system.net",
+     "sent,8980d05c-8907-422d-805b-a685280745e8,system.net",
+     "guest_nice,8980d05c-8907-422d-805b-a685280745e8,system.cpu",
+     "guest,8980d05c-8907-422d-805b-a685280745e8,system.cpu",
+     "steal,8980d05c-8907-422d-805b-a685280745e8,system.cpu",
+     "softirq,8980d05c-8907-422d-805b-a685280745e8,system.cpu",
+     "irq,8980d05c-8907-422d-805b-a685280745e8,system.cpu",
+     "user,8980d05c-8907-422d-805b-a685280745e8,system.cpu",
+     "system,8980d05c-8907-422d-805b-a685280745e8,system.cpu",
+     "nice,8980d05c-8907-422d-805b-a685280745e8,system.cpu",
+     "iowait,8980d05c-8907-422d-805b-a685280745e8,system.cpu",
+     "free,8980d05c-8907-422d-805b-a685280745e8,system.ram",
+     "used,8980d05c-8907-422d-805b-a685280745e8,system.ram",
+     "cached,8980d05c-8907-422d-805b-a685280745e8,system.ram",
+     "buffers,8980d05c-8907-422d-805b-a685280745e8,system.ram",
+     "free,8980d05c-8907-422d-805b-a685280745e8,mem.swap",
+     "used,8980d05c-8907-422d-805b-a685280745e8,mem.swap"
+    ],
+    "point": {
+     "value": 0,
+     "arp": 1,
+     "pa": 2
+    },
+    "data": [
+     [
+      1798804299,
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       1.8783367,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0.3113554,
+       0,
+       0
+      ],
+      [
+       0.9005208,
+       0,
+       0
+      ],
+      [
+       67.6317447,
+       0,
+       0
+      ],
+      [
+       16.1945659,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       1.0790644,
+       0,
+       0
+      ],
+      [
+       37.15265,
+       0,
+       0
+      ],
+      [
+       35.81766,
+       0,
+       0
+      ],
+      [
+       24.9215033,
+       0,
+       0
+      ],
+      [
+       1302.7426533,
+       0,
+       0
+      ],
+      [
+       23886.24,
+       0,
+       0
+      ],
+      [
+       6581.6703333,
+       0,
+       0
+      ],
+      [
+       0.7851562,
+       0,
+       0
+      ],
+      [
+       5995.8290667,
+       0,
+       0
+      ],
+      [
+       12436.167,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       1.8849219,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0.3134651,
+       0,
+       0
+      ],
+      [
+       0.9026657,
+       0,
+       0
+      ],
+      [
+       67.6517493,
+       0,
+       0
+      ],
+      [
+       16.2186686,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       1.0812997,
+       0,
+       0
+      ],
+      [
+       1322.6403733,
+       0,
+       0
+      ],
+      [
+       23869.3213333,
+       0,
+       0
+      ],
+      [
+       6578.6904,
+       0,
+       0
+      ],
+      [
+       0.7851562,
+       0,
+       0
+      ],
+      [
+       5997.3040667,
+       0,
+       0
+      ],
+      [
+       12434.6919333,
+       0,
+       0
+      ]
+     ]
+    ]
+   }
+  },
+  "GET /api/v2/alerts?options=instances,values&status=raised": {
+   "nodes": [
+    {
+     "mg": "1c846950-dcb3-481f-a401-2975f7c7e04c",
+     "nm": "host-1",
+     "ni": 0
+    },
+    {
+     "mg": "8980d05c-8907-422d-805b-a685280745e8",
+     "nm": "host-2",
+     "ni": 1
+    }
+   ],
+   "alert_instances": [
+    {
+     "ni": 0,
+     "nm": "lab_uptime",
+     "ch": "system.uptime",
+     "st": "CRITICAL",
+     "sum": "Uptime of ${label:_hostname}",
+     "info": "made up",
+     "tr_t": 1798804256
+    },
+    {
+     "ni": 0,
+     "nm": "lab_load_high",
+     "ch": "system.load",
+     "st": "WARNING",
+     "sum": "Load is high",
+     "info": "The load of the last 10 seconds is high",
+     "tr_t": 1798804256
+    }
+   ]
+  }
+ }
+}

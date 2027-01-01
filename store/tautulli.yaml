@@ -1,0 +1,16 @@
+name: Tautulli
+what: Statistics and history of a Plex server
+group: Media
+link: https://tautulli.com
+docs: [https://github.com/linuxserver/docker-tautulli]
+memory: 256 MB
+processors: [amd64, arm64]
+services:
+  app:
+    use: linuxserver
+    image: lscr.io/linuxserver/tautulli:2.19.2
+    web: 8181
+    data: { config: /config }
+    health: { path: /status }
+wants:
+  plex: { what: Tautulli only works with a Plex server, must: true }

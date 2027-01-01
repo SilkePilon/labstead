@@ -1,0 +1,85 @@
+name: Bug report
+description: Something does not work as expected.
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: checkboxes
+    id: existing-issue
+    attributes:
+      label: Before you start
+      options:
+        - label: I searched the [existing issues](https://github.com/SilkePilon/labstead/issues) and this bug is not there yet.
+          required: true
+        - label: I am using the latest version.
+          required: false
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happens
+      placeholder: Tell us what happened...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Select ...
+        3. See ...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: install
+    attributes:
+      label: How Labstead is installed
+      options:
+        - Docker Compose
+        - Docker Compose with the network of the machine
+        - Docker Desktop
+        - Podman
+        - Helm chart
+        - Synology
+        - Unraid
+        - Something else
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      value: |
+        - **Labstead version**:
+        - **Operating system and processor**:
+        - **Docker or Kubernetes version**:
+        - **Plugin and version of its service**:
+        - **Browser**:
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log
+      description: Remove addresses, names and keys first.
+      render: shell
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+    validations:
+      required: false

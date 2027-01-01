@@ -1,0 +1,98 @@
+{
+  "about": "Pocket ID, recorded 2027-01-01",
+  "calls": {
+    "GET /api/admin/users?pagination[limit]=1&pagination[page]=1&sort[column]=username&sort[direction]=asc": {
+      "$status": 404,
+      "$body": "{\"error\":\"API endpoint not found\"}"
+    },
+    "GET /api/users?pagination[limit]=1&pagination[page]=1&sort[column]=username&sort[direction]=asc": {
+      "data": [
+        {
+          "id": "f8b262bc-c5e9-4469-aa7a-56aadc46af1a",
+          "username": "Alex",
+          "email": "alex@example.com",
+          "emailVerified": false,
+          "firstName": "Alex",
+          "lastName": "",
+          "displayName": "Alex",
+          "isAdmin": false,
+          "locale": null,
+          "customClaims": [],
+          "userGroups": [],
+          "ldapId": null,
+          "disabled": false
+        }
+      ],
+      "pagination": {
+        "totalPages": 2,
+        "totalItems": 2,
+        "currentPage": 1,
+        "itemsPerPage": 1
+      }
+    },
+    "GET /api/audit-logs/all?pagination[limit]=1&pagination[page]=1&sort[column]=createdAt&sort[direction]=desc": {
+      "data": [],
+      "pagination": {
+        "totalPages": 1,
+        "totalItems": 0,
+        "currentPage": 1,
+        "itemsPerPage": 1
+      }
+    },
+    "GET /api/version/current": {
+      "currentVersion": "2.19.3"
+    },
+    "GET /api/users?filters[disabled]=false&pagination[limit]=1&pagination[page]=1&sort[column]=username&sort[direction]=asc": {
+      "data": [
+        {
+          "id": "f8b262bc-c5e9-4469-aa7a-56aadc46af1a",
+          "username": "Alex",
+          "email": "alex@example.com",
+          "emailVerified": false,
+          "firstName": "Alex",
+          "lastName": "",
+          "displayName": "Alex",
+          "isAdmin": false,
+          "locale": null,
+          "customClaims": [],
+          "userGroups": [],
+          "ldapId": null,
+          "disabled": false
+        }
+      ],
+      "pagination": {
+        "totalPages": 2,
+        "totalItems": 2,
+        "currentPage": 1,
+        "itemsPerPage": 1
+      }
+    },
+    "GET /api/audit-logs/all?filters[event]=REMOTE_SIGN_IN&filters[event]=SIGN_IN&filters[event]=TOKEN_SIGN_IN&pagination[limit]=100&pagination[page]=1&sort[column]=createdAt&sort[direction]=desc": {
+      "data": [],
+      "pagination": {
+        "totalPages": 1,
+        "totalItems": 0,
+        "currentPage": 1,
+        "itemsPerPage": 100
+      }
+    },
+    "GET /api/audit-logs/all?filters[event]=REMOTE_SIGN_IN&filters[event]=SIGN_IN&filters[event]=TOKEN_SIGN_IN&pagination[limit]=1&pagination[page]=1&sort[column]=createdAt&sort[direction]=desc": {
+      "data": [],
+      "pagination": {
+        "totalPages": 1,
+        "totalItems": 0,
+        "currentPage": 1,
+        "itemsPerPage": 1
+      }
+    },
+    "GET /api/oidc/clients?pagination[limit]=100&pagination[page]=1&sort[column]=name&sort[direction]=asc": {
+      "data": [],
+      "pagination": {
+        "totalPages": 1,
+        "totalItems": 0,
+        "currentPage": 1,
+        "itemsPerPage": 100
+      }
+    }
+  }
+}

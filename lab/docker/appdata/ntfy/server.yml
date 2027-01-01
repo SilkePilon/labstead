@@ -1,0 +1,6 @@
+base-url: http://ntfy.home.example
+listen-http: ":80"
+auth-file: /var/lib/ntfy/user.db
+auth-default-access: deny-all
+cache-file: /var/lib/ntfy/cache.db
+enable-metrics: true

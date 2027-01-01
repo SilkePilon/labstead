@@ -1,0 +1,21 @@
+name: Home Assistant
+what: Controls lights, sensors and everything else at home
+group: Home
+link: https://www.home-assistant.io
+docs: [https://www.home-assistant.io/installation/linux#docker-compose]
+memory: 1 GB
+processors: [amd64, arm64]
+also: [docker.io/homeassistant/home-assistant, lscr.io/linuxserver/homeassistant]
+services:
+  app:
+    image: ghcr.io/home-assistant/home-assistant:2026.12.4
+    web: 8123
+    network: host
+    data: { config: { path: /config, size: 10 GB } }
+    variables: { TZ: "{zone}" }
+notes:
+  - Uses the network of the machine to find devices
+  - Add-ons only exist in Home Assistant OS, not in a container
+  - The first page makes the administrator account
+wants:
+  mqtt-broker: { what: Connects Zigbee2MQTT and other devices that speak MQTT }

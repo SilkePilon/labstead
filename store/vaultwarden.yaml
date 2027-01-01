@@ -1,0 +1,21 @@
+name: Vaultwarden
+what: Passwords for the Bitwarden apps
+group: Security
+link: https://github.com/dani-garcia/vaultwarden
+docs: [https://github.com/dani-garcia/vaultwarden#usage]
+memory: 128 MB
+processors: [amd64, arm64, arm]
+port: 8222
+also: [docker.io/vaultwarden/server, docker.io/bitwardenrs/server]
+services:
+  app:
+    image: ghcr.io/dani-garcia/vaultwarden:1.38.0
+    web: 80
+    data: { data: /data }
+    variables: { DOMAIN: "{address}", TZ: "{zone}", SIGNUPS_ALLOWED: "{ask.register}" }
+    health: { path: /alive }
+ask:
+  register: { label: Anyone can register, type: flag, default: "true", what: Turn this off after the first account was made }
+address: { secure: true, what: The HTTPS address of this app in the reverse proxy }
+notes:
+  - The Bitwarden apps and the browser only work over HTTPS

@@ -1,0 +1,398 @@
+{
+  "about": "Navidrome, recorded 2027-01-01",
+  "calls": {
+    "GET /rest/ping.view": {
+      "subsonic-response": {
+        "status": "ok",
+        "version": "1.16.1",
+        "type": "navidrome",
+        "serverVersion": "0.66.0 (759695ae)",
+        "openSubsonic": true
+      }
+    },
+    "POST /auth/login": {
+      "id": "6mtz6AlET4M7fRdUgRtegp",
+      "isAdmin": true,
+      "name": "Dev Admin",
+      "subsonicSalt": "4b16bc",
+      "subsonicToken": "secret",
+      "token": "secret",
+      "username": "Alex"
+    },
+    "GET /rest/getUser.view?username=admin": {
+      "subsonic-response": {
+        "status": "ok",
+        "version": "1.16.1",
+        "type": "navidrome",
+        "serverVersion": "0.66.0 (759695ae)",
+        "openSubsonic": true,
+        "user": {
+          "username": "Alex",
+          "scrobblingEnabled": true,
+          "adminRole": true,
+          "settingsRole": false,
+          "downloadRole": true,
+          "uploadRole": false,
+          "playlistRole": false,
+          "coverArtRole": true,
+          "commentRole": false,
+          "podcastRole": false,
+          "streamRole": true,
+          "jukeboxRole": false,
+          "shareRole": true,
+          "videoConversionRole": false,
+          "folder": [
+            1
+          ]
+        }
+      }
+    },
+    "GET /api/library?_end=1&_start=0": [
+      {
+        "id": 1,
+        "name": "Music Library",
+        "path": "/media/music",
+        "remotePath": "",
+        "lastScanAt": "2027-01-01T07:29:26.465Z",
+        "lastScanStartedAt": "0001-01-01T00:00:00Z",
+        "fullScanInProgress": false,
+        "updatedAt": "2027-01-01T07:23:12.157Z",
+        "createdAt": "2027-01-01T07:23:08Z",
+        "totalSongs": 4,
+        "totalAlbums": 2,
+        "totalArtists": 2,
+        "totalFolders": 2,
+        "totalFiles": 4,
+        "totalMissingFiles": 0,
+        "totalSize": 15931332,
+        "totalDuration": 920.0500030517578,
+        "defaultNewUsers": true,
+        "pidAlbum": "",
+        "pidTrack": ""
+      }
+    ],
+    "GET /rest/getNowPlaying.view": {
+      "subsonic-response": {
+        "status": "ok",
+        "version": "1.16.1",
+        "type": "navidrome",
+        "serverVersion": "0.66.0 (759695ae)",
+        "openSubsonic": true,
+        "nowPlaying": {
+          "entry": [
+            {
+              "id": "74LDJtq1z9hIDR1M4qpBDT",
+              "parent": "75M7WYZLjPfacbvJDS7Sf5",
+              "isDir": false,
+              "title": "Track 2",
+              "album": "Slow Weather",
+              "artist": "Vervain",
+              "track": 2,
+              "size": 3721798,
+              "contentType": "audio/flac",
+              "suffix": "flac",
+              "duration": 240,
+              "bitRate": 124,
+              "path": "Vervain/Slow Weather/02 - Track 2.flac",
+              "playCount": 1,
+              "created": "2027-01-01T07:23:12.15Z",
+              "albumId": "75M7WYZLjPfacbvJDS7Sf5",
+              "artistId": "3jD4lc6T42DymauZnK9OHV",
+              "type": "music",
+              "played": "2027-01-01T07:32:04.13Z",
+              "bpm": 0,
+              "comment": "",
+              "sortName": "track 2",
+              "mediaType": "song",
+              "musicBrainzId": "",
+              "isrc": [],
+              "genres": [],
+              "replayGain": {},
+              "channelCount": 1,
+              "samplingRate": 44100,
+              "bitDepth": 16,
+              "moods": [],
+              "artists": [
+                {
+                  "id": "3jD4lc6T42DymauZnK9OHV",
+                  "name": "Vervain"
+                }
+              ],
+              "displayArtist": "Vervain",
+              "albumArtists": [
+                {
+                  "id": "3jD4lc6T42DymauZnK9OHV",
+                  "name": "Vervain"
+                }
+              ],
+              "displayAlbumArtist": "Vervain",
+              "contributors": [],
+              "displayComposer": "",
+              "explicitStatus": "",
+              "groupings": [],
+              "works": [],
+              "movements": [],
+              "username": "Alex",
+              "minutesAgo": 0,
+              "playerId": 1,
+              "playerName": "Feishin",
+              "state": "playing",
+              "positionMs": 1541,
+              "playbackRate": 1
+            }
+          ]
+        }
+      }
+    },
+    "GET /rest/getScanStatus.view": {
+      "subsonic-response": {
+        "status": "ok",
+        "version": "1.16.1",
+        "type": "navidrome",
+        "serverVersion": "0.66.0 (759695ae)",
+        "openSubsonic": true,
+        "scanStatus": {
+          "scanning": false,
+          "count": 4,
+          "folderCount": 2,
+          "lastScan": "2027-01-01T07:29:26.465Z",
+          "scanType": "quick",
+          "elapsedTime": 465000000
+        }
+      }
+    },
+    "GET /api/library?_end=100&_start=0": [
+      {
+        "id": 1,
+        "name": "Music Library",
+        "path": "/media/music",
+        "remotePath": "",
+        "lastScanAt": "2027-01-01T07:29:26.465Z",
+        "lastScanStartedAt": "0001-01-01T00:00:00Z",
+        "fullScanInProgress": false,
+        "updatedAt": "2027-01-01T07:23:12.157Z",
+        "createdAt": "2027-01-01T07:23:08Z",
+        "totalSongs": 4,
+        "totalAlbums": 2,
+        "totalArtists": 2,
+        "totalFolders": 2,
+        "totalFiles": 4,
+        "totalMissingFiles": 0,
+        "totalSize": 15931332,
+        "totalDuration": 920.0500030517578,
+        "defaultNewUsers": true,
+        "pidAlbum": "",
+        "pidTrack": ""
+      }
+    ],
+    "GET /rest/getUsers.view": {
+      "subsonic-response": {
+        "status": "ok",
+        "version": "1.16.1",
+        "type": "navidrome",
+        "serverVersion": "0.66.0 (759695ae)",
+        "openSubsonic": true,
+        "users": {
+          "user": [
+            {
+              "username": "Alex",
+              "scrobblingEnabled": true,
+              "adminRole": true,
+              "settingsRole": false,
+              "downloadRole": true,
+              "uploadRole": false,
+              "playlistRole": false,
+              "coverArtRole": true,
+              "commentRole": false,
+              "podcastRole": false,
+              "streamRole": true,
+              "jukeboxRole": false,
+              "shareRole": true,
+              "videoConversionRole": false,
+              "folder": [
+                1
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "GET /rest/getAlbumList2.view?size=20&type=newest": {
+      "subsonic-response": {
+        "status": "ok",
+        "version": "1.16.1",
+        "type": "navidrome",
+        "serverVersion": "0.66.0 (759695ae)",
+        "openSubsonic": true,
+        "albumList2": {
+          "album": [
+            {
+              "id": "75M7WYZLjPfacbvJDS7Sf5",
+              "name": "Slow Weather",
+              "artist": "Vervain",
+              "artistId": "3jD4lc6T42DymauZnK9OHV",
+              "songCount": 3,
+              "duration": 720,
+              "playCount": 1,
+              "created": "2027-01-01T07:23:12.148Z",
+              "played": "2027-01-01T07:32:04.13Z",
+              "userRating": 0,
+              "genres": [],
+              "musicBrainzId": "",
+              "isCompilation": false,
+              "sortName": "slow weather",
+              "discTitles": [],
+              "originalReleaseDate": {},
+              "releaseDate": {},
+              "releaseTypes": [],
+              "recordLabels": [],
+              "moods": [],
+              "artists": [
+                {
+                  "id": "3jD4lc6T42DymauZnK9OHV",
+                  "name": "Vervain"
+                }
+              ],
+              "displayArtist": "Vervain",
+              "explicitStatus": "",
+              "version": ""
+            },
+            {
+              "id": "1fCcqHIoDg0WwJ7UpKZ8BQ",
+              "name": "Moss",
+              "artist": "Aune",
+              "artistId": "25xETY7TRMDa1gLVF8r7DQ",
+              "songCount": 1,
+              "duration": 200,
+              "created": "2027-01-01T07:23:12.145Z",
+              "userRating": 0,
+              "genres": [],
+              "musicBrainzId": "",
+              "isCompilation": false,
+              "sortName": "moss",
+              "discTitles": [],
+              "originalReleaseDate": {},
+              "releaseDate": {},
+              "releaseTypes": [],
+              "recordLabels": [],
+              "moods": [],
+              "artists": [
+                {
+                  "id": "25xETY7TRMDa1gLVF8r7DQ",
+                  "name": "Aune"
+                }
+              ],
+              "displayArtist": "Aune",
+              "explicitStatus": "",
+              "version": ""
+            }
+          ]
+        }
+      }
+    },
+    "GET /api/album?_end=500&_order=ASC&_sort=recently_added&_start=0": [
+      {
+        "imageAbsent": true,
+        "id": "1fCcqHIoDg0WwJ7UpKZ8BQ",
+        "libraryId": 1,
+        "libraryPath": "/media/music",
+        "libraryName": "Music Library",
+        "name": "Moss",
+        "albumArtistId": "25xETY7TRMDa1gLVF8r7DQ",
+        "albumArtist": "Aune",
+        "maxYear": 0,
+        "minYear": 0,
+        "maxOriginalYear": 0,
+        "minOriginalYear": 0,
+        "compilation": false,
+        "songCount": 1,
+        "duration": 200.05,
+        "size": 4801844,
+        "discs": {
+          "1": ""
+        },
+        "orderAlbumName": "moss",
+        "orderAlbumArtistName": "aune",
+        "explicitStatus": "",
+        "rgAlbumGain": null,
+        "rgAlbumPeak": null,
+        "externalInfoUpdatedAt": null,
+        "genre": "",
+        "genres": null,
+        "participants": {
+          "albumartist": [
+            {
+              "id": "25xETY7TRMDa1gLVF8r7DQ",
+              "name": "Aune",
+              "missing": false
+            }
+          ],
+          "artist": [
+            {
+              "id": "25xETY7TRMDa1gLVF8r7DQ",
+              "name": "Aune",
+              "missing": false
+            }
+          ]
+        },
+        "missing": false,
+        "importedAt": "2027-01-01T07:23:12.145Z",
+        "createdAt": "2027-01-01T07:23:12.145Z",
+        "birthTime": "2027-01-01T07:12:16.82Z",
+        "updatedAt": "2027-01-01T07:12:19.938Z"
+      },
+      {
+        "playCount": 1,
+        "playDate": "2027-01-01T07:32:04.13Z",
+        "imageAbsent": true,
+        "id": "75M7WYZLjPfacbvJDS7Sf5",
+        "libraryId": 1,
+        "libraryPath": "/media/music",
+        "libraryName": "Music Library",
+        "name": "Slow Weather",
+        "albumArtistId": "3jD4lc6T42DymauZnK9OHV",
+        "albumArtist": "Vervain",
+        "maxYear": 0,
+        "minYear": 0,
+        "maxOriginalYear": 0,
+        "minOriginalYear": 0,
+        "compilation": false,
+        "songCount": 3,
+        "duration": 720,
+        "size": 11129488,
+        "discs": {
+          "1": ""
+        },
+        "orderAlbumName": "slow weather",
+        "orderAlbumArtistName": "vervain",
+        "explicitStatus": "",
+        "rgAlbumGain": null,
+        "rgAlbumPeak": null,
+        "externalInfoUpdatedAt": null,
+        "genre": "",
+        "genres": null,
+        "participants": {
+          "albumartist": [
+            {
+              "id": "3jD4lc6T42DymauZnK9OHV",
+              "name": "Vervain",
+              "missing": false
+            }
+          ],
+          "artist": [
+            {
+              "id": "3jD4lc6T42DymauZnK9OHV",
+              "name": "Vervain",
+              "missing": false
+            }
+          ]
+        },
+        "missing": false,
+        "importedAt": "2027-01-01T07:23:12.148Z",
+        "createdAt": "2027-01-01T07:23:12.148Z",
+        "birthTime": "2027-01-01T07:12:08.448Z",
+        "updatedAt": "2027-01-01T07:12:15.945Z"
+      }
+    ]
+  }
+}

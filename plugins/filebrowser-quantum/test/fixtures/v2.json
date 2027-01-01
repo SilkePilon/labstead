@@ -1,0 +1,26 @@
+{
+  "about": "FileBrowser Quantum, recorded 2027-01-01",
+  "calls": {
+    "GET /api/settings/sources": {
+      "srv": {
+        "numDirs": 2,
+        "numFiles": 2,
+        "numDeleted": 0,
+        "quickScanDurationSeconds": 0,
+        "fullScanDurationSeconds": 0,
+        "lastIndexedUnixTime": 1798803637,
+        "complexity": 1,
+        "lastScanned": "2027-01-01T11:40:37.499667378Z",
+        "used": 2007040,
+        "usedAlt": 759002566656,
+        "total": 1021431513088,
+        "usedAltRoot": 759002566656,
+        "totalRoot": 1021431513088,
+        "name": "srv",
+        "readOnly": false,
+        "private": false,
+        "status": "ready"
+      }
+    }
+  }
+}

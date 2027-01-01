@@ -1,0 +1,27 @@
+name: Speedtest Tracker
+what: Measures the speed of the internet connection over time
+group: Network
+link: https://docs.speedtest-tracker.dev
+docs: [https://github.com/linuxserver/docker-speedtest-tracker, https://docs.speedtest-tracker.dev/getting-started/installation/using-docker-compose]
+memory: 256 MB
+processors: [amd64, arm64]
+port: 8765
+also: [ghcr.io/alexjustesen/speedtest-tracker, docker.io/henrywhitaker3/speedtest-tracker]
+services:
+  app:
+    use: linuxserver
+    image: lscr.io/linuxserver/speedtest-tracker:1.19.0
+    web: 80
+    data: { config: /config }
+    variables:
+      APP_KEY: "{secret.app}"
+      APP_URL: "{address}"
+      DB_CONNECTION: sqlite
+      DISPLAY_TIMEZONE: "{zone}"
+      SPEEDTEST_SCHEDULE: "{ask.schedule}"
+    health: { path: /api/healthcheck }
+ask:
+  schedule: { label: Schedule, default: 17 */6 * * *, what: When to measure. The five fields are minute and hour and day and month and weekday }
+secrets: { app: { length: 32 } }
+notes:
+  - Sign in with admin@example.com and password, and change both right away

@@ -1,0 +1,23 @@
+name: Vikunja
+what: To-do lists and projects, alone or together
+group: Other
+link: https://vikunja.io
+docs: [https://vikunja.io/docs/full-docker-example/]
+memory: 128 MB
+processors: [amd64, arm64, arm]
+also: [docker.io/vikunja/vikunja]
+services:
+  app:
+    image: ghcr.io/go-vikunja/vikunja:2.9.1
+    web: 3456
+    data: { files: /app/vikunja/files, database: /db }
+    owner: "1000:1000"
+    variables:
+      VIKUNJA_SERVICE_SECRET: "{secret.sessions}"
+      VIKUNJA_SERVICE_PUBLICURL: "{address}/"
+      VIKUNJA_SERVICE_TIMEZONE: "{zone}"
+      VIKUNJA_DATABASE_PATH: /db/vikunja.db
+    health: { path: /health }
+secrets: { sessions: {} }
+notes:
+  - The first page lets people register

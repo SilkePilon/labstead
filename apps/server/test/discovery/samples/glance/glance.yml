@@ -1,0 +1,26 @@
+server:
+  port: 8080
+branding:
+  app-name: Alex's home
+theme:
+  background-color: 225 14 15
+  primary-color: 157 47 65
+pages:
+  - $include: home.yml
+  - name: Servers
+    columns:
+      - size: full
+        widgets:
+          - type: docker-containers
+            hide-by-default: false
+            containers:
+              jellyfin:
+                name: Jellyfin
+                icon: di:jellyfin
+                url: https://jellyfin.home.example
+          - type: server-stats
+            servers:
+              - type: remote
+                name: NAS
+                url: http://192.0.2.30:27973
+                token: demo-agent-token

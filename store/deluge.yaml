@@ -1,0 +1,20 @@
+name: Deluge
+what: Download client for torrents, with plugins
+group: Media
+link: https://deluge-torrent.org
+docs: [https://github.com/linuxserver/docker-deluge]
+memory: 256 MB
+processors: [amd64, arm64]
+services:
+  app:
+    use: linuxserver
+    image: lscr.io/linuxserver/deluge:2.2.0
+    web: 8112
+    open: { torrents: { port: 6881, protocol: both, label: Torrent port, fixed: true } }
+    data: { config: /config }
+    folders: { downloads: /downloads }
+folders:
+  downloads: { label: Download folder, like: downloads }
+offers: [download-client]
+notes:
+  - The first password is deluge. Change it under Preferences, Interface

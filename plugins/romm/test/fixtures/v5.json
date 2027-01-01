@@ -1,0 +1,681 @@
+{
+  "about": "RomM, recorded 2027-01-01",
+  "calls": {
+    "GET /api/heartbeat": {
+      "SYSTEM": {
+        "VERSION": "5.5.2",
+        "GIT_BRANCH": null,
+        "SHOW_SETUP_WIZARD": false
+      },
+      "METADATA_SOURCES": {
+        "ANY_SOURCE_ENABLED": true,
+        "IGDB_API_ENABLED": false,
+        "SS_API_ENABLED": false,
+        "SS_DEV_CREDENTIALS_SET": true,
+        "MOBY_API_ENABLED": false,
+        "STEAMGRIDDB_API_ENABLED": false,
+        "RA_API_ENABLED": false,
+        "LAUNCHBOX_API_ENABLED": false,
+        "HASHEOUS_API_ENABLED": false,
+        "PLAYMATCH_API_ENABLED": false,
+        "TGDB_API_ENABLED": false,
+        "FLASHPOINT_API_ENABLED": false,
+        "HLTB_API_ENABLED": false,
+        "DEMOZOO_API_ENABLED": false,
+        "POUET_API_ENABLED": false,
+        "CSDB_API_ENABLED": false,
+        "STEAM_API_ENABLED": false,
+        "LIBRETRO_API_ENABLED": true
+      },
+      "FILESYSTEM": {
+        "FS_PLATFORMS": [
+          "gba",
+          "snes"
+        ],
+        "FS_PLATFORM_SLUGS": {
+          "gba": "gba",
+          "snes": "snes"
+        },
+        "TITLE_ID_EXTRACTION_ENABLED": true
+      },
+      "EMULATION": {
+        "DISABLE_EMULATOR_JS": false,
+        "DISABLE_RUFFLE_RS": false,
+        "DISABLE_JSDOS": false,
+        "DISABLE_PICO8": false,
+        "DISABLE_EASYRPG": false,
+        "EJS_CORES": {
+          "3do": [
+            "opera"
+          ],
+          "acpc": [
+            "cap32",
+            "crocods"
+          ],
+          "amiga": [
+            "puae"
+          ],
+          "amiga-cd32": [
+            "puae"
+          ],
+          "arcade": [
+            "mame2003_plus",
+            "mame2003",
+            "fbneo",
+            "fbalpha2012_cps1",
+            "fbalpha2012_cps2"
+          ],
+          "mame": [
+            "mame2003_plus",
+            "mame2003"
+          ],
+          "fbneo": [
+            "fbneo"
+          ],
+          "fba": [
+            "fbneo",
+            "fbalpha2012_cps1",
+            "fbalpha2012_cps2"
+          ],
+          "neogeoaes": [
+            "fbneo"
+          ],
+          "neogeomvs": [
+            "fbneo"
+          ],
+          "atari2600": [
+            "stella2014"
+          ],
+          "atari-2600-plus": [
+            "stella2014"
+          ],
+          "atari5200": [
+            "a5200"
+          ],
+          "atari7800": [
+            "prosystem"
+          ],
+          "c-plus-4": [
+            "vice_xplus4"
+          ],
+          "c64": [
+            "vice_x64sc",
+            "vice_x64"
+          ],
+          "cpet": [
+            "vice_xpet"
+          ],
+          "commodore-64c": [
+            "vice_x64sc",
+            "vice_x64"
+          ],
+          "c128": [
+            "vice_x128"
+          ],
+          "commmodore-128": [
+            "vice_x128"
+          ],
+          "colecovision": [
+            "gearcoleco"
+          ],
+          "doom": [
+            "prboom"
+          ],
+          "dos": [
+            "dosbox_pure"
+          ],
+          "jaguar": [
+            "virtualjaguar"
+          ],
+          "lynx": [
+            "handy"
+          ],
+          "atari-lynx-mkii": [
+            "handy"
+          ],
+          "neo-geo-pocket": [
+            "mednafen_ngp"
+          ],
+          "neo-geo-pocket-color": [
+            "mednafen_ngp"
+          ],
+          "nes": [
+            "fceumm",
+            "nestopia"
+          ],
+          "famicom": [
+            "fceumm",
+            "nestopia"
+          ],
+          "fds": [
+            "fceumm",
+            "nestopia"
+          ],
+          "game-televisison": [
+            "fceumm"
+          ],
+          "new-style-nes": [
+            "fceumm"
+          ],
+          "n64": [
+            "mupen64plus_next",
+            "parallel_n64"
+          ],
+          "ique-player": [
+            "mupen64plus_next"
+          ],
+          "nds": [
+            "melonds",
+            "desmume",
+            "desmume2015"
+          ],
+          "nintendo-ds-lite": [
+            "melonds",
+            "desmume",
+            "desmume2015"
+          ],
+          "nintendo-dsi": [
+            "melonds",
+            "desmume",
+            "desmume2015"
+          ],
+          "nintendo-dsi-xl": [
+            "melonds",
+            "desmume",
+            "desmume2015"
+          ],
+          "gb": [
+            "gambatte",
+            "mgba"
+          ],
+          "game-boy-pocket": [
+            "gambatte",
+            "mgba"
+          ],
+          "game-boy-light": [
+            "gambatte",
+            "mgba"
+          ],
+          "gba": [
+            "mgba"
+          ],
+          "game-boy-adavance-sp": [
+            "mgba"
+          ],
+          "game-boy-micro": [
+            "mgba"
+          ],
+          "gbc": [
+            "gambatte",
+            "mgba"
+          ],
+          "pc-fx": [
+            "mednafen_pcfx"
+          ],
+          "psx": [
+            "pcsx_rearmed",
+            "mednafen_psx_hw"
+          ],
+          "philips-cd-i": [
+            "same_cdi"
+          ],
+          "psp": [
+            "ppsspp"
+          ],
+          "segacd": [
+            "genesis_plus_gx",
+            "picodrive"
+          ],
+          "sega32": [
+            "picodrive"
+          ],
+          "gamegear": [
+            "genesis_plus_gx"
+          ],
+          "sms": [
+            "genesis_plus_gx"
+          ],
+          "sega-mark-iii": [
+            "genesis_plus_gx"
+          ],
+          "sega-game-box-9": [
+            "genesis_plus_gx"
+          ],
+          "sega-master-system-ii": [
+            "genesis_plus_gx",
+            "smsplus"
+          ],
+          "master-system-super-compact": [
+            "genesis_plus_gx"
+          ],
+          "master-system-girl": [
+            "genesis_plus_gx"
+          ],
+          "genesis": [
+            "genesis_plus_gx"
+          ],
+          "sega-mega-drive-2-slash-genesis": [
+            "genesis_plus_gx"
+          ],
+          "sega-mega-jet": [
+            "genesis_plus_gx"
+          ],
+          "mega-pc": [
+            "genesis_plus_gx"
+          ],
+          "tera-drive": [
+            "genesis_plus_gx"
+          ],
+          "sega-nomad": [
+            "genesis_plus_gx"
+          ],
+          "saturn": [
+            "yabause"
+          ],
+          "snes": [
+            "snes9x"
+          ],
+          "sfam": [
+            "snes9x"
+          ],
+          "super-nintendo-original-european-version": [
+            "snes9x"
+          ],
+          "super-famicom-shvc-001": [
+            "snes9x"
+          ],
+          "super-famicom-jr-model-shvc-101": [
+            "snes9x"
+          ],
+          "new-style-super-nes-model-sns-101": [
+            "snes9x"
+          ],
+          "tg16": [
+            "mednafen_pce"
+          ],
+          "turbografx-cd": [
+            "mednafen_pce"
+          ],
+          "supergrafx": [
+            "mednafen_pce"
+          ],
+          "vic-20": [
+            "vice_xvic"
+          ],
+          "virtualboy": [
+            "beetle_vb"
+          ],
+          "wonderswan": [
+            "mednafen_wswan"
+          ],
+          "swancrystal": [
+            "mednafen_wswan"
+          ],
+          "wonderswan-color": [
+            "mednafen_wswan"
+          ],
+          "zxs": [
+            "fuse"
+          ]
+        },
+        "EJS_NIGHTLY_CORES": {
+          "3ds": [
+            "azahar"
+          ],
+          "new-nintendo-3ds": [
+            "azahar"
+          ],
+          "intellivision": [
+            "freeintv"
+          ],
+          "segacd": [
+            "genesis_plus_gx",
+            "genesis_plus_gx_wide",
+            "picodrive"
+          ],
+          "gamegear": [
+            "genesis_plus_gx",
+            "genesis_plus_gx_wide"
+          ],
+          "sms": [
+            "genesis_plus_gx",
+            "genesis_plus_gx_wide"
+          ],
+          "sega-mark-iii": [
+            "genesis_plus_gx",
+            "genesis_plus_gx_wide"
+          ],
+          "sega-game-box-9": [
+            "genesis_plus_gx",
+            "genesis_plus_gx_wide"
+          ],
+          "sega-master-system-ii": [
+            "genesis_plus_gx",
+            "genesis_plus_gx_wide",
+            "smsplus"
+          ],
+          "master-system-super-compact": [
+            "genesis_plus_gx",
+            "genesis_plus_gx_wide"
+          ],
+          "master-system-girl": [
+            "genesis_plus_gx",
+            "genesis_plus_gx_wide"
+          ],
+          "genesis": [
+            "genesis_plus_gx",
+            "genesis_plus_gx_wide"
+          ],
+          "sega-mega-drive-2-slash-genesis": [
+            "genesis_plus_gx",
+            "genesis_plus_gx_wide"
+          ],
+          "sega-mega-jet": [
+            "genesis_plus_gx",
+            "genesis_plus_gx_wide"
+          ],
+          "mega-pc": [
+            "genesis_plus_gx",
+            "genesis_plus_gx_wide"
+          ],
+          "tera-drive": [
+            "genesis_plus_gx",
+            "genesis_plus_gx_wide"
+          ],
+          "sega-nomad": [
+            "genesis_plus_gx",
+            "genesis_plus_gx_wide"
+          ],
+          "snes": [
+            "snes9x",
+            "bsnes"
+          ],
+          "sfam": [
+            "snes9x",
+            "bsnes"
+          ],
+          "super-nintendo-original-european-version": [
+            "snes9x",
+            "bsnes"
+          ],
+          "super-famicom-shvc-001": [
+            "snes9x",
+            "bsnes"
+          ],
+          "super-famicom-jr-model-shvc-101": [
+            "snes9x",
+            "bsnes"
+          ],
+          "new-style-super-nes-model-sns-101": [
+            "snes9x",
+            "bsnes"
+          ]
+        }
+      },
+      "FRONTEND": {
+        "DISABLE_USERPASS_LOGIN": false,
+        "DISABLE_LOGS_VIEWER": false,
+        "YOUTUBE_BASE_URL": "https://www.youtube.com"
+      },
+      "OIDC": {
+        "ENABLED": false,
+        "AUTOLOGIN": false,
+        "PROVIDER": "",
+        "RP_INITIATED_LOGOUT": false
+      },
+      "NOTIFICATIONS": {
+        "EMAIL_ENABLED": false,
+        "EMAILS_RESET_LINKS": false
+      },
+      "DEVICE_INSTALL": {
+        "ENABLED": true,
+        "EXCLUDED_PLATFORM_SLUGS": [
+          "win",
+          "win3x",
+          "win9x",
+          "windows-apps"
+        ]
+      },
+      "CONVERTO": {
+        "ENABLED": false
+      },
+      "SAVE_SYNC": {
+        "SNAPSHOT_RETENTION": 10,
+        "SNAPSHOT_BRANCH_LIFETIME_DAYS": 30
+      },
+      "ROM_PATCHER": {
+        "SUPPORTED_EXTENSIONS": [
+          ".aps",
+          ".bdf",
+          ".bps",
+          ".ips",
+          ".pmsr",
+          ".ppf",
+          ".rup",
+          ".ups",
+          ".vcdiff",
+          ".xdelta"
+        ]
+      },
+      "TASKS": {
+        "ENABLE_SCHEDULED_RESCAN": false,
+        "SCHEDULED_RESCAN_CRON": "0 3 * * *",
+        "ENABLE_SCHEDULED_UPDATE_SWITCH_TITLEDB": false,
+        "SCHEDULED_UPDATE_SWITCH_TITLEDB_CRON": "0 4 * * *",
+        "ENABLE_SCHEDULED_UPDATE_LAUNCHBOX_METADATA": false,
+        "SCHEDULED_UPDATE_LAUNCHBOX_METADATA_CRON": "0 4 * * *",
+        "ENABLE_SCHEDULED_CONVERT_IMAGES_TO_WEBP": false,
+        "SCHEDULED_CONVERT_IMAGES_TO_WEBP_CRON": "0 4 * * *"
+      }
+    },
+    "GET /api/stats": {
+      "PLATFORMS": 2,
+      "ROMS": 4,
+      "SAVES": 0,
+      "STATES": 0,
+      "SCREENSHOTS": 0,
+      "TOTAL_FILESIZE_BYTES": 1200000
+    },
+    "GET /api/tasks": {
+      "scheduled": [
+        {
+          "name": "scan_library",
+          "type": "scan",
+          "manual_run": false,
+          "title": "Scheduled rescan",
+          "description": "Rescans the entire library",
+          "enabled": false,
+          "destructive": false,
+          "cron_string": "0 3 * * *"
+        },
+        {
+          "name": "update_launchbox_metadata",
+          "type": "update",
+          "manual_run": false,
+          "title": "Scheduled LaunchBox metadata update",
+          "description": "Updates the LaunchBox metadata store",
+          "enabled": false,
+          "destructive": false,
+          "cron_string": "0 4 * * *"
+        },
+        {
+          "name": "update_switch_titledb",
+          "type": "update",
+          "manual_run": true,
+          "title": "Scheduled Switch TitleDB update",
+          "description": "Updates the Nintendo Switch TitleDB file",
+          "enabled": false,
+          "destructive": false,
+          "cron_string": "0 4 * * *"
+        },
+        {
+          "name": "build_recommendations",
+          "type": "update",
+          "manual_run": true,
+          "title": "Build recommendations index",
+          "description": "Rebuilds the similar-games index from library metadata, play history and collections",
+          "enabled": true,
+          "destructive": false,
+          "cron_string": "30 5 * * *"
+        },
+        {
+          "name": "convert_images_to_webp",
+          "type": "conversion",
+          "manual_run": false,
+          "title": "Convert images to WebP",
+          "description": "Convert existing image files (PNG, JPG, BMP, TIFF, GIF) to WebP format for better performance",
+          "enabled": false,
+          "destructive": false,
+          "cron_string": "0 4 * * *"
+        },
+        {
+          "name": "cleanup_zip_cache",
+          "type": "cleanup",
+          "manual_run": false,
+          "title": "Scheduled ZIP cache cleanup",
+          "description": "Removes stale cached ZIP files based on tiered TTL",
+          "enabled": true,
+          "destructive": false,
+          "cron_string": "0 4 * * *"
+        },
+        {
+          "name": "cleanup_conversion_cache",
+          "type": "cleanup",
+          "manual_run": false,
+          "title": "Scheduled conversion cache cleanup",
+          "description": "Removes stale converted download files based on TTL",
+          "enabled": true,
+          "destructive": false,
+          "cron_string": "0 4 * * *"
+        },
+        {
+          "name": "cleanup_orphaned_resources",
+          "type": "cleanup",
+          "manual_run": false,
+          "title": "Cleanup orphaned resources",
+          "description": "Clean up orphaned resources in the ROMs directory",
+          "enabled": false,
+          "destructive": false,
+          "cron_string": "0 5 * * *"
+        }
+      ],
+      "manual": [
+        {
+          "name": "cleanup_missing_roms",
+          "type": "cleanup",
+          "manual_run": true,
+          "title": "Cleanup missing ROMs",
+          "description": "Delete all ROMs flagged as missing from the filesystem from the database",
+          "enabled": true,
+          "destructive": false,
+          "cron_string": ""
+        },
+        {
+          "name": "cleanup_missing_firmware",
+          "type": "cleanup",
+          "manual_run": true,
+          "title": "Cleanup missing firmware",
+          "description": "Delete all firmware flagged as missing from the filesystem from the database",
+          "enabled": true,
+          "destructive": false,
+          "cron_string": ""
+        },
+        {
+          "name": "sync_folder_scan",
+          "type": "sync",
+          "manual_run": false,
+          "title": "Sync Folder Scan",
+          "description": "Scan device sync folders for new save files",
+          "enabled": false,
+          "destructive": false,
+          "cron_string": ""
+        },
+        {
+          "name": "recompute_save_content_hashes",
+          "type": "cleanup",
+          "manual_run": true,
+          "title": "Recompute save content hashes",
+          "description": "Re-scan every save row and rewrite content_hash with the current compute_content_hash algorithm. One-time recovery after the zip-hash dispatch fix.",
+          "enabled": true,
+          "destructive": false,
+          "cron_string": ""
+        },
+        {
+          "name": "recompute_name_sort_keys",
+          "type": "update",
+          "manual_run": true,
+          "title": "Recompute ROM sort keys",
+          "description": "Re-derive each ROM's sort key from its name with the articles sorting.articles names, keeping custom sort keys.",
+          "enabled": true,
+          "destructive": false,
+          "cron_string": ""
+        },
+        {
+          "name": "convert_library",
+          "type": "conversion",
+          "manual_run": false,
+          "title": "Convert library",
+          "description": "Convert each matched ROM to its platform's library format, replacing the original files",
+          "enabled": false,
+          "destructive": true,
+          "cron_string": ""
+        }
+      ],
+      "watcher": [
+        {
+          "name": "filesystem_watcher",
+          "type": "watcher",
+          "manual_run": false,
+          "title": "Rescan on filesystem change",
+          "description": "Runs a scan when a change is detected in the library path, with a 5 minute delay",
+          "enabled": false,
+          "destructive": false,
+          "cron_string": ""
+        }
+      ]
+    },
+    "GET /api/tasks/status": [
+      {
+        "task_key": null,
+        "task_name": "Quick Scan",
+        "task_id": "66ed9a72-ac5f-4eab-8fdc-a8c6600697e6",
+        "status": "started",
+        "created_at": "2027-01-01T11:41:56.960469+00:00",
+        "enqueued_at": "2027-01-01T11:41:56.961535+00:00",
+        "started_at": "2027-01-01T11:41:56.984423+00:00",
+        "ended_at": null,
+        "task_type": "scan",
+        "meta": {
+          "scan_stats": {
+            "total_platforms": 2,
+            "total_roms": 4,
+            "scanned_platforms": 2,
+            "new_platforms": 2,
+            "identified_platforms": 2,
+            "scanned_roms": 3,
+            "new_roms": 3,
+            "identified_roms": 0,
+            "scanned_firmware": 0,
+            "new_firmware": 0,
+            "updated_roms": 0,
+            "new_files": 0
+          }
+        }
+      },
+      {
+        "task_key": "recompute_name_sort_keys",
+        "task_name": "Recompute ROM sort keys",
+        "task_id": "recompute_name_sort_keys_bootstrap_cfb50dfc2d8c",
+        "status": "finished",
+        "created_at": "2027-01-01T11:41:43.284996+00:00",
+        "enqueued_at": "2027-01-01T11:41:43.286183+00:00",
+        "started_at": "2027-01-01T11:41:46.048093+00:00",
+        "ended_at": "2027-01-01T11:41:48.143247+00:00",
+        "task_type": "update",
+        "meta": {
+          "update_stats": null
+        }
+      }
+    ]
+  }
+}

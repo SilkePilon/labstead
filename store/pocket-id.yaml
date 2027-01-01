@@ -1,0 +1,21 @@
+name: Pocket ID
+what: Sign in to all apps with a passkey
+group: Security
+link: https://pocket-id.org
+docs: [https://pocket-id.org/docs/setup/installation, https://github.com/pocket-id/pocket-id/blob/main/.env.example]
+memory: 128 MB
+processors: [amd64, arm64, arm]
+also: [docker.io/pocketid/pocket-id]
+services:
+  app:
+    image: ghcr.io/pocket-id/pocket-id:v3.6.0
+    web: 1411
+    data: { data: /app/data, cache: /app/cache }
+    owner: "65532:65532"
+    variables: { APP_URL: "{address}", ENCRYPTION_KEY: "{secret.keys}", TRUST_PROXY: true }
+    health: { path: /healthz }
+address: { secure: true, what: The HTTPS address of this app in the reverse proxy }
+secrets: { keys: { length: 32 } }
+notes:
+  - Passkeys only work over HTTPS
+  - The administrator account is made at /setup

@@ -1,0 +1,15 @@
+services:
+  watchtower:
+    image: ghcr.io/nicholas-fedor/watchtower:1.27.0
+    container_name: watchtower
+    restart: unless-stopped
+    environment:
+      WATCHTOWER_MONITOR_ONLY: "true"
+      WATCHTOWER_NO_PULL: "true"
+      WATCHTOWER_HTTP_API_UPDATE: "true"
+      WATCHTOWER_HTTP_API_METRICS: "true"
+      WATCHTOWER_HTTP_API_TOKEN: ${WATCHTOWER_TOKEN}
+    ports:
+      - 8083:8080
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock

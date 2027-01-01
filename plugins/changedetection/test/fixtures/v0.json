@@ -1,0 +1,104 @@
+{
+  "about": "changedetection.io, recorded 2027-01-01",
+  "calls": {
+    "GET /api/v1/systeminfo": {
+      "$list": [
+        {
+          "checking_now": [],
+          "fetch_workers": 5,
+          "all_muted": false,
+          "all_paused": false,
+          "base_url": null,
+          "new_version_available": false,
+          "overdue_watches": [],
+          "processors": [
+            {
+              "name": "text_json_diff",
+              "description": "Webpage Text/HTML, JSON and PDF changes"
+            },
+            {
+              "name": "restock_diff",
+              "description": "Re-stock & Price detection for pages with a SINGLE product"
+            }
+          ],
+          "queue_size": 0,
+          "tag_count": 2,
+          "uptime": 143.44,
+          "version": "0.71.5",
+          "watch_count": 3
+        },
+        {
+          "checking_now": [],
+          "fetch_workers": 5,
+          "all_muted": false,
+          "all_paused": false,
+          "base_url": null,
+          "new_version_available": false,
+          "overdue_watches": [],
+          "processors": [
+            {
+              "name": "text_json_diff",
+              "description": "Webpage Text/HTML, JSON and PDF changes"
+            },
+            {
+              "name": "restock_diff",
+              "description": "Re-stock & Price detection for pages with a SINGLE product"
+            }
+          ],
+          "queue_size": 0,
+          "tag_count": 2,
+          "uptime": 143.45,
+          "version": "0.71.5",
+          "watch_count": 3
+        }
+      ]
+    },
+    "GET /api/v1/watch": {
+      "2e0432fb-b0e2-4b16-9134-1ee1f1639e49": {
+        "last_changed": 1798804285,
+        "last_checked": 1798804285,
+        "last_error": false,
+        "link": "http://192.0.2.1/page.html",
+        "notification_muted": false,
+        "open_link": "http://192.0.2.1/page.html",
+        "page_title": null,
+        "paused": false,
+        "processor": "text_json_diff",
+        "tags": [],
+        "title": "Watch page.html",
+        "url": "http://192.0.2.1/page.html",
+        "viewed": false
+      },
+      "5804fbcf-d61d-4c10-9b87-4973f7af6528": {
+        "last_changed": 0,
+        "last_checked": 1798804269,
+        "last_error": false,
+        "link": "http://192.0.2.1/news.html",
+        "notification_muted": false,
+        "open_link": "http://192.0.2.1/news.html",
+        "page_title": null,
+        "paused": false,
+        "processor": "text_json_diff",
+        "tags": [],
+        "title": "Watch news.html",
+        "url": "http://192.0.2.1/news.html",
+        "viewed": false
+      },
+      "ef95421c-f0a2-4d75-a43d-556293130917": {
+        "last_changed": 0,
+        "last_checked": 1798804269,
+        "last_error": "EmptyReply - try increasing 'Wait seconds before extracting text', Status Code 404",
+        "link": "http://192.0.2.1/gone.html",
+        "notification_muted": false,
+        "open_link": "http://192.0.2.1/gone.html",
+        "page_title": null,
+        "paused": false,
+        "processor": "text_json_diff",
+        "tags": [],
+        "title": "Watch gone.html",
+        "url": "http://192.0.2.1/gone.html",
+        "viewed": false
+      }
+    }
+  }
+}

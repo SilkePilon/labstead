@@ -1,0 +1,1163 @@
+[
+  {
+    "name": "Immich",
+    "group": "Media",
+    "images": ["immich-app/immich-server", "imagegenius/immich"],
+    "port": 2283,
+    "logo": "immich"
+  },
+  {
+    "name": "Jellyfin",
+    "group": "Media",
+    "images": ["linuxserver/jellyfin", "jellyfin/jellyfin", "hotio/jellyfin"],
+    "port": 8096,
+    "logo": "jellyfin"
+  },
+  {
+    "name": "Prowlarr",
+    "group": "Media",
+    "images": ["linuxserver/prowlarr", "hotio/prowlarr", "home-operations/prowlarr", "binhex/arch-prowlarr"],
+    "port": 9696,
+    "logo": "prowlarr"
+  },
+  {
+    "name": "Sonarr",
+    "group": "Media",
+    "images": ["linuxserver/sonarr", "home-operations/sonarr", "binhex/arch-sonarr", "hotio/sonarr"],
+    "port": 8989,
+    "logo": "sonarr"
+  },
+  {
+    "name": "qBittorrent",
+    "group": "Media",
+    "images": [
+      "linuxserver/qbittorrent",
+      "hotio/qbittorrent",
+      "qbittorrentofficial/qbittorrent-nox",
+      "home-operations/qbittorrent",
+      "binhex/arch-qbittorrentvpn",
+      "dyonr/qbittorrentvpn",
+      "markusmcnugen/qbittorrentvpn"
+    ],
+    "port": 8080,
+    "logo": "qbittorrent"
+  },
+  {
+    "name": "Radarr",
+    "group": "Media",
+    "images": ["linuxserver/radarr", "home-operations/radarr", "binhex/arch-radarr", "hotio/radarr"],
+    "port": 7878,
+    "logo": "radarr"
+  },
+  {
+    "name": "Home Assistant",
+    "group": "Home",
+    "images": ["home-assistant/home-assistant", "homeassistant/home-assistant", "linuxserver/homeassistant"],
+    "port": 8123,
+    "logo": "home-assistant"
+  },
+  {
+    "name": "Pi-hole",
+    "group": "Network",
+    "images": ["pihole/pihole", "pi-hole/pihole"],
+    "port": 80,
+    "logo": "pi-hole"
+  },
+  {
+    "name": "AdGuard Home",
+    "group": "Network",
+    "images": ["adguard/adguardhome"],
+    "port": 3000,
+    "logo": "adguard-home"
+  },
+  { "name": "Tailscale", "group": "Network", "images": ["tailscale/tailscale"], "logo": "tailscale" },
+  { "name": "Frigate", "group": "Home", "images": ["blakeblackshear/frigate"], "port": 8971, "logo": "frigate" },
+  {
+    "name": "Vaultwarden",
+    "group": "Security",
+    "images": ["vaultwarden/server", "dani-garcia/vaultwarden", "bitwardenrs/server"],
+    "port": 80,
+    "logo": "vaultwarden"
+  },
+  {
+    "name": "Bazarr",
+    "group": "Media",
+    "images": ["linuxserver/bazarr", "home-operations/bazarr", "hotio/bazarr"],
+    "port": 6767,
+    "logo": "bazarr"
+  },
+  { "name": "Seerr", "group": "Media", "images": ["seerr-team/seerr", "hotio/seerr"], "port": 5055, "logo": "seerr" },
+  {
+    "name": "Scrutiny",
+    "group": "Storage",
+    "images": ["analogj/scrutiny", "starosdev/scrutiny", "linuxserver/scrutiny"],
+    "port": 8080,
+    "logo": "scrutiny"
+  },
+  {
+    "name": "Uptime Kuma",
+    "group": "Metrics",
+    "images": ["louislam/uptime-kuma"],
+    "port": 3001,
+    "logo": "uptime-kuma"
+  },
+  {
+    "name": "Grafana",
+    "group": "Metrics",
+    "images": ["grafana/grafana", "grafana/grafana-oss"],
+    "port": 3000,
+    "logo": "grafana"
+  },
+  {
+    "name": "SABnzbd",
+    "group": "Media",
+    "images": ["linuxserver/sabnzbd", "home-operations/sabnzbd", "binhex/arch-sabnzbd", "hotio/sabnzbd"],
+    "port": 8080,
+    "logo": "sabnzbd"
+  },
+  {
+    "name": "Open WebUI",
+    "group": "Assistant",
+    "images": ["open-webui/open-webui"],
+    "port": 8080,
+    "logo": "open-webui"
+  },
+  {
+    "name": "UniFi Network",
+    "group": "Network",
+    "images": [
+      "linuxserver/unifi-network-application",
+      "linuxserver/unifi-controller",
+      "jacobalberty/unifi",
+      "goofball222/unifi",
+      "giiibates/unifi-os-server"
+    ],
+    "port": 8443,
+    "logo": "unifi"
+  },
+  {
+    "name": "Plex",
+    "group": "Media",
+    "images": ["linuxserver/plex", "plexinc/pms-docker", "hotio/plex"],
+    "port": 32400,
+    "logo": "plex"
+  },
+  { "name": "n8n", "group": "Code", "images": ["n8nio/n8n", "n8n-io/n8n"], "port": 5678, "logo": "n8n" },
+  {
+    "name": "Nextcloud",
+    "group": "Files",
+    "images": ["nextcloud", "linuxserver/nextcloud", "nextcloud/all-in-one", "nextcloud-releases/all-in-one"],
+    "port": 80,
+    "logo": "nextcloud"
+  },
+  {
+    "name": "Paperless-ngx",
+    "group": "Files",
+    "images": ["paperless-ngx/paperless-ngx", "linuxserver/paperless-ngx"],
+    "port": 8000,
+    "logo": "paperless-ngx"
+  },
+  {
+    "name": "Jackett",
+    "group": "Media",
+    "images": ["linuxserver/jackett", "home-operations/jackett", "binhex/arch-jackett", "hotio/jackett"],
+    "port": 9117,
+    "logo": "jackett"
+  },
+  {
+    "name": "Speedtest Tracker",
+    "group": "Network",
+    "images": ["linuxserver/speedtest-tracker", "alexjustesen/speedtest-tracker", "henrywhitaker3/speedtest-tracker"],
+    "port": 80,
+    "logo": "speedtest-tracker"
+  },
+  {
+    "name": "Lidarr",
+    "group": "Media",
+    "images": ["linuxserver/lidarr", "home-operations/lidarr", "binhex/arch-lidarr", "hotio/lidarr"],
+    "port": 8686,
+    "logo": "lidarr"
+  },
+  {
+    "name": "Transmission",
+    "group": "Media",
+    "images": ["linuxserver/transmission", "haugene/transmission-openvpn"],
+    "port": 9091,
+    "logo": "transmission"
+  },
+  { "name": "Ollama", "group": "Assistant", "images": ["ollama/ollama"], "port": 11434, "logo": "ollama" },
+  {
+    "name": "FreshRSS",
+    "group": "Other",
+    "images": ["linuxserver/freshrss", "freshrss/freshrss"],
+    "port": 80,
+    "logo": "freshrss"
+  },
+  { "name": "PhotoPrism", "group": "Media", "images": ["photoprism/photoprism"], "port": 2342, "logo": "photoprism" },
+  {
+    "name": "Nginx Proxy Manager",
+    "group": "Network",
+    "images": ["jc21/nginx-proxy-manager", "jlesage/nginx-proxy-manager"],
+    "port": 81,
+    "logo": "nginx-proxy-manager"
+  },
+  {
+    "name": "Navidrome",
+    "group": "Media",
+    "images": ["deluan/navidrome", "navidrome/navidrome"],
+    "port": 4533,
+    "logo": "navidrome"
+  },
+  { "name": "Komga", "group": "Media", "images": ["gotson/komga"], "port": 25600, "logo": "komga" },
+  {
+    "name": "Calibre-Web",
+    "group": "Media",
+    "images": ["linuxserver/calibre-web", "technosoft2000/calibre-web"],
+    "port": 8083,
+    "logo": "calibre-web"
+  },
+  {
+    "name": "FlareSolverr",
+    "group": "Media",
+    "images": ["flaresolverr/flaresolverr"],
+    "port": 8191,
+    "logo": "flaresolverr"
+  },
+  { "name": "RomM", "group": "Media", "images": ["rommapp/romm"], "port": 8080, "logo": "romm" },
+  {
+    "name": "Syncthing",
+    "group": "Files",
+    "images": ["linuxserver/syncthing", "syncthing/syncthing"],
+    "port": 8384,
+    "logo": "syncthing"
+  },
+  { "name": "Netdata", "group": "Metrics", "images": ["netdata/netdata"], "port": 19999, "logo": "netdata" },
+  {
+    "name": "wg-easy",
+    "group": "Network",
+    "images": ["wg-easy/wg-easy", "weejewel/wg-easy"],
+    "port": 51821,
+    "logo": "wireguard"
+  },
+  { "name": "Mosquitto MQTT", "group": "Home", "images": ["eclipse-mosquitto"], "port": 1883, "logo": "mosquitto" },
+  { "name": "Glances", "group": "Metrics", "images": ["nicolargo/glances"], "port": 61208, "logo": "glances" },
+  {
+    "name": "Audiobookshelf",
+    "group": "Media",
+    "images": ["advplyr/audiobookshelf"],
+    "port": 80,
+    "logo": "audiobookshelf"
+  },
+  {
+    "name": "Kavita",
+    "group": "Media",
+    "images": ["linuxserver/kavita", "jvmilazz0/kavita", "kareadita/kavita"],
+    "port": 5000,
+    "logo": "kavita"
+  },
+  {
+    "name": "Tautulli",
+    "group": "Media",
+    "images": ["linuxserver/tautulli", "tautulli/tautulli", "hotio/tautulli"],
+    "port": 8181,
+    "logo": "tautulli"
+  },
+  { "name": "MeTube", "group": "Media", "images": ["alexta69/metube"], "port": 8081, "logo": "metube" },
+  { "name": "ESPHome", "group": "Home", "images": ["esphome/esphome"], "port": 6052, "logo": "esphome" },
+  {
+    "name": "Portainer",
+    "group": "Cluster",
+    "images": ["portainer/portainer-ce", "portainer/portainer-ee", "portainer/portainer"],
+    "port": 9000,
+    "logo": "portainer"
+  },
+  { "name": "Jellyseerr", "group": "Media", "images": ["fallenbagel/jellyseerr"], "port": 5055, "logo": "jellyseerr" },
+  {
+    "name": "Mealie",
+    "group": "Home",
+    "images": ["mealie-recipes/mealie", "hkotel/mealie"],
+    "port": 9000,
+    "logo": "mealie"
+  },
+  {
+    "name": "Stirling PDF",
+    "group": "Files",
+    "images": ["stirlingtools/stirling-pdf", "stirling-tools/stirling-pdf"],
+    "port": 8080,
+    "logo": "stirling-pdf"
+  },
+  {
+    "name": "Hermes Agent",
+    "group": "Assistant",
+    "images": ["nousresearch/hermes-agent"],
+    "port": 9119,
+    "logo": "hermes-agent-alt"
+  },
+  { "name": "SearXNG", "group": "Other", "images": ["searxng/searxng"], "port": 8080, "logo": "searxng" },
+  { "name": "PeaNUT", "group": "Machines", "images": ["brandawg93/peanut"], "port": 8080, "logo": "peanut" },
+  {
+    "name": "Cloudflare Tunnel",
+    "group": "Network",
+    "images": ["cloudflare/cloudflared", "wisdomsky/cloudflared-web"],
+    "logo": "cloudflared"
+  },
+  { "name": "Gitea", "group": "Code", "images": ["gitea/gitea", "go-gitea/gitea"], "port": 3000, "logo": "gitea" },
+  {
+    "name": "code-server",
+    "group": "Code",
+    "images": ["linuxserver/code-server", "coder/code-server", "codercom/code-server"],
+    "port": 8080,
+    "logo": "code-server"
+  },
+  {
+    "name": "Prometheus",
+    "group": "Metrics",
+    "images": ["prom/prometheus", "prometheus/prometheus"],
+    "port": 9090,
+    "logo": "prometheus"
+  },
+  {
+    "name": "PostgreSQL",
+    "group": "Databases",
+    "images": ["postgres", "pgvector/pgvector", "immich-app/postgres"],
+    "port": 5432,
+    "logo": "postgresql"
+  },
+  { "name": "Linkwarden", "group": "Other", "images": ["linkwarden/linkwarden"], "port": 3000, "logo": "linkwarden" },
+  {
+    "name": "Crafty Controller",
+    "group": "Machines",
+    "images": ["crafty-controller/crafty-4", "arcadiatechnology/crafty-4"],
+    "port": 8443,
+    "logo": "crafty-controller"
+  },
+  {
+    "name": "Readarr",
+    "group": "Media",
+    "images": ["linuxserver/readarr", "binhex/arch-readarr"],
+    "port": 8787,
+    "logo": "readarr"
+  },
+  { "name": "Tdarr", "group": "Media", "images": ["haveagitgat/tdarr"], "port": 8265, "logo": "tdarr" },
+  { "name": "Stash", "group": "Media", "images": ["stashapp/stash", "hotio/stash"], "port": 9999, "logo": "stash" },
+  { "name": "Gotify", "group": "Notifications", "images": ["gotify/server"], "port": 80, "logo": "gotify" },
+  { "name": "Calibre", "group": "Media", "images": ["linuxserver/calibre"], "port": 8080, "logo": "calibre" },
+  {
+    "name": "MariaDB",
+    "group": "Databases",
+    "images": ["mariadb", "linuxserver/mariadb"],
+    "port": 3306,
+    "logo": "mariadb"
+  },
+  {
+    "name": "Actual Budget",
+    "group": "Other",
+    "images": ["actualbudget/actual-server"],
+    "port": 5006,
+    "logo": "actual-budget"
+  },
+  { "name": "WordPress", "group": "Other", "images": ["wordpress"], "port": 80, "logo": "wordpress" },
+  {
+    "name": "DDNS Updater",
+    "group": "Network",
+    "images": ["qmcgaw/ddns-updater", "qdm12/ddns-updater"],
+    "port": 8000,
+    "logo": "ddns-updater"
+  },
+  { "name": "Homebox", "group": "Home", "images": ["sysadminsmedia/homebox"], "port": 7745, "logo": "homebox" },
+  { "name": "IT Tools", "group": "Other", "images": ["corentinth/it-tools"], "port": 80, "logo": "it-tools" },
+  { "name": "Homepage", "group": "Other", "images": ["gethomepage/homepage"], "port": 3000, "logo": "homepage" },
+  {
+    "name": "changedetection.io",
+    "group": "Metrics",
+    "images": ["linuxserver/changedetection.io", "dgtlmoon/changedetection.io"],
+    "port": 5000,
+    "logo": "changedetection"
+  },
+  {
+    "name": "Vikunja",
+    "group": "Other",
+    "images": ["vikunja/vikunja", "go-vikunja/vikunja"],
+    "port": 3456,
+    "logo": "vikunja"
+  },
+  { "name": "Heimdall", "group": "Other", "images": ["linuxserver/heimdall"], "port": 80, "logo": "heimdall" },
+  { "name": "MinIO", "group": "Storage", "images": ["minio/minio"], "logo": "minio" },
+  {
+    "name": "Deluge",
+    "group": "Media",
+    "images": ["linuxserver/deluge", "binhex/arch-delugevpn", "binhex/arch-deluge"],
+    "port": 8112,
+    "logo": "deluge"
+  },
+  {
+    "name": "Node-RED",
+    "group": "Home",
+    "images": ["node-red/node-red", "nodered/node-red"],
+    "port": 1880,
+    "logo": "node-red"
+  },
+  { "name": "Forgejo", "group": "Code", "images": ["forgejo/forgejo"], "port": 3000, "logo": "forgejo" },
+  {
+    "name": "Minecraft server",
+    "group": "Machines",
+    "images": ["itzg/minecraft-server", "itzg/minecraft-bedrock-server"],
+    "port": 25565,
+    "logo": "minecraft"
+  },
+  {
+    "name": "Overseerr",
+    "group": "Media",
+    "images": ["linuxserver/overseerr", "sctx/overseerr"],
+    "port": 5055,
+    "logo": "overseerr"
+  },
+  {
+    "name": "Tube Archivist",
+    "group": "Media",
+    "images": ["bbilly1/tubearchivist"],
+    "port": 8000,
+    "logo": "tube-archivist"
+  },
+  { "name": "Jellystat", "group": "Media", "images": ["cyfershepard/jellystat"], "port": 3000, "logo": "jellystat" },
+  { "name": "InfluxDB", "group": "Metrics", "images": ["influxdb"], "port": 8086, "logo": "influxdb" },
+  { "name": "Redis", "group": "Databases", "images": ["redis"], "port": 6379, "logo": "redis" },
+  {
+    "name": "Karakeep",
+    "group": "Other",
+    "images": ["karakeep-app/karakeep", "hoarder-app/hoarder"],
+    "port": 3000,
+    "logo": "karakeep"
+  },
+  { "name": "Traefik", "group": "Network", "images": ["traefik", "traefik/traefik"], "port": 8080, "logo": "traefik" },
+  {
+    "name": "NZBGet",
+    "group": "Media",
+    "images": ["nzbgetcom/nzbget", "linuxserver/nzbget"],
+    "port": 6789,
+    "logo": "nzbget"
+  },
+  {
+    "name": "Tandoor Recipes",
+    "group": "Home",
+    "images": ["tandoorrecipes/recipes", "vabene1111/recipes"],
+    "port": 80,
+    "logo": "tandoor-recipes"
+  },
+  { "name": "ntfy", "group": "Notifications", "images": ["binwiederhier/ntfy"], "port": 80, "logo": "ntfy" },
+  { "name": "Firefly III", "group": "Other", "images": ["fireflyiii/core"], "port": 8080, "logo": "firefly-iii" },
+  { "name": "Dockhand", "group": "Cluster", "images": ["fnsys/dockhand"], "port": 3000, "logo": "dockhand" },
+  {
+    "name": "RustDesk server",
+    "group": "Machines",
+    "images": ["rustdesk/rustdesk-server", "rustdesk/rustdesk-server-s6", "linuxserver/rustdesk"],
+    "logo": "rustdesk"
+  },
+  {
+    "name": "netboot.xyz",
+    "group": "Machines",
+    "images": ["netbootxyz/netbootxyz", "linuxserver/netbootxyz"],
+    "port": 3000,
+    "logo": "netbootxyz"
+  },
+  {
+    "name": "ZeroTier",
+    "group": "Network",
+    "images": ["zerotier/zerotier", "spikhalskiy/zerotier"],
+    "logo": "zerotier"
+  },
+  {
+    "name": "JDownloader 2",
+    "group": "Media",
+    "images": ["jlesage/jdownloader-2"],
+    "port": 5800,
+    "logo": "jdownloader"
+  },
+  {
+    "name": "BentoPDF",
+    "group": "Files",
+    "images": ["alam00000/bentopdf-simple", "alam00000/bentopdf"],
+    "port": 8080,
+    "logo": "bentopdf"
+  },
+  { "name": "ConvertX", "group": "Files", "images": ["c4illin/convertx"], "port": 3000, "logo": "convertx" },
+  {
+    "name": "LocalAI",
+    "group": "Assistant",
+    "images": ["go-skynet/local-ai", "localai/localai"],
+    "port": 8080,
+    "logo": "localai"
+  },
+  {
+    "name": "AnythingLLM",
+    "group": "Assistant",
+    "images": ["mintplexlabs/anythingllm", "mintplex-labs/anything-llm"],
+    "port": 3001,
+    "logo": "anything-llm"
+  },
+  { "name": "MongoDB", "group": "Databases", "images": ["mongo"], "port": 27017, "logo": "mongodb" },
+  { "name": "Excalidraw", "group": "Other", "images": ["excalidraw/excalidraw"], "port": 80, "logo": "excalidraw" },
+  { "name": "Dockge", "group": "Cluster", "images": ["louislam/dockge"], "port": 5001, "logo": "dockge" },
+  {
+    "name": "LazyLibrarian",
+    "group": "Media",
+    "images": ["linuxserver/lazylibrarian"],
+    "port": 5299,
+    "logo": "lazylibrarian"
+  },
+  { "name": "Zigbee2MQTT", "group": "Home", "images": ["koenkk/zigbee2mqtt"], "port": 8080, "logo": "zigbee2mqtt" },
+  { "name": "Grocy", "group": "Home", "images": ["linuxserver/grocy"], "port": 80, "logo": "grocy" },
+  {
+    "name": "File Browser",
+    "group": "Files",
+    "images": ["filebrowser/filebrowser", "hurlenko/filebrowser"],
+    "port": 80,
+    "logo": "filebrowser"
+  },
+  { "name": "Dozzle", "group": "Metrics", "images": ["amir20/dozzle"], "port": 8080, "logo": "dozzle" },
+  { "name": "OpenClaw", "group": "Assistant", "images": ["openclaw/openclaw"], "port": 18789, "logo": "openclaw" },
+  { "name": "Dashy", "group": "Other", "images": ["lissy93/dashy"], "port": 8080, "logo": "dashy" },
+  { "name": "draw.io", "group": "Other", "images": ["jgraph/drawio"], "port": 8080, "logo": "draw-io" },
+  { "name": "RustFS", "group": "Storage", "images": ["rustfs/rustfs"], "port": 9001, "logo": "rustfs" },
+  { "name": "WireGuard", "group": "Network", "images": ["linuxserver/wireguard"], "logo": "wireguard" },
+  {
+    "name": "OpenSpeedTest",
+    "group": "Network",
+    "images": ["openspeedtest/latest"],
+    "port": 3000,
+    "logo": "openspeedtest"
+  },
+  {
+    "name": "Maintainerr",
+    "group": "Media",
+    "images": ["maintainerr/maintainerr"],
+    "port": 6246,
+    "logo": "maintainerr"
+  },
+  { "name": "slskd", "group": "Media", "images": ["slskd/slskd", "hotio/slskd"], "port": 5030, "logo": "slskd" },
+  { "name": "Homarr", "group": "Other", "images": ["homarr-labs/homarr"], "port": 7575, "logo": "homarr" },
+  { "name": "FileFlows", "group": "Media", "images": ["revenz/fileflows"], "port": 5000, "logo": "fileflows" },
+  { "name": "Miniflux", "group": "Other", "images": ["miniflux/miniflux"], "port": 8080, "logo": "miniflux" },
+  {
+    "name": "Medusa",
+    "group": "Media",
+    "images": ["linuxserver/medusa", "pymedusa/medusa"],
+    "port": 8081,
+    "logo": "medusa"
+  },
+  { "name": "Dawarich", "group": "Home", "images": ["freikin/dawarich"], "port": 3000, "logo": "dawarich" },
+  { "name": "pgAdmin", "group": "Databases", "images": ["dpage/pgadmin4"], "port": 80, "logo": "pgadmin" },
+  {
+    "name": "Elasticsearch",
+    "group": "Databases",
+    "images": ["elasticsearch", "elasticsearch/elasticsearch", "elastic/elasticsearch"],
+    "port": 9200,
+    "logo": "elasticsearch"
+  },
+  { "name": "Glance", "group": "Other", "images": ["glanceapp/glance"], "port": 8080, "logo": "glance" },
+  {
+    "name": "Unmanic",
+    "group": "Media",
+    "images": ["josh5/unmanic", "unmanic/unmanic"],
+    "port": 8888,
+    "logo": "unmanic"
+  },
+  { "name": "Recyclarr", "group": "Media", "images": ["recyclarr/recyclarr"], "logo": "recyclarr" },
+  {
+    "name": "Healthchecks",
+    "group": "Metrics",
+    "images": ["linuxserver/healthchecks"],
+    "port": 8000,
+    "logo": "healthchecks"
+  },
+  {
+    "name": "authentik",
+    "group": "Security",
+    "images": ["goauthentik/server", "beryju/authentik"],
+    "port": 9000,
+    "logo": "authentik"
+  },
+  {
+    "name": "Network UPS Tools",
+    "group": "Machines",
+    "images": ["instantlinux/nut-upsd"],
+    "port": 3493,
+    "logo": "nut"
+  },
+  { "name": "Emby", "group": "Media", "images": ["linuxserver/emby", "emby/embyserver"], "port": 8096, "logo": "emby" },
+  {
+    "name": "HandBrake",
+    "group": "Media",
+    "images": ["linuxserver/handbrake", "jlesage/handbrake"],
+    "port": 5800,
+    "logo": "handbrake"
+  },
+  {
+    "name": "Profilarr",
+    "group": "Media",
+    "images": ["dictionarry-hub/profilarr", "santiagosayshey/profilarr"],
+    "port": 6868,
+    "logo": "profilarr"
+  },
+  { "name": "autobrr", "group": "Media", "images": ["autobrr/autobrr"], "port": 7474, "logo": "autobrr" },
+  {
+    "name": "Dispatcharr",
+    "group": "Media",
+    "images": ["dispatcharr/dispatcharr"],
+    "port": 9191,
+    "logo": "dispatcharr"
+  },
+  { "name": "LubeLogger", "group": "Home", "images": ["hargata/lubelogger"], "port": 8080, "logo": "lubelogger" },
+  { "name": "Jenkins", "group": "Code", "images": ["jenkins/jenkins"], "port": 8080, "logo": "jenkins" },
+  {
+    "name": "ONLYOFFICE Docs",
+    "group": "Files",
+    "images": ["onlyoffice/documentserver"],
+    "port": 80,
+    "logo": "onlyoffice"
+  },
+  {
+    "name": "Beszel",
+    "group": "Metrics",
+    "images": ["henrygd/beszel", "henrygd/beszel/beszel", "henrygd/beszel-agent"],
+    "port": 8090,
+    "logo": "beszel"
+  },
+  {
+    "name": "Headscale",
+    "group": "Network",
+    "images": ["juanfont/headscale", "headscale/headscale"],
+    "logo": "headscale"
+  },
+  {
+    "name": "TP-Link Omada",
+    "group": "Network",
+    "images": ["mbentley/omada-controller"],
+    "port": 8043,
+    "logo": "omada"
+  },
+  { "name": "qui", "group": "Media", "images": ["autobrr/qui", "hotio/qui"], "port": 7476, "logo": "qui" },
+  {
+    "name": "Unpackerr",
+    "group": "Media",
+    "images": ["unpackerr/unpackerr", "golift/unpackerr"],
+    "port": 5656,
+    "logo": "unpackerr"
+  },
+  {
+    "name": "Mattermost",
+    "group": "Notifications",
+    "images": ["mattermost/mattermost-team-edition", "mattermost/mattermost-enterprise-edition"],
+    "port": 8065,
+    "logo": "mattermost"
+  },
+  {
+    "name": "Paperless-AI",
+    "group": "Assistant",
+    "images": ["clusterzx/paperless-ai"],
+    "port": 3000,
+    "logo": "paperless-ai"
+  },
+  { "name": "Homer", "group": "Other", "images": ["b4bz/homer", "bastienwirtz/homer"], "port": 8080, "logo": "homer" },
+  { "name": "SeaweedFS", "group": "Storage", "images": ["chrislusf/seaweedfs"], "port": 9333 },
+  { "name": "evcc", "group": "Home", "images": ["evcc/evcc"], "port": 7070, "logo": "evcc" },
+  { "name": "OctoPrint", "group": "Home", "images": ["octoprint/octoprint"], "port": 80, "logo": "octoprint" },
+  {
+    "name": "Trilium Notes",
+    "group": "Other",
+    "images": ["triliumnext/trilium", "zadam/trilium"],
+    "port": 8080,
+    "logo": "trilium"
+  },
+  { "name": "Ghostfolio", "group": "Other", "images": ["ghostfolio/ghostfolio"], "port": 3333, "logo": "ghostfolio" },
+  { "name": "Stalwart", "group": "Other", "images": ["stalwartlabs/stalwart"], "port": 8080, "logo": "stalwart" },
+  {
+    "name": "What's Up Docker",
+    "group": "Cluster",
+    "images": ["getwud/wud", "fmartinou/whats-up-docker"],
+    "port": 3000,
+    "logo": "whats-up-docker"
+  },
+  {
+    "name": "XCP-ng and Xen Orchestra",
+    "group": "Machines",
+    "images": ["ronivay/xen-orchestra"],
+    "port": 80,
+    "logo": "xcp-ng"
+  },
+  { "name": "Caddy", "group": "Network", "images": ["caddy"], "port": 80, "logo": "caddy" },
+  {
+    "name": "Gluetun",
+    "group": "Network",
+    "images": ["qmcgaw/gluetun", "qdm12/gluetun"],
+    "port": 8000,
+    "logo": "gluetun"
+  },
+  {
+    "name": "Grimmory (BookLore)",
+    "group": "Media",
+    "images": ["grimmory-tools/grimmory", "grimmory/grimmory", "booklore/booklore", "booklore-app/booklore"],
+    "port": 6060,
+    "logo": "booklore"
+  },
+  { "name": "Tracearr", "group": "Media", "images": ["connorgallopo/tracearr"], "port": 3000, "logo": "tracearr" },
+  { "name": "Tvheadend", "group": "Media", "images": ["linuxserver/tvheadend"], "port": 9981, "logo": "tvheadend" },
+  { "name": "Invidious", "group": "Media", "images": ["invidious/invidious"], "port": 3000, "logo": "invidious" },
+  { "name": "Docker Registry", "group": "Code", "images": ["registry"], "port": 5000, "logo": "distribution" },
+  { "name": "linkding", "group": "Other", "images": ["sissbruecker/linkding"], "port": 9090, "logo": "linkding" },
+  { "name": "Memos", "group": "Other", "images": ["neosmemo/memos", "usememos/memos"], "port": 5230, "logo": "memos" },
+  { "name": "Kasm Workspaces", "group": "Other", "images": ["linuxserver/kasm"], "port": 443, "logo": "kasm" },
+  {
+    "name": "Technitium DNS Server",
+    "group": "Network",
+    "images": ["technitium/dns-server"],
+    "port": 5380,
+    "logo": "technitium"
+  },
+  {
+    "name": "NetAlertX",
+    "group": "Network",
+    "images": ["jokobsk/netalertx", "netalertx/netalertx"],
+    "port": 20211,
+    "logo": "netalertx"
+  },
+  { "name": "Wizarr", "group": "Media", "images": ["wizarrrr/wizarr"], "port": 5690, "logo": "wizarr" },
+  { "name": "Scrypted", "group": "Home", "images": ["koush/scrypted"], "port": 10443, "logo": "scrypted" },
+  {
+    "name": "Homebridge",
+    "group": "Home",
+    "images": ["homebridge/homebridge", "oznu/homebridge"],
+    "port": 8581,
+    "logo": "homebridge"
+  },
+  { "name": "Umami", "group": "Metrics", "images": ["umami-software/umami"], "port": 3000, "logo": "umami" },
+  {
+    "name": "Joplin Server",
+    "group": "Other",
+    "images": ["linuxserver/joplin", "joplin/server"],
+    "port": 22300,
+    "logo": "joplin"
+  },
+  {
+    "name": "Docker socket proxy",
+    "group": "Cluster",
+    "images": ["tecnativa/docker-socket-proxy", "linuxserver/socket-proxy", "wollomatic/socket-proxy"],
+    "port": 2375,
+    "logo": "docker"
+  },
+  { "name": "Mylar3", "group": "Media", "images": ["linuxserver/mylar3"], "port": 8090, "logo": "mylar" },
+  {
+    "name": "Collabora Online",
+    "group": "Files",
+    "images": ["collabora/code"],
+    "port": 9980,
+    "logo": "collabora-online"
+  },
+  { "name": "wallabag", "group": "Other", "images": ["wallabag/wallabag"], "port": 80, "logo": "wallabag" },
+  {
+    "name": "BookStack",
+    "group": "Other",
+    "images": ["linuxserver/bookstack", "solidnerd/bookstack"],
+    "port": 80,
+    "logo": "bookstack"
+  },
+  { "name": "Ghost", "group": "Other", "images": ["ghost"], "port": 2368, "logo": "ghost" },
+  { "name": "Monica", "group": "Other", "images": ["monica"], "port": 80, "logo": "monica" },
+  { "name": "MySpeed", "group": "Network", "images": ["germannewsmaker/myspeed"], "port": 5216, "logo": "myspeed" },
+  { "name": "Authelia", "group": "Security", "images": ["authelia/authelia"], "port": 9091, "logo": "authelia" },
+  {
+    "name": "Meilisearch",
+    "group": "Databases",
+    "images": ["getmeili/meilisearch"],
+    "port": 7700,
+    "logo": "meilisearch"
+  },
+  { "name": "PocketBase", "group": "Databases", "images": ["muchobien/pocketbase"], "logo": "pocketbase" },
+  { "name": "NGINX", "group": "Network", "images": ["nginx", "linuxserver/nginx"], "port": 80, "logo": "nginx" },
+  { "name": "NetBird", "group": "Network", "images": ["netbirdio/netbird"], "logo": "netbird" },
+  { "name": "SmokePing", "group": "Network", "images": ["linuxserver/smokeping"], "port": 80, "logo": "smokeping" },
+  { "name": "Cleanuparr", "group": "Media", "images": ["cleanuparr/cleanuparr"], "port": 11011, "logo": "cleanuparr" },
+  {
+    "name": "Lyrion Music Server",
+    "group": "Media",
+    "images": ["lmscommunity/lyrionmusicserver", "lms-community/lyrionmusicserver"],
+    "port": 9000,
+    "logo": "lyrion"
+  },
+  {
+    "name": "Pocket ID",
+    "group": "Security",
+    "images": ["pocket-id/pocket-id", "pocketid/pocket-id"],
+    "port": 1411,
+    "logo": "pocket-id"
+  },
+  {
+    "name": "LibreChat",
+    "group": "Assistant",
+    "images": ["librechat-ai/librechat"],
+    "port": 3080,
+    "logo": "librechat"
+  },
+  {
+    "name": "Arcane",
+    "group": "Cluster",
+    "images": ["getarcaneapp/manager", "getarcaneapp/arcane"],
+    "port": 3552,
+    "logo": "arcane"
+  },
+  { "name": "Pterodactyl", "group": "Machines", "images": ["pterodactyl/panel"], "port": 80, "logo": "pterodactyl" },
+  { "name": "Garage", "group": "Storage", "images": ["dxflrs/garage"], "logo": "garage" },
+  { "name": "BookOrbit", "group": "Media", "images": ["bookorbit/bookorbit"], "port": 3000, "logo": "bookorbit" },
+  {
+    "name": "FileBrowser Quantum",
+    "group": "Files",
+    "images": ["gtsteffaniak/filebrowser", "gtstef/filebrowser"],
+    "port": 80,
+    "logo": "filebrowser-quantum"
+  },
+  {
+    "name": "LLDAP",
+    "group": "Security",
+    "images": ["lldap/lldap", "nitnelave/lldap"],
+    "port": 17170,
+    "logo": "lldap"
+  },
+  { "name": "MySQL", "group": "Databases", "images": ["mysql"], "port": 3306, "logo": "mysql" },
+  {
+    "name": "Valkey",
+    "group": "Databases",
+    "images": ["valkey-io/valkey", "valkey/valkey"],
+    "port": 6379,
+    "logo": "valkey"
+  },
+  {
+    "name": "CouchDB (Obsidian LiveSync)",
+    "group": "Databases",
+    "images": ["couchdb", "apache/couchdb"],
+    "port": 5984,
+    "logo": "couchdb"
+  },
+  { "name": "Komodo", "group": "Cluster", "images": ["moghtech/komodo-core"], "port": 9120, "logo": "komodo" },
+  {
+    "name": "WatchYourLAN",
+    "group": "Network",
+    "images": ["aceberg/watchyourlan"],
+    "port": 8840,
+    "logo": "watchyourlan"
+  },
+  {
+    "name": "Calibre-Web Automated",
+    "group": "Media",
+    "images": ["crocodilestick/calibre-web-automated"],
+    "port": 8083,
+    "logo": "calibre-web"
+  },
+  { "name": "pyLoad", "group": "Media", "images": ["linuxserver/pyload-ng"], "port": 8000, "logo": "pyload" },
+  {
+    "name": "Z-Wave JS UI",
+    "group": "Home",
+    "images": ["zwavejs/zwave-js-ui", "zwave-js/zwave-js-ui", "zwavejs/zwavejs2mqtt"],
+    "port": 8091,
+    "logo": "zwavejs2mqtt"
+  },
+  { "name": "openHAB", "group": "Home", "images": ["openhab/openhab"], "port": 8080, "logo": "openhab" },
+  { "name": "Telegraf", "group": "Metrics", "images": ["telegraf"], "logo": "telegraf" },
+  { "name": "Gatus", "group": "Metrics", "images": ["twin/gatus"], "port": 8080, "logo": "gatus" },
+  { "name": "Matomo", "group": "Metrics", "images": ["matomo"], "port": 80, "logo": "matomo" },
+  {
+    "name": "Wiki.js",
+    "group": "Other",
+    "images": ["linuxserver/wikijs", "requarks/wiki"],
+    "port": 3000,
+    "logo": "wikijs"
+  },
+  { "name": "Wallos", "group": "Other", "images": ["bellamy/wallos", "ellite/wallos"], "port": 80, "logo": "wallos" },
+  {
+    "name": "Apache Guacamole",
+    "group": "Machines",
+    "images": ["guacamole/guacamole"],
+    "port": 8080,
+    "logo": "guacamole"
+  },
+  { "name": "Traccar", "group": "Home", "images": ["traccar/traccar"], "port": 8082, "logo": "traccar" },
+  {
+    "name": "VictoriaMetrics",
+    "group": "Metrics",
+    "images": ["victoriametrics/victoria-metrics"],
+    "port": 8428,
+    "logo": "victoriametrics"
+  },
+  { "name": "Pulse", "group": "Metrics", "images": ["rcourtman/pulse"], "port": 7655, "logo": "pulse" },
+  { "name": "CrowdSec", "group": "Security", "images": ["crowdsecurity/crowdsec"], "port": 8080, "logo": "crowdsec" },
+  {
+    "name": "HashiCorp Vault",
+    "group": "Security",
+    "images": ["hashicorp/vault"],
+    "port": 8200,
+    "logo": "hashicorp-vault"
+  },
+  { "name": "NetBox", "group": "Network", "images": ["linuxserver/netbox"], "port": 8000, "logo": "netbox" },
+  { "name": "Ombi", "group": "Media", "images": ["linuxserver/ombi"], "port": 3579, "logo": "ombi" },
+  { "name": "Spoolman", "group": "Home", "images": ["donkie/spoolman"], "port": 8000, "logo": "spoolman" },
+  { "name": "TeslaMate", "group": "Home", "images": ["teslamate/teslamate"], "port": 4000, "logo": "teslamate" },
+  { "name": "Drone CI", "group": "Code", "images": ["drone/drone"], "port": 80, "logo": "drone" },
+  { "name": "SFTPGo", "group": "Files", "images": ["drakkan/sftpgo"], "port": 8080, "logo": "sftpgo" },
+  {
+    "name": "copyparty",
+    "group": "Files",
+    "images": ["9001/copyparty-ac", "icewhaletech/copyparty", "copyparty/ac"],
+    "port": 3923,
+    "logo": "copyparty"
+  },
+  {
+    "name": "Alertmanager",
+    "group": "Metrics",
+    "images": ["prom/alertmanager", "prometheus/alertmanager"],
+    "port": 9093,
+    "logo": "alertmanager"
+  },
+  { "name": "Loki", "group": "Metrics", "images": ["grafana/loki"], "port": 3100, "logo": "loki" },
+  { "name": "Adminer", "group": "Databases", "images": ["adminer"], "port": 8080, "logo": "adminer" },
+  { "name": "Outline", "group": "Other", "images": ["outlinewiki/outline"], "port": 3000, "logo": "outline" },
+  {
+    "name": "Semaphore UI",
+    "group": "Machines",
+    "images": ["semaphoreui/semaphore"],
+    "port": 3000,
+    "logo": "semaphore"
+  },
+  {
+    "name": "Channels DVR",
+    "group": "Media",
+    "images": ["fancybits/channels-dvr"],
+    "port": 8089,
+    "logo": "channels-dvr"
+  },
+  {
+    "name": "GitLab",
+    "group": "Code",
+    "images": ["gitlab/gitlab-ce", "gitlab/gitlab-ee"],
+    "port": 80,
+    "logo": "gitlab"
+  },
+  {
+    "name": "phpMyAdmin",
+    "group": "Databases",
+    "images": ["linuxserver/phpmyadmin"],
+    "port": 80,
+    "logo": "phpmyadmin"
+  },
+  {
+    "name": "PrivateBin",
+    "group": "Other",
+    "images": ["privatebin/nginx-fpm-alpine"],
+    "port": 8080,
+    "logo": "privatebin"
+  },
+  {
+    "name": "Watchtower",
+    "group": "Cluster",
+    "images": ["containrrr/watchtower", "nickfedor/watchtower", "nicholas-fedor/watchtower", "v2tec/watchtower"],
+    "port": 8080,
+    "logo": "watchtower"
+  },
+  {
+    "name": "NZBHydra 2",
+    "group": "Media",
+    "images": ["linuxserver/nzbhydra2", "home-operations/nzbhydra2", "hotio/nzbhydra2"],
+    "port": 5076,
+    "logo": "nzbhydra2"
+  },
+  {
+    "name": "Zabbix",
+    "group": "Metrics",
+    "images": [
+      "zabbix/zabbix-web-nginx-mysql",
+      "zabbix/zabbix-web-nginx-pgsql",
+      "zabbix/zabbix-server-mysql",
+      "zabbix/zabbix-server-pgsql"
+    ],
+    "port": 8080,
+    "logo": "zabbix"
+  },
+  { "name": "Keycloak", "group": "Security", "images": ["keycloak/keycloak"], "port": 8080, "logo": "keycloak" },
+  { "name": "Passbolt", "group": "Security", "images": ["passbolt/passbolt"], "port": 80, "logo": "passbolt" },
+  { "name": "AFFiNE", "group": "Other", "images": ["toeverything/affine"], "port": 3010, "logo": "affine" },
+  { "name": "MeshCentral", "group": "Machines", "images": ["ylianst/meshcentral"], "port": 443, "logo": "meshcentral" },
+  { "name": "Pangolin", "group": "Network", "images": ["fosrl/pangolin"], "port": 3002, "logo": "pangolin" },
+  {
+    "name": "Kometa",
+    "group": "Media",
+    "images": ["linuxserver/kometa", "kometateam/kometa", "linuxserver/plex-meta-manager"],
+    "logo": "kometa"
+  },
+  {
+    "name": "OpenCloud",
+    "group": "Files",
+    "images": ["opencloudeu/opencloud-rolling"],
+    "port": 9200,
+    "logo": "open-cloud"
+  },
+  {
+    "name": "Fail2Ban",
+    "group": "Security",
+    "images": ["linuxserver/fail2ban", "crazymax/fail2ban"],
+    "logo": "fail2ban"
+  },
+  { "name": "llama.cpp server", "group": "Assistant", "images": ["ggml-org/llama.cpp"], "port": 8080 },
+  { "name": "NPMplus", "group": "Network", "images": ["zoeyvid/npmplus"], "port": 81, "logo": "npmplus" },
+  {
+    "name": "LibreSpeed",
+    "group": "Network",
+    "images": ["linuxserver/librespeed", "librespeed/speedtest", "adolfintel/speedtest"],
+    "port": 80,
+    "logo": "librespeed"
+  },
+  { "name": "Nginx UI", "group": "Network", "images": ["uozi/nginx-ui"], "port": 80, "logo": "nginx" },
+  {
+    "name": "cAdvisor",
+    "group": "Metrics",
+    "images": ["cadvisor/cadvisor", "google/cadvisor"],
+    "port": 8080,
+    "logo": "cadvisor"
+  },
+  {
+    "name": "Wazuh",
+    "group": "Security",
+    "images": ["wazuh/wazuh-manager", "wazuh/wazuh-dashboard"],
+    "port": 55000,
+    "logo": "wazuh"
+  },
+  { "name": "CasaOS", "group": "Cluster", "images": ["dockurr/casa"], "logo": "casaos" },
+  { "name": "mailcow", "group": "Other", "images": ["mailcow/dovecot"], "logo": "mailcow" },
+  { "name": "umbrelOS", "group": "Cluster", "images": ["dockurr/umbrel"], "logo": "umbrel" },
+  {
+    "name": "Longhorn",
+    "group": "Storage",
+    "images": ["longhornio/longhorn-manager", "longhornio/longhorn-ui"],
+    "logo": "longhorn"
+  },
+  { "name": "Diun", "group": "Cluster", "images": ["crazymax/diun"], "logo": "diun" },
+  { "name": "Blocky", "group": "Network", "images": ["spx01/blocky", "0xerr0r/blocky"], "logo": "blocky" },
+  { "name": "go2rtc", "group": "Home", "images": ["alexxit/go2rtc"], "port": 1984, "logo": "go2rtc" },
+  {
+    "name": "Apprise API",
+    "group": "Notifications",
+    "images": ["caronc/apprise", "linuxserver/apprise-api"],
+    "port": 8000,
+    "logo": "apprise"
+  },
+  { "name": "Docmost", "group": "Other", "images": ["docmost/docmost"], "port": 3000, "logo": "docmost" },
+  { "name": "ArchiveBox", "group": "Other", "images": ["archivebox/archivebox"], "port": 5797, "logo": "archivebox" },
+  { "name": "UpSnap", "group": "Machines", "images": ["seriousm4x/upsnap"], "port": 8090, "logo": "upsnap" },
+  { "name": "ErsatzTV", "group": "Media", "images": ["jasongdove/ersatztv"], "port": 8409, "logo": "ersatztv" },
+  { "name": "step-ca", "group": "Security", "images": ["smallstep/step-ca"], "port": 9000, "logo": "step-ca" },
+  {
+    "name": "Matrix (Synapse)",
+    "group": "Notifications",
+    "images": ["matrixdotorg/synapse", "element-hq/synapse"],
+    "port": 8008,
+    "logo": "matrix"
+  },
+  { "name": "Unbound", "group": "Network", "images": ["kutzilla/unbound", "mvance/unbound"], "logo": "unbound" },
+  { "name": "SWAG", "group": "Network", "images": ["linuxserver/swag", "linuxserver/letsencrypt"], "port": 80 },
+  { "name": "Zoraxy", "group": "Network", "images": ["zoraxydocker/zoraxy"], "port": 8000, "logo": "zoraxy" },
+  {
+    "name": "Pinchflat",
+    "group": "Media",
+    "images": ["kieraneglin/pinchflat", "keglin/pinchflat"],
+    "port": 8945,
+    "logo": "pinchflat"
+  },
+  {
+    "name": "Seafile",
+    "group": "Files",
+    "images": ["seafileltd/seafile-mc", "seafileltd/seafile-pro-mc"],
+    "port": 80,
+    "logo": "seafile"
+  },
+  { "name": "LibreNMS", "group": "Metrics", "images": ["librenms/librenms"], "port": 8000, "logo": "librenms" },
+  { "name": "Moonraker and Klipper", "group": "Home", "images": ["mkuf/moonraker"], "port": 7125, "logo": "klipper" },
+  { "name": "Tinyauth", "group": "Security", "images": ["tinyauthapp/tinyauth"], "port": 3000, "logo": "tinyauth" },
+  {
+    "name": "DokuWiki",
+    "group": "Other",
+    "images": ["linuxserver/dokuwiki", "dokuwiki/dokuwiki"],
+    "port": 80,
+    "logo": "dokuwiki"
+  },
+  {
+    "name": "Music Assistant",
+    "group": "Media",
+    "images": ["music-assistant/server"],
+    "port": 8095,
+    "logo": "music-assistant"
+  },
+  {
+    "name": "ruTorrent",
+    "group": "Media",
+    "images": ["crazymax/rtorrent-rutorrent", "linuxserver/rutorrent"],
+    "port": 8080,
+    "logo": "rutorrent"
+  },
+  { "name": "Coolify", "group": "Cluster", "images": ["coollabsio/coolify"], "port": 8080, "logo": "coolify" },
+  { "name": "ownCloud", "group": "Files", "images": ["owncloud/server", "owncloud"], "port": 8080, "logo": "owncloud" },
+  { "name": "Rancher", "group": "Cluster", "images": ["rancher/rancher"], "port": 443, "logo": "rancher" },
+  { "name": "Ceph", "group": "Storage", "images": ["rook/ceph", "ceph/ceph"], "logo": "ceph" },
+  { "name": "Runtipi", "group": "Cluster", "images": ["runtipi/runtipi"], "port": 3000, "logo": "tipi" },
+  { "name": "Dokploy", "group": "Cluster", "images": ["dokploy/dokploy"], "port": 3000, "logo": "dokploy" },
+  {
+    "name": "Suwayomi",
+    "group": "Media",
+    "images": ["suwayomi/tachidesk", "suwayomi/suwayomi-server"],
+    "port": 4567,
+    "logo": "suwayomi"
+  },
+  { "name": "PeerTube", "group": "Media", "images": ["chocobozzz/peertube"], "port": 9000, "logo": "peertube" },
+  { "name": "ComfyUI", "group": "Assistant", "images": ["yanwk/comfyui-boot"], "port": 8188, "logo": "comfyui" },
+  { "name": "Supabase", "group": "Databases", "images": ["supabase/studio"], "port": 3000, "logo": "supabase" },
+  {
+    "name": "Plausible",
+    "group": "Metrics",
+    "images": ["plausible/community-edition"],
+    "port": 8000,
+    "logo": "plausible"
+  },
+  { "name": "LiteLLM", "group": "Assistant", "images": ["berriai/litellm"], "port": 4000 },
+  {
+    "name": "SilverBullet",
+    "group": "Other",
+    "images": ["silverbulletmd/silverbullet", "zefhemel/silverbullet"],
+    "port": 3000,
+    "logo": "silverbullet"
+  },
+  { "name": "Headlamp", "group": "Cluster", "images": ["headlamp-k8s/headlamp"], "port": 4466, "logo": "headlamp" },
+  { "name": "PatchMon", "group": "Machines", "images": ["patchmon/patchmon-server"], "port": 3000, "logo": "patchmon" },
+  { "name": "ZoneMinder", "group": "Home", "images": ["zoneminderhq/zoneminder"], "port": 80, "logo": "zoneminder" },
+  {
+    "name": "Woodpecker CI",
+    "group": "Code",
+    "images": ["woodpeckerci/woodpecker-server"],
+    "port": 8000,
+    "logo": "woodpecker-ci"
+  },
+  { "name": "Infisical", "group": "Security", "images": ["infisical/infisical"], "port": 8080, "logo": "infisical" },
+  { "name": "Checkmk", "group": "Metrics", "images": ["checkmk/check-mk-raw"], "port": 5000, "logo": "checkmk" },
+  { "name": "Cosmos", "group": "Cluster", "images": ["azukaar/cosmos-server"], "port": 80, "logo": "cosmos-cloud" },
+  { "name": "Harbor", "group": "Code", "images": ["goharbor/harbor-core", "goharbor/harbor-portal"], "logo": "harbor" },
+  { "name": "Coder", "group": "Code", "images": ["coder/coder"], "port": 3000, "logo": "coder" },
+  {
+    "name": "Node exporter",
+    "group": "Metrics",
+    "images": ["prom/node-exporter", "prometheus/node-exporter"],
+    "port": 9100,
+    "logo": "prometheus-node-exporter"
+  },
+  { "name": "Graylog", "group": "Metrics", "images": ["graylog/graylog"], "port": 9000, "logo": "graylog" },
+  { "name": "Kanidm", "group": "Security", "images": ["kanidm/server"], "port": 8443, "logo": "kanidm" },
+  { "name": "HAProxy", "group": "Network", "images": ["haproxy"], "logo": "haproxy" },
+  { "name": "Renovate", "group": "Code", "images": ["renovate/renovate", "renovatebot/renovate"], "logo": "renovate" },
+  { "name": "Zitadel", "group": "Security", "images": ["zitadel/zitadel"], "port": 8080, "logo": "zitadel" },
+  { "name": "Matterbridge", "group": "Home", "images": ["luligu/matterbridge"], "port": 8283, "logo": "matterbridge" },
+  { "name": "Open Archiver", "group": "Files", "images": ["logiclabshq/open-archiver"], "port": 3000 }
+]

@@ -1,0 +1,3088 @@
+{
+  "about": "Emby, recorded 2027-01-01",
+  "calls": {
+    "GET /System/Info/Public": {
+      "LocalAddresses": [],
+      "RemoteAddresses": [],
+      "ServerName": "media",
+      "Version": "4.10.3.0",
+      "Id": "dab99cdb656a4de9bc200f1410e02325"
+    },
+    "GET /System/Info": {
+      "SystemUpdateLevel": "Release",
+      "OperatingSystemDisplayName": "Unix",
+      "HasPendingRestart": false,
+      "IsShuttingDown": false,
+      "HasImageEnhancers": false,
+      "OperatingSystem": "Linux",
+      "SupportsLibraryMonitor": true,
+      "SupportsLocalPortConfiguration": true,
+      "SupportsWakeServer": false,
+      "WebSocketPortNumber": 8096,
+      "CompletedInstallations": [],
+      "CanSelfRestart": true,
+      "CanSelfUpdate": false,
+      "CanLaunchWebBrowser": false,
+      "HttpServerPortNumber": 8096,
+      "SupportsHttps": false,
+      "HttpsPortNumber": 8920,
+      "HasUpdateAvailable": false,
+      "SupportsAutoRunAtStartup": false,
+      "HardwareAccelerationRequiresPremiere": true,
+      "IsInMaintenanceMode": false,
+      "LocalAddresses": [],
+      "RemoteAddresses": [],
+      "ServerName": "media",
+      "Version": "4.10.3.0",
+      "Id": "dab99cdb656a4de9bc200f1410e02325"
+    },
+    "GET /Sessions?activeWithinSeconds=960": {
+      "$list": [
+        [
+          {
+            "PlayState": {
+              "CanSeek": false,
+              "IsPaused": false,
+              "IsMuted": false,
+              "RepeatMode": "RepeatNone",
+              "SleepTimerMode": "None",
+              "SubtitleOffset": 0,
+              "Shuffle": false,
+              "PlaybackRate": 1
+            },
+            "AdditionalUsers": [],
+            "Protocol": "HTTP/1.1",
+            "PlayableMediaTypes": [],
+            "PlaylistIndex": 0,
+            "PlaylistLength": 0,
+            "Id": "411e90a63c3b782713f26636969a05cf",
+            "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+            "Client": "labstead",
+            "LastActivityDate": "2027-01-01T07:20:59.0923642Z",
+            "DeviceName": "media",
+            "InternalDeviceId": 2,
+            "DeviceId": "dab99cdb656a4de9bc200f1410e02325",
+            "ApplicationVersion": "4.10.3.0",
+            "SupportedCommands": [],
+            "SupportsRemoteControl": false
+          },
+          {
+            "PlayState": {
+              "PositionTicks": 880650000,
+              "CanSeek": true,
+              "IsPaused": false,
+              "IsMuted": false,
+              "AudioStreamIndex": 1,
+              "MediaSourceId": "mediasource_12",
+              "PlayMethod": "DirectPlay",
+              "RepeatMode": "RepeatNone",
+              "SleepTimerMode": "None",
+              "SubtitleOffset": 0,
+              "Shuffle": false,
+              "PlaybackRate": 1
+            },
+            "AdditionalUsers": [],
+            "Protocol": "HTTP/1.1",
+            "PlayableMediaTypes": [
+              "Video",
+              "Audio"
+            ],
+            "PlaylistIndex": 0,
+            "PlaylistLength": 0,
+            "Id": "8d3fe3a9cd9d887ffa3d18a086e03157",
+            "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+            "UserId": "9edb71af56c742e19574d142330284ab",
+            "UserName": "Alex",
+            "Client": "Jellyfin Android TV",
+            "LastActivityDate": "2027-01-01T07:20:59.0541131Z",
+            "DeviceName": "Living room TV",
+            "NowPlayingItem": {
+              "Name": "Sintel",
+              "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+              "Id": "12",
+              "DateCreated": "2027-01-01T07:17:16.0000000Z",
+              "DateModified": "2027-01-01T07:17:16.0000000Z",
+              "PresentationUniqueKey": "4d9bae7ba369f70422265cc2c7634e95",
+              "Container": "mkv",
+              "Path": "/media/movies/Sintel (2010)/Sintel (2010).mkv",
+              "Taglines": [],
+              "Genres": [],
+              "RunTimeTicks": 6000060000,
+              "Size": 69977540,
+              "FileName": "Sintel (2010).mkv",
+              "Bitrate": 933024,
+              "ProductionYear": 2010,
+              "IsFolder": false,
+              "ParentId": "9",
+              "Type": "Movie",
+              "Studios": [],
+              "GenreItems": [],
+              "MediaStreams": [
+                {
+                  "Codec": "hevc",
+                  "ColorTransfer": "smpte2084",
+                  "ColorPrimaries": "bt2020",
+                  "ColorSpace": "bt2020nc",
+                  "TimeBase": "1/1000",
+                  "VideoRange": "HDR 10",
+                  "DisplayTitle": "4K HDR 10 HEVC",
+                  "IsInterlaced": false,
+                  "BitRate": 933024,
+                  "BitDepth": 10,
+                  "RefFrames": 1,
+                  "IsDefault": false,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Height": 2160,
+                  "Width": 3840,
+                  "AverageFrameRate": 10,
+                  "RealFrameRate": 10,
+                  "Profile": "Main 10",
+                  "Type": "Video",
+                  "AspectRatio": "16:9",
+                  "Index": 0,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "PixelFormat": "yuv420p10le",
+                  "Level": 150,
+                  "IsAnamorphic": false,
+                  "ExtendedVideoType": "Hdr10",
+                  "ExtendedVideoSubType": "Hdr10",
+                  "ExtendedVideoSubTypeDescription": "HDR 10",
+                  "AttachmentSize": 0
+                },
+                {
+                  "Codec": "ac3",
+                  "TimeBase": "1/1000",
+                  "DisplayTitle": "AC3 5.1",
+                  "IsInterlaced": false,
+                  "ChannelLayout": "5.1",
+                  "BitRate": 448000,
+                  "Channels": 6,
+                  "SampleRate": 44100,
+                  "IsDefault": false,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Type": "Audio",
+                  "Index": 1,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "ExtendedVideoType": "None",
+                  "ExtendedVideoSubType": "None",
+                  "ExtendedVideoSubTypeDescription": "None",
+                  "AttachmentSize": 0
+                }
+              ],
+              "MediaType": "Video",
+              "MimeType": "video/x-matroska",
+              "Width": 3840,
+              "Height": 2160
+            },
+            "InternalDeviceId": 4,
+            "DeviceId": "direct-sintel",
+            "ApplicationVersion": "1.0",
+            "SupportedCommands": [
+              "DisplayMessage",
+              "Play",
+              "PlayState"
+            ],
+            "SupportsRemoteControl": true
+          },
+          {
+            "PlayState": {
+              "PositionTicks": 880650000,
+              "CanSeek": true,
+              "IsPaused": false,
+              "IsMuted": false,
+              "AudioStreamIndex": 1,
+              "MediaSourceId": "mediasource_12",
+              "PlayMethod": "Transcode",
+              "RepeatMode": "RepeatNone",
+              "SleepTimerMode": "None",
+              "SubtitleOffset": 0,
+              "Shuffle": false,
+              "PlaybackRate": 1
+            },
+            "AdditionalUsers": [],
+            "Protocol": "HTTP/1.1",
+            "PlayableMediaTypes": [
+              "Video",
+              "Audio"
+            ],
+            "PlaylistIndex": 0,
+            "PlaylistLength": 0,
+            "Id": "87e5dccb7976eea4871e4bc352377b1d",
+            "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+            "UserId": "7ed8efae72154f30b583be7363793297",
+            "UserName": "Sam",
+            "Client": "Web",
+            "LastActivityDate": "2027-01-01T07:20:59.0359830Z",
+            "DeviceName": "Firefox",
+            "NowPlayingItem": {
+              "Name": "Sintel",
+              "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+              "Id": "12",
+              "DateCreated": "2027-01-01T07:17:16.0000000Z",
+              "DateModified": "2027-01-01T07:17:16.0000000Z",
+              "PresentationUniqueKey": "4d9bae7ba369f70422265cc2c7634e95",
+              "Container": "mkv",
+              "Path": "/media/movies/Sintel (2010)/Sintel (2010).mkv",
+              "Taglines": [],
+              "Genres": [],
+              "RunTimeTicks": 6000060000,
+              "Size": 69977540,
+              "FileName": "Sintel (2010).mkv",
+              "Bitrate": 933024,
+              "ProductionYear": 2010,
+              "IsFolder": false,
+              "ParentId": "9",
+              "Type": "Movie",
+              "Studios": [],
+              "GenreItems": [],
+              "MediaStreams": [
+                {
+                  "Codec": "hevc",
+                  "ColorTransfer": "smpte2084",
+                  "ColorPrimaries": "bt2020",
+                  "ColorSpace": "bt2020nc",
+                  "TimeBase": "1/1000",
+                  "VideoRange": "HDR 10",
+                  "DisplayTitle": "4K HDR 10 HEVC",
+                  "IsInterlaced": false,
+                  "BitRate": 933024,
+                  "BitDepth": 10,
+                  "RefFrames": 1,
+                  "IsDefault": false,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Height": 2160,
+                  "Width": 3840,
+                  "AverageFrameRate": 10,
+                  "RealFrameRate": 10,
+                  "Profile": "Main 10",
+                  "Type": "Video",
+                  "AspectRatio": "16:9",
+                  "Index": 0,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "PixelFormat": "yuv420p10le",
+                  "Level": 150,
+                  "IsAnamorphic": false,
+                  "ExtendedVideoType": "Hdr10",
+                  "ExtendedVideoSubType": "Hdr10",
+                  "ExtendedVideoSubTypeDescription": "HDR 10",
+                  "AttachmentSize": 0
+                },
+                {
+                  "Codec": "ac3",
+                  "TimeBase": "1/1000",
+                  "DisplayTitle": "AC3 5.1",
+                  "IsInterlaced": false,
+                  "ChannelLayout": "5.1",
+                  "BitRate": 448000,
+                  "Channels": 6,
+                  "SampleRate": 44100,
+                  "IsDefault": false,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Type": "Audio",
+                  "Index": 1,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "ExtendedVideoType": "None",
+                  "ExtendedVideoSubType": "None",
+                  "ExtendedVideoSubTypeDescription": "None",
+                  "AttachmentSize": 0
+                }
+              ],
+              "MediaType": "Video",
+              "MimeType": "video/x-matroska",
+              "Width": 3840,
+              "Height": 2160
+            },
+            "InternalDeviceId": 3,
+            "DeviceId": "transcode-sintel",
+            "ApplicationVersion": "1.0",
+            "SupportedCommands": [
+              "DisplayMessage",
+              "Play",
+              "PlayState"
+            ],
+            "TranscodingInfo": {
+              "AudioCodec": "aac",
+              "VideoCodec": "h264",
+              "SubProtocol": "hls",
+              "Container": "ts",
+              "IsVideoDirect": false,
+              "IsAudioDirect": false,
+              "Bitrate": 2808000,
+              "AudioBitrate": 192000,
+              "VideoBitrate": 2616000,
+              "CompletionPercentage": 100,
+              "Width": 3840,
+              "Height": 2160,
+              "AudioChannels": 6,
+              "TranscodeReasons": [
+                "ContainerNotSupported"
+              ],
+              "VideoDecoder": "Automatic software decoder",
+              "VideoDecoderIsHardware": false,
+              "VideoDecoderMediaType": "HEVC",
+              "VideoEncoder": "x264",
+              "VideoEncoderIsHardware": false,
+              "VideoEncoderMediaType": "H.264 (AVC)",
+              "VideoPipelineInfo": [
+                {
+                  "HardwareContextName": "Software",
+                  "IsHardwareContext": false,
+                  "Name": "SW Decode H.265 (HEVC)",
+                  "Short": "HEVC",
+                  "StepType": "Decoder",
+                  "StepTypeName": "Decode",
+                  "FfmpegName": "hevc",
+                  "FfmpegDescription": "HEVC (High Efficiency Video Coding)",
+                  "FfmpegOptions": "",
+                  "Param": "0:0 - ",
+                  "ParamShort": "0:0 - H.265 (HEVC)"
+                },
+                {
+                  "HardwareContextName": "Software",
+                  "IsHardwareContext": false,
+                  "Name": "SW Encode H.264 (AVC)",
+                  "Short": "H264",
+                  "StepType": "Encoder",
+                  "StepTypeName": "Encode",
+                  "FfmpegName": "libx264",
+                  "FfmpegDescription": "libx264 H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+                  "FfmpegOptions": "-preset veryfast -profile main -x264opts \"subme=0:me_range=4:rc_lookahead=10:partitions=none\" -crf 23",
+                  "Param": "Software Codec",
+                  "ParamShort": "H.264 (AVC)"
+                }
+              ],
+              "SubtitlePipelineInfos": []
+            },
+            "SupportsRemoteControl": true
+          },
+          {
+            "PlayState": {
+              "PositionTicks": 880800000,
+              "CanSeek": true,
+              "IsPaused": false,
+              "IsMuted": false,
+              "AudioStreamIndex": 0,
+              "MediaSourceId": "mediasource_22",
+              "PlayMethod": "DirectPlay",
+              "RepeatMode": "RepeatNone",
+              "SleepTimerMode": "None",
+              "SubtitleOffset": 0,
+              "Shuffle": false,
+              "PlaybackRate": 1
+            },
+            "AdditionalUsers": [],
+            "Protocol": "HTTP/1.1",
+            "PlayableMediaTypes": [
+              "Video",
+              "Audio"
+            ],
+            "PlaylistIndex": 0,
+            "PlaylistLength": 0,
+            "Id": "b0de0ad3a5e7949832b3b8e999d53ed5",
+            "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+            "UserId": "9edb71af56c742e19574d142330284ab",
+            "UserName": "Alex",
+            "Client": "Jellyfin Android TV",
+            "LastActivityDate": "2027-01-01T07:20:59.0125736Z",
+            "DeviceName": "Living room TV",
+            "NowPlayingItem": {
+              "Name": "Moss",
+              "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+              "Id": "22",
+              "DateCreated": "2027-01-01T07:12:19.0000000Z",
+              "DateModified": "2027-01-01T07:12:19.0000000Z",
+              "PresentationUniqueKey": "3e3476a1e4f4448747cf3c92a87a4aa9",
+              "Container": "mp3",
+              "Path": "/media/music/Aune/Moss/01.mp3",
+              "Taglines": [],
+              "Genres": [],
+              "RunTimeTicks": 2000457140,
+              "Size": 4801844,
+              "FileName": "01.mp3",
+              "Bitrate": 192029,
+              "IndexNumber": 1,
+              "IsFolder": false,
+              "ParentId": "21",
+              "Type": "Audio",
+              "GenreItems": [],
+              "Artists": [
+                "Aune"
+              ],
+              "ArtistItems": [
+                {
+                  "Name": "Aune",
+                  "Id": "25"
+                }
+              ],
+              "Composers": [],
+              "Album": "Moss",
+              "AlbumId": "26",
+              "AlbumArtist": "Aune",
+              "AlbumArtists": [
+                {
+                  "Name": "Aune",
+                  "Id": "25"
+                }
+              ],
+              "MediaStreams": [
+                {
+                  "Codec": "mp3",
+                  "TimeBase": "1/14112000",
+                  "DisplayTitle": "MP3 mono",
+                  "IsInterlaced": false,
+                  "ChannelLayout": "mono",
+                  "BitRate": 192000,
+                  "Channels": 1,
+                  "SampleRate": 44100,
+                  "IsDefault": false,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Type": "Audio",
+                  "Index": 0,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "ExtendedVideoType": "None",
+                  "ExtendedVideoSubType": "None",
+                  "ExtendedVideoSubTypeDescription": "None",
+                  "AttachmentSize": 0
+                }
+              ],
+              "MediaType": "Audio",
+              "MimeType": "audio/mpeg"
+            },
+            "InternalDeviceId": 6,
+            "DeviceId": "direct-moss",
+            "ApplicationVersion": "1.0",
+            "SupportedCommands": [
+              "DisplayMessage",
+              "Play",
+              "PlayState"
+            ],
+            "SupportsRemoteControl": true
+          },
+          {
+            "PlayState": {
+              "PositionTicks": 600000000,
+              "CanSeek": true,
+              "IsPaused": true,
+              "IsMuted": false,
+              "AudioStreamIndex": 1,
+              "MediaSourceId": "mediasource_13",
+              "PlayMethod": "DirectPlay",
+              "RepeatMode": "RepeatNone",
+              "SleepTimerMode": "None",
+              "SubtitleOffset": 0,
+              "Shuffle": false,
+              "PlaybackRate": 1
+            },
+            "AdditionalUsers": [],
+            "Protocol": "HTTP/1.1",
+            "PlayableMediaTypes": [
+              "Video",
+              "Audio"
+            ],
+            "PlaylistIndex": 0,
+            "PlaylistLength": 0,
+            "Id": "fd996dd0eb0867d618a76f33c18b9fac",
+            "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+            "UserId": "7ed8efae72154f30b583be7363793297",
+            "UserName": "Sam",
+            "Client": "iOS",
+            "LastActivityDate": "2027-01-01T07:20:58.8048507Z",
+            "DeviceName": "Phone",
+            "NowPlayingItem": {
+              "Name": "Spring",
+              "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+              "Id": "13",
+              "DateCreated": "2027-01-01T07:12:22.0000000Z",
+              "DateModified": "2027-01-01T07:12:22.0000000Z",
+              "PresentationUniqueKey": "a2b449e1fe2b1c092aa267d56073fcae",
+              "Container": "mp4",
+              "Path": "/media/movies/Spring (2019)/Spring (2019).mp4",
+              "Taglines": [],
+              "Genres": [],
+              "RunTimeTicks": 6000000000,
+              "Size": 76019201,
+              "FileName": "Spring (2019).mp4",
+              "Bitrate": 1013589,
+              "ProductionYear": 2019,
+              "IsFolder": false,
+              "ParentId": "10",
+              "Type": "Movie",
+              "Studios": [],
+              "GenreItems": [],
+              "MediaStreams": [
+                {
+                  "Codec": "h264",
+                  "CodecTag": "avc1",
+                  "Language": "und",
+                  "TimeBase": "1/10240",
+                  "VideoRange": "SDR",
+                  "DisplayTitle": "720p H264",
+                  "NalLengthSize": "4",
+                  "IsInterlaced": false,
+                  "BitRate": 941276,
+                  "BitDepth": 8,
+                  "RefFrames": 1,
+                  "IsDefault": true,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Height": 720,
+                  "Width": 1280,
+                  "AverageFrameRate": 10,
+                  "RealFrameRate": 10,
+                  "Profile": "Constrained Baseline",
+                  "Type": "Video",
+                  "AspectRatio": "16:9",
+                  "Index": 0,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "PixelFormat": "yuv420p",
+                  "Level": 31,
+                  "IsAnamorphic": false,
+                  "ExtendedVideoType": "None",
+                  "ExtendedVideoSubType": "None",
+                  "ExtendedVideoSubTypeDescription": "None",
+                  "AttachmentSize": 0
+                },
+                {
+                  "Codec": "aac",
+                  "CodecTag": "mp4a",
+                  "Language": "und",
+                  "TimeBase": "1/44100",
+                  "DisplayTitle": "AAC mono (Default)",
+                  "IsInterlaced": false,
+                  "ChannelLayout": "mono",
+                  "BitRate": 69363,
+                  "Channels": 1,
+                  "SampleRate": 44100,
+                  "IsDefault": true,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Profile": "LC",
+                  "Type": "Audio",
+                  "Index": 1,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "ExtendedVideoType": "None",
+                  "ExtendedVideoSubType": "None",
+                  "ExtendedVideoSubTypeDescription": "None",
+                  "AttachmentSize": 0
+                }
+              ],
+              "MediaType": "Video",
+              "MimeType": "video/mp4",
+              "Width": 1280,
+              "Height": 720
+            },
+            "InternalDeviceId": 5,
+            "DeviceId": "pause-spring",
+            "ApplicationVersion": "1.0",
+            "SupportedCommands": [
+              "DisplayMessage",
+              "Play",
+              "PlayState"
+            ],
+            "SupportsRemoteControl": true
+          },
+          {
+            "PlayState": {
+              "CanSeek": false,
+              "IsPaused": false,
+              "IsMuted": false,
+              "RepeatMode": "RepeatNone",
+              "SleepTimerMode": "None",
+              "SubtitleOffset": 0,
+              "Shuffle": false,
+              "PlaybackRate": 1
+            },
+            "AdditionalUsers": [],
+            "Protocol": "HTTP/1.1",
+            "PlayableMediaTypes": [],
+            "PlaylistIndex": 0,
+            "PlaylistLength": 0,
+            "Id": "e723f122dc486a4d4b9a2f303c4f0874",
+            "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+            "UserId": "7ed8efae72154f30b583be7363793297",
+            "UserName": "Sam",
+            "Client": "Setup",
+            "LastActivityDate": "2027-01-01T07:18:22.4392247Z",
+            "DeviceName": "Setup",
+            "InternalDeviceId": 1,
+            "DeviceId": "setup",
+            "ApplicationVersion": "1",
+            "SupportedCommands": [],
+            "SupportsRemoteControl": false
+          }
+        ],
+        [
+          {
+            "PlayState": {
+              "CanSeek": false,
+              "IsPaused": false,
+              "IsMuted": false,
+              "RepeatMode": "RepeatNone",
+              "SleepTimerMode": "None",
+              "SubtitleOffset": 0,
+              "Shuffle": false,
+              "PlaybackRate": 1
+            },
+            "AdditionalUsers": [],
+            "Protocol": "HTTP/1.1",
+            "PlayableMediaTypes": [],
+            "PlaylistIndex": 0,
+            "PlaylistLength": 0,
+            "Id": "411e90a63c3b782713f26636969a05cf",
+            "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+            "Client": "labstead",
+            "LastActivityDate": "2027-01-01T07:20:59.1784411Z",
+            "DeviceName": "media",
+            "InternalDeviceId": 2,
+            "DeviceId": "dab99cdb656a4de9bc200f1410e02325",
+            "ApplicationVersion": "4.10.3.0",
+            "SupportedCommands": [],
+            "SupportsRemoteControl": false
+          },
+          {
+            "PlayState": {
+              "PositionTicks": 880650000,
+              "CanSeek": true,
+              "IsPaused": false,
+              "IsMuted": false,
+              "AudioStreamIndex": 1,
+              "MediaSourceId": "mediasource_12",
+              "PlayMethod": "DirectPlay",
+              "RepeatMode": "RepeatNone",
+              "SleepTimerMode": "None",
+              "SubtitleOffset": 0,
+              "Shuffle": false,
+              "PlaybackRate": 1
+            },
+            "AdditionalUsers": [],
+            "Protocol": "HTTP/1.1",
+            "PlayableMediaTypes": [
+              "Video",
+              "Audio"
+            ],
+            "PlaylistIndex": 0,
+            "PlaylistLength": 0,
+            "Id": "8d3fe3a9cd9d887ffa3d18a086e03157",
+            "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+            "UserId": "9edb71af56c742e19574d142330284ab",
+            "UserName": "Alex",
+            "Client": "Jellyfin Android TV",
+            "LastActivityDate": "2027-01-01T07:20:59.0541131Z",
+            "DeviceName": "Living room TV",
+            "NowPlayingItem": {
+              "Name": "Sintel",
+              "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+              "Id": "12",
+              "DateCreated": "2027-01-01T07:17:16.0000000Z",
+              "DateModified": "2027-01-01T07:17:16.0000000Z",
+              "PresentationUniqueKey": "4d9bae7ba369f70422265cc2c7634e95",
+              "Container": "mkv",
+              "Path": "/media/movies/Sintel (2010)/Sintel (2010).mkv",
+              "Taglines": [],
+              "Genres": [],
+              "RunTimeTicks": 6000060000,
+              "Size": 69977540,
+              "FileName": "Sintel (2010).mkv",
+              "Bitrate": 933024,
+              "ProductionYear": 2010,
+              "IsFolder": false,
+              "ParentId": "9",
+              "Type": "Movie",
+              "Studios": [],
+              "GenreItems": [],
+              "MediaStreams": [
+                {
+                  "Codec": "hevc",
+                  "ColorTransfer": "smpte2084",
+                  "ColorPrimaries": "bt2020",
+                  "ColorSpace": "bt2020nc",
+                  "TimeBase": "1/1000",
+                  "VideoRange": "HDR 10",
+                  "DisplayTitle": "4K HDR 10 HEVC",
+                  "IsInterlaced": false,
+                  "BitRate": 933024,
+                  "BitDepth": 10,
+                  "RefFrames": 1,
+                  "IsDefault": false,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Height": 2160,
+                  "Width": 3840,
+                  "AverageFrameRate": 10,
+                  "RealFrameRate": 10,
+                  "Profile": "Main 10",
+                  "Type": "Video",
+                  "AspectRatio": "16:9",
+                  "Index": 0,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "PixelFormat": "yuv420p10le",
+                  "Level": 150,
+                  "IsAnamorphic": false,
+                  "ExtendedVideoType": "Hdr10",
+                  "ExtendedVideoSubType": "Hdr10",
+                  "ExtendedVideoSubTypeDescription": "HDR 10",
+                  "AttachmentSize": 0
+                },
+                {
+                  "Codec": "ac3",
+                  "TimeBase": "1/1000",
+                  "DisplayTitle": "AC3 5.1",
+                  "IsInterlaced": false,
+                  "ChannelLayout": "5.1",
+                  "BitRate": 448000,
+                  "Channels": 6,
+                  "SampleRate": 44100,
+                  "IsDefault": false,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Type": "Audio",
+                  "Index": 1,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "ExtendedVideoType": "None",
+                  "ExtendedVideoSubType": "None",
+                  "ExtendedVideoSubTypeDescription": "None",
+                  "AttachmentSize": 0
+                }
+              ],
+              "MediaType": "Video",
+              "MimeType": "video/x-matroska",
+              "Width": 3840,
+              "Height": 2160
+            },
+            "InternalDeviceId": 4,
+            "DeviceId": "direct-sintel",
+            "ApplicationVersion": "1.0",
+            "SupportedCommands": [
+              "DisplayMessage",
+              "Play",
+              "PlayState"
+            ],
+            "SupportsRemoteControl": true
+          },
+          {
+            "PlayState": {
+              "PositionTicks": 880650000,
+              "CanSeek": true,
+              "IsPaused": false,
+              "IsMuted": false,
+              "AudioStreamIndex": 1,
+              "MediaSourceId": "mediasource_12",
+              "PlayMethod": "Transcode",
+              "RepeatMode": "RepeatNone",
+              "SleepTimerMode": "None",
+              "SubtitleOffset": 0,
+              "Shuffle": false,
+              "PlaybackRate": 1
+            },
+            "AdditionalUsers": [],
+            "Protocol": "HTTP/1.1",
+            "PlayableMediaTypes": [
+              "Video",
+              "Audio"
+            ],
+            "PlaylistIndex": 0,
+            "PlaylistLength": 0,
+            "Id": "87e5dccb7976eea4871e4bc352377b1d",
+            "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+            "UserId": "7ed8efae72154f30b583be7363793297",
+            "UserName": "Sam",
+            "Client": "Web",
+            "LastActivityDate": "2027-01-01T07:20:59.0359830Z",
+            "DeviceName": "Firefox",
+            "NowPlayingItem": {
+              "Name": "Sintel",
+              "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+              "Id": "12",
+              "DateCreated": "2027-01-01T07:17:16.0000000Z",
+              "DateModified": "2027-01-01T07:17:16.0000000Z",
+              "PresentationUniqueKey": "4d9bae7ba369f70422265cc2c7634e95",
+              "Container": "mkv",
+              "Path": "/media/movies/Sintel (2010)/Sintel (2010).mkv",
+              "Taglines": [],
+              "Genres": [],
+              "RunTimeTicks": 6000060000,
+              "Size": 69977540,
+              "FileName": "Sintel (2010).mkv",
+              "Bitrate": 933024,
+              "ProductionYear": 2010,
+              "IsFolder": false,
+              "ParentId": "9",
+              "Type": "Movie",
+              "Studios": [],
+              "GenreItems": [],
+              "MediaStreams": [
+                {
+                  "Codec": "hevc",
+                  "ColorTransfer": "smpte2084",
+                  "ColorPrimaries": "bt2020",
+                  "ColorSpace": "bt2020nc",
+                  "TimeBase": "1/1000",
+                  "VideoRange": "HDR 10",
+                  "DisplayTitle": "4K HDR 10 HEVC",
+                  "IsInterlaced": false,
+                  "BitRate": 933024,
+                  "BitDepth": 10,
+                  "RefFrames": 1,
+                  "IsDefault": false,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Height": 2160,
+                  "Width": 3840,
+                  "AverageFrameRate": 10,
+                  "RealFrameRate": 10,
+                  "Profile": "Main 10",
+                  "Type": "Video",
+                  "AspectRatio": "16:9",
+                  "Index": 0,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "PixelFormat": "yuv420p10le",
+                  "Level": 150,
+                  "IsAnamorphic": false,
+                  "ExtendedVideoType": "Hdr10",
+                  "ExtendedVideoSubType": "Hdr10",
+                  "ExtendedVideoSubTypeDescription": "HDR 10",
+                  "AttachmentSize": 0
+                },
+                {
+                  "Codec": "ac3",
+                  "TimeBase": "1/1000",
+                  "DisplayTitle": "AC3 5.1",
+                  "IsInterlaced": false,
+                  "ChannelLayout": "5.1",
+                  "BitRate": 448000,
+                  "Channels": 6,
+                  "SampleRate": 44100,
+                  "IsDefault": false,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Type": "Audio",
+                  "Index": 1,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "ExtendedVideoType": "None",
+                  "ExtendedVideoSubType": "None",
+                  "ExtendedVideoSubTypeDescription": "None",
+                  "AttachmentSize": 0
+                }
+              ],
+              "MediaType": "Video",
+              "MimeType": "video/x-matroska",
+              "Width": 3840,
+              "Height": 2160
+            },
+            "InternalDeviceId": 3,
+            "DeviceId": "transcode-sintel",
+            "ApplicationVersion": "1.0",
+            "SupportedCommands": [
+              "DisplayMessage",
+              "Play",
+              "PlayState"
+            ],
+            "TranscodingInfo": {
+              "AudioCodec": "aac",
+              "VideoCodec": "h264",
+              "SubProtocol": "hls",
+              "Container": "ts",
+              "IsVideoDirect": false,
+              "IsAudioDirect": false,
+              "Bitrate": 2808000,
+              "AudioBitrate": 192000,
+              "VideoBitrate": 2616000,
+              "CompletionPercentage": 100,
+              "Width": 3840,
+              "Height": 2160,
+              "AudioChannels": 6,
+              "TranscodeReasons": [
+                "ContainerNotSupported"
+              ],
+              "VideoDecoder": "Automatic software decoder",
+              "VideoDecoderIsHardware": false,
+              "VideoDecoderMediaType": "HEVC",
+              "VideoEncoder": "x264",
+              "VideoEncoderIsHardware": false,
+              "VideoEncoderMediaType": "H.264 (AVC)",
+              "VideoPipelineInfo": [
+                {
+                  "HardwareContextName": "Software",
+                  "IsHardwareContext": false,
+                  "Name": "SW Decode H.265 (HEVC)",
+                  "Short": "HEVC",
+                  "StepType": "Decoder",
+                  "StepTypeName": "Decode",
+                  "FfmpegName": "hevc",
+                  "FfmpegDescription": "HEVC (High Efficiency Video Coding)",
+                  "FfmpegOptions": "",
+                  "Param": "0:0 - ",
+                  "ParamShort": "0:0 - H.265 (HEVC)"
+                },
+                {
+                  "HardwareContextName": "Software",
+                  "IsHardwareContext": false,
+                  "Name": "SW Encode H.264 (AVC)",
+                  "Short": "H264",
+                  "StepType": "Encoder",
+                  "StepTypeName": "Encode",
+                  "FfmpegName": "libx264",
+                  "FfmpegDescription": "libx264 H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+                  "FfmpegOptions": "-preset veryfast -profile main -x264opts \"subme=0:me_range=4:rc_lookahead=10:partitions=none\" -crf 23",
+                  "Param": "Software Codec",
+                  "ParamShort": "H.264 (AVC)"
+                }
+              ],
+              "SubtitlePipelineInfos": []
+            },
+            "SupportsRemoteControl": true
+          },
+          {
+            "PlayState": {
+              "PositionTicks": 880800000,
+              "CanSeek": true,
+              "IsPaused": false,
+              "IsMuted": false,
+              "AudioStreamIndex": 0,
+              "MediaSourceId": "mediasource_22",
+              "PlayMethod": "DirectPlay",
+              "RepeatMode": "RepeatNone",
+              "SleepTimerMode": "None",
+              "SubtitleOffset": 0,
+              "Shuffle": false,
+              "PlaybackRate": 1
+            },
+            "AdditionalUsers": [],
+            "Protocol": "HTTP/1.1",
+            "PlayableMediaTypes": [
+              "Video",
+              "Audio"
+            ],
+            "PlaylistIndex": 0,
+            "PlaylistLength": 0,
+            "Id": "b0de0ad3a5e7949832b3b8e999d53ed5",
+            "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+            "UserId": "9edb71af56c742e19574d142330284ab",
+            "UserName": "Alex",
+            "Client": "Jellyfin Android TV",
+            "LastActivityDate": "2027-01-01T07:20:59.0125736Z",
+            "DeviceName": "Living room TV",
+            "NowPlayingItem": {
+              "Name": "Moss",
+              "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+              "Id": "22",
+              "DateCreated": "2027-01-01T07:12:19.0000000Z",
+              "DateModified": "2027-01-01T07:12:19.0000000Z",
+              "PresentationUniqueKey": "3e3476a1e4f4448747cf3c92a87a4aa9",
+              "Container": "mp3",
+              "Path": "/media/music/Aune/Moss/01.mp3",
+              "Taglines": [],
+              "Genres": [],
+              "RunTimeTicks": 2000457140,
+              "Size": 4801844,
+              "FileName": "01.mp3",
+              "Bitrate": 192029,
+              "IndexNumber": 1,
+              "IsFolder": false,
+              "ParentId": "21",
+              "Type": "Audio",
+              "GenreItems": [],
+              "Artists": [
+                "Aune"
+              ],
+              "ArtistItems": [
+                {
+                  "Name": "Aune",
+                  "Id": "25"
+                }
+              ],
+              "Composers": [],
+              "Album": "Moss",
+              "AlbumId": "26",
+              "AlbumArtist": "Aune",
+              "AlbumArtists": [
+                {
+                  "Name": "Aune",
+                  "Id": "25"
+                }
+              ],
+              "MediaStreams": [
+                {
+                  "Codec": "mp3",
+                  "TimeBase": "1/14112000",
+                  "DisplayTitle": "MP3 mono",
+                  "IsInterlaced": false,
+                  "ChannelLayout": "mono",
+                  "BitRate": 192000,
+                  "Channels": 1,
+                  "SampleRate": 44100,
+                  "IsDefault": false,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Type": "Audio",
+                  "Index": 0,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "ExtendedVideoType": "None",
+                  "ExtendedVideoSubType": "None",
+                  "ExtendedVideoSubTypeDescription": "None",
+                  "AttachmentSize": 0
+                }
+              ],
+              "MediaType": "Audio",
+              "MimeType": "audio/mpeg"
+            },
+            "InternalDeviceId": 6,
+            "DeviceId": "direct-moss",
+            "ApplicationVersion": "1.0",
+            "SupportedCommands": [
+              "DisplayMessage",
+              "Play",
+              "PlayState"
+            ],
+            "SupportsRemoteControl": true
+          },
+          {
+            "PlayState": {
+              "PositionTicks": 600000000,
+              "CanSeek": true,
+              "IsPaused": true,
+              "IsMuted": false,
+              "AudioStreamIndex": 1,
+              "MediaSourceId": "mediasource_13",
+              "PlayMethod": "DirectPlay",
+              "RepeatMode": "RepeatNone",
+              "SleepTimerMode": "None",
+              "SubtitleOffset": 0,
+              "Shuffle": false,
+              "PlaybackRate": 1
+            },
+            "AdditionalUsers": [],
+            "Protocol": "HTTP/1.1",
+            "PlayableMediaTypes": [
+              "Video",
+              "Audio"
+            ],
+            "PlaylistIndex": 0,
+            "PlaylistLength": 0,
+            "Id": "fd996dd0eb0867d618a76f33c18b9fac",
+            "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+            "UserId": "7ed8efae72154f30b583be7363793297",
+            "UserName": "Sam",
+            "Client": "iOS",
+            "LastActivityDate": "2027-01-01T07:20:58.8048507Z",
+            "DeviceName": "Phone",
+            "NowPlayingItem": {
+              "Name": "Spring",
+              "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+              "Id": "13",
+              "DateCreated": "2027-01-01T07:12:22.0000000Z",
+              "DateModified": "2027-01-01T07:12:22.0000000Z",
+              "PresentationUniqueKey": "a2b449e1fe2b1c092aa267d56073fcae",
+              "Container": "mp4",
+              "Path": "/media/movies/Spring (2019)/Spring (2019).mp4",
+              "Taglines": [],
+              "Genres": [],
+              "RunTimeTicks": 6000000000,
+              "Size": 76019201,
+              "FileName": "Spring (2019).mp4",
+              "Bitrate": 1013589,
+              "ProductionYear": 2019,
+              "IsFolder": false,
+              "ParentId": "10",
+              "Type": "Movie",
+              "Studios": [],
+              "GenreItems": [],
+              "MediaStreams": [
+                {
+                  "Codec": "h264",
+                  "CodecTag": "avc1",
+                  "Language": "und",
+                  "TimeBase": "1/10240",
+                  "VideoRange": "SDR",
+                  "DisplayTitle": "720p H264",
+                  "NalLengthSize": "4",
+                  "IsInterlaced": false,
+                  "BitRate": 941276,
+                  "BitDepth": 8,
+                  "RefFrames": 1,
+                  "IsDefault": true,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Height": 720,
+                  "Width": 1280,
+                  "AverageFrameRate": 10,
+                  "RealFrameRate": 10,
+                  "Profile": "Constrained Baseline",
+                  "Type": "Video",
+                  "AspectRatio": "16:9",
+                  "Index": 0,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "PixelFormat": "yuv420p",
+                  "Level": 31,
+                  "IsAnamorphic": false,
+                  "ExtendedVideoType": "None",
+                  "ExtendedVideoSubType": "None",
+                  "ExtendedVideoSubTypeDescription": "None",
+                  "AttachmentSize": 0
+                },
+                {
+                  "Codec": "aac",
+                  "CodecTag": "mp4a",
+                  "Language": "und",
+                  "TimeBase": "1/44100",
+                  "DisplayTitle": "AAC mono (Default)",
+                  "IsInterlaced": false,
+                  "ChannelLayout": "mono",
+                  "BitRate": 69363,
+                  "Channels": 1,
+                  "SampleRate": 44100,
+                  "IsDefault": true,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Profile": "LC",
+                  "Type": "Audio",
+                  "Index": 1,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "ExtendedVideoType": "None",
+                  "ExtendedVideoSubType": "None",
+                  "ExtendedVideoSubTypeDescription": "None",
+                  "AttachmentSize": 0
+                }
+              ],
+              "MediaType": "Video",
+              "MimeType": "video/mp4",
+              "Width": 1280,
+              "Height": 720
+            },
+            "InternalDeviceId": 5,
+            "DeviceId": "pause-spring",
+            "ApplicationVersion": "1.0",
+            "SupportedCommands": [
+              "DisplayMessage",
+              "Play",
+              "PlayState"
+            ],
+            "SupportsRemoteControl": true
+          },
+          {
+            "PlayState": {
+              "CanSeek": false,
+              "IsPaused": false,
+              "IsMuted": false,
+              "RepeatMode": "RepeatNone",
+              "SleepTimerMode": "None",
+              "SubtitleOffset": 0,
+              "Shuffle": false,
+              "PlaybackRate": 1
+            },
+            "AdditionalUsers": [],
+            "Protocol": "HTTP/1.1",
+            "PlayableMediaTypes": [],
+            "PlaylistIndex": 0,
+            "PlaylistLength": 0,
+            "Id": "e723f122dc486a4d4b9a2f303c4f0874",
+            "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+            "UserId": "7ed8efae72154f30b583be7363793297",
+            "UserName": "Sam",
+            "Client": "Setup",
+            "LastActivityDate": "2027-01-01T07:18:22.4392247Z",
+            "DeviceName": "Setup",
+            "InternalDeviceId": 1,
+            "DeviceId": "setup",
+            "ApplicationVersion": "1",
+            "SupportedCommands": [],
+            "SupportsRemoteControl": false
+          }
+        ]
+      ]
+    },
+    "GET /ScheduledTasks?isHidden=false": [
+      {
+        "Name": "Convert media",
+        "State": "Idle",
+        "Id": "8542b8a00478ef9d9a590e7f2e3b62da",
+        "Triggers": [
+          {
+            "Type": "IntervalTrigger",
+            "IntervalTicks": 108000000000
+          }
+        ],
+        "Description": "Runs conversion jobs that were created using the convert media feature as well as downloads that require conversion to compatible formats.",
+        "Category": "Downloads & Conversions",
+        "IsHidden": false,
+        "Key": "SyncPrepare"
+      },
+      {
+        "Name": "Download subtitles",
+        "State": "Idle",
+        "Id": "0ac9e449d14bbda75dc6e7ea6f830b9c",
+        "Triggers": [
+          {
+            "Type": "IntervalTrigger",
+            "IntervalTicks": 864000000000
+          }
+        ],
+        "Description": "Searches the internet for missing subtitles, if automatic subtitle downloading is enabled in Emby library setup.",
+        "Category": "Library",
+        "IsHidden": false,
+        "Key": "DownloadSubtitles"
+      },
+      {
+        "Name": "Rotate log file",
+        "State": "Idle",
+        "Id": "c3f011675d868fcc11e278b847523ef5",
+        "Triggers": [
+          {
+            "Type": "DailyTrigger",
+            "TimeOfDayTicks": 0
+          }
+        ],
+        "Description": "Moves logging to a new file to help reduce log file sizes.",
+        "Category": "Application",
+        "IsHidden": false
+      },
+      {
+        "Name": "Scan media library",
+        "State": "Idle",
+        "Id": "6330ee8fb4a957f33981f89aa78b030f",
+        "LastExecutionResult": {
+          "StartTimeUtc": "2027-01-01T07:18:22.4414026Z",
+          "EndTimeUtc": "2027-01-01T07:18:23.2992570Z",
+          "Status": "Completed",
+          "Name": "Scan media library",
+          "Key": "RefreshLibrary",
+          "Id": "6330ee8fb4a957f33981f89aa78b030f"
+        },
+        "Triggers": [
+          {
+            "Type": "IntervalTrigger",
+            "IntervalTicks": 432000000000
+          }
+        ],
+        "Description": "Scans your media library to check for new and updated files.",
+        "Category": "Library",
+        "IsHidden": false,
+        "Key": "RefreshLibrary"
+      },
+      {
+        "Name": "Scan Metadata Folder",
+        "State": "Idle",
+        "Id": "66ff02a80e8afc5da71945716f0f53e3",
+        "Triggers": [],
+        "Description": "Run this task if you've modified the contents of Emby Server's internal metadata folder directly, so that Emby Server can discover the changes.",
+        "Category": "Library",
+        "IsHidden": false,
+        "Key": "ScanInternalMetadataFolderTask"
+      },
+      {
+        "Name": "Transfer media",
+        "State": "Idle",
+        "Id": "9c4589c712196c27894f665a58cc42e3",
+        "Triggers": [
+          {
+            "Type": "IntervalTrigger",
+            "IntervalTicks": 108000000000
+          }
+        ],
+        "Description": "Transfers completed conversions to their final destination. Used by the Download and Conversion features.",
+        "Category": "Downloads & Conversions",
+        "IsHidden": false,
+        "Key": "ServerSync"
+      },
+      {
+        "Name": "Vacuum Database",
+        "State": "Idle",
+        "Id": "82280a18c237acd24570a386d598c3ba",
+        "Triggers": [
+          {
+            "Type": "IntervalTrigger",
+            "IntervalTicks": 6048000000000
+          }
+        ],
+        "Description": "Schedules a database vacuum on the next server startup",
+        "Category": "Database",
+        "IsHidden": false,
+        "Key": "VacuumDatabase"
+      },
+      {
+        "Name": "Video preview thumbnail extraction",
+        "State": "Idle",
+        "Id": "d15b3f9fc313609ffe7e49bd1c74f753",
+        "Triggers": [
+          {
+            "Type": "DailyTrigger",
+            "TimeOfDayTicks": 72000000000,
+            "MaxRuntimeTicks": 144000000000
+          }
+        ],
+        "Description": "Creates thumbnails for videos.",
+        "Category": "Library",
+        "IsHidden": false,
+        "Key": "RefreshChapterImages"
+      }
+    ],
+    "GET /Items/Counts": {
+      "MovieCount": 3,
+      "SeriesCount": 1,
+      "EpisodeCount": 3,
+      "GameCount": 0,
+      "ArtistCount": 0,
+      "ProgramCount": 0,
+      "GameSystemCount": 0,
+      "TrailerCount": 0,
+      "SongCount": 4,
+      "AlbumCount": 2,
+      "MusicVideoCount": 0,
+      "BoxSetCount": 0,
+      "BookCount": 0,
+      "ItemCount": 0
+    },
+    "GET /Users": [
+      {
+        "Name": "alex",
+        "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+        "Prefix": "A",
+        "DateCreated": "2027-01-01T07:17:34.8619108Z",
+        "Id": "7ed8efae72154f30b583be7363793297",
+        "HasPassword": true,
+        "HasConfiguredPassword": true,
+        "LastLoginDate": "2027-01-01T07:20:57.9849432Z",
+        "LastActivityDate": "2027-01-01T07:20:58.8047606Z"
+      },
+      {
+        "Name": "sam",
+        "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+        "Prefix": "S",
+        "DateCreated": "2027-01-01T07:18:22.3909051Z",
+        "Id": "9edb71af56c742e19574d142330284ab",
+        "HasPassword": false,
+        "HasConfiguredPassword": false,
+        "LastLoginDate": "2027-01-01T07:20:58.0025708Z",
+        "LastActivityDate": "2027-01-01T07:20:58.7945474Z"
+      }
+    ],
+    "GET /Items?enableImages=false&enableTotalRecordCount=false&fields=DateCreated&includeItemTypes=Movie,Episode,MusicAlbum,Book,AudioBook&limit=40&recursive=true&sortBy=DateCreated&sortOrder=Descending": {
+      "Items": [
+        {
+          "Name": "Sintel",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "12",
+          "DateCreated": "2027-01-01T07:17:16.0000000Z",
+          "RunTimeTicks": 6000060000,
+          "IsFolder": false,
+          "Type": "Movie",
+          "MediaType": "Video"
+        },
+        {
+          "Name": "Spring",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "13",
+          "DateCreated": "2027-01-01T07:12:22.0000000Z",
+          "RunTimeTicks": 6000000000,
+          "IsFolder": false,
+          "Type": "Movie",
+          "MediaType": "Video"
+        },
+        {
+          "Name": "Charge",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "14",
+          "DateCreated": "2027-01-01T07:12:19.0000000Z",
+          "RunTimeTicks": 4000000000,
+          "IsFolder": false,
+          "Type": "Movie",
+          "MediaType": "Video"
+        },
+        {
+          "Name": "Moss",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "26",
+          "DateCreated": "2027-01-01T07:12:19.0000000Z",
+          "RunTimeTicks": 2000457140,
+          "IsFolder": true,
+          "Type": "MusicAlbum",
+          "Artists": [
+            "Aune"
+          ],
+          "ArtistItems": [
+            {
+              "Name": "Aune",
+              "Id": "25"
+            }
+          ],
+          "Composers": [],
+          "AlbumArtist": "Aune",
+          "AlbumArtists": [
+            {
+              "Name": "Aune",
+              "Id": "25"
+            }
+          ]
+        },
+        {
+          "Name": "Slow Weather",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "24",
+          "DateCreated": "2027-01-01T07:12:09.0000000Z",
+          "RunTimeTicks": 7200000000,
+          "IsFolder": true,
+          "Type": "MusicAlbum",
+          "Artists": [
+            "Vervain"
+          ],
+          "ArtistItems": [
+            {
+              "Name": "Vervain",
+              "Id": "23"
+            }
+          ],
+          "Composers": [],
+          "AlbumArtist": "Vervain",
+          "AlbumArtists": [
+            {
+              "Name": "Vervain",
+              "Id": "23"
+            }
+          ]
+        },
+        {
+          "Name": "Pioneer One (2010) - S01E03",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "31",
+          "DateCreated": "2027-01-01T07:12:07.0000000Z",
+          "RunTimeTicks": 3000000000,
+          "IndexNumber": 3,
+          "ParentIndexNumber": 1,
+          "IsFolder": false,
+          "Type": "Episode",
+          "SeriesName": "Pioneer One",
+          "SeriesId": "27",
+          "SeasonId": "28",
+          "SeasonName": "Season 1",
+          "MediaType": "Video"
+        },
+        {
+          "Name": "Pioneer One (2010) - S01E02",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "30",
+          "DateCreated": "2027-01-01T07:11:53.0000000Z",
+          "RunTimeTicks": 3000000000,
+          "IndexNumber": 2,
+          "ParentIndexNumber": 1,
+          "IsFolder": false,
+          "Type": "Episode",
+          "SeriesName": "Pioneer One",
+          "SeriesId": "27",
+          "SeasonId": "28",
+          "SeasonName": "Season 1",
+          "MediaType": "Video"
+        },
+        {
+          "Name": "Pioneer One (2010) - S01E01",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "29",
+          "DateCreated": "2027-01-01T07:11:40.0000000Z",
+          "RunTimeTicks": 3000000000,
+          "IndexNumber": 1,
+          "ParentIndexNumber": 1,
+          "IsFolder": false,
+          "Type": "Episode",
+          "SeriesName": "Pioneer One",
+          "SeriesId": "27",
+          "SeasonId": "28",
+          "SeasonName": "Season 1",
+          "MediaType": "Video"
+        }
+      ],
+      "TotalRecordCount": 0
+    },
+    "GET /Library/VirtualFolders": [
+      {
+        "Name": "Movies",
+        "Locations": [
+          "/media/movies"
+        ],
+        "CollectionType": "movies",
+        "ItemId": "3",
+        "Id": "3",
+        "Guid": "9f5ddf86cd6d4138ba088d7bb5d9e448"
+      },
+      {
+        "Name": "Music",
+        "Locations": [
+          "/media/music"
+        ],
+        "CollectionType": "music",
+        "ItemId": "7",
+        "Id": "7",
+        "Guid": "24a6c20409244abb89bd79aef1348ddf"
+      },
+      {
+        "Name": "Series",
+        "Locations": [
+          "/media/series"
+        ],
+        "CollectionType": "tvshows",
+        "ItemId": "5",
+        "Id": "5",
+        "Guid": "0b320399691b48da8fd1c3f078e982d2"
+      }
+    ],
+    "GET /Items?enableImages=false&enableTotalRecordCount=false&fields=UserDataLastPlayedDate&includeItemTypes=Movie,Episode,Audio,MusicVideo,Book,AudioBook,Video&limit=500&recursive=true&sortBy=DatePlayed&sortOrder=Descending&startIndex=0&userId=7ed8efae72154f30b583be7363793297": {
+      "Items": [
+        {
+          "Name": "Spring",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "13",
+          "RunTimeTicks": 6000000000,
+          "IsFolder": false,
+          "Type": "Movie",
+          "UserData": {
+            "PlayedPercentage": 10,
+            "PlaybackPositionTicks": 600000000,
+            "PlayCount": 0,
+            "IsFavorite": false,
+            "LastPlayedDate": "2027-01-01T07:20:58.0000000Z",
+            "Played": false
+          },
+          "MediaType": "Video"
+        },
+        {
+          "Name": "Sintel",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "12",
+          "RunTimeTicks": 6000060000,
+          "IsFolder": false,
+          "Type": "Movie",
+          "UserData": {
+            "PlayedPercentage": 14.677353226467735,
+            "PlaybackPositionTicks": 880650000,
+            "PlayCount": 0,
+            "IsFavorite": false,
+            "LastPlayedDate": "2027-01-01T07:20:58.0000000Z",
+            "Played": false
+          },
+          "MediaType": "Video"
+        },
+        {
+          "Name": "Pioneer One (2010) - S01E03",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "31",
+          "RunTimeTicks": 3000000000,
+          "IndexNumber": 3,
+          "ParentIndexNumber": 1,
+          "IsFolder": false,
+          "Type": "Episode",
+          "UserData": {
+            "PlaybackPositionTicks": 0,
+            "PlayCount": 0,
+            "IsFavorite": false,
+            "Played": false
+          },
+          "SeriesName": "Pioneer One",
+          "SeriesId": "27",
+          "SeasonId": "28",
+          "SeasonName": "Season 1",
+          "MediaType": "Video"
+        },
+        {
+          "Name": "Pioneer One (2010) - S01E02",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "30",
+          "RunTimeTicks": 3000000000,
+          "IndexNumber": 2,
+          "ParentIndexNumber": 1,
+          "IsFolder": false,
+          "Type": "Episode",
+          "UserData": {
+            "PlaybackPositionTicks": 0,
+            "PlayCount": 0,
+            "IsFavorite": false,
+            "Played": false
+          },
+          "SeriesName": "Pioneer One",
+          "SeriesId": "27",
+          "SeasonId": "28",
+          "SeasonName": "Season 1",
+          "MediaType": "Video"
+        },
+        {
+          "Name": "Pioneer One (2010) - S01E01",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "29",
+          "RunTimeTicks": 3000000000,
+          "IndexNumber": 1,
+          "ParentIndexNumber": 1,
+          "IsFolder": false,
+          "Type": "Episode",
+          "UserData": {
+            "PlaybackPositionTicks": 0,
+            "PlayCount": 0,
+            "IsFavorite": false,
+            "Played": false
+          },
+          "SeriesName": "Pioneer One",
+          "SeriesId": "27",
+          "SeasonId": "28",
+          "SeasonName": "Season 1",
+          "MediaType": "Video"
+        },
+        {
+          "Name": "Track 3",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "20",
+          "RunTimeTicks": 2400000000,
+          "IndexNumber": 3,
+          "IsFolder": false,
+          "Type": "Audio",
+          "UserData": {
+            "PlaybackPositionTicks": 0,
+            "PlayCount": 0,
+            "IsFavorite": false,
+            "Played": false
+          },
+          "Artists": [
+            "Vervain"
+          ],
+          "ArtistItems": [
+            {
+              "Name": "Vervain",
+              "Id": "23"
+            }
+          ],
+          "Composers": [],
+          "Album": "Slow Weather",
+          "AlbumId": "24",
+          "AlbumArtist": "Vervain",
+          "AlbumArtists": [
+            {
+              "Name": "Vervain",
+              "Id": "23"
+            }
+          ],
+          "MediaType": "Audio"
+        },
+        {
+          "Name": "Track 2",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "19",
+          "RunTimeTicks": 2400000000,
+          "IndexNumber": 2,
+          "IsFolder": false,
+          "Type": "Audio",
+          "UserData": {
+            "PlaybackPositionTicks": 0,
+            "PlayCount": 0,
+            "IsFavorite": false,
+            "Played": false
+          },
+          "Artists": [
+            "Vervain"
+          ],
+          "ArtistItems": [
+            {
+              "Name": "Vervain",
+              "Id": "23"
+            }
+          ],
+          "Composers": [],
+          "Album": "Slow Weather",
+          "AlbumId": "24",
+          "AlbumArtist": "Vervain",
+          "AlbumArtists": [
+            {
+              "Name": "Vervain",
+              "Id": "23"
+            }
+          ],
+          "MediaType": "Audio"
+        },
+        {
+          "Name": "Charge",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "14",
+          "RunTimeTicks": 4000000000,
+          "IsFolder": false,
+          "Type": "Movie",
+          "UserData": {
+            "PlaybackPositionTicks": 0,
+            "PlayCount": 0,
+            "IsFavorite": false,
+            "Played": false
+          },
+          "MediaType": "Video"
+        },
+        {
+          "Name": "Track 1",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "18",
+          "RunTimeTicks": 2400000000,
+          "IndexNumber": 1,
+          "IsFolder": false,
+          "Type": "Audio",
+          "UserData": {
+            "PlaybackPositionTicks": 0,
+            "PlayCount": 0,
+            "IsFavorite": false,
+            "Played": false
+          },
+          "Artists": [
+            "Vervain"
+          ],
+          "ArtistItems": [
+            {
+              "Name": "Vervain",
+              "Id": "23"
+            }
+          ],
+          "Composers": [],
+          "Album": "Slow Weather",
+          "AlbumId": "24",
+          "AlbumArtist": "Vervain",
+          "AlbumArtists": [
+            {
+              "Name": "Vervain",
+              "Id": "23"
+            }
+          ],
+          "MediaType": "Audio"
+        },
+        {
+          "Name": "Moss",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "22",
+          "RunTimeTicks": 2000457140,
+          "IndexNumber": 1,
+          "IsFolder": false,
+          "Type": "Audio",
+          "UserData": {
+            "PlaybackPositionTicks": 0,
+            "PlayCount": 0,
+            "IsFavorite": false,
+            "Played": false
+          },
+          "Artists": [
+            "Aune"
+          ],
+          "ArtistItems": [
+            {
+              "Name": "Aune",
+              "Id": "25"
+            }
+          ],
+          "Composers": [],
+          "Album": "Moss",
+          "AlbumId": "26",
+          "AlbumArtist": "Aune",
+          "AlbumArtists": [
+            {
+              "Name": "Aune",
+              "Id": "25"
+            }
+          ],
+          "MediaType": "Audio"
+        }
+      ],
+      "TotalRecordCount": 0
+    },
+    "GET /Items?enableImages=false&enableTotalRecordCount=false&fields=UserDataLastPlayedDate&includeItemTypes=Movie,Episode,Audio,MusicVideo,Book,AudioBook,Video&limit=500&recursive=true&sortBy=DatePlayed&sortOrder=Descending&startIndex=0&userId=9edb71af56c742e19574d142330284ab": {
+      "Items": [
+        {
+          "Name": "Sintel",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "12",
+          "RunTimeTicks": 6000060000,
+          "IsFolder": false,
+          "Type": "Movie",
+          "UserData": {
+            "PlayedPercentage": 14.677353226467735,
+            "PlaybackPositionTicks": 880650000,
+            "PlayCount": 0,
+            "IsFavorite": false,
+            "LastPlayedDate": "2027-01-01T07:20:58.0000000Z",
+            "Played": false
+          },
+          "MediaType": "Video"
+        },
+        {
+          "Name": "Moss",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "22",
+          "RunTimeTicks": 2000457140,
+          "IndexNumber": 1,
+          "IsFolder": false,
+          "Type": "Audio",
+          "UserData": {
+            "PlaybackPositionTicks": 0,
+            "PlayCount": 0,
+            "IsFavorite": false,
+            "LastPlayedDate": "2027-01-01T07:20:58.0000000Z",
+            "Played": true
+          },
+          "Artists": [
+            "Aune"
+          ],
+          "ArtistItems": [
+            {
+              "Name": "Aune",
+              "Id": "25"
+            }
+          ],
+          "Composers": [],
+          "Album": "Moss",
+          "AlbumId": "26",
+          "AlbumArtist": "Aune",
+          "AlbumArtists": [
+            {
+              "Name": "Aune",
+              "Id": "25"
+            }
+          ],
+          "MediaType": "Audio"
+        },
+        {
+          "Name": "Pioneer One (2010) - S01E03",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "31",
+          "RunTimeTicks": 3000000000,
+          "IndexNumber": 3,
+          "ParentIndexNumber": 1,
+          "IsFolder": false,
+          "Type": "Episode",
+          "UserData": {
+            "PlaybackPositionTicks": 0,
+            "PlayCount": 0,
+            "IsFavorite": false,
+            "Played": false
+          },
+          "SeriesName": "Pioneer One",
+          "SeriesId": "27",
+          "SeasonId": "28",
+          "SeasonName": "Season 1",
+          "MediaType": "Video"
+        },
+        {
+          "Name": "Pioneer One (2010) - S01E02",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "30",
+          "RunTimeTicks": 3000000000,
+          "IndexNumber": 2,
+          "ParentIndexNumber": 1,
+          "IsFolder": false,
+          "Type": "Episode",
+          "UserData": {
+            "PlaybackPositionTicks": 0,
+            "PlayCount": 0,
+            "IsFavorite": false,
+            "Played": false
+          },
+          "SeriesName": "Pioneer One",
+          "SeriesId": "27",
+          "SeasonId": "28",
+          "SeasonName": "Season 1",
+          "MediaType": "Video"
+        },
+        {
+          "Name": "Pioneer One (2010) - S01E01",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "29",
+          "RunTimeTicks": 3000000000,
+          "IndexNumber": 1,
+          "ParentIndexNumber": 1,
+          "IsFolder": false,
+          "Type": "Episode",
+          "UserData": {
+            "PlaybackPositionTicks": 0,
+            "PlayCount": 0,
+            "IsFavorite": false,
+            "Played": false
+          },
+          "SeriesName": "Pioneer One",
+          "SeriesId": "27",
+          "SeasonId": "28",
+          "SeasonName": "Season 1",
+          "MediaType": "Video"
+        },
+        {
+          "Name": "Track 3",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "20",
+          "RunTimeTicks": 2400000000,
+          "IndexNumber": 3,
+          "IsFolder": false,
+          "Type": "Audio",
+          "UserData": {
+            "PlaybackPositionTicks": 0,
+            "PlayCount": 0,
+            "IsFavorite": false,
+            "Played": false
+          },
+          "Artists": [
+            "Vervain"
+          ],
+          "ArtistItems": [
+            {
+              "Name": "Vervain",
+              "Id": "23"
+            }
+          ],
+          "Composers": [],
+          "Album": "Slow Weather",
+          "AlbumId": "24",
+          "AlbumArtist": "Vervain",
+          "AlbumArtists": [
+            {
+              "Name": "Vervain",
+              "Id": "23"
+            }
+          ],
+          "MediaType": "Audio"
+        },
+        {
+          "Name": "Track 2",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "19",
+          "RunTimeTicks": 2400000000,
+          "IndexNumber": 2,
+          "IsFolder": false,
+          "Type": "Audio",
+          "UserData": {
+            "PlaybackPositionTicks": 0,
+            "PlayCount": 0,
+            "IsFavorite": false,
+            "Played": false
+          },
+          "Artists": [
+            "Vervain"
+          ],
+          "ArtistItems": [
+            {
+              "Name": "Vervain",
+              "Id": "23"
+            }
+          ],
+          "Composers": [],
+          "Album": "Slow Weather",
+          "AlbumId": "24",
+          "AlbumArtist": "Vervain",
+          "AlbumArtists": [
+            {
+              "Name": "Vervain",
+              "Id": "23"
+            }
+          ],
+          "MediaType": "Audio"
+        },
+        {
+          "Name": "Spring",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "13",
+          "RunTimeTicks": 6000000000,
+          "IsFolder": false,
+          "Type": "Movie",
+          "UserData": {
+            "PlaybackPositionTicks": 0,
+            "PlayCount": 0,
+            "IsFavorite": false,
+            "Played": false
+          },
+          "MediaType": "Video"
+        },
+        {
+          "Name": "Charge",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "14",
+          "RunTimeTicks": 4000000000,
+          "IsFolder": false,
+          "Type": "Movie",
+          "UserData": {
+            "PlaybackPositionTicks": 0,
+            "PlayCount": 0,
+            "IsFavorite": false,
+            "Played": false
+          },
+          "MediaType": "Video"
+        },
+        {
+          "Name": "Track 1",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "18",
+          "RunTimeTicks": 2400000000,
+          "IndexNumber": 1,
+          "IsFolder": false,
+          "Type": "Audio",
+          "UserData": {
+            "PlaybackPositionTicks": 0,
+            "PlayCount": 0,
+            "IsFavorite": false,
+            "Played": false
+          },
+          "Artists": [
+            "Vervain"
+          ],
+          "ArtistItems": [
+            {
+              "Name": "Vervain",
+              "Id": "23"
+            }
+          ],
+          "Composers": [],
+          "Album": "Slow Weather",
+          "AlbumId": "24",
+          "AlbumArtist": "Vervain",
+          "AlbumArtists": [
+            {
+              "Name": "Vervain",
+              "Id": "23"
+            }
+          ],
+          "MediaType": "Audio"
+        }
+      ],
+      "TotalRecordCount": 0
+    },
+    "GET /Items?enableImages=false&enableTotalRecordCount=false&fields=MediaSources,Path,DateCreated&includeItemTypes=Movie&limit=200&parentId=3&recursive=true&sortBy=DateCreated&sortOrder=Ascending&startIndex=0": {
+      "Items": [
+        {
+          "Name": "Charge",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "14",
+          "DateCreated": "2027-01-01T07:12:19.0000000Z",
+          "Container": "mp4",
+          "MediaSources": [
+            {
+              "Protocol": "File",
+              "Id": "mediasource_14",
+              "Path": "/media/movies/Charge (2022)/Charge (2022).mp4",
+              "Type": "Default",
+              "Container": "mp4",
+              "Size": 99851064,
+              "Name": "Charge (2022)",
+              "IsRemote": false,
+              "HasMixedProtocols": false,
+              "RunTimeTicks": 4000000000,
+              "SupportsTranscoding": true,
+              "SupportsDirectStream": true,
+              "SupportsDirectPlay": true,
+              "IsInfiniteStream": false,
+              "RequiresOpening": false,
+              "RequiresClosing": false,
+              "RequiresLooping": false,
+              "SupportsProbing": true,
+              "MediaStreams": [
+                {
+                  "Codec": "h264",
+                  "CodecTag": "avc1",
+                  "Language": "und",
+                  "TimeBase": "1/10240",
+                  "VideoRange": "SDR",
+                  "DisplayTitle": "1080p H264",
+                  "NalLengthSize": "4",
+                  "IsInterlaced": false,
+                  "BitRate": 1924700,
+                  "BitDepth": 8,
+                  "RefFrames": 1,
+                  "IsDefault": true,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Height": 1080,
+                  "Width": 1920,
+                  "AverageFrameRate": 10,
+                  "RealFrameRate": 10,
+                  "Profile": "Constrained Baseline",
+                  "Type": "Video",
+                  "AspectRatio": "16:9",
+                  "Index": 0,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "PixelFormat": "yuv420p",
+                  "Level": 40,
+                  "IsAnamorphic": false,
+                  "ExtendedVideoType": "None",
+                  "ExtendedVideoSubType": "None",
+                  "ExtendedVideoSubTypeDescription": "None",
+                  "AttachmentSize": 0
+                },
+                {
+                  "Codec": "aac",
+                  "CodecTag": "mp4a",
+                  "Language": "und",
+                  "TimeBase": "1/44100",
+                  "DisplayTitle": "AAC mono (Default)",
+                  "IsInterlaced": false,
+                  "ChannelLayout": "mono",
+                  "BitRate": 69359,
+                  "Channels": 1,
+                  "SampleRate": 44100,
+                  "IsDefault": true,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Profile": "LC",
+                  "Type": "Audio",
+                  "Index": 1,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "ExtendedVideoType": "None",
+                  "ExtendedVideoSubType": "None",
+                  "ExtendedVideoSubTypeDescription": "None",
+                  "AttachmentSize": 0
+                }
+              ],
+              "Bitrate": 1997021,
+              "AddApiKeyToDirectStreamUrl": false,
+              "ReadAtNativeFramerate": false,
+              "ItemId": "14",
+              "MimeType": "video/mp4"
+            }
+          ],
+          "Path": "/media/movies/Charge (2022)/Charge (2022).mp4",
+          "RunTimeTicks": 4000000000,
+          "Size": 99851064,
+          "Bitrate": 1997021,
+          "IsFolder": false,
+          "Type": "Movie",
+          "MediaType": "Video"
+        },
+        {
+          "Name": "Spring",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "13",
+          "DateCreated": "2027-01-01T07:12:22.0000000Z",
+          "Container": "mp4",
+          "MediaSources": [
+            {
+              "Protocol": "File",
+              "Id": "mediasource_13",
+              "Path": "/media/movies/Spring (2019)/Spring (2019).mp4",
+              "Type": "Default",
+              "Container": "mp4",
+              "Size": 76019201,
+              "Name": "Spring (2019)",
+              "IsRemote": false,
+              "HasMixedProtocols": false,
+              "RunTimeTicks": 6000000000,
+              "SupportsTranscoding": true,
+              "SupportsDirectStream": true,
+              "SupportsDirectPlay": true,
+              "IsInfiniteStream": false,
+              "RequiresOpening": false,
+              "RequiresClosing": false,
+              "RequiresLooping": false,
+              "SupportsProbing": true,
+              "MediaStreams": [
+                {
+                  "Codec": "h264",
+                  "CodecTag": "avc1",
+                  "Language": "und",
+                  "TimeBase": "1/10240",
+                  "VideoRange": "SDR",
+                  "DisplayTitle": "720p H264",
+                  "NalLengthSize": "4",
+                  "IsInterlaced": false,
+                  "BitRate": 941276,
+                  "BitDepth": 8,
+                  "RefFrames": 1,
+                  "IsDefault": true,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Height": 720,
+                  "Width": 1280,
+                  "AverageFrameRate": 10,
+                  "RealFrameRate": 10,
+                  "Profile": "Constrained Baseline",
+                  "Type": "Video",
+                  "AspectRatio": "16:9",
+                  "Index": 0,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "PixelFormat": "yuv420p",
+                  "Level": 31,
+                  "IsAnamorphic": false,
+                  "ExtendedVideoType": "None",
+                  "ExtendedVideoSubType": "None",
+                  "ExtendedVideoSubTypeDescription": "None",
+                  "AttachmentSize": 0
+                },
+                {
+                  "Codec": "aac",
+                  "CodecTag": "mp4a",
+                  "Language": "und",
+                  "TimeBase": "1/44100",
+                  "DisplayTitle": "AAC mono (Default)",
+                  "IsInterlaced": false,
+                  "ChannelLayout": "mono",
+                  "BitRate": 69363,
+                  "Channels": 1,
+                  "SampleRate": 44100,
+                  "IsDefault": true,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Profile": "LC",
+                  "Type": "Audio",
+                  "Index": 1,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "ExtendedVideoType": "None",
+                  "ExtendedVideoSubType": "None",
+                  "ExtendedVideoSubTypeDescription": "None",
+                  "AttachmentSize": 0
+                }
+              ],
+              "Bitrate": 1013589,
+              "AddApiKeyToDirectStreamUrl": false,
+              "ReadAtNativeFramerate": false,
+              "ItemId": "13",
+              "MimeType": "video/mp4"
+            }
+          ],
+          "Path": "/media/movies/Spring (2019)/Spring (2019).mp4",
+          "RunTimeTicks": 6000000000,
+          "Size": 76019201,
+          "Bitrate": 1013589,
+          "IsFolder": false,
+          "Type": "Movie",
+          "MediaType": "Video"
+        },
+        {
+          "Name": "Sintel",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "12",
+          "DateCreated": "2027-01-01T07:17:16.0000000Z",
+          "Container": "mkv",
+          "MediaSources": [
+            {
+              "Protocol": "File",
+              "Id": "mediasource_12",
+              "Path": "/media/movies/Sintel (2010)/Sintel (2010).mkv",
+              "Type": "Default",
+              "Container": "mkv",
+              "Size": 69977540,
+              "Name": "Sintel (2010)",
+              "IsRemote": false,
+              "HasMixedProtocols": false,
+              "RunTimeTicks": 6000060000,
+              "SupportsTranscoding": true,
+              "SupportsDirectStream": true,
+              "SupportsDirectPlay": true,
+              "IsInfiniteStream": false,
+              "RequiresOpening": false,
+              "RequiresClosing": false,
+              "RequiresLooping": false,
+              "SupportsProbing": true,
+              "MediaStreams": [
+                {
+                  "Codec": "hevc",
+                  "ColorTransfer": "smpte2084",
+                  "ColorPrimaries": "bt2020",
+                  "ColorSpace": "bt2020nc",
+                  "TimeBase": "1/1000",
+                  "VideoRange": "HDR 10",
+                  "DisplayTitle": "4K HDR 10 HEVC",
+                  "IsInterlaced": false,
+                  "BitRate": 933024,
+                  "BitDepth": 10,
+                  "RefFrames": 1,
+                  "IsDefault": false,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Height": 2160,
+                  "Width": 3840,
+                  "AverageFrameRate": 10,
+                  "RealFrameRate": 10,
+                  "Profile": "Main 10",
+                  "Type": "Video",
+                  "AspectRatio": "16:9",
+                  "Index": 0,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "PixelFormat": "yuv420p10le",
+                  "Level": 150,
+                  "IsAnamorphic": false,
+                  "ExtendedVideoType": "Hdr10",
+                  "ExtendedVideoSubType": "Hdr10",
+                  "ExtendedVideoSubTypeDescription": "HDR 10",
+                  "AttachmentSize": 0
+                },
+                {
+                  "Codec": "ac3",
+                  "TimeBase": "1/1000",
+                  "DisplayTitle": "AC3 5.1",
+                  "IsInterlaced": false,
+                  "ChannelLayout": "5.1",
+                  "BitRate": 448000,
+                  "Channels": 6,
+                  "SampleRate": 44100,
+                  "IsDefault": false,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Type": "Audio",
+                  "Index": 1,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "ExtendedVideoType": "None",
+                  "ExtendedVideoSubType": "None",
+                  "ExtendedVideoSubTypeDescription": "None",
+                  "AttachmentSize": 0
+                }
+              ],
+              "Bitrate": 933024,
+              "AddApiKeyToDirectStreamUrl": false,
+              "ReadAtNativeFramerate": false,
+              "ItemId": "12",
+              "MimeType": "video/x-matroska"
+            }
+          ],
+          "Path": "/media/movies/Sintel (2010)/Sintel (2010).mkv",
+          "RunTimeTicks": 6000060000,
+          "Size": 69977540,
+          "Bitrate": 933024,
+          "IsFolder": false,
+          "Type": "Movie",
+          "MediaType": "Video"
+        }
+      ],
+      "TotalRecordCount": 0
+    },
+    "GET /Items?enableImages=false&enableTotalRecordCount=false&fields=MediaSources,Path,DateCreated&includeItemTypes=Audio&limit=200&parentId=7&recursive=true&sortBy=DateCreated&sortOrder=Ascending&startIndex=0": {
+      "Items": [
+        {
+          "Name": "Track 1",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "18",
+          "DateCreated": "2027-01-01T07:12:09.0000000Z",
+          "Container": "flac",
+          "MediaSources": [
+            {
+              "Protocol": "File",
+              "Id": "mediasource_18",
+              "Path": "/media/music/Vervain/Slow Weather/01.flac",
+              "Type": "Default",
+              "Container": "flac",
+              "Size": 3654300,
+              "Name": "01",
+              "IsRemote": false,
+              "HasMixedProtocols": false,
+              "RunTimeTicks": 2400000000,
+              "SupportsTranscoding": true,
+              "SupportsDirectStream": true,
+              "SupportsDirectPlay": true,
+              "IsInfiniteStream": false,
+              "RequiresOpening": false,
+              "RequiresClosing": false,
+              "RequiresLooping": false,
+              "SupportsProbing": true,
+              "MediaStreams": [
+                {
+                  "Codec": "flac",
+                  "TimeBase": "1/44100",
+                  "DisplayTitle": "FLAC mono",
+                  "IsInterlaced": false,
+                  "ChannelLayout": "mono",
+                  "BitRate": 121810,
+                  "BitDepth": 16,
+                  "Channels": 1,
+                  "SampleRate": 44100,
+                  "IsDefault": false,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Type": "Audio",
+                  "Index": 0,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "ExtendedVideoType": "None",
+                  "ExtendedVideoSubType": "None",
+                  "ExtendedVideoSubTypeDescription": "None",
+                  "AttachmentSize": 0
+                }
+              ],
+              "Bitrate": 121810,
+              "AddApiKeyToDirectStreamUrl": false,
+              "ReadAtNativeFramerate": false,
+              "ItemId": "18",
+              "MimeType": "audio/flac"
+            }
+          ],
+          "Path": "/media/music/Vervain/Slow Weather/01.flac",
+          "RunTimeTicks": 2400000000,
+          "Size": 3654300,
+          "Bitrate": 121810,
+          "IndexNumber": 1,
+          "IsFolder": false,
+          "Type": "Audio",
+          "Artists": [
+            "Vervain"
+          ],
+          "ArtistItems": [
+            {
+              "Name": "Vervain",
+              "Id": "23"
+            }
+          ],
+          "Composers": [],
+          "Album": "Slow Weather",
+          "AlbumId": "24",
+          "AlbumArtist": "Vervain",
+          "AlbumArtists": [
+            {
+              "Name": "Vervain",
+              "Id": "23"
+            }
+          ],
+          "MediaType": "Audio"
+        },
+        {
+          "Name": "Track 2",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "19",
+          "DateCreated": "2027-01-01T07:12:12.0000000Z",
+          "Container": "flac",
+          "MediaSources": [
+            {
+              "Protocol": "File",
+              "Id": "mediasource_19",
+              "Path": "/media/music/Vervain/Slow Weather/02.flac",
+              "Type": "Default",
+              "Container": "flac",
+              "Size": 3721798,
+              "Name": "02",
+              "IsRemote": false,
+              "HasMixedProtocols": false,
+              "RunTimeTicks": 2400000000,
+              "SupportsTranscoding": true,
+              "SupportsDirectStream": true,
+              "SupportsDirectPlay": true,
+              "IsInfiniteStream": false,
+              "RequiresOpening": false,
+              "RequiresClosing": false,
+              "RequiresLooping": false,
+              "SupportsProbing": true,
+              "MediaStreams": [
+                {
+                  "Codec": "flac",
+                  "TimeBase": "1/44100",
+                  "DisplayTitle": "FLAC mono",
+                  "IsInterlaced": false,
+                  "ChannelLayout": "mono",
+                  "BitRate": 124059,
+                  "BitDepth": 16,
+                  "Channels": 1,
+                  "SampleRate": 44100,
+                  "IsDefault": false,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Type": "Audio",
+                  "Index": 0,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "ExtendedVideoType": "None",
+                  "ExtendedVideoSubType": "None",
+                  "ExtendedVideoSubTypeDescription": "None",
+                  "AttachmentSize": 0
+                }
+              ],
+              "Bitrate": 124059,
+              "AddApiKeyToDirectStreamUrl": false,
+              "ReadAtNativeFramerate": false,
+              "ItemId": "19",
+              "MimeType": "audio/flac"
+            }
+          ],
+          "Path": "/media/music/Vervain/Slow Weather/02.flac",
+          "RunTimeTicks": 2400000000,
+          "Size": 3721798,
+          "Bitrate": 124059,
+          "IndexNumber": 2,
+          "IsFolder": false,
+          "Type": "Audio",
+          "Artists": [
+            "Vervain"
+          ],
+          "ArtistItems": [
+            {
+              "Name": "Vervain",
+              "Id": "23"
+            }
+          ],
+          "Composers": [],
+          "Album": "Slow Weather",
+          "AlbumId": "24",
+          "AlbumArtist": "Vervain",
+          "AlbumArtists": [
+            {
+              "Name": "Vervain",
+              "Id": "23"
+            }
+          ],
+          "MediaType": "Audio"
+        },
+        {
+          "Name": "Track 3",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "20",
+          "DateCreated": "2027-01-01T07:12:15.0000000Z",
+          "Container": "flac",
+          "MediaSources": [
+            {
+              "Protocol": "File",
+              "Id": "mediasource_20",
+              "Path": "/media/music/Vervain/Slow Weather/03.flac",
+              "Type": "Default",
+              "Container": "flac",
+              "Size": 3753390,
+              "Name": "03",
+              "IsRemote": false,
+              "HasMixedProtocols": false,
+              "RunTimeTicks": 2400000000,
+              "SupportsTranscoding": true,
+              "SupportsDirectStream": true,
+              "SupportsDirectPlay": true,
+              "IsInfiniteStream": false,
+              "RequiresOpening": false,
+              "RequiresClosing": false,
+              "RequiresLooping": false,
+              "SupportsProbing": true,
+              "MediaStreams": [
+                {
+                  "Codec": "flac",
+                  "TimeBase": "1/44100",
+                  "DisplayTitle": "FLAC mono",
+                  "IsInterlaced": false,
+                  "ChannelLayout": "mono",
+                  "BitRate": 125113,
+                  "BitDepth": 16,
+                  "Channels": 1,
+                  "SampleRate": 44100,
+                  "IsDefault": false,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Type": "Audio",
+                  "Index": 0,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "ExtendedVideoType": "None",
+                  "ExtendedVideoSubType": "None",
+                  "ExtendedVideoSubTypeDescription": "None",
+                  "AttachmentSize": 0
+                }
+              ],
+              "Bitrate": 125113,
+              "AddApiKeyToDirectStreamUrl": false,
+              "ReadAtNativeFramerate": false,
+              "ItemId": "20",
+              "MimeType": "audio/flac"
+            }
+          ],
+          "Path": "/media/music/Vervain/Slow Weather/03.flac",
+          "RunTimeTicks": 2400000000,
+          "Size": 3753390,
+          "Bitrate": 125113,
+          "IndexNumber": 3,
+          "IsFolder": false,
+          "Type": "Audio",
+          "Artists": [
+            "Vervain"
+          ],
+          "ArtistItems": [
+            {
+              "Name": "Vervain",
+              "Id": "23"
+            }
+          ],
+          "Composers": [],
+          "Album": "Slow Weather",
+          "AlbumId": "24",
+          "AlbumArtist": "Vervain",
+          "AlbumArtists": [
+            {
+              "Name": "Vervain",
+              "Id": "23"
+            }
+          ],
+          "MediaType": "Audio"
+        },
+        {
+          "Name": "Moss",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "22",
+          "DateCreated": "2027-01-01T07:12:19.0000000Z",
+          "Container": "mp3",
+          "MediaSources": [
+            {
+              "Protocol": "File",
+              "Id": "mediasource_22",
+              "Path": "/media/music/Aune/Moss/01.mp3",
+              "Type": "Default",
+              "Container": "mp3",
+              "Size": 4801844,
+              "Name": "01",
+              "IsRemote": false,
+              "HasMixedProtocols": false,
+              "RunTimeTicks": 2000457140,
+              "SupportsTranscoding": true,
+              "SupportsDirectStream": true,
+              "SupportsDirectPlay": true,
+              "IsInfiniteStream": false,
+              "RequiresOpening": false,
+              "RequiresClosing": false,
+              "RequiresLooping": false,
+              "SupportsProbing": true,
+              "MediaStreams": [
+                {
+                  "Codec": "mp3",
+                  "TimeBase": "1/14112000",
+                  "DisplayTitle": "MP3 mono",
+                  "IsInterlaced": false,
+                  "ChannelLayout": "mono",
+                  "BitRate": 192000,
+                  "Channels": 1,
+                  "SampleRate": 44100,
+                  "IsDefault": false,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Type": "Audio",
+                  "Index": 0,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "ExtendedVideoType": "None",
+                  "ExtendedVideoSubType": "None",
+                  "ExtendedVideoSubTypeDescription": "None",
+                  "AttachmentSize": 0
+                }
+              ],
+              "Bitrate": 192029,
+              "AddApiKeyToDirectStreamUrl": false,
+              "ReadAtNativeFramerate": false,
+              "ItemId": "22",
+              "MimeType": "audio/mpeg"
+            }
+          ],
+          "Path": "/media/music/Aune/Moss/01.mp3",
+          "RunTimeTicks": 2000457140,
+          "Size": 4801844,
+          "Bitrate": 192029,
+          "IndexNumber": 1,
+          "IsFolder": false,
+          "Type": "Audio",
+          "Artists": [
+            "Aune"
+          ],
+          "ArtistItems": [
+            {
+              "Name": "Aune",
+              "Id": "25"
+            }
+          ],
+          "Composers": [],
+          "Album": "Moss",
+          "AlbumId": "26",
+          "AlbumArtist": "Aune",
+          "AlbumArtists": [
+            {
+              "Name": "Aune",
+              "Id": "25"
+            }
+          ],
+          "MediaType": "Audio"
+        }
+      ],
+      "TotalRecordCount": 0
+    },
+    "GET /Items?enableImages=false&enableTotalRecordCount=false&fields=MediaSources,Path,DateCreated&includeItemTypes=Episode&limit=200&parentId=5&recursive=true&sortBy=DateCreated&sortOrder=Ascending&startIndex=0": {
+      "Items": [
+        {
+          "Name": "Pioneer One (2010) - S01E01",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "29",
+          "DateCreated": "2027-01-01T07:11:40.0000000Z",
+          "Container": "mp4",
+          "MediaSources": [
+            {
+              "Protocol": "File",
+              "Id": "mediasource_29",
+              "Path": "/media/series/Pioneer One (2010)/Season 01/Pioneer One (2010) - S01E01.mp4",
+              "Type": "Default",
+              "Container": "mp4",
+              "Size": 9852456,
+              "Name": "Pioneer One (2010) - S01E01",
+              "IsRemote": false,
+              "HasMixedProtocols": false,
+              "RunTimeTicks": 3000000000,
+              "SupportsTranscoding": true,
+              "SupportsDirectStream": true,
+              "SupportsDirectPlay": true,
+              "IsInfiniteStream": false,
+              "RequiresOpening": false,
+              "RequiresClosing": false,
+              "RequiresLooping": false,
+              "SupportsProbing": true,
+              "MediaStreams": [
+                {
+                  "Codec": "h264",
+                  "CodecTag": "avc1",
+                  "Language": "und",
+                  "TimeBase": "1/10240",
+                  "VideoRange": "SDR",
+                  "DisplayTitle": "SD H264",
+                  "NalLengthSize": "4",
+                  "IsInterlaced": false,
+                  "BitRate": 191152,
+                  "BitDepth": 8,
+                  "RefFrames": 1,
+                  "IsDefault": true,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Height": 360,
+                  "Width": 640,
+                  "AverageFrameRate": 5,
+                  "RealFrameRate": 5,
+                  "Profile": "Constrained Baseline",
+                  "Type": "Video",
+                  "AspectRatio": "16:9",
+                  "Index": 0,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "PixelFormat": "yuv420p",
+                  "Level": 22,
+                  "IsAnamorphic": false,
+                  "ExtendedVideoType": "None",
+                  "ExtendedVideoSubType": "None",
+                  "ExtendedVideoSubTypeDescription": "None",
+                  "AttachmentSize": 0
+                },
+                {
+                  "Codec": "aac",
+                  "CodecTag": "mp4a",
+                  "Language": "und",
+                  "TimeBase": "1/44100",
+                  "DisplayTitle": "AAC mono (Default)",
+                  "IsInterlaced": false,
+                  "ChannelLayout": "mono",
+                  "BitRate": 69306,
+                  "Channels": 1,
+                  "SampleRate": 44100,
+                  "IsDefault": true,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Profile": "LC",
+                  "Type": "Audio",
+                  "Index": 1,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "ExtendedVideoType": "None",
+                  "ExtendedVideoSubType": "None",
+                  "ExtendedVideoSubTypeDescription": "None",
+                  "AttachmentSize": 0
+                }
+              ],
+              "Bitrate": 262732,
+              "AddApiKeyToDirectStreamUrl": false,
+              "ReadAtNativeFramerate": false,
+              "ItemId": "29",
+              "MimeType": "video/mp4"
+            }
+          ],
+          "Path": "/media/series/Pioneer One (2010)/Season 01/Pioneer One (2010) - S01E01.mp4",
+          "RunTimeTicks": 3000000000,
+          "Size": 9852456,
+          "Bitrate": 262732,
+          "IndexNumber": 1,
+          "ParentIndexNumber": 1,
+          "IsFolder": false,
+          "Type": "Episode",
+          "SeriesName": "Pioneer One",
+          "SeriesId": "27",
+          "SeasonId": "28",
+          "SeasonName": "Season 1",
+          "MediaType": "Video"
+        },
+        {
+          "Name": "Pioneer One (2010) - S01E02",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "30",
+          "DateCreated": "2027-01-01T07:11:53.0000000Z",
+          "Container": "mp4",
+          "MediaSources": [
+            {
+              "Protocol": "File",
+              "Id": "mediasource_30",
+              "Path": "/media/series/Pioneer One (2010)/Season 01/Pioneer One (2010) - S01E02.mp4",
+              "Type": "Default",
+              "Container": "mp4",
+              "Size": 9852456,
+              "Name": "Pioneer One (2010) - S01E02",
+              "IsRemote": false,
+              "HasMixedProtocols": false,
+              "RunTimeTicks": 3000000000,
+              "SupportsTranscoding": true,
+              "SupportsDirectStream": true,
+              "SupportsDirectPlay": true,
+              "IsInfiniteStream": false,
+              "RequiresOpening": false,
+              "RequiresClosing": false,
+              "RequiresLooping": false,
+              "SupportsProbing": true,
+              "MediaStreams": [
+                {
+                  "Codec": "h264",
+                  "CodecTag": "avc1",
+                  "Language": "und",
+                  "TimeBase": "1/10240",
+                  "VideoRange": "SDR",
+                  "DisplayTitle": "SD H264",
+                  "NalLengthSize": "4",
+                  "IsInterlaced": false,
+                  "BitRate": 191152,
+                  "BitDepth": 8,
+                  "RefFrames": 1,
+                  "IsDefault": true,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Height": 360,
+                  "Width": 640,
+                  "AverageFrameRate": 5,
+                  "RealFrameRate": 5,
+                  "Profile": "Constrained Baseline",
+                  "Type": "Video",
+                  "AspectRatio": "16:9",
+                  "Index": 0,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "PixelFormat": "yuv420p",
+                  "Level": 22,
+                  "IsAnamorphic": false,
+                  "ExtendedVideoType": "None",
+                  "ExtendedVideoSubType": "None",
+                  "ExtendedVideoSubTypeDescription": "None",
+                  "AttachmentSize": 0
+                },
+                {
+                  "Codec": "aac",
+                  "CodecTag": "mp4a",
+                  "Language": "und",
+                  "TimeBase": "1/44100",
+                  "DisplayTitle": "AAC mono (Default)",
+                  "IsInterlaced": false,
+                  "ChannelLayout": "mono",
+                  "BitRate": 69306,
+                  "Channels": 1,
+                  "SampleRate": 44100,
+                  "IsDefault": true,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Profile": "LC",
+                  "Type": "Audio",
+                  "Index": 1,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "ExtendedVideoType": "None",
+                  "ExtendedVideoSubType": "None",
+                  "ExtendedVideoSubTypeDescription": "None",
+                  "AttachmentSize": 0
+                }
+              ],
+              "Bitrate": 262732,
+              "AddApiKeyToDirectStreamUrl": false,
+              "ReadAtNativeFramerate": false,
+              "ItemId": "30",
+              "MimeType": "video/mp4"
+            }
+          ],
+          "Path": "/media/series/Pioneer One (2010)/Season 01/Pioneer One (2010) - S01E02.mp4",
+          "RunTimeTicks": 3000000000,
+          "Size": 9852456,
+          "Bitrate": 262732,
+          "IndexNumber": 2,
+          "ParentIndexNumber": 1,
+          "IsFolder": false,
+          "Type": "Episode",
+          "SeriesName": "Pioneer One",
+          "SeriesId": "27",
+          "SeasonId": "28",
+          "SeasonName": "Season 1",
+          "MediaType": "Video"
+        },
+        {
+          "Name": "Pioneer One (2010) - S01E03",
+          "ServerId": "dab99cdb656a4de9bc200f1410e02325",
+          "Id": "31",
+          "DateCreated": "2027-01-01T07:12:07.0000000Z",
+          "Container": "mp4",
+          "MediaSources": [
+            {
+              "Protocol": "File",
+              "Id": "mediasource_31",
+              "Path": "/media/series/Pioneer One (2010)/Season 01/Pioneer One (2010) - S01E03.mp4",
+              "Type": "Default",
+              "Container": "mp4",
+              "Size": 9852456,
+              "Name": "Pioneer One (2010) - S01E03",
+              "IsRemote": false,
+              "HasMixedProtocols": false,
+              "RunTimeTicks": 3000000000,
+              "SupportsTranscoding": true,
+              "SupportsDirectStream": true,
+              "SupportsDirectPlay": true,
+              "IsInfiniteStream": false,
+              "RequiresOpening": false,
+              "RequiresClosing": false,
+              "RequiresLooping": false,
+              "SupportsProbing": true,
+              "MediaStreams": [
+                {
+                  "Codec": "h264",
+                  "CodecTag": "avc1",
+                  "Language": "und",
+                  "TimeBase": "1/10240",
+                  "VideoRange": "SDR",
+                  "DisplayTitle": "SD H264",
+                  "NalLengthSize": "4",
+                  "IsInterlaced": false,
+                  "BitRate": 191152,
+                  "BitDepth": 8,
+                  "RefFrames": 1,
+                  "IsDefault": true,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Height": 360,
+                  "Width": 640,
+                  "AverageFrameRate": 5,
+                  "RealFrameRate": 5,
+                  "Profile": "Constrained Baseline",
+                  "Type": "Video",
+                  "AspectRatio": "16:9",
+                  "Index": 0,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "PixelFormat": "yuv420p",
+                  "Level": 22,
+                  "IsAnamorphic": false,
+                  "ExtendedVideoType": "None",
+                  "ExtendedVideoSubType": "None",
+                  "ExtendedVideoSubTypeDescription": "None",
+                  "AttachmentSize": 0
+                },
+                {
+                  "Codec": "aac",
+                  "CodecTag": "mp4a",
+                  "Language": "und",
+                  "TimeBase": "1/44100",
+                  "DisplayTitle": "AAC mono (Default)",
+                  "IsInterlaced": false,
+                  "ChannelLayout": "mono",
+                  "BitRate": 69306,
+                  "Channels": 1,
+                  "SampleRate": 44100,
+                  "IsDefault": true,
+                  "IsForced": false,
+                  "IsHearingImpaired": false,
+                  "Profile": "LC",
+                  "Type": "Audio",
+                  "Index": 1,
+                  "IsExternal": false,
+                  "IsTextSubtitleStream": false,
+                  "SupportsExternalStream": false,
+                  "Protocol": "File",
+                  "ExtendedVideoType": "None",
+                  "ExtendedVideoSubType": "None",
+                  "ExtendedVideoSubTypeDescription": "None",
+                  "AttachmentSize": 0
+                }
+              ],
+              "Bitrate": 262732,
+              "AddApiKeyToDirectStreamUrl": false,
+              "ReadAtNativeFramerate": false,
+              "ItemId": "31",
+              "MimeType": "video/mp4"
+            }
+          ],
+          "Path": "/media/series/Pioneer One (2010)/Season 01/Pioneer One (2010) - S01E03.mp4",
+          "RunTimeTicks": 3000000000,
+          "Size": 9852456,
+          "Bitrate": 262732,
+          "IndexNumber": 3,
+          "ParentIndexNumber": 1,
+          "IsFolder": false,
+          "Type": "Episode",
+          "SeriesName": "Pioneer One",
+          "SeriesId": "27",
+          "SeasonId": "28",
+          "SeasonName": "Season 1",
+          "MediaType": "Video"
+        }
+      ],
+      "TotalRecordCount": 0
+    }
+  }
+}

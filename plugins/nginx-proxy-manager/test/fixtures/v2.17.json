@@ -1,0 +1,219 @@
+{
+  "about": "Nginx Proxy Manager, recorded 2027-01-01",
+  "calls": {
+    "GET /api/": {
+      "status": "OK",
+      "setup": true,
+      "version": {
+        "major": 2,
+        "minor": 17,
+        "revision": 1
+      }
+    },
+    "GET /api/users/me?expand=permissions": {
+      "id": 2,
+      "created_on": "2027-01-01 09:00:47",
+      "modified_on": "2027-01-01 09:00:47",
+      "is_disabled": false,
+      "email": "viewer@example.com",
+      "name": "Viewer",
+      "nickname": "Alex",
+      "avatar": "",
+      "roles": [],
+      "permissions": {
+        "visibility": "all",
+        "proxy_hosts": "view",
+        "redirection_hosts": "view",
+        "dead_hosts": "view",
+        "streams": "view",
+        "access_lists": "view",
+        "certificates": "view",
+        "meta": {
+          "proxy_host_ids": []
+        }
+      }
+    },
+    "POST /api/tokens": {
+      "token": "secret",
+      "expires": "2027-01-02T09:02:52.232Z"
+    },
+    "GET /api/nginx/proxy-hosts": [
+      {
+        "id": 2,
+        "created_on": "2027-01-01 09:00:46",
+        "modified_on": "2027-01-01 09:00:46",
+        "owner_user_id": 1,
+        "domain_names": [
+          "docs.home.example",
+          "wiki.home.example"
+        ],
+        "forward_host": "web.home.example",
+        "forward_port": 80,
+        "access_list_id": 0,
+        "certificate_id": 0,
+        "ssl_forced": false,
+        "caching_enabled": false,
+        "block_exploits": false,
+        "advanced_config": "",
+        "meta": {
+          "nginx_online": true,
+          "nginx_err": null
+        },
+        "allow_websocket_upgrade": false,
+        "http2_support": false,
+        "forward_scheme": "http",
+        "enabled": true,
+        "locations": [],
+        "hsts_enabled": false,
+        "hsts_subdomains": false,
+        "trust_forwarded_proto": false
+      },
+      {
+        "id": 3,
+        "created_on": "2027-01-01 09:00:46",
+        "modified_on": "2027-01-01 09:00:46",
+        "owner_user_id": 1,
+        "domain_names": [
+          "gone.home.example"
+        ],
+        "forward_host": "missing.home.example",
+        "forward_port": 80,
+        "access_list_id": 0,
+        "certificate_id": 0,
+        "ssl_forced": false,
+        "caching_enabled": false,
+        "block_exploits": false,
+        "advanced_config": "",
+        "meta": {
+          "nginx_online": true,
+          "nginx_err": null
+        },
+        "allow_websocket_upgrade": false,
+        "http2_support": false,
+        "forward_scheme": "http",
+        "enabled": false,
+        "locations": [],
+        "hsts_enabled": false,
+        "hsts_subdomains": false,
+        "trust_forwarded_proto": false
+      },
+      {
+        "id": 1,
+        "created_on": "2027-01-01 09:00:45",
+        "modified_on": "2027-01-01 09:00:45",
+        "owner_user_id": 1,
+        "domain_names": [
+          "photos.home.example"
+        ],
+        "forward_host": "web.home.example",
+        "forward_port": 80,
+        "access_list_id": 1,
+        "certificate_id": 1,
+        "ssl_forced": false,
+        "caching_enabled": false,
+        "block_exploits": false,
+        "advanced_config": "",
+        "meta": {
+          "nginx_online": true,
+          "nginx_err": null
+        },
+        "allow_websocket_upgrade": false,
+        "http2_support": false,
+        "forward_scheme": "http",
+        "enabled": true,
+        "locations": [],
+        "hsts_enabled": false,
+        "hsts_subdomains": false,
+        "trust_forwarded_proto": false
+      }
+    ],
+    "GET /api/nginx/redirection-hosts": [
+      {
+        "id": 1,
+        "created_on": "2027-01-01 09:00:46",
+        "modified_on": "2027-01-01 09:00:46",
+        "owner_user_id": 1,
+        "domain_names": [
+          "old.home.example"
+        ],
+        "forward_domain_name": "photos.home.example",
+        "preserve_path": true,
+        "certificate_id": 0,
+        "ssl_forced": false,
+        "block_exploits": false,
+        "advanced_config": "",
+        "meta": {
+          "nginx_online": true,
+          "nginx_err": null
+        },
+        "http2_support": false,
+        "enabled": true,
+        "hsts_enabled": false,
+        "hsts_subdomains": false,
+        "forward_scheme": "https",
+        "forward_http_code": 301
+      }
+    ],
+    "GET /api/nginx/streams": [
+      {
+        "id": 1,
+        "created_on": "2027-01-01 09:00:47",
+        "modified_on": "2027-01-01 09:00:47",
+        "owner_user_id": 1,
+        "incoming_port": 5432,
+        "forwarding_host": "web.home.example",
+        "forwarding_port": 5432,
+        "tcp_forwarding": true,
+        "udp_forwarding": false,
+        "meta": {
+          "nginx_online": true,
+          "nginx_err": null
+        },
+        "enabled": true,
+        "certificate_id": 0
+      }
+    ],
+    "GET /api/nginx/access-lists?expand=items": [
+      {
+        "id": 1,
+        "created_on": "2027-01-01 09:00:45",
+        "modified_on": "2027-01-01 09:00:45",
+        "owner_user_id": 1,
+        "name": "Home",
+        "meta": {},
+        "satisfy_any": false,
+        "pass_auth": false,
+        "proxy_host_count": 1,
+        "items": [
+          {
+            "id": 1,
+            "created_on": "2027-01-01 09:00:45",
+            "modified_on": "2027-01-01 09:00:45",
+            "access_list_id": 1,
+            "username": "Sam",
+            "password": "",
+            "meta": {},
+            "hint": "t*******"
+          }
+        ]
+      }
+    ],
+    "GET /api/nginx/certificates": [
+      {
+        "id": 1,
+        "created_on": "2027-01-01 09:00:45",
+        "modified_on": "2027-01-01 09:00:45",
+        "owner_user_id": 1,
+        "provider": "other",
+        "nice_name": "photos",
+        "domain_names": [
+          "photos.home.example"
+        ],
+        "expires_on": "2027-03-02 09:00:45",
+        "meta": {
+          "certificate": "removed"
+        }
+      }
+    ]
+  }
+}

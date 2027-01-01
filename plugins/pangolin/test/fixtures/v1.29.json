@@ -1,0 +1,140 @@
+{
+  "about": "Pangolin, recorded 2027-01-01",
+  "calls": {
+    "GET /v1/org/home/resources?page=1&pageSize=100": {
+      "data": {
+        "resources": [
+          {
+            "resourceId": 1,
+            "niceId": "exhausted-aztec-mouse",
+            "name": "photos",
+            "ssl": true,
+            "fullDomain": "photos.example.com",
+            "passwordId": null,
+            "sso": 1,
+            "pincodeId": null,
+            "whitelist": 0,
+            "mtls": false,
+            "proxyPort": null,
+            "wildcard": false,
+            "mode": "http",
+            "enabled": true,
+            "domainId": "domain1",
+            "headerAuthId": null,
+            "health": "unknown",
+            "allowAiTranslation": false,
+            "targets": [
+              {
+                "targetId": 1,
+                "resourceId": 1,
+                "siteId": 1,
+                "ip": "192.0.2.20",
+                "port": 2283,
+                "enabled": true,
+                "healthStatus": "unknown",
+                "hcEnabled": false,
+                "siteName": "Home server",
+                "siteNiceId": "cluttered-sunda-pangolin",
+                "siteOnline": true,
+                "siteType": "local"
+              }
+            ],
+            "sites": [
+              {
+                "siteId": 1,
+                "siteName": "Home server",
+                "siteNiceId": "cluttered-sunda-pangolin"
+              }
+            ],
+            "labels": []
+          },
+          {
+            "resourceId": 2,
+            "niceId": "blind-seven-banded-armadillo",
+            "name": "wiki",
+            "ssl": true,
+            "fullDomain": "wiki.example.com",
+            "passwordId": null,
+            "sso": 0,
+            "pincodeId": null,
+            "whitelist": 0,
+            "mtls": false,
+            "proxyPort": null,
+            "wildcard": false,
+            "mode": "http",
+            "enabled": true,
+            "domainId": "domain1",
+            "headerAuthId": null,
+            "health": "unknown",
+            "allowAiTranslation": false,
+            "targets": [],
+            "sites": [],
+            "labels": []
+          }
+        ],
+        "pagination": {
+          "total": 2,
+          "pageSize": 100,
+          "page": 1
+        }
+      },
+      "success": true,
+      "error": false,
+      "message": "Resources retrieved successfully",
+      "status": 200
+    },
+    "GET /v1/org/home/sites?page=1&pageSize=100": {
+      "data": {
+        "sites": [
+          {
+            "siteId": 1,
+            "niceId": "cluttered-sunda-pangolin",
+            "name": "Home server",
+            "pubKey": null,
+            "subnet": "0.0.0.0/32",
+            "megabytesIn": 0,
+            "megabytesOut": 0,
+            "orgName": "Home",
+            "type": "local",
+            "address": null,
+            "newtVersion": null,
+            "agent": null,
+            "agentVersion": null,
+            "exitNodeId": null,
+            "exitNodeName": null,
+            "exitNodeEndpoint": null,
+            "remoteExitNodeId": null,
+            "status": "approved",
+            "resourceCount": 1,
+            "newtUpdateAvailable": false,
+            "labels": []
+          }
+        ],
+        "pagination": {
+          "total": 1,
+          "pageSize": 100,
+          "page": 1
+        }
+      },
+      "success": true,
+      "error": false,
+      "message": "Sites retrieved successfully",
+      "status": 200
+    },
+    "POST /v1/resource/1": {
+      "$status": 400,
+      "$headers": {
+        "content-type": "application/json; charset=utf-8",
+        "etag": "W/\"91-6WmVDfGLMYoWOFQaruH/vHnTIlM\""
+      },
+      "$body": {
+        "data": null,
+        "success": false,
+        "error": true,
+        "message": "Validation error: At least one field must be provided for update",
+        "status": 400,
+        "stack": null
+      }
+    }
+  }
+}

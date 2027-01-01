@@ -1,0 +1,235 @@
+.logs-list {
+  padding-inline: 0;
+}
+.logs-list li {
+  scroll-margin: 26px 0 62px;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 32px;
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--w90);
+}
+.logs-list li.error {
+  background: var(--edge-error) -2px 0 / 64px 16px repeat-y;
+}
+.logs-list li.warn {
+  background: var(--edge-warn) -2px 0 / 64px 16px repeat-y;
+}
+.logs-list .logs-day {
+  padding: 14px 20px 4px 24px;
+  font-size: 12.5px;
+  color: var(--w55);
+}
+.log-line {
+  display: grid;
+  grid-template-columns: 60px minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 14px;
+  padding: 6px 20px 6px 24px;
+  cursor: pointer;
+}
+.several .log-line {
+  grid-template-columns: 60px 104px minmax(0, 1fr) auto;
+}
+.raw .log-line {
+  grid-template-columns: 60px minmax(0, 1fr);
+  cursor: auto;
+}
+.raw.several .log-line {
+  grid-template-columns: 60px 104px minmax(0, 1fr);
+}
+.logs-list li:is([data-open], :hover):not(.logs-older, .logs-day) {
+  background-color: rgb(255 255 255 / 0.035);
+}
+.logs-list li[data-hot] {
+  background-color: color-mix(in srgb, var(--tint) 10%, transparent);
+}
+.log-at,
+.log-part {
+  color: var(--w42);
+  white-space: nowrap;
+}
+.log-at:disabled {
+  cursor: auto;
+}
+:is(.error, .warn) > .log-line > .log-at {
+  color: var(--w90);
+}
+.log-part {
+  color: var(--w55);
+}
+.log-part[data-same] {
+  opacity: 0.45;
+}
+.log-body {
+  display: flex;
+  gap: 16px;
+  min-width: 0;
+}
+.log-say {
+  flex: 0 1 auto;
+  min-width: 0;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+}
+[data-open] .log-say {
+  -webkit-line-clamp: none;
+  white-space: pre-wrap;
+}
+.log-say i {
+  display: inline-block;
+  min-width: 34px;
+  font-style: normal;
+  color: var(--w55);
+}
+.log-why {
+  color: var(--w55);
+}
+.debug .log-say {
+  color: var(--w55);
+}
+.log-pairs {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 14px;
+  overflow: hidden;
+  color: var(--w42);
+}
+.log-pairs::before {
+  content: "";
+  width: 0;
+  height: 20px;
+  margin-right: -14px;
+}
+.log-pairs > span {
+  flex: none;
+  max-width: 260px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.log-pairs b {
+  font-weight: 400;
+  color: var(--w55);
+}
+.log-say:empty {
+  display: none;
+}
+.log-say:empty + .log-pairs b {
+  color: var(--w90);
+}
+.log-side {
+  display: flex;
+  gap: 12px;
+  color: var(--w42);
+  white-space: nowrap;
+}
+.log-side b {
+  min-width: 30px;
+  text-align: right;
+  font-weight: 500;
+  color: var(--w75);
+}
+.log-side .slow {
+  color: var(--warn-text);
+}
+.log-side .bad {
+  color: var(--bad-text);
+}
+.log-raw {
+  min-width: 0;
+  font: inherit;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: var(--w75);
+}
+.logs-list mark {
+  border-radius: 4px;
+  background: color-mix(in srgb, var(--tint) 30%, transparent);
+  color: #fff;
+}
+
+.log-facts {
+  display: grid;
+  gap: 12px;
+  padding: 4px 20px 12px 98px;
+  cursor: auto;
+}
+.several .log-facts {
+  padding-left: 216px;
+}
+.log-span {
+  color: var(--w55);
+}
+.log-facts pre {
+  max-height: 320px;
+  overflow: auto;
+  scrollbar-width: thin;
+  font-family: var(--mono);
+  font-size: 12px;
+  line-height: 18px;
+  color: var(--w75);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.log-facts dl,
+.log-facts dl > div {
+  display: grid;
+  grid-template-columns: fit-content(200px) minmax(0, 1fr);
+  gap: 3px 18px;
+}
+.log-facts dl > div {
+  display: contents;
+}
+.log-facts dt {
+  color: var(--w42);
+  overflow-wrap: anywhere;
+}
+.log-facts dd {
+  color: var(--w90);
+  overflow-wrap: anywhere;
+}
+.log-facts dd > span {
+  color: var(--w42);
+}
+.log-acts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+}
+.log-acts button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  height: 30px;
+  font-size: 12.5px;
+  color: var(--w55);
+  transition: color 0.16s var(--ease);
+}
+.log-acts button:hover {
+  color: #fff;
+}
+
+@media (max-width: 760px) {
+  .log-line,
+  .several .log-line {
+    grid-template-columns: 54px minmax(0, 1fr) auto;
+    gap: 10px;
+    padding-inline: 20px 14px;
+  }
+  .log-part,
+  .log-pairs,
+  .log-until {
+    display: none;
+  }
+  .log-facts,
+  .several .log-facts {
+    padding-left: 20px;
+  }
+}

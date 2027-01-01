@@ -1,0 +1,19 @@
+name: Forgejo
+what: Git server with pull requests and builds, made by a community
+group: Code
+link: https://forgejo.org
+docs: [https://forgejo.org/docs/latest/admin/installation/docker/]
+memory: 512 MB
+processors: [amd64, arm64, arm]
+port: 3008
+services:
+  app:
+    image: codeberg.org/forgejo/forgejo:17.0.5
+    web: 3000
+    open: { ssh: { port: 22, label: Port for Git over SSH } }
+    data: { data: { path: /data, size: 20 GB } }
+    variables: { USER_UID: "{user}", USER_GID: "{group}", FORGEJO__server__ROOT_URL: "{address}/", TZ: "{zone}" }
+    health: { path: /api/healthz }
+offers: [git-server]
+notes:
+  - The first page sets up the server. SQLite is enough for a household. The first account is the administrator

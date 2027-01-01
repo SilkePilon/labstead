@@ -1,0 +1,438 @@
+{
+  "about": "Keycloak, recorded 2027-01-01",
+  "calls": {
+    "GET /admin/realms/home/events/config": {
+      "eventsEnabled": true,
+      "adminEventsDetailsEnabled": false
+    },
+    "POST /realms/home/protocol/openid-connect/token": {
+      "access_token": "secret",
+      "expires_in": 300,
+      "refresh_expires_in": 0,
+      "token_type": "secret",
+      "not-before-policy": 0,
+      "scope": "profile kc-admin-api email"
+    },
+    "GET /admin/realms/home/users?briefRepresentation=false&max=1": [
+      {
+        "id": "a8f2d2a8-95b4-4cc2-86be-699c72944b96",
+        "username": "Alex",
+        "firstName": "Alex",
+        "lastName": "Sam",
+        "email": "alex@example.com",
+        "emailVerified": true,
+        "enabled": true,
+        "createdTimestamp": 1798807098698,
+        "totp": false,
+        "disableableCredentialTypes": [],
+        "requiredActions": [],
+        "notBefore": 0,
+        "access": {
+          "manage": false
+        }
+      }
+    ],
+    "GET /admin/realms/home/events?first=0&max=100&type=LOGIN&type=LOGIN_ERROR": [
+      {
+        "id": "55a49139-356f-40d8-ad3d-b2b05fa8f91e",
+        "time": 1798807099117,
+        "type": "LOGIN_ERROR",
+        "clientId": "photos",
+        "ipAddress": "192.0.2.1",
+        "error": "user_not_found",
+        "details": {
+          "auth_method": "openid-connect",
+          "grant_type": "password",
+          "client_auth_method": "client-secret",
+          "username": "Robin"
+        }
+      },
+      {
+        "id": "651001a0-8638-45c7-b51d-7bc0e9255a16",
+        "time": 1798807099096,
+        "type": "LOGIN_ERROR",
+        "clientId": "photos",
+        "userId": "58d16f50-9043-469f-9ef7-557cad2bfc9a",
+        "ipAddress": "192.0.2.1",
+        "error": "invalid_user_credentials",
+        "details": {
+          "auth_method": "openid-connect",
+          "grant_type": "password",
+          "client_auth_method": "client-secret",
+          "username": "Kim"
+        }
+      },
+      {
+        "id": "3f087202-0932-48f3-9795-1a810cd3cae7",
+        "time": 1798807099054,
+        "type": "LOGIN",
+        "clientId": "photos",
+        "userId": "58d16f50-9043-469f-9ef7-557cad2bfc9a",
+        "sessionId": "8cBN46pj6UdE4jEZpSsoF_VE",
+        "ipAddress": "192.0.2.1",
+        "details": {
+          "refresh_token_provider_id": "secret",
+          "auth_method": "openid-connect",
+          "token_id": "secret",
+          "grant_type": "password",
+          "refresh_token_type": "secret",
+          "scope": "profile email",
+          "refresh_token_id": "secret",
+          "client_auth_method": "client-secret",
+          "username": "Kim"
+        }
+      },
+      {
+        "id": "33ea1985-a04f-4f91-876d-4450e1c302cd",
+        "time": 1798807099025,
+        "type": "LOGIN",
+        "clientId": "photos",
+        "userId": "a8f2d2a8-95b4-4cc2-86be-699c72944b96",
+        "sessionId": "bPqBtv8a5vVnumzTr0BffSRt",
+        "ipAddress": "192.0.2.1",
+        "details": {
+          "refresh_token_provider_id": "secret",
+          "auth_method": "openid-connect",
+          "token_id": "secret",
+          "grant_type": "password",
+          "refresh_token_type": "secret",
+          "scope": "profile email",
+          "refresh_token_id": "secret",
+          "client_auth_method": "client-secret",
+          "username": "Alex"
+        }
+      },
+      {
+        "id": "70a021a1-265d-4cbb-b894-0cbf8da19c68",
+        "time": 1798807098998,
+        "type": "LOGIN",
+        "clientId": "photos",
+        "userId": "a8f2d2a8-95b4-4cc2-86be-699c72944b96",
+        "sessionId": "zpCO31PLq6_tpniZ2lEQZuvw",
+        "ipAddress": "192.0.2.1",
+        "details": {
+          "refresh_token_provider_id": "secret",
+          "auth_method": "openid-connect",
+          "token_id": "secret",
+          "grant_type": "password",
+          "refresh_token_type": "secret",
+          "scope": "profile email",
+          "refresh_token_id": "secret",
+          "client_auth_method": "client-secret",
+          "username": "Alex"
+        }
+      }
+    ],
+    "GET /admin/realms/home/users?briefRepresentation=false&enabled=true&first=0&max=100": [
+      {
+        "id": "a8f2d2a8-95b4-4cc2-86be-699c72944b96",
+        "username": "Alex",
+        "firstName": "Alex",
+        "lastName": "Sam",
+        "email": "alex@example.com",
+        "emailVerified": true,
+        "enabled": true,
+        "createdTimestamp": 1798807098698,
+        "totp": false,
+        "disableableCredentialTypes": [],
+        "requiredActions": [],
+        "notBefore": 0,
+        "access": {
+          "manage": false
+        }
+      },
+      {
+        "id": "58d16f50-9043-469f-9ef7-557cad2bfc9a",
+        "username": "Kim",
+        "firstName": "Kim",
+        "lastName": "Sam",
+        "email": "sam@example.com",
+        "emailVerified": true,
+        "enabled": true,
+        "createdTimestamp": 1798807098724,
+        "totp": false,
+        "disableableCredentialTypes": [],
+        "requiredActions": [],
+        "notBefore": 0,
+        "access": {
+          "manage": false
+        }
+      },
+      {
+        "id": "21d564eb-117a-4237-b6a0-e6a89492f5d4",
+        "username": "service-account-labstead",
+        "emailVerified": false,
+        "enabled": true,
+        "createdTimestamp": 1798807098822,
+        "totp": false,
+        "disableableCredentialTypes": [],
+        "requiredActions": [],
+        "notBefore": 0,
+        "access": {
+          "manage": false
+        }
+      }
+    ],
+    "GET /admin/realms/home/clients?first=0&max=100": [
+      {
+        "id": "5ed8aaba-35b6-4bc9-9b68-5bd85112de18",
+        "clientId": "account",
+        "name": "${client_account}",
+        "rootUrl": "${authBaseUrl}",
+        "baseUrl": "/realms/home/account/",
+        "surrogateAuthRequired": false,
+        "enabled": true,
+        "alwaysDisplayInConsole": false,
+        "clientAuthenticatorType": "client-secret",
+        "redirectUris": [
+          "/realms/home/account/*"
+        ],
+        "webOrigins": [],
+        "notBefore": 0,
+        "bearerOnly": false,
+        "consentRequired": false,
+        "standardFlowEnabled": true,
+        "implicitFlowEnabled": false,
+        "directAccessGrantsEnabled": false,
+        "serviceAccountsEnabled": false,
+        "publicClient": true,
+        "frontchannelLogout": false,
+        "protocol": "openid-connect",
+        "fullScopeAllowed": false,
+        "nodeReRegistrationTimeout": 0,
+        "access": {
+          "view": true,
+          "configure": false,
+          "manage": false
+        }
+      },
+      {
+        "id": "c7de7c24-c0d2-4086-9b8d-d5cba7179e0e",
+        "clientId": "account-console",
+        "name": "${client_account-console}",
+        "rootUrl": "${authBaseUrl}",
+        "baseUrl": "/realms/home/account/",
+        "surrogateAuthRequired": false,
+        "enabled": true,
+        "alwaysDisplayInConsole": false,
+        "clientAuthenticatorType": "client-secret",
+        "redirectUris": [
+          "/realms/home/account/*"
+        ],
+        "webOrigins": [],
+        "notBefore": 0,
+        "bearerOnly": false,
+        "consentRequired": false,
+        "standardFlowEnabled": true,
+        "implicitFlowEnabled": false,
+        "directAccessGrantsEnabled": false,
+        "serviceAccountsEnabled": false,
+        "publicClient": true,
+        "frontchannelLogout": false,
+        "protocol": "openid-connect",
+        "fullScopeAllowed": false,
+        "nodeReRegistrationTimeout": 0,
+        "access": {
+          "view": true,
+          "configure": false,
+          "manage": false
+        }
+      },
+      {
+        "id": "d80181ee-1392-4da3-85a2-bbc3ed19bd60",
+        "clientId": "admin-cli",
+        "name": "${client_admin-cli}",
+        "surrogateAuthRequired": false,
+        "enabled": true,
+        "alwaysDisplayInConsole": false,
+        "clientAuthenticatorType": "client-secret",
+        "redirectUris": [],
+        "webOrigins": [],
+        "notBefore": 0,
+        "bearerOnly": false,
+        "consentRequired": false,
+        "standardFlowEnabled": false,
+        "implicitFlowEnabled": false,
+        "directAccessGrantsEnabled": true,
+        "serviceAccountsEnabled": false,
+        "publicClient": true,
+        "frontchannelLogout": false,
+        "protocol": "openid-connect",
+        "fullScopeAllowed": true,
+        "nodeReRegistrationTimeout": 0,
+        "access": {
+          "view": true,
+          "configure": false,
+          "manage": false
+        }
+      },
+      {
+        "id": "a5a28a4e-c428-4c78-8833-9f1844f95f17",
+        "clientId": "broker",
+        "name": "${client_broker}",
+        "surrogateAuthRequired": false,
+        "enabled": true,
+        "alwaysDisplayInConsole": false,
+        "clientAuthenticatorType": "client-secret",
+        "redirectUris": [],
+        "webOrigins": [],
+        "notBefore": 0,
+        "bearerOnly": true,
+        "consentRequired": false,
+        "standardFlowEnabled": true,
+        "implicitFlowEnabled": false,
+        "directAccessGrantsEnabled": false,
+        "serviceAccountsEnabled": false,
+        "publicClient": false,
+        "frontchannelLogout": false,
+        "protocol": "openid-connect",
+        "fullScopeAllowed": false,
+        "nodeReRegistrationTimeout": 0,
+        "access": {
+          "view": true,
+          "configure": false,
+          "manage": false
+        }
+      },
+      {
+        "id": "e094063d-ac74-40eb-9489-0db7cb7ffaa6",
+        "clientId": "photos",
+        "baseUrl": "https://photos.home.example/",
+        "surrogateAuthRequired": false,
+        "enabled": true,
+        "alwaysDisplayInConsole": false,
+        "clientAuthenticatorType": "client-secret",
+        "redirectUris": [
+          "https://photos.home.example/*"
+        ],
+        "webOrigins": [
+          "https://photos.home.example"
+        ],
+        "notBefore": 0,
+        "bearerOnly": false,
+        "consentRequired": false,
+        "standardFlowEnabled": true,
+        "implicitFlowEnabled": false,
+        "directAccessGrantsEnabled": true,
+        "serviceAccountsEnabled": false,
+        "publicClient": true,
+        "frontchannelLogout": false,
+        "protocol": "openid-connect",
+        "fullScopeAllowed": true,
+        "nodeReRegistrationTimeout": -1,
+        "access": {
+          "view": true,
+          "configure": false,
+          "manage": false
+        }
+      },
+      {
+        "id": "50ad6e32-9bbb-432b-b976-aaa6ad885c0f",
+        "clientId": "labstead",
+        "surrogateAuthRequired": false,
+        "enabled": true,
+        "alwaysDisplayInConsole": false,
+        "clientAuthenticatorType": "client-secret",
+        "secret": "secret",
+        "redirectUris": [],
+        "webOrigins": [],
+        "notBefore": 0,
+        "bearerOnly": false,
+        "consentRequired": false,
+        "standardFlowEnabled": false,
+        "implicitFlowEnabled": false,
+        "directAccessGrantsEnabled": false,
+        "serviceAccountsEnabled": true,
+        "publicClient": false,
+        "frontchannelLogout": false,
+        "protocol": "openid-connect",
+        "fullScopeAllowed": true,
+        "nodeReRegistrationTimeout": -1,
+        "access": {
+          "view": true,
+          "configure": false,
+          "manage": false
+        }
+      },
+      {
+        "id": "2ec737ab-4112-4c7b-b98e-b20b2370b277",
+        "clientId": "realm-management",
+        "name": "${client_realm-management}",
+        "surrogateAuthRequired": false,
+        "enabled": true,
+        "alwaysDisplayInConsole": false,
+        "clientAuthenticatorType": "client-secret",
+        "redirectUris": [],
+        "webOrigins": [],
+        "notBefore": 0,
+        "bearerOnly": true,
+        "consentRequired": false,
+        "standardFlowEnabled": true,
+        "implicitFlowEnabled": false,
+        "directAccessGrantsEnabled": false,
+        "serviceAccountsEnabled": false,
+        "publicClient": false,
+        "frontchannelLogout": false,
+        "protocol": "openid-connect",
+        "fullScopeAllowed": false,
+        "nodeReRegistrationTimeout": 0,
+        "access": {
+          "view": true,
+          "configure": false,
+          "manage": false
+        }
+      },
+      {
+        "id": "ff1c14c4-0a1f-456e-af80-d7c0a4a05a3f",
+        "clientId": "security-admin-console",
+        "name": "${client_security-admin-console}",
+        "rootUrl": "${authAdminUrl}",
+        "baseUrl": "/admin/home/console/",
+        "surrogateAuthRequired": false,
+        "enabled": true,
+        "alwaysDisplayInConsole": false,
+        "clientAuthenticatorType": "client-secret",
+        "redirectUris": [
+          "/admin/home/console/*"
+        ],
+        "webOrigins": [
+          "+"
+        ],
+        "notBefore": 0,
+        "bearerOnly": false,
+        "consentRequired": false,
+        "standardFlowEnabled": true,
+        "implicitFlowEnabled": false,
+        "directAccessGrantsEnabled": false,
+        "serviceAccountsEnabled": false,
+        "publicClient": true,
+        "frontchannelLogout": false,
+        "protocol": "openid-connect",
+        "fullScopeAllowed": true,
+        "nodeReRegistrationTimeout": 0,
+        "access": {
+          "view": true,
+          "configure": false,
+          "manage": false
+        }
+      }
+    ],
+    "GET /admin/realms/home/users/a8f2d2a8-95b4-4cc2-86be-699c72944b96/credentials": [
+      {
+        "id": "bfe9cf08-c13f-4bbb-9b04-1e01d8d07217",
+        "type": "password",
+        "createdDate": 1798807098715,
+        "credentialData": "secret"
+      }
+    ],
+    "GET /admin/realms/home/users/58d16f50-9043-469f-9ef7-557cad2bfc9a/credentials": [
+      {
+        "id": "46c736df-9589-4404-b694-ddd85a4c75e2",
+        "type": "password",
+        "createdDate": 1798807098741,
+        "credentialData": "secret"
+      }
+    ],
+    "GET /admin/realms/home/users/21d564eb-117a-4237-b6a0-e6a89492f5d4/credentials": []
+  }
+}

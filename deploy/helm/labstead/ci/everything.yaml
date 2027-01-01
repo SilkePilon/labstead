@@ -1,0 +1,24 @@
+permissions:
+  usage: true
+  control: true
+  terminal: true
+  storage: true
+  secrets: true
+  install: true
+  forward: true
+  nodes: true
+helper:
+  enabled: true
+ingress:
+  enabled: true
+  className: traefik
+  tlsSecret: labstead-tls
+gateway:
+  enabled: true
+url: https://labstead.home.example
+existingSecret:
+  name: labstead
+service:
+  type: NodePort
+  nodePort: 30456
+hostNetwork: true

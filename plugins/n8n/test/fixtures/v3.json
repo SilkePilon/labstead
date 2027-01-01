@@ -1,0 +1,189 @@
+{
+ "about": "n8n, recorded 2027-01-01",
+ "calls": {
+  "GET /api/v1/workflows?excludePinnedData=true&limit=1": {
+   "data": [
+    {
+     "id": "E2x4jQHulOk1BtFF",
+     "name": "Long export",
+     "active": true,
+     "isArchived": false
+    }
+   ],
+   "nextCursor": "eyJsaW1pdCI6MSwib2Zmc2V0IjoxLCJzb3J0QnkiOiJpZCIsInNvcnRPcmRlciI6ImFzYyJ9"
+  },
+  "GET /api/v1/discover": {
+   "data": {
+    "scopes": [
+     "workflow:list",
+     "workflow:read",
+     "execution:list",
+     "execution:read",
+     "workflow:activate",
+     "workflow:deactivate",
+     "execution:retry",
+     "execution:stop",
+     "insights:read"
+    ]
+   }
+  },
+  "GET /": "<!DOCTYPE html>\n<html lang=\"en\">\n\t<head>\n\t\t<meta charset=\"utf-8\" />\n\t\t<meta http-equiv=\"X-UA-Compatible\" content=\"IE=edge\" />\n\t\t<meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\" />\n\t\t<link rel=\"icon\" href=\"/favicon.ico\" />\n\t\t<meta name=\"n8n:config:rest-endpoint\" content=\"cmVzdA==\"><meta name=\"n8n:config:sentry\" content=\"eyJkc24iOiIiLCJlbnZpcm9ubWVudCI6ImRldmVsb3BtZW50IiwicmVsZWFzZSI6Im44bkAzLjcuOSJ9\">\n\t\t<link rel=\"stylesheet\" href=\"/static/prefers-color-scheme.css\" nonce=\"GRnhjBeTYTfHqAdjuYeLpA\">\n\t\t<script src=\"/static/base-path.js\" type=\"text/javascript\" nonce=\"GRnhjBeTYTfHqAdjuYeLpA\"></script>\n\t\t<script src=\"/static/posthog.init.js\" type=\"text/javascript\" nonce=\"GRnhjBeTYTfHqAdjuYeLpA\"></script>\n\n\t\t<title>n8n.io - Workflow Automation</title>\n\t\t<meta property=\"csp-nonce\" nonce=\"GRnhjBeTYTfHqAdjuYeLpA\">\n\t\t<script type=\"module\" crossorigin src=\"/assets/index-CGQXpSEC.js\" nonce=\"GRnhjBeTYTfHqAdjuYeLpA\"></script>\n\t\t<link rel=\"modulepreload\" crossorigin href=\"/assets/rolldown-runtime-D91UGjqs.js\" nonce=\"GRnhjBeTYTfHqAdjuYeLpA\">\n\t\t<link rel=\"modulepreload\" crossorigin href=\"/assets/vendor-q1yEyO9I.js\" nonce=\"GRnhjBeTYTfHqAdjuYeLpA\">\n\t\t<link rel=\"modulepreload\" crossorigin href=\"/assets/app-DCZjFFfZ.js\" nonce=\"GRnhjBeTYTfHqAdjuYeLpA\">\n\t\t<link rel=\"stylesheet\" crossorigin href=\"/assets/vendor-BpMiN8nO.css\" nonce=\"GRnhjBeTYTfHqAdjuYeLpA\">\n\t\t<link rel=\"stylesheet\" crossorigin href=\"/assets/app-wVl6iUOO.css\" nonce=\"GRnhjBeTYTfHqAdjuYeLpA\">\n\t<script nonce=\"GRnhjBeTYTfHqAdjuYeLpA\">window.__n8nSettings = {\"settingsMode\":\"public\",\"defaultLocale\":\"en\",\"availableLocales\":[{\"code\":\"en\"}],\"userManagement\":{\"authenticationMethod\":\"email\",\"showSetupOnFirstLoad\":false,\"smtpSetup\":false,\"passwordMinLength\":8},\"sso\":{\"saml\":{\"loginEnabled\":false},\"ldap\":{\"loginEnabled\":false,\"loginLabel\":\"\"},\"oidc\":{\"loginEnabled\":false,\"loginUrl\":\"http://localhost:5678/rest/sso/oidc/login\"}},\"authCookie\":{\"secure\":false},\"previewMode\":false,\"enterprise\":{\"saml\":false,\"ldap\":false,\"oidc\":false},\"communityNodesEnabled\":true,\"activeModules\":[\"policy-infrastructure\",\"inbound-auth-core\",\"insights\",\"community-packages\",\"data-table\",\"oauth-server\",\"mcp\",\"mcp-servers\",\"service-accounts\",\"mcp-discovery\",\"breaking-changes\",\"quick-connect\",\"workflow-builder\",\"favorites\",\"redaction\",\"instance-registry\",\"otel\",\"instance-version-history\",\"encryption-key-manager\",\"oauth-jwe\",\"n8n-packages\",\"runtime-credentials\",\"mcp-registry\",\"mcp-guard\",\"inbox\",\"skills\",\"instance-ai\",\"knowledge\",\"agents\",\"agent-evals\",\"execution-ledger\",\"execution-limits\"],\"expressionEngine\":\"quickjs\"};</script></head>\n\t<body>\n\t\t<noscript>\n\t\t\t<strong\n\t\t\t\t>We're sorry but the n8n Editor-UI doesn't work properly without JavaScript enabled. Please\n\t\t\t\tenable it to continue.</strong\n\t\t\t>\n\t\t</noscript>\n\t\t<div id=\"app\"></div>\n\t</body>\n</html>\n",
+  "GET /healthz": {
+   "status": "ok"
+  },
+  "GET /api/v1/workflows?excludePinnedData=true&limit=50": {
+   "data": [
+    {
+     "id": "E2x4jQHulOk1BtFF",
+     "name": "Long export",
+     "active": true,
+     "isArchived": false
+    },
+    {
+     "id": "M5lG5A1Sc7MXOCdX",
+     "name": "Backup report",
+     "active": true,
+     "isArchived": false
+    },
+    {
+     "id": "MJtRr6FjDoqjnKpL",
+     "name": "Email to documents",
+     "active": true,
+     "isArchived": false
+    },
+    {
+     "id": "Ws99Oe4HDX4frrOB",
+     "name": "Old sync",
+     "active": false,
+     "isArchived": false
+    }
+   ],
+   "nextCursor": null
+  },
+  "GET /api/v1/insights/summary": {
+   "total": {
+    "value": 0,
+    "deviation": null,
+    "unit": "count"
+   },
+   "failed": {
+    "value": 0,
+    "deviation": null,
+    "unit": "count"
+   },
+   "failureRate": {
+    "value": 0,
+    "deviation": null,
+    "unit": "ratio"
+   },
+   "timeSaved": {
+    "value": 0,
+    "deviation": null,
+    "unit": "minute"
+   },
+   "averageRunTime": {
+    "value": 0,
+    "deviation": null,
+    "unit": "millisecond"
+   }
+  },
+  "GET /api/v1/executions?limit=250": {
+   "data": [
+    {
+     "id": "5",
+     "finished": true,
+     "mode": "webhook",
+     "retryOf": null,
+     "retrySuccessId": null,
+     "status": "success",
+     "startedAt": "2027-01-01T11:45:56.224Z",
+     "stoppedAt": "2027-01-01T11:46:46.269Z",
+     "workflowId": "E2x4jQHulOk1BtFF",
+     "waitTill": null
+    },
+    {
+     "id": "4",
+     "finished": false,
+     "mode": "webhook",
+     "retryOf": null,
+     "retrySuccessId": null,
+     "status": "error",
+     "startedAt": "2027-01-01T11:45:56.121Z",
+     "stoppedAt": "2027-01-01T11:45:56.162Z",
+     "workflowId": "M5lG5A1Sc7MXOCdX",
+     "waitTill": null
+    },
+    {
+     "id": "3",
+     "finished": false,
+     "mode": "webhook",
+     "retryOf": null,
+     "retrySuccessId": null,
+     "status": "error",
+     "startedAt": "2027-01-01T11:45:55.995Z",
+     "stoppedAt": "2027-01-01T11:45:56.077Z",
+     "workflowId": "M5lG5A1Sc7MXOCdX",
+     "waitTill": null
+    },
+    {
+     "id": "2",
+     "finished": true,
+     "mode": "webhook",
+     "retryOf": null,
+     "retrySuccessId": null,
+     "status": "success",
+     "startedAt": "2027-01-01T11:45:55.939Z",
+     "stoppedAt": "2027-01-01T11:45:55.964Z",
+     "workflowId": "MJtRr6FjDoqjnKpL",
+     "waitTill": null
+    },
+    {
+     "id": "1",
+     "finished": true,
+     "mode": "webhook",
+     "retryOf": null,
+     "retrySuccessId": null,
+     "status": "success",
+     "startedAt": "2027-01-01T11:45:55.893Z",
+     "stoppedAt": "2027-01-01T11:45:55.912Z",
+     "workflowId": "MJtRr6FjDoqjnKpL",
+     "waitTill": null
+    }
+   ],
+   "nextCursor": null
+  },
+  "GET /api/v1/executions?limit=100&status=running": {
+   "data": [
+    {
+     "id": "7",
+     "finished": false,
+     "mode": "webhook",
+     "retryOf": null,
+     "retrySuccessId": null,
+     "status": "running",
+     "startedAt": "2027-01-01T11:46:55.059Z",
+     "stoppedAt": null,
+     "workflowId": "E2x4jQHulOk1BtFF",
+     "waitTill": null
+    },
+    {
+     "id": "6",
+     "finished": false,
+     "mode": "webhook",
+     "retryOf": null,
+     "retrySuccessId": null,
+     "status": "running",
+     "startedAt": "2027-01-01T11:46:37.840Z",
+     "stoppedAt": null,
+     "workflowId": "E2x4jQHulOk1BtFF",
+     "waitTill": null
+    }
+   ],
+   "nextCursor": null
+  },
+  "GET /api/v1/executions?limit=100&status=waiting": {
+   "data": [],
+   "nextCursor": null
+  }
+ }
+}

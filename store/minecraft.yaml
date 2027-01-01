@@ -1,0 +1,17 @@
+name: Minecraft server
+what: Own world for Minecraft Java
+group: Other
+link: https://docker-minecraft-server.readthedocs.io
+docs: [https://docker-minecraft-server.readthedocs.io/en/latest/]
+memory: 2 GB
+processors: [amd64, arm64]
+services:
+  app:
+    image: ghcr.io/itzg/minecraft-server:2026.12.2-java25
+    open: { game: { port: 25565, label: Port } }
+    data: { data: { path: /data, size: 10 GB } }
+    variables: { EULA: "{ask.eula}", MEMORY: 1G, TZ: "{zone}", MOTD: "{ask.title}" }
+    health: { command: mc-health, port: 25565 }
+ask:
+  eula: { label: Accept the license of Minecraft, type: choice, choices: ["TRUE"], what: See minecraft.net/eula }
+  title: { label: Name of the server, default: At home }

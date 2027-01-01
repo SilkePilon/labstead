@@ -1,0 +1,378 @@
+@about
+host desk
+kernel 7.3.11-300.fc45.x86_64
+arch x86_64
+offset +0100
+user 1000
+machineid 0123456789abcdef0123456789abcdef
+NAME="Fedora Linux"
+VERSION="45 (Workstation Edition)"
+ID=fedora
+VERSION_ID=45
+PRETTY_NAME="Fedora Linux 45 (Workstation Edition)"
+VARIANT_ID=workstation
+sys_vendor Example Computers, Inc.
+product_name Book 16
+product_version 1.0
+board_vendor Example Computers, Inc.
+board_name EX-16
+chassis_type 10
+chip 13th Gen Intel(R) Core(TM) i9-13980HX
+threads 32
+mac enp58s0 d8:43:ae:00:00:01
+mac wlo1 12:b5:db:00:00:02
+addr 1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+addr 1: lo    inet6 ::1/128 scope host proto kernel_lo \       valid_lft forever preferred_lft forever
+addr 3: wlo1    inet 192.0.2.252/24 brd 192.0.2.255 scope global dynamic noprefixroute wlo1\       valid_lft 3078sec preferred_lft 3078sec
+addr 4: tailscale0    inet 198.51.100.7/32 scope global tailscale0\       valid_lft forever preferred_lft forever
+addr 5: br-72741e61e2c3    inet 172.21.0.1/16 brd 172.21.255.255 scope global br-72741e61e2c3\       valid_lft forever preferred_lft forever
+addr 6: br-ae5ef32b02d8    inet 172.18.0.1/16 brd 172.18.255.255 scope global br-ae5ef32b02d8\       valid_lft forever preferred_lft forever
+addr 7: br-cc768213e237    inet 172.20.0.1/16 brd 172.20.255.255 scope global br-cc768213e237\       valid_lft forever preferred_lft forever
+addr 7: br-cc768213e237    inet6 fc00::1/64 scope global nodad \       valid_lft forever preferred_lft forever
+addr 7: br-cc768213e237    inet6 fe80::1/64 scope link proto kernel_ll \       valid_lft forever preferred_lft forever
+addr 8: docker0    inet 172.17.0.1/16 brd 172.17.255.255 scope global docker0\       valid_lft forever preferred_lft forever
+addr 9: br-ff47b4a1d320    inet 172.19.0.1/16 brd 172.19.255.255 scope global br-ff47b4a1d320\       valid_lft forever preferred_lft forever
+addr 39: br-18f001364cb4    inet 10.77.0.128/24 brd 10.77.0.255 scope global br-18f001364cb4\       valid_lft forever preferred_lft forever
+addr 314: br-f9339dcc6ab7    inet 172.22.0.1/16 brd 172.22.255.255 scope global br-f9339dcc6ab7\       valid_lft forever preferred_lft forever
+addr 463: br-642444eebe56    inet 172.23.0.1/16 brd 172.23.255.255 scope global br-642444eebe56\       valid_lft forever preferred_lft forever
+addr 692: br-81bb081591cb    inet 10.78.0.1/24 brd 10.78.0.255 scope global br-81bb081591cb\       valid_lft forever preferred_lft forever
+addr 765: br-0ca9e373b2a0    inet 172.24.0.1/16 brd 172.24.255.255 scope global br-0ca9e373b2a0\       valid_lft forever preferred_lft forever
+addr 804: br-19b90311d09a    inet 172.25.0.1/16 brd 172.25.255.255 scope global br-19b90311d09a\       valid_lft forever preferred_lft forever
+addr 805: br-4ffdd15c0736    inet 172.26.0.1/16 brd 172.26.255.255 scope global br-4ffdd15c0736\       valid_lft forever preferred_lft forever
+addr 806: br-8e133bb3826a    inet 172.27.0.1/16 brd 172.27.255.255 scope global br-8e133bb3826a\       valid_lft forever preferred_lft forever
+sensor /sys/class/hwmon/hwmon0/name:ADP1
+sensor /sys/class/hwmon/hwmon1/name:acpitz
+sensor /sys/class/hwmon/hwmon2/name:BAT1
+sensor /sys/class/hwmon/hwmon3/name:nvme
+sensor /sys/class/hwmon/hwmon4/name:example_fans
+sensor /sys/class/hwmon/hwmon5/name:r8169_0_3a00:00
+sensor /sys/class/hwmon/hwmon6/name:spd5118
+sensor /sys/class/hwmon/hwmon7/name:iwlwifi_1
+sensor /sys/class/hwmon/hwmon8/name:coretemp
+belongs hwmon0 /sys/devices/pci0000:00/0000:00:1f.0/PNP0C09:00/ACPI0003:00/power_supply/ADP1
+belongs hwmon1 /sys/devices/virtual/thermal/thermal_zone0
+belongs hwmon2 /sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:46/PNP0C09:00/PNP0C0A:00/power_supply/BAT1
+belongs hwmon3 /sys/devices/pci0000:00/0000:00:0e.0/pci10000:e0/10000:e0:1d.0/10000:e1:00.0/nvme/nvme0
+belongs hwmon4 /sys/devices/pci0000:00/0000:00:1f.0/PNP0C09:00/PNP0C14:00/wmi_bus/wmi_bus-PNP0C14:00/ABBC0F6E-8EA1-11D1-00A0-C90629100000-0
+belongs hwmon5 /sys/devices/pci0000:00/0000:00:1b.7/0000:3a:00.0/mdio_bus/r8169-0-3a00/r8169-0-3a00:00
+belongs hwmon6 /sys/devices/pci0000:00/0000:00:1f.4/i2c-11/11-0050
+belongs hwmon7 /sys/devices/virtual/thermal/thermal_zone4
+belongs hwmon8 /sys/devices/platform/coretemp.0
+/sys/class/powercap/intel-rapl:0:0/name:core
+/sys/class/powercap/intel-rapl:0:1/name:uncore
+/sys/class/powercap/intel-rapl:0/name:package-0
+/sys/class/powercap/intel-rapl:0:0/max_energy_range_uj:262143328850
+/sys/class/powercap/intel-rapl:0:1/max_energy_range_uj:262143328850
+/sys/class/powercap/intel-rapl:0/max_energy_range_uj:262143328850
+@usb
+usb 1-11
+idVendor 1038
+idProduct 113a
+manufacturer SteelSeries
+product SteelSeries KLC
+usb 1-14
+idVendor 8087
+idProduct 0033
+usb 1-3
+idVendor 5986
+idProduct 116f
+product HD Camera
+serial 0001
+@disks
+disk mmcblk0 /sys/devices/pci0000:00/0000:00:1d.6/0000:3b:00.0/rtsx_pci_sdmmc.0/mmc_host/mmc0/mmc0:aaaa/block/mmcblk0
+size 499744768
+rotational 0
+removable 0
+serial 0x00000001
+name SN256
+disk nvme0n1 /sys/devices/pci0000:00/0000:00:0e.0/pci10000:e0/10000:e0:1d.0/10000:e1:00.0/nvme/nvme0/nvme0n1
+size 2000409264
+rotational 0
+removable 0
+model SAMSUNG MZVL21T0HCLR-00B00
+serial SERIAL0001
+NAME="mmcblk0" SERIAL="0x00000001" MODEL="" TRAN="mmc"
+NAME="zram0" SERIAL="" MODEL="" TRAN=""
+NAME="nvme0n1" SERIAL="SERIAL0001" MODEL="SAMSUNG MZVL21T0HCLR-00B00" TRAN="nvme"
+@mounts
+mount /dev/nvme0n1p3 btrfs rw,seclabel,noatime,compress=zstd:1,ssd,discard=async,space_cache=v2,subvolid=256,subvol=/root /
+mount /dev/nvme0n1p3 btrfs rw,seclabel,noatime,compress=zstd:1,ssd,discard=async,space_cache=v2,subvolid=257,subvol=/home /home
+Filesystem     1024-blocks      Used Available Capacity Mounted on
+/dev/nvme0n1p3   997491712 596455648 382102624      61% /
+/dev/nvme0n1p3   997491712 596455648 382102624      61% /home
+Personalities : 
+unused devices: <none>
+@btrfs 00000000-0000-4000-8000-000000000001
+label fedora
+devices nvme0n1p3
+layout single
+/sys/fs/btrfs/00000000-0000-4000-8000-000000000001/devinfo/1/error_stats:write_errs 0
+/sys/fs/btrfs/00000000-0000-4000-8000-000000000001/devinfo/1/error_stats:read_errs 0
+/sys/fs/btrfs/00000000-0000-4000-8000-000000000001/devinfo/1/error_stats:flush_errs 0
+/sys/fs/btrfs/00000000-0000-4000-8000-000000000001/devinfo/1/error_stats:corruption_errs 0
+/sys/fs/btrfs/00000000-0000-4000-8000-000000000001/devinfo/1/error_stats:generation_errs 0
+/sys/fs/btrfs/00000000-0000-4000-8000-000000000001/devinfo/1/missing:0
+@calm
+/sys/class/hwmon/hwmon4/fan1_input:4752
+/sys/class/hwmon/hwmon4/fan2_input:3609
+/sys/class/hwmon/hwmon4/fan3_input:0
+/sys/class/hwmon/hwmon4/fan4_input:0
+@nvidia
+4, 48.59, 6.07, 705, 8188, NVIDIA GeForce RTX 4070 Laptop GPU
+@failed
+Id=fwupd.service
+Description=Firmware update daemon
+FragmentPath=/usr/lib/systemd/system/fwupd.service
+StateChangeTimestamp=Fri 2027-01-01 04:06:31 UTC
+Result=exit-code
+ExecMainStatus=1
+@timers
+Id=dnf-makecache.timer
+Description=dnf5 makecache
+ActiveState=active
+FragmentPath=/usr/lib/systemd/system/dnf-makecache.timer
+UnitFileState=enabled
+Unit=dnf-makecache.service
+TimersMonotonic={ OnUnitInactiveUSec=3h ; next_elapse=17h 27min 25.148308s }
+TimersMonotonic={ OnBootUSec=10min ; next_elapse=10min }
+NextElapseUSecRealtime=
+NextElapseUSecMonotonic=18h 23min 37.207308s
+LastTriggerUSec=Fri 2027-01-01 01:29:39 UTC
+
+Id=dnf5-automatic.timer
+Description=dnf-automatic timer
+ActiveState=active
+FragmentPath=/usr/lib/systemd/system/dnf5-automatic.timer
+UnitFileState=enabled
+Unit=dnf5-automatic.service
+TimersCalendar={ OnCalendar=*-*-* 06:00:00 ; next_elapse=Fri 2027-01-01 05:00:00 UTC }
+NextElapseUSecRealtime=Fri 2027-01-01 05:00:14 UTC
+NextElapseUSecMonotonic=0
+LastTriggerUSec=Thu 2026-12-31 11:47:37 UTC
+
+Id=fstrim.timer
+Description=Discard unused filesystem blocks once a week
+ActiveState=active
+FragmentPath=/usr/lib/systemd/system/fstrim.timer
+UnitFileState=enabled
+Unit=fstrim.service
+TimersCalendar={ OnCalendar=Mon *-*-* 00:00:00 ; next_elapse=Sun 2027-01-03 23:00:00 UTC }
+NextElapseUSecRealtime=Mon 2027-01-04 00:30:06 UTC
+NextElapseUSecMonotonic=0
+LastTriggerUSec=Sun 2026-12-27 23:43:04 UTC
+
+Id=logrotate.timer
+Description=Daily rotation of log files
+ActiveState=active
+FragmentPath=/usr/lib/systemd/system/logrotate.timer
+UnitFileState=enabled
+Unit=logrotate.service
+TimersCalendar={ OnCalendar=*-*-* 00:00:00 ; next_elapse=Fri 2027-01-01 23:00:00 UTC }
+NextElapseUSecRealtime=Fri 2027-01-01 23:05:41 UTC
+NextElapseUSecMonotonic=0
+LastTriggerUSec=Thu 2026-12-31 23:01:37 UTC
+
+Description=Re-enforce CPU RAPL power limits if MSI EC resets them
+ActiveState=active
+UnitFileState=enabled
+TimersMonotonic={ OnUnitActiveUSec=2min ; next_elapse=17h 23min 58.016270s }
+TimersMonotonic={ OnBootUSec=30s ; next_elapse=30s }
+NextElapseUSecRealtime=
+NextElapseUSecMonotonic=17h 23min 58.016270s
+LastTriggerUSec=Fri 2027-01-01 04:24:14 UTC
+
+Id=systemd-tmpfiles-clean.timer
+Description=Daily Cleanup of Temporary Directories
+ActiveState=active
+FragmentPath=/usr/lib/systemd/system/systemd-tmpfiles-clean.timer
+UnitFileState=static
+Unit=systemd-tmpfiles-clean.service
+TimersMonotonic={ OnUnitActiveUSec=1d ; next_elapse=1d 15min 11.771650s }
+TimersMonotonic={ OnBootUSec=15min ; next_elapse=15min }
+NextElapseUSecRealtime=
+NextElapseUSecMonotonic=1d 15min 11.771650s
+LastTriggerUSec=Thu 2026-12-31 11:17:27 UTC
+
+Id=unbound-anchor.timer
+Description=daily update of the root trust anchor for DNSSEC
+ActiveState=active
+FragmentPath=/usr/lib/systemd/system/unbound-anchor.timer
+UnitFileState=enabled
+Unit=unbound-anchor.service
+TimersCalendar={ OnCalendar=*-*-* 00:00:00 ; next_elapse=Fri 2027-01-01 23:00:00 UTC }
+NextElapseUSecRealtime=Fri 2027-01-01 23:00:00 UTC
+NextElapseUSecMonotonic=0
+LastTriggerUSec=Thu 2026-12-31 23:00:23 UTC
+@services
+Id=dnf-makecache.service
+ActiveState=inactive
+Result=success
+ExecMainStartTimestamp=Fri 2027-01-01 01:29:39 UTC
+ExecMainExitTimestamp=Fri 2027-01-01 01:29:41 UTC
+ExecMainStatus=0
+
+Id=dnf5-automatic.service
+ActiveState=inactive
+Result=success
+ExecMainStartTimestamp=Thu 2026-12-31 11:47:37 UTC
+ExecMainExitTimestamp=Thu 2026-12-31 11:47:48 UTC
+ExecMainStatus=0
+
+Id=fstrim.service
+ActiveState=inactive
+Result=success
+ExecMainStartTimestamp=
+ExecMainExitTimestamp=
+ExecMainStatus=0
+
+Id=logrotate.service
+ActiveState=inactive
+Result=success
+ExecMainStartTimestamp=Thu 2026-12-31 23:01:37 UTC
+ExecMainExitTimestamp=Thu 2026-12-31 23:01:37 UTC
+ExecMainStatus=0
+
+ActiveState=inactive
+Result=success
+ExecMainStartTimestamp=Fri 2027-01-01 04:24:14 UTC
+ExecMainExitTimestamp=Fri 2027-01-01 04:24:14 UTC
+ExecMainStatus=0
+
+Id=systemd-tmpfiles-clean.service
+ActiveState=inactive
+Result=success
+ExecMainStartTimestamp=Thu 2026-12-31 11:17:27 UTC
+ExecMainExitTimestamp=Thu 2026-12-31 11:17:28 UTC
+ExecMainStatus=0
+
+Id=unbound-anchor.service
+ActiveState=inactive
+Result=success
+ExecMainStartTimestamp=Thu 2026-12-31 23:00:23 UTC
+ExecMainExitTimestamp=Thu 2026-12-31 23:00:23 UTC
+ExecMainStatus=0
+@cron
+file /etc/crontab
+file /etc/cron.d/0hourly
+01 * * * * root run-parts /etc/cron.hourly
+user alex
+@fast
+/proc/stat:cpu  36678909 434368 6382413 151289301 1079218 816266 414622 0 331317 0
+/proc/stat:cpu0 1151536 6045 212696 4453162 37966 30080 141093 0 7327 0
+/proc/stat:cpu1 1249999 13571 196350 4695178 14298 10876 19445 0 11232 0
+/proc/stat:cpu2 1206663 7102 222266 4577902 38578 27245 24551 0 7765 0
+/proc/stat:cpu3 1251210 13745 193999 4715026 19959 10047 8071 0 11138 0
+/proc/stat:cpu4 1640547 8340 278031 4083458 35626 35922 18478 0 10572 0
+/proc/stat:cpu5 1429054 15536 206858 4515146 17899 11504 6468 0 16002 0
+/proc/stat:cpu6 1667866 9245 280584 4061853 34304 30891 11301 0 11465 0
+/proc/stat:cpu7 1429493 15061 211026 4509816 20005 11776 5071 0 16942 0
+/proc/stat:cpu8 1342833 8514 250148 4418634 39779 30658 10550 0 9103 0
+/proc/stat:cpu9 1205939 13016 184147 4772943 27280 9294 6736 0 10035 0
+/proc/stat:cpu10 1322949 8624 247975 4439875 39488 31050 13554 0 8914 0
+/proc/stat:cpu11 1205414 13014 186248 4767437 28149 9245 8383 0 11615 0
+/proc/stat:cpu12 1304145 8992 242793 4474612 39211 29326 10172 0 9187 0
+/proc/stat:cpu13 1240172 13419 194726 4668531 33399 18816 14791 0 11492 0
+/proc/stat:cpu14 1313737 9051 241776 4454333 38843 27946 10871 0 8930 0
+/proc/stat:cpu15 1223810 13382 189889 4729826 46455 9071 5804 0 13361 0
+/proc/stat:cpu16 1210254 10144 250442 4388634 29544 233215 8266 0 7882 0
+/proc/stat:cpu17 1217935 11363 230233 4604567 21098 26025 6223 0 7726 0
+/proc/stat:cpu18 917351 12026 184269 4936373 33721 23924 7882 0 7270 0
+/proc/stat:cpu19 894949 12670 173755 4994123 23883 20468 5414 0 7346 0
+/proc/stat:cpu20 924585 14794 174112 4984194 29665 18385 6029 0 7339 0
+/proc/stat:cpu21 922381 15313 172435 4996035 29697 17786 4208 0 7671 0
+/proc/stat:cpu22 919372 15949 173752 5004504 21593 17956 9760 0 8824 0
+/proc/stat:cpu23 920730 16552 166809 5012865 38547 15210 3289 0 9106 0
+/proc/stat:cpu24 952775 17518 172170 4988799 36725 13929 7669 0 8612 0
+/proc/stat:cpu25 953782 18213 170854 4988488 41161 13574 5624 0 9812 0
+/proc/stat:cpu26 954459 18282 169336 4994890 39937 13136 4366 0 11393 0
+/proc/stat:cpu27 951172 18098 168849 4999922 41139 13157 4039 0 12185 0
+/proc/stat:cpu28 940436 18401 159997 5014834 41378 13637 7320 0 9542 0
+/proc/stat:cpu29 937484 18926 158117 5020779 39297 13513 8727 0 13804 0
+/proc/stat:cpu30 935528 20004 160404 5018648 45177 13497 4566 0 13124 0
+/proc/stat:cpu31 940337 19443 157353 5003898 55403 15090 5888 0 14583 0
+/proc/stat:btime 1798714936
+/proc/meminfo:MemTotal:       32533952 kB
+/proc/meminfo:MemFree:         1087808 kB
+/proc/meminfo:MemAvailable:    9453468 kB
+/proc/meminfo:Buffers:             808 kB
+/proc/meminfo:Cached:          9267000 kB
+/proc/meminfo:SwapTotal:      18874364 kB
+/proc/meminfo:SwapFree:        7010248 kB
+/proc/meminfo:Shmem:            105248 kB
+/proc/meminfo:SReclaimable:    1172244 kB
+/proc/loadavg:33.66 82.29 54.36 19/6570 2248949
+/proc/uptime:62584.71 1512893.01
+/proc/pressure/cpu:some avg10=0.83 avg60=3.51 avg300=8.04 total=4778914257
+/proc/pressure/cpu:full avg10=0.00 avg60=0.00 avg300=0.00 total=0
+/proc/pressure/memory:some avg10=1.62 avg60=7.17 avg300=17.03 total=221704566
+/proc/pressure/memory:full avg10=1.33 avg60=5.48 avg300=11.73 total=176188231
+/proc/pressure/io:some avg10=3.83 avg60=6.83 avg300=16.35 total=730142111
+/proc/pressure/io:full avg10=2.83 avg60=3.03 avg300=4.22 total=566290470
+/sys/class/hwmon/hwmon3/temp1_input:60850
+/sys/class/net/enp58s0/statistics/rx_bytes:0
+/sys/class/net/enp58s0/statistics/tx_bytes:0
+/sys/class/net/wlo1/statistics/rx_bytes:98250102234
+/sys/class/net/wlo1/statistics/tx_bytes:2572277026
+/sys/class/drm/card1/gt/gt0/rc6_residency_ms:18608882
+/sys/class/hwmon/hwmon8/temp1_input:61000
+@end
+@fast
+/proc/stat:cpu  36679904 434368 6382666 151291171 1079259 816297 414638 0 331429 0
+/proc/stat:cpu0 1151562 6045 212701 4453230 37966 30081 141093 0 7329 0
+/proc/stat:cpu1 1250019 13571 196353 4695253 14298 10877 19445 0 11236 0
+/proc/stat:cpu2 1206691 7102 222274 4577963 38578 27246 24553 0 7767 0
+/proc/stat:cpu3 1251227 13745 194003 4715102 19960 10048 8072 0 11140 0
+/proc/stat:cpu4 1640574 8340 278039 4083521 35627 35923 18478 0 10576 0
+/proc/stat:cpu5 1429078 15536 206865 4515214 17899 11505 6469 0 16004 0
+/proc/stat:cpu6 1667897 9245 280591 4061910 34307 30892 11301 0 11470 0
+/proc/stat:cpu7 1429516 15061 211033 4509881 20007 11776 5071 0 16946 0
+/proc/stat:cpu8 1342867 8514 250155 4418690 39781 30659 10550 0 9108 0
+/proc/stat:cpu9 1205956 13016 184155 4773016 27280 9295 6737 0 10037 0
+/proc/stat:cpu10 1322982 8624 247983 4439931 39489 31051 13554 0 8918 0
+/proc/stat:cpu11 1205431 13014 186254 4767513 28149 9245 8383 0 11616 0
+/proc/stat:cpu12 1304175 8992 242801 4474672 39213 29327 10172 0 9192 0
+/proc/stat:cpu13 1240189 13419 194732 4668604 33400 18817 14791 0 11494 0
+/proc/stat:cpu14 1313765 9051 241784 4454395 38843 27947 10872 0 8934 0
+/proc/stat:cpu15 1223829 13382 189894 4729900 46455 9072 5804 0 13364 0
+/proc/stat:cpu16 1210287 10144 250452 4388688 29544 233218 8266 0 7885 0
+/proc/stat:cpu17 1217970 11363 230240 4604623 21098 26026 6223 0 7730 0
+/proc/stat:cpu18 917385 12026 184277 4936427 33723 23925 7883 0 7273 0
+/proc/stat:cpu19 894984 12670 173762 4994178 23885 20469 5414 0 7351 0
+/proc/stat:cpu20 924625 14794 174121 4984243 29667 18386 6029 0 7342 0
+/proc/stat:cpu21 922418 15313 172445 4996086 29698 17787 4208 0 7676 0
+/proc/stat:cpu22 919410 15949 173761 5004555 21595 17957 9760 0 8829 0
+/proc/stat:cpu23 920771 16552 166817 5012912 38549 15211 3290 0 9114 0
+/proc/stat:cpu24 952814 17518 172178 4988850 36726 13930 7670 0 8616 0
+/proc/stat:cpu25 953818 18213 170864 4988540 41163 13575 5624 0 9815 0
+/proc/stat:cpu26 954495 18282 169344 4994944 39938 13137 4367 0 11396 0
+/proc/stat:cpu27 951210 18098 168857 4999973 41140 13158 4040 0 12188 0
+/proc/stat:cpu28 940475 18401 160009 5014876 41382 13638 7321 0 9545 0
+/proc/stat:cpu29 937523 18926 158127 5020828 39298 13514 8728 0 13808 0
+/proc/stat:cpu30 935572 20004 160416 5018690 45178 13498 4566 0 13130 0
+/proc/stat:cpu31 940375 19443 157361 5003949 55404 15091 5888 0 14586 0
+/proc/stat:btime 1798714936
+/proc/meminfo:MemTotal:       32533952 kB
+/proc/meminfo:MemFree:          934260 kB
+/proc/meminfo:MemAvailable:    9306848 kB
+/proc/meminfo:Buffers:             808 kB
+/proc/meminfo:Cached:          9275112 kB
+/proc/meminfo:SwapTotal:      18874364 kB
+/proc/meminfo:SwapFree:        7013824 kB
+/proc/meminfo:Shmem:            107004 kB
+/proc/meminfo:SReclaimable:    1172244 kB
+/proc/loadavg:33.66 82.29 54.36 16/6584 2249399
+/proc/uptime:62585.72 1512911.71
+/proc/pressure/cpu:some avg10=0.86 avg60=3.43 avg300=7.99 total=4778942031
+/proc/pressure/cpu:full avg10=0.00 avg60=0.00 avg300=0.00 total=0
+/proc/pressure/memory:some avg10=1.51 avg60=6.97 avg300=16.92 total=221719031
+/proc/pressure/memory:full avg10=1.27 avg60=5.33 avg300=11.65 total=176198352
+/proc/pressure/io:some avg10=3.49 avg60=6.67 avg300=16.25 total=730163871
+/proc/pressure/io:full avg10=2.49 avg60=2.96 avg300=4.20 total=566304926
+/sys/class/hwmon/hwmon3/temp1_input:60850
+/sys/class/net/enp58s0/statistics/rx_bytes:0
+/sys/class/net/enp58s0/statistics/tx_bytes:0
+/sys/class/net/wlo1/statistics/rx_bytes:98258786503
+/sys/class/net/wlo1/statistics/tx_bytes:2572355074
+/sys/class/drm/card1/gt/gt0/rc6_residency_ms:18609892
+/sys/class/hwmon/hwmon8/temp1_input:62000
+@end

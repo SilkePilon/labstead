@@ -1,0 +1,430 @@
+{
+  "about": "Kavita, recorded 2027-01-01",
+  "calls": {
+    "GET /api/Health": "Ok",
+    "GET /api/Server/server-info-slim": {
+      "installId": "714e0260",
+      "isDocker": true,
+      "isWindows": false,
+      "kavitaVersion": "0.9.2",
+      "firstInstallDate": "2027-01-01T12:28:36",
+      "firstInstallVersion": "0.9.2"
+    },
+    "GET /api/Activity/current": [
+      {
+        "id": 1,
+        "startTimeUtc": "2027-01-01T12:31:40.0251461",
+        "endTimeUtc": null,
+        "isActive": true,
+        "activityData": [
+          {
+            "chapterId": 1,
+            "volumeId": 1,
+            "seriesId": 1,
+            "libraryId": 1,
+            "startPage": 0,
+            "endPage": 2,
+            "startTimeUtc": "2027-01-01T12:31:40.0253252",
+            "endTimeUtc": "2027-01-01T12:31:41.075367",
+            "pagesRead": 2,
+            "wordsRead": 0,
+            "totalPages": 4,
+            "totalWords": 0,
+            "libraryName": "Comics",
+            "seriesName": "Moss Example",
+            "chapterTitle": "",
+            "clientInfo": {
+              "userAgent": "Mozilla/5.0 (X11; Linux x86_64; rv:150.0) Gecko/20100101 Firefox/150.0",
+              "ipAddress": "::ffff:192.0.2.2",
+              "authType": 1,
+              "clientType": 1,
+              "appVersion": null,
+              "browser": "Firefox",
+              "browserVersion": "150",
+              "platform": 4,
+              "deviceType": "",
+              "screenWidth": null,
+              "screenHeight": null,
+              "orientation": null
+            }
+          }
+        ],
+        "userId": 1,
+        "username": "Alex"
+      }
+    ],
+    "GET /api/Library/libraries": [
+      {
+        "lastScanned": "2027-01-01T12:31:58.8348507",
+        "folderWatchMode": 0,
+        "includeInDashboard": true,
+        "includeInRecommended": true,
+        "manageCollections": true,
+        "manageReadingLists": true,
+        "includeInSearch": true,
+        "allowScrobbling": false,
+        "folders": [
+          "/data"
+        ],
+        "collapseSeriesRelationships": false,
+        "libraryFileTypes": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "excludePatterns": [],
+        "allowMetadataMatching": false,
+        "enableMetadata": true,
+        "removePrefixForSortName": false,
+        "inheritWebLinksFromFirstChapter": false,
+        "defaultLanguage": "",
+        "metadataProvider": 4,
+        "hasCoverImage": false,
+        "id": 1,
+        "name": "Comics",
+        "type": 1
+      }
+    ],
+    "GET /api/Server/activity": {
+      "bootId": "87f2ddf7-17ef-40a2-afca-1fd5285f44bb",
+      "startedUtc": "2027-01-01T12:28:27.8917742Z",
+      "running": [],
+      "scheduled": [],
+      "scheduledTotal": 0,
+      "scheduledFolderScans": [],
+      "upcoming": [
+        {
+          "taskId": "scan-libraries",
+          "cron": "0 0 * * *",
+          "nextRunUtc": "2027-01-02T00:00:00Z"
+        },
+        {
+          "taskId": "cleanup",
+          "cron": "0 0 * * *",
+          "nextRunUtc": "2027-01-02T00:00:00Z"
+        },
+        {
+          "taskId": "backup",
+          "cron": "0 2 * * *",
+          "nextRunUtc": "2027-01-02T02:00:00Z"
+        },
+        {
+          "taskId": "sync-cbl",
+          "cron": "0 4 * * *",
+          "nextRunUtc": "2027-01-02T04:00:00Z"
+        },
+        {
+          "taskId": "refresh-composite-covers",
+          "cron": "0 5 * * *",
+          "nextRunUtc": "2027-01-02T05:00:00Z"
+        }
+      ],
+      "recentJobs": [
+        {
+          "correlationId": "87f2ddf7.24",
+          "startedUtc": "2027-01-01T12:31:58.8283052Z",
+          "endedUtc": "2027-01-01T12:31:58.8483662Z",
+          "steps": [
+            {
+              "body": {
+                "libraryId": 1,
+                "libraryName": "Comics",
+                "current": null,
+                "total": null,
+                "progress": null
+              },
+              "name": "FileScanProgress",
+              "title": "Scanning Comics",
+              "subTitle": "/data",
+              "eventType": "updated",
+              "progress": "indeterminate",
+              "eventTimeUtc": "2027-01-01T12:31:58.8314818Z",
+              "priority": 1,
+              "code": "scan-grouping-series",
+              "correlationId": "87f2ddf7.24"
+            }
+          ],
+          "completed": true,
+          "scanSummaries": [
+            {
+              "libraryId": 1,
+              "libraryName": "Comics",
+              "seriesAdded": 0,
+              "seriesRemoved": 0,
+              "seriesFailed": 0,
+              "chaptersAdded": 0,
+              "chaptersUpdated": 0,
+              "chaptersRemoved": 0,
+              "problemFiles": 0,
+              "newProblemFiles": 0,
+              "recentProblemFiles": [],
+              "endsJob": true,
+              "missingRoots": [],
+              "outcome": 0
+            }
+          ]
+        },
+        {
+          "correlationId": "87f2ddf7.13",
+          "startedUtc": "2027-01-01T12:31:22.7683198Z",
+          "endedUtc": "2027-01-01T12:31:23.7888404Z",
+          "steps": [
+            {
+              "body": {
+                "libraryId": 1,
+                "libraryName": "Comics",
+                "current": null,
+                "total": null,
+                "progress": null
+              },
+              "name": "FileScanProgress",
+              "title": "Scanning Comics",
+              "subTitle": "/data",
+              "eventType": "updated",
+              "progress": "indeterminate",
+              "eventTimeUtc": "2027-01-01T12:31:22.9382584Z",
+              "priority": 1,
+              "code": "scan-grouping-series",
+              "correlationId": "87f2ddf7.13"
+            },
+            {
+              "body": {
+                "libraryId": 1,
+                "progress": 1,
+                "leftToProcess": 0,
+                "totalToProcess": 2,
+                "libraryName": "Comics",
+                "seriesName": "",
+                "seriesScan": null
+              },
+              "name": "ScanProgress",
+              "title": "Finishing up",
+              "subTitle": "",
+              "eventType": "updated",
+              "progress": "determinate",
+              "eventTimeUtc": "2027-01-01T12:31:23.7135156Z",
+              "priority": 1,
+              "code": "scan-finishing",
+              "correlationId": "87f2ddf7.13"
+            },
+            {
+              "body": {
+                "libraryId": 1,
+                "progress": 0.5,
+                "eventTime": "2027-01-01T12:31:23.6884024+00:00",
+                "seriesName": "Pepper Example"
+              },
+              "name": "CoverUpdateProgress",
+              "title": "Refreshing Covers",
+              "subTitle": "Pepper Example",
+              "eventType": "started",
+              "progress": "determinate",
+              "eventTimeUtc": "2027-01-01T12:31:23.6884022Z",
+              "priority": 1,
+              "code": null,
+              "correlationId": "87f2ddf7.13"
+            },
+            {
+              "body": {
+                "libraryId": 1,
+                "progress": 0,
+                "eventTime": "2027-01-01T12:31:23.7030538+00:00"
+              },
+              "name": "WordCountAnalyzerProgress",
+              "title": "Analyzing Word count",
+              "subTitle": "Pepper Example",
+              "eventType": "started",
+              "progress": "determinate",
+              "eventTimeUtc": "2027-01-01T12:31:23.7030532Z",
+              "priority": 1,
+              "code": null,
+              "correlationId": "87f2ddf7.13"
+            }
+          ],
+          "completed": true,
+          "scanSummaries": [
+            {
+              "libraryId": 1,
+              "libraryName": "Comics",
+              "seriesAdded": 2,
+              "seriesRemoved": 0,
+              "seriesFailed": 0,
+              "chaptersAdded": 3,
+              "chaptersUpdated": 0,
+              "chaptersRemoved": 0,
+              "problemFiles": 0,
+              "newProblemFiles": 0,
+              "recentProblemFiles": [],
+              "endsJob": true,
+              "missingRoots": [],
+              "outcome": 0
+            }
+          ]
+        }
+      ],
+      "recentEntries": [
+        {
+          "body": {
+            "name": "Info",
+            "title": "Kepubify checked",
+            "subTitle": "Using /app/kavita/kepubify",
+            "status": {
+              "status": 1,
+              "source": 0,
+              "path": "/app/kavita/kepubify",
+              "reason": null
+            }
+          },
+          "name": "Info",
+          "title": "Kepubify checked",
+          "subTitle": "Using /app/kavita/kepubify",
+          "eventType": "single",
+          "progress": "",
+          "eventTimeUtc": "2027-01-01T12:28:41.2336463Z",
+          "priority": 0,
+          "code": "kepubify-checked",
+          "correlationId": null
+        }
+      ]
+    },
+    "GET /api/Users": [
+      {
+        "id": 1,
+        "username": "Alex",
+        "email": "alex@home.example",
+        "isPending": false,
+        "ageRestriction": {
+          "ageRating": -1,
+          "includeUnknowns": false
+        },
+        "created": "2027-01-01T12:29:08.0668556",
+        "createdUtc": "2027-01-01T12:29:08.0668567",
+        "lastActive": "2027-01-01T12:30:11.4438795",
+        "lastActiveUtc": "2027-01-01T12:30:11.4438355",
+        "libraries": [],
+        "roles": [
+          "Admin",
+          "Login"
+        ],
+        "identityProvider": 0
+      }
+    ],
+    "GET /api/Stats/server/stats": {
+      "chapterCount": 3,
+      "volumeCount": 3,
+      "seriesCount": 2,
+      "totalFiles": 3,
+      "totalSize": 205721,
+      "totalGenres": 0,
+      "totalTags": 0,
+      "totalPeople": 0,
+      "totalReadingTime": 0
+    },
+    "GET /api/Server/media-errors": [
+      {
+        "id": 1,
+        "extension": "CBZ",
+        "filePath": "/data/Pepper Example/Pepper Example v03.cbz",
+        "details": "Cannot determine compressed stream type. Supported Archive Formats: Zip, Rar, Tar, GZip, 7Zip",
+        "producer": 1,
+        "reason": 3,
+        "seriesId": 2,
+        "seriesName": "Pepper Example",
+        "libraryId": 1,
+        "libraryName": "Comics",
+        "isDismissed": false,
+        "lastSeenUtc": "2027-01-01T12:31:23.412533",
+        "createdUtc": "2027-01-01T12:31:23.4085126"
+      }
+    ],
+    "POST /api/Series/all-v2?PageNumber=1&PageSize=20": [
+      {
+        "id": 2,
+        "name": "Pepper Example",
+        "originalName": "Pepper Example",
+        "localizedName": "",
+        "sortName": "Pepper Example",
+        "pages": 4,
+        "coverImageLocked": false,
+        "lastChapterAdded": "2027-01-01T12:31:23.3803226",
+        "lastChapterAddedUtc": "2027-01-01T12:31:23.3803227",
+        "userRating": 0,
+        "hasUserRated": false,
+        "totalReads": 0,
+        "pagesRead": 0,
+        "latestReadDate": "0001-01-01T00:00:00",
+        "format": 1,
+        "created": "2027-01-01T12:31:23.3785886",
+        "sortNameLocked": false,
+        "localizedNameLocked": false,
+        "nameLocked": false,
+        "wordCount": 0,
+        "libraryId": 1,
+        "libraryName": "Comics",
+        "minHoursToRead": 0,
+        "maxHoursToRead": 0,
+        "avgHoursToRead": 0.021929825,
+        "folderPath": "/data/Pepper Example",
+        "lowestFolderPath": "/data/Pepper Example",
+        "lastFolderScanned": "2027-01-01T12:31:22.7449358",
+        "hasCoverImage": true,
+        "dontMatch": false,
+        "isBlacklisted": false,
+        "isStandAlone": false,
+        "metadataProviderOverride": null,
+        "aniListId": 0,
+        "malId": 0,
+        "hardcoverId": 0,
+        "metronId": 0,
+        "comicVineId": null,
+        "mangaBakaId": 0,
+        "mangaBakaEditionId": null,
+        "cbrId": 0
+      },
+      {
+        "id": 1,
+        "name": "Moss Example",
+        "originalName": "Moss Example",
+        "localizedName": "",
+        "sortName": "Moss Example",
+        "pages": 4,
+        "coverImageLocked": false,
+        "lastChapterAdded": "2027-01-01T12:31:23.1833485",
+        "lastChapterAddedUtc": "2027-01-01T12:31:23.1833604",
+        "userRating": 0,
+        "hasUserRated": false,
+        "totalReads": 0,
+        "pagesRead": 2,
+        "latestReadDate": "2027-01-01T12:31:41.0251297",
+        "format": 1,
+        "created": "2027-01-01T12:31:23.097024",
+        "sortNameLocked": false,
+        "localizedNameLocked": false,
+        "nameLocked": false,
+        "wordCount": 0,
+        "libraryId": 1,
+        "libraryName": "Comics",
+        "minHoursToRead": 0,
+        "maxHoursToRead": 0,
+        "avgHoursToRead": 0.021929825,
+        "folderPath": "/data/Moss Example",
+        "lowestFolderPath": "/data/Moss Example",
+        "lastFolderScanned": "2027-01-01T12:31:22.7449358",
+        "hasCoverImage": true,
+        "dontMatch": false,
+        "isBlacklisted": false,
+        "isStandAlone": false,
+        "metadataProviderOverride": null,
+        "aniListId": 0,
+        "malId": 0,
+        "hardcoverId": 0,
+        "metronId": 0,
+        "comicVineId": null,
+        "mangaBakaId": 0,
+        "mangaBakaEditionId": null,
+        "cbrId": 0
+      }
+    ]
+  }
+}

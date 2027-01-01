@@ -1,0 +1,18 @@
+name: ntfy
+what: Push messages with one simple request
+group: Notifications
+link: https://ntfy.sh
+docs: [https://docs.ntfy.sh/install/#docker]
+memory: 64 MB
+processors: [amd64, arm64]
+port: 8071
+services:
+  app:
+    image: docker.io/binwiederhier/ntfy:v2.40.0
+    web: 80
+    command: [serve]
+    data: { cache: /var/cache/ntfy, config: /etc/ntfy }
+    variables: { TZ: "{zone}", NTFY_BASE_URL: "{address}", NTFY_CACHE_FILE: /var/cache/ntfy/cache.db }
+    health: { path: /v1/health }
+notes:
+  - Everyone who knows the name of a topic can read it, until users are added

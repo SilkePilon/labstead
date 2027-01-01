@@ -1,0 +1,172 @@
+{
+  "about": "Uptime Kuma, recorded 2027-01-01",
+  "calls": {
+    "GET /api/status-page/home": {
+      "config": {
+        "slug": "home",
+        "title": "Home",
+        "description": "",
+        "icon": "/icon.svg",
+        "theme": "auto",
+        "published": true,
+        "showTags": false,
+        "customCSS": "",
+        "footerText": "",
+        "showPoweredBy": false,
+        "googleAnalyticsId": null,
+        "showCertificateExpiry": true
+      },
+      "incident": null,
+      "publicGroupList": [
+        {
+          "id": 1,
+          "name": "Services",
+          "weight": 1,
+          "monitorList": [
+            {
+              "id": 1,
+              "name": "Photos",
+              "sendUrl": 0,
+              "type": "http",
+              "certExpiryDaysRemaining": "",
+              "validCert": false
+            },
+            {
+              "id": 2,
+              "name": "Wiki",
+              "sendUrl": 0,
+              "type": "http"
+            },
+            {
+              "id": 3,
+              "name": "Database",
+              "sendUrl": 0,
+              "type": "port"
+            },
+            {
+              "id": 4,
+              "name": "Old site",
+              "sendUrl": 0,
+              "type": "http"
+            }
+          ]
+        }
+      ],
+      "maintenanceList": []
+    },
+    "GET /api/status-page/heartbeat/home": {
+      "heartbeatList": {
+        "1": [
+          {
+            "status": 1,
+            "time": "2027-01-01 08:56:41.936",
+            "msg": "",
+            "ping": 15
+          },
+          {
+            "status": 1,
+            "time": "2027-01-01 08:57:01.956",
+            "msg": "",
+            "ping": 17
+          },
+          {
+            "status": 1,
+            "time": "2027-01-01 08:57:21.984",
+            "msg": "",
+            "ping": 18
+          },
+          {
+            "status": 1,
+            "time": "2027-01-01 08:57:42.013",
+            "msg": "",
+            "ping": 25
+          },
+          {
+            "status": 1,
+            "time": "2027-01-01 08:58:02.049",
+            "msg": "",
+            "ping": 12
+          }
+        ],
+        "2": [
+          {
+            "status": 0,
+            "time": "2027-01-01 08:56:41.962",
+            "msg": "",
+            "ping": null
+          },
+          {
+            "status": 0,
+            "time": "2027-01-01 08:57:01.969",
+            "msg": "",
+            "ping": null
+          },
+          {
+            "status": 0,
+            "time": "2027-01-01 08:57:21.985",
+            "msg": "",
+            "ping": null
+          },
+          {
+            "status": 0,
+            "time": "2027-01-01 08:57:42.014",
+            "msg": "",
+            "ping": null
+          },
+          {
+            "status": 0,
+            "time": "2027-01-01 08:58:02.048",
+            "msg": "",
+            "ping": null
+          }
+        ],
+        "3": [
+          {
+            "status": 1,
+            "time": "2027-01-01 08:56:41.971",
+            "msg": "",
+            "ping": 0
+          },
+          {
+            "status": 1,
+            "time": "2027-01-01 08:57:01.975",
+            "msg": "",
+            "ping": 0
+          },
+          {
+            "status": 1,
+            "time": "2027-01-01 08:57:21.986",
+            "msg": "",
+            "ping": 1
+          },
+          {
+            "status": 1,
+            "time": "2027-01-01 08:57:42.015",
+            "msg": "",
+            "ping": 2
+          },
+          {
+            "status": 1,
+            "time": "2027-01-01 08:58:02.050",
+            "msg": "",
+            "ping": 2
+          }
+        ],
+        "4": [
+          {
+            "status": 1,
+            "time": "2027-01-01 08:56:41.982",
+            "msg": "",
+            "ping": 2
+          }
+        ]
+      },
+      "uptimeList": {
+        "1_24": 1,
+        "2_24": 0,
+        "3_24": 1,
+        "4_24": 1
+      }
+    }
+  }
+}

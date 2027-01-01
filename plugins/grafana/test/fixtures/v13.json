@@ -1,0 +1,211 @@
+{
+  "about": "Grafana, recorded 2027-01-01",
+  "calls": {
+    "GET /api/health": {
+      "database": "ok",
+      "version": "13.4.1",
+      "commit": "25306c3ca1d6041a9bb335bc5f88594c99587a5f"
+    },
+    "GET /api/access-control/user/actions": {
+      "advisor.translations:read": true,
+      "alert.instances.external:read": true,
+      "alert.instances:read": true,
+      "alert.notifications.external:read": true,
+      "alert.notifications.inhibition-rules:read": true,
+      "alert.notifications.receivers:list": true,
+      "alert.notifications.receivers:read": true,
+      "alert.notifications.templates:read": true,
+      "alert.notifications.time-intervals:read": true,
+      "alert.rules.external:read": true,
+      "alert.rules:read": true,
+      "alert.silences:read": true,
+      "annotations:read": true,
+      "dashboards:read": true,
+      "datasources.id:read": true,
+      "datasources:query": true,
+      "datasources:read": true,
+      "folders:read": true,
+      "library.panels:read": true,
+      "notebooks:read": true,
+      "notifications.alerting.grafana.app/configs:get": true,
+      "notifications.alerting.grafana.app/routingtrees:get": true,
+      "orgs.quotas:read": true,
+      "orgs:read": true,
+      "playlists:read": true,
+      "plugins.app:access": true,
+      "provisioning.repositories:read": true,
+      "provisioning.settings:read": true,
+      "rules.alerting.grafana.app/configs:get": true,
+      "snapshots:read": true,
+      "variables:read": true
+    },
+    "GET /api/alertmanager/grafana/api/v2/alerts?inhibited=false": [
+      {
+        "annotations": {
+          "__alert_rule_namespace_uid__": "home",
+          "__orgId__": "1",
+          "__value_string__": "[ var='A' labels={} type='math' value=1 ]",
+          "__values__": "{\"A\":1}",
+          "description": "The value is above 1",
+          "summary": "Link is slow"
+        },
+        "endsAt": "2027-01-01T11:43:40.000Z",
+        "fingerprint": "7495ef205219d578",
+        "receivers": [
+          {
+            "name": "empty"
+          }
+        ],
+        "startsAt": "2027-01-01T11:40:40.000Z",
+        "status": {
+          "inhibitedBy": [],
+          "silencedBy": [],
+          "state": "active"
+        },
+        "updatedAt": "2027-01-01T11:41:40.054Z",
+        "generatorURL": "http://localhost:3000/alerting/grafana/bg913b2t8b9c0a/view",
+        "labels": {
+          "__alert_rule_uid__": "bg913b2t8b9c0a",
+          "alertname": "Slow backup link",
+          "grafana_folder": "Home",
+          "instance": "nas",
+          "severity": "warning"
+        }
+      },
+      {
+        "annotations": {
+          "__alert_rule_namespace_uid__": "home",
+          "__orgId__": "1",
+          "__value_string__": "[ var='A' labels={} type='math' value=1 ]",
+          "__values__": "{\"A\":1}",
+          "description": "The value is above 1",
+          "summary": "nas is hot"
+        },
+        "endsAt": "2027-01-01T11:43:40.000Z",
+        "fingerprint": "d30efd53390ffca2",
+        "receivers": [
+          {
+            "name": "empty"
+          }
+        ],
+        "startsAt": "2027-01-01T11:40:40.000Z",
+        "status": {
+          "inhibitedBy": [],
+          "silencedBy": [],
+          "state": "active"
+        },
+        "updatedAt": "2027-01-01T11:41:45.049Z",
+        "generatorURL": "http://localhost:3000/alerting/grafana/fg913b2oxhjwgb/view",
+        "labels": {
+          "__alert_rule_uid__": "fg913b2oxhjwgb",
+          "alertname": "High temperature",
+          "grafana_folder": "Home",
+          "instance": "nas",
+          "severity": "critical"
+        }
+      }
+    ],
+    "GET /api/datasources": [
+      {
+        "id": 1,
+        "uid": "prometheus",
+        "orgId": 1,
+        "name": "Prometheus",
+        "type": "prometheus",
+        "typeName": "Prometheus",
+        "typeLogoUrl": "public/plugins/prometheus/img/prometheus_logo.svg",
+        "access": "proxy",
+        "url": "http://192.0.2.1:9090",
+        "user": "",
+        "database": "",
+        "basicAuth": false,
+        "isDefault": true,
+        "jsonData": {},
+        "readOnly": false
+      },
+      {
+        "id": 2,
+        "uid": "testdata",
+        "orgId": 1,
+        "name": "TestData",
+        "type": "grafana-testdata-datasource",
+        "typeName": "TestData",
+        "typeLogoUrl": "public/plugins/grafana-testdata-datasource/img/testdata.svg",
+        "access": "proxy",
+        "url": "",
+        "user": "",
+        "database": "",
+        "basicAuth": false,
+        "isDefault": false,
+        "jsonData": {},
+        "readOnly": false
+      }
+    ],
+    "GET /api/search?limit=5000&type=dash-db": [
+      {
+        "id": 4257354745516032,
+        "uid": "network",
+        "orgId": 1,
+        "title": "Network",
+        "uri": "db/network",
+        "url": "/d/network/network",
+        "slug": "",
+        "type": "dash-db",
+        "tags": [],
+        "isStarred": false,
+        "folderId": 4257354138755072,
+        "folderUid": "home",
+        "folderTitle": "Home",
+        "folderUrl": "/dashboards/f/home/home",
+        "sortMeta": 0,
+        "isDeleted": false
+      },
+      {
+        "id": 4257354992979968,
+        "uid": "old-things",
+        "orgId": 1,
+        "title": "Old things",
+        "uri": "db/old-things",
+        "url": "/d/old-things/old-things",
+        "slug": "",
+        "type": "dash-db",
+        "tags": [],
+        "isStarred": false,
+        "folderId": 4257354138755072,
+        "folderUid": "home",
+        "folderTitle": "Home",
+        "folderUrl": "/dashboards/f/home/home",
+        "sortMeta": 0,
+        "isDeleted": false
+      },
+      {
+        "id": 4257354519023616,
+        "uid": "power-use",
+        "orgId": 1,
+        "title": "Power use",
+        "uri": "db/power-use",
+        "url": "/d/power-use/power-use",
+        "slug": "",
+        "type": "dash-db",
+        "tags": [
+          "home"
+        ],
+        "isStarred": true,
+        "folderId": 4257354138755072,
+        "folderUid": "home",
+        "folderTitle": "Home",
+        "folderUrl": "/dashboards/f/home/home",
+        "sortMeta": 0,
+        "isDeleted": false
+      }
+    ],
+    "GET /api/datasources/uid/prometheus/health": {
+      "$status": 400,
+      "$body": "{\"message\":\"Post \\\"http://192.0.2.1:9090/api/v1/query\\\": dial tcp 192.0.2.1:9090: connect: network is unreachable - There was an error returned querying the Prometheus API.\",\"status\":\"ERROR\"}"
+    },
+    "GET /api/datasources/uid/testdata/health": {
+      "message": "Data source is working",
+      "status": "OK"
+    }
+  }
+}

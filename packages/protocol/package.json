@@ -1,0 +1,24 @@
+{
+  "name": "@labstead/protocol",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./compose": "./src/compose.ts",
+    "./marks": "./src/marks/index.ts",
+    "./reading": "./src/reading/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@labstead/sdk": "workspace:*",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  }
+}

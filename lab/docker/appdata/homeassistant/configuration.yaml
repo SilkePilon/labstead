@@ -1,0 +1,16 @@
+default_config:
+
+homeassistant:
+  name: Home
+  unit_system: metric
+  time_zone: Europe/Amsterdam
+  country: NL
+  currency: EUR
+
+http:
+  server_port: 8123
+
+demo:
+
+logger:
+  default: warning

@@ -1,0 +1,29 @@
+{
+  "about": "LocalAI, recorded 2027-01-01",
+  "calls": {
+    "GET /v1/models/capabilities": {
+      "object": "list",
+      "data": [
+        {
+          "id": "qwen3-tiny",
+          "object": "model",
+          "capabilities": [
+            "chat",
+            "thinking"
+          ],
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "context_size": 16384,
+          "loaded": true
+        }
+      ]
+    },
+    "GET /version": {
+      "version": "v5.3.1 (70f6c9233660a8ffca77c61b27b17b7f6ef3e0e5)"
+    }
+  }
+}

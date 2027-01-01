@@ -1,0 +1,221 @@
+{
+  "about": "AdGuard Home, recorded 2027-01-01",
+  "calls": {
+    "GET /control/status": {
+      "version": "v1.0.3",
+      "language": "",
+      "dns_addresses": [
+        "service.example",
+        "::1",
+        "192.0.2.1"
+      ],
+      "dns_port": 53,
+      "http_port": 3000,
+      "protection_disabled_duration": 0,
+      "start_time": 1798776489296.1719,
+      "protection_enabled": true,
+      "dhcp_available": true,
+      "running": true
+    },
+    "GET /control/stats?recent=86400000": {
+      "time_units": "hours",
+      "top_queried_domains": [
+        {
+          "archive.org": 354
+        },
+        {
+          "jellyfin.org": 319
+        },
+        {
+          "blender.org": 309
+        },
+        {
+          "docker.com": 306
+        },
+        {
+          "ads.yahoo.com": 301
+        },
+        {
+          "missing.home.example": 297
+        },
+        {
+          "wikipedia.org": 296
+        },
+        {
+          "kernel.org": 293
+        },
+        {
+          "github.com": 291
+        },
+        {
+          "debian.org": 288
+        }
+      ],
+      "top_clients": [
+        {
+          "192.0.2.2": 3656
+        },
+        {
+          "192.0.2.3": 332
+        }
+      ],
+      "top_blocked_domains": [
+        {
+          "adservice.google.com": 333
+        },
+        {
+          "googleadservices.com": 305
+        },
+        {
+          "doubleclick.net": 296
+        }
+      ],
+      "top_upstreams_responses": [
+        {
+          "https://cloudflare-dns.com:443/dns-query": 580
+        }
+      ],
+      "top_upstreams_avg_time": [
+        {
+          "https://cloudflare-dns.com:443/dns-query": 0.038096148275862066
+        }
+      ],
+      "dns_queries": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        178,
+        1149,
+        1200,
+        1199,
+        262
+      ],
+      "blocked_filtering": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        38,
+        276,
+        298,
+        271,
+        51
+      ],
+      "replaced_safebrowsing": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replaced_parental": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "num_dns_queries": 3988,
+      "num_blocked_filtering": 934,
+      "num_replaced_safebrowsing": 0,
+      "num_replaced_safesearch": 0,
+      "num_replaced_parental": 0,
+      "avg_processing_time": 0.006712999999999999
+    },
+    "POST /control/version.json": {
+      "disabled": true
+    },
+    "GET /control/filtering/status": {
+      "filters": [
+        {
+          "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt",
+          "name": "AdGuard DNS filter",
+          "last_updated": "2027-01-01T03:43:26Z",
+          "id": 1,
+          "rules_count": 213364,
+          "enabled": true
+        },
+        {
+          "url": "https://adguardteam.github.io/HostlistsRegistry/assets/filter_2.txt",
+          "name": "AdAway Default Blocklist",
+          "id": 2,
+          "rules_count": 0,
+          "enabled": false
+        }
+      ],
+      "whitelist_filters": null,
+      "user_rules": [],
+      "interval": 24,
+      "enabled": true
+    }
+  }
+}

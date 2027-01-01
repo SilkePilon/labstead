@@ -1,0 +1,114 @@
+{
+  "about": "SearXNG, recorded 2027-01-01",
+  "calls": {
+    "GET /config": {
+      "engines": [
+        {
+          "name": "500px",
+          "categories": [
+            "stock images",
+            "other"
+          ],
+          "enabled": true,
+          "shortcut": "500",
+          "timeout": 5
+        },
+        {
+          "name": "arch linux wiki",
+          "categories": [
+            "it",
+            "software wikis"
+          ],
+          "enabled": true,
+          "shortcut": "al",
+          "timeout": 3
+        },
+        {
+          "name": "arxiv",
+          "categories": [
+            "science",
+            "scientific publications"
+          ],
+          "enabled": true,
+          "shortcut": "arx",
+          "timeout": 3
+        },
+        {
+          "name": "bandcamp",
+          "categories": [
+            "music"
+          ],
+          "enabled": true,
+          "shortcut": "bc",
+          "timeout": 3
+        },
+        {
+          "name": "bing images",
+          "categories": [
+            "images",
+            "web"
+          ],
+          "enabled": true,
+          "shortcut": "bii",
+          "timeout": 3
+        },
+        {
+          "name": "360search",
+          "categories": [
+            "general"
+          ],
+          "enabled": false,
+          "shortcut": "360so",
+          "timeout": 20
+        },
+        {
+          "name": "360search videos",
+          "categories": [
+            "videos"
+          ],
+          "enabled": false,
+          "shortcut": "360sov",
+          "timeout": 3
+        }
+      ],
+      "instance_name": "SearXNG",
+      "version": "2027.1.1+c9002a053"
+    },
+    "GET /stats/errors": {
+      "duckduckgo": [
+        {
+          "code": "response = req(params[\"url\"], **request_args)  # pyright: ignore[reportArgumentType]",
+          "exception_classname": "curl_cffi.requests.exceptions.DNSError",
+          "filename": "searx/search/processors/online.py",
+          "function": "_send_http_request",
+          "line_no": 210,
+          "log_message": null,
+          "log_parameters": [
+            null,
+            null,
+            "html.duckduckgo.com"
+          ],
+          "percentage": 100,
+          "secondary": false
+        }
+      ],
+      "google cse": [
+        {
+          "code": "resp = get(f\"https://www.google.com/cse/cse.js?cx={CX}\", timeout=10)",
+          "exception_classname": "curl_cffi.requests.exceptions.DNSError",
+          "filename": "searx/engines/google_cse.py",
+          "function": "_cse_token",
+          "line_no": 64,
+          "log_message": null,
+          "log_parameters": [
+            null,
+            null,
+            "www.google.com"
+          ],
+          "percentage": 100,
+          "secondary": false
+        }
+      ]
+    }
+  }
+}

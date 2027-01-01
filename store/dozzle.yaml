@@ -1,0 +1,17 @@
+name: Dozzle
+what: Live logs of all containers
+group: Metrics
+link: https://dozzle.dev
+docs: [https://dozzle.dev/guide/getting-started]
+memory: 64 MB
+processors: [amd64, arm64, arm]
+port: 8888
+services:
+  app:
+    image: ghcr.io/amir20/dozzle:v11.6.7
+    web: 8080
+    data: { data: /data }
+    socket: true
+    health: { path: /healthcheck }
+notes:
+  - There is no sign-in. Everyone who can open the page can read all logs

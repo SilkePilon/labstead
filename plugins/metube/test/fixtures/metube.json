@@ -1,0 +1,83 @@
+{
+  "about": "MeTube, recorded 2027-01-01",
+  "calls": {
+    "GET /history": {
+      "done": [
+        {
+          "id": "http://192.0.2.1:39121/none.mp4",
+          "title": "192.0.2.1",
+          "url": "http://192.0.2.1:39121/none.mp4",
+          "quality": "best",
+          "download_type": "video",
+          "codec": "auto",
+          "format": "any",
+          "folder": null,
+          "custom_name_prefix": "",
+          "msg": "ERROR: [generic] none: Unable to download webpage: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)",
+          "percent": null,
+          "speed": null,
+          "eta": null,
+          "status": "error",
+          "size": null,
+          "timestamp": 1798788391531001900,
+          "error": "ERROR: [generic] none: Unable to download webpage: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)",
+          "playlist_item_limit": 0,
+          "split_by_chapters": false,
+          "sponsorblock": false,
+          "audio_tags": "with_cover",
+          "chapter_template": "%(title)s - %(section_number)02d - %(section_title)s.%(ext)s",
+          "subtitle_language": "en",
+          "subtitle_mode": "prefer_manual",
+          "ytdl_options_presets": [],
+          "ytdl_options_overrides": {},
+          "clip_start": null,
+          "clip_end": null,
+          "live_status": null,
+          "live_release_timestamp": null,
+          "duration": null
+        }
+      ],
+      "queue": [
+        {
+          "id": "later",
+          "title": "later",
+          "url": "http://192.0.2.1:39121/later.mp4",
+          "quality": "best",
+          "download_type": "video",
+          "codec": "auto",
+          "format": "any",
+          "folder": null,
+          "custom_name_prefix": "",
+          "msg": null,
+          "percent": 6.987093333333333,
+          "speed": 1743468.9910238634,
+          "eta": 16,
+          "status": "downloading",
+          "size": null,
+          "timestamp": 1798788391854880500,
+          "error": null,
+          "playlist_item_limit": 0,
+          "split_by_chapters": false,
+          "sponsorblock": false,
+          "audio_tags": "with_cover",
+          "chapter_template": "%(title)s - %(section_number)02d - %(section_title)s.%(ext)s",
+          "subtitle_language": "en",
+          "subtitle_mode": "prefer_manual",
+          "ytdl_options_presets": [],
+          "ytdl_options_overrides": {},
+          "clip_start": null,
+          "clip_end": null,
+          "live_status": null,
+          "live_release_timestamp": null,
+          "duration": null,
+          "filename": "later.mp4"
+        }
+      ],
+      "pending": []
+    },
+    "GET /version": {
+      "yt-dlp": "2026.12.12",
+      "version": "2026.12.25"
+    }
+  }
+}

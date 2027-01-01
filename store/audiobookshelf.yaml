@@ -1,0 +1,21 @@
+name: Audiobookshelf
+what: Audiobooks and podcasts, with progress on every device
+group: Media
+link: https://www.audiobookshelf.org
+docs: [https://www.audiobookshelf.org/docs#docker-compose-install]
+memory: 512 MB
+processors: [amd64, arm64]
+port: 13378
+services:
+  app:
+    image: ghcr.io/advplyr/audiobookshelf:3.0.1
+    web: 80
+    data: { config: /config, metadata: /metadata }
+    folders: { books: /audiobooks, podcasts: /podcasts }
+    variables: { TZ: "{zone}" }
+    health: { path: /healthcheck }
+folders:
+  books: { label: Audiobook folder, like: books }
+  podcasts: { label: Podcast folder, like: other, what: New episodes are saved here }
+notes:
+  - The first page makes the administrator account

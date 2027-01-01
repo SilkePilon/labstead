@@ -1,0 +1,54 @@
+# The media apps of Alex
+name: media
+
+x-common: &common
+  restart: unless-stopped
+  environment: &env
+    TZ: Europe/Amsterdam   # also for the logs
+    PUID: 1000
+
+services:
+  # Watching
+  jellyfin:
+    <<: *common
+    image: "jellyfin/jellyfin:10.10.3"   # pinned on purpose
+    ports:
+      - "8096:8096"   # web
+      - 1900:1900/udp
+    volumes:
+      - ./config:/config
+      # the big disk
+      - /mnt/media:/media:ro
+    deploy:
+      resources:
+        limits:
+          memory: 2g
+
+  sonarr:
+    <<: *common
+    image: lscr.io/linuxserver/sonarr:4.0.10
+    environment:
+      <<: *env
+      UMASK: '022'
+    labels: { traefik.enable: "true", "traefik.http.routers.sonarr.rule": "Host(`sonarr.home.example`)" }
+    command: ["--one", "--two"]
+
+
+  # Downloads
+  qbittorrent:
+    image: ghcr.io/qbittorrent/docker-qbittorrent-nox:5.0.2
+    environment:
+      - WEBUI_PORT=8080
+      - TZ
+    healthcheck:
+      test: |
+        curl -f http://localhost:8080 \
+          || exit 1
+
+      interval: 30s
+    networks: {}
+
+networks:
+  default:
+volumes: {}
+# the end

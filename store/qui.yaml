@@ -1,0 +1,15 @@
+name: qui
+what: Fast web page for one or more qBittorrent clients
+group: Media
+link: https://getqui.com
+docs: [https://github.com/autobrr/qui#docker]
+memory: 256 MB
+processors: [amd64, arm64, arm]
+services:
+  app:
+    image: ghcr.io/autobrr/qui:v1.40.0
+    web: 7476
+    data: { config: /config }
+    health: { path: /health }
+wants:
+  download-client: { what: qui only works with qBittorrent, must: true }

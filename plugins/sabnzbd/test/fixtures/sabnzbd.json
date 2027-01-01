@@ -1,0 +1,377 @@
+{
+  "about": "SABnzbd, recorded 2027-01-01",
+  "calls": {
+    "GET /api?mode=version": {
+      "version": "5.2.1"
+    },
+    "GET /api?limit=100&mode=queue": {
+      "$list": [
+        {
+          "queue": {
+            "version": "5.2.1",
+            "paused": false,
+            "pause_int": "0",
+            "paused_all": false,
+            "diskspace1": "294.94",
+            "diskspace2": "294.94",
+            "diskspace1_norm": "294.9 G",
+            "diskspace2_norm": "294.9 G",
+            "diskspacetotal1": "951.28",
+            "diskspacetotal2": "951.28",
+            "speedlimit": "100",
+            "speedlimit_abs": "1000448",
+            "have_warnings": "2",
+            "finishaction": null,
+            "quota": "0 B",
+            "have_quota": false,
+            "left_quota": "0 B",
+            "cache_art": "0",
+            "cache_size": "0 B",
+            "kbpersec": "0.00",
+            "speed": "0",
+            "mbleft": "106.06",
+            "mb": "116.23",
+            "sizeleft": "106.1 MB",
+            "size": "116.2 MB",
+            "noofslots_total": 1,
+            "noofslots": 2,
+            "start": 0,
+            "limit": 100,
+            "finish": 100,
+            "status": "Idle",
+            "timeleft": "0:00:00",
+            "slots": [
+              {
+                "index": 0,
+                "nzo_id": "2af1cf67-df2f-4cd0-aff6-1a8025a7b675",
+                "unpackopts": "3",
+                "priority": "Normal",
+                "script": "None",
+                "filename": "Small.Film.2025.1080p",
+                "labels": [],
+                "password": "",
+                "cat": "tv",
+                "mbleft": "106.06",
+                "mb": "116.23",
+                "size": "116.2 MB",
+                "sizeleft": "106.1 MB",
+                "percentage": "8",
+                "mbmissing": "0.00",
+                "direct_unpack": null,
+                "status": "Downloading",
+                "timeleft": "0:00:00",
+                "avg_age": "1d",
+                "time_added": 1798788257
+              },
+              {
+                "index": 1,
+                "nzo_id": "2b397e74-9ad6-4338-a559-2e90760a0fac",
+                "unpackopts": "3",
+                "priority": "Normal",
+                "script": "None",
+                "filename": "Third.Film.2023.1080p",
+                "labels": [],
+                "password": "",
+                "cat": "tv",
+                "mbleft": "58.11",
+                "mb": "58.11",
+                "size": "58.1 MB",
+                "sizeleft": "58.1 MB",
+                "percentage": "0",
+                "mbmissing": "0.00",
+                "direct_unpack": null,
+                "status": "Paused",
+                "timeleft": "0:00:00",
+                "avg_age": "1d",
+                "time_added": 1798788257
+              }
+            ]
+          }
+        },
+        {
+          "queue": {
+            "version": "5.2.1",
+            "paused": false,
+            "pause_int": "0",
+            "paused_all": false,
+            "diskspace1": "294.94",
+            "diskspace2": "294.94",
+            "diskspace1_norm": "294.9 G",
+            "diskspace2_norm": "294.9 G",
+            "diskspacetotal1": "951.28",
+            "diskspacetotal2": "951.28",
+            "speedlimit": "100",
+            "speedlimit_abs": "1000448",
+            "have_warnings": "2",
+            "finishaction": null,
+            "quota": "0 B",
+            "have_quota": false,
+            "left_quota": "0 B",
+            "cache_art": "0",
+            "cache_size": "0 B",
+            "kbpersec": "0.00",
+            "speed": "0",
+            "mbleft": "106.06",
+            "mb": "116.23",
+            "sizeleft": "106.1 MB",
+            "size": "116.2 MB",
+            "noofslots_total": 1,
+            "noofslots": 2,
+            "start": 0,
+            "limit": 100,
+            "finish": 100,
+            "status": "Idle",
+            "timeleft": "0:00:00",
+            "slots": [
+              {
+                "index": 0,
+                "nzo_id": "2af1cf67-df2f-4cd0-aff6-1a8025a7b675",
+                "unpackopts": "3",
+                "priority": "Normal",
+                "script": "None",
+                "filename": "Small.Film.2025.1080p",
+                "labels": [],
+                "password": "",
+                "cat": "tv",
+                "mbleft": "106.06",
+                "mb": "116.23",
+                "size": "116.2 MB",
+                "sizeleft": "106.1 MB",
+                "percentage": "8",
+                "mbmissing": "0.00",
+                "direct_unpack": null,
+                "status": "Downloading",
+                "timeleft": "0:00:00",
+                "avg_age": "1d",
+                "time_added": 1798788257
+              },
+              {
+                "index": 1,
+                "nzo_id": "2b397e74-9ad6-4338-a559-2e90760a0fac",
+                "unpackopts": "3",
+                "priority": "Normal",
+                "script": "None",
+                "filename": "Third.Film.2023.1080p",
+                "labels": [],
+                "password": "",
+                "cat": "tv",
+                "mbleft": "58.11",
+                "mb": "58.11",
+                "size": "58.1 MB",
+                "sizeleft": "58.1 MB",
+                "percentage": "0",
+                "mbmissing": "0.00",
+                "direct_unpack": null,
+                "status": "Paused",
+                "timeleft": "0:00:00",
+                "avg_age": "1d",
+                "time_added": 1798788257
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "GET /api?limit=20&mode=history": {
+      "history": {
+        "total_size": "127.0 M",
+        "month_size": "127.0 M",
+        "week_size": "127.0 M",
+        "day_size": "127.0 M",
+        "slots": [
+          {
+            "completed": 1798788198,
+            "name": "Open.Film.2026.720p",
+            "nzb_name": "Open.Film.2026.720p.nzb",
+            "category": "movies",
+            "pp": "D",
+            "script": "None",
+            "report": "",
+            "url": "http://192.0.2.1:39120/Open.Film.2026.720p.nzb",
+            "status": "Completed",
+            "nzo_id": "59efd371-6d16-42a2-a807-b28f8432de18",
+            "storage": "/config/Downloads/complete/Open.Film.2026.720p/Open.Film.2026.720p.mkv",
+            "path": "/config/Downloads/incomplete/Open.Film.2026.720p",
+            "script_line": "",
+            "download_time": 38,
+            "postproc_time": 0,
+            "stage_log": [
+              {
+                "name": "Source",
+                "actions": [
+                  "http://192.0.2.1:39120/Open.Film.2026.720p.nzb"
+                ]
+              },
+              {
+                "name": "Download",
+                "actions": [
+                  "Downloaded in 38 seconds at an average of 3.0 MB/s<br/>Age: 1d"
+                ]
+              },
+              {
+                "name": "Servers",
+                "actions": [
+                  "host-1=116.3 MB"
+                ]
+              },
+              {
+                "name": "Repair",
+                "actions": [
+                  "Trying RAR renamer",
+                  "[Open.Film.2026.720p] No par2 sets"
+                ]
+              }
+            ],
+            "downloaded": 121875360,
+            "fail_message": "",
+            "url_info": "",
+            "bytes": 121875360,
+            "md5sum": "2856bf60adcc17d51d12003d03d99de1",
+            "password": null,
+            "duplicate_key": "open film",
+            "archive": false,
+            "time_added": 1798788160,
+            "size": "116.2 MB",
+            "action_line": "",
+            "loaded": false,
+            "retry": false
+          },
+          {
+            "completed": 1798788198,
+            "name": "Lost.Film.2024.1080p",
+            "nzb_name": "Lost.Film.2024.1080p.nzb",
+            "category": "movies",
+            "pp": "D",
+            "script": "None",
+            "report": "",
+            "url": "http://192.0.2.1:39120/Lost.Film.2024.1080p.nzb",
+            "status": "Failed",
+            "nzo_id": "5252a356-c54e-462e-88ac-087208d262ab",
+            "storage": "/config/Downloads/incomplete/Lost.Film.2024.1080p",
+            "path": "/config/Downloads/incomplete/Lost.Film.2024.1080p",
+            "script_line": "",
+            "download_time": 0,
+            "postproc_time": 0,
+            "stage_log": [
+              {
+                "name": "Source",
+                "actions": [
+                  "http://192.0.2.1:39120/Lost.Film.2024.1080p.nzb"
+                ]
+              },
+              {
+                "name": "Download",
+                "actions": [
+                  "4 articles were missing",
+                  "Download failed - Not on your server(s) - https://sabnzbd.org/not-complete"
+                ]
+              }
+            ],
+            "downloaded": 0,
+            "fail_message": "Download failed - Not on your server(s) - https://sabnzbd.org/not-complete",
+            "url_info": "",
+            "bytes": 0,
+            "md5sum": "742a1e1b2912133665bcea7ca149bd03",
+            "password": null,
+            "duplicate_key": "lost film",
+            "archive": false,
+            "time_added": 1798788160,
+            "size": "0 B",
+            "action_line": "",
+            "loaded": false,
+            "retry": true
+          }
+        ],
+        "ppslots": 0,
+        "noofslots": 2,
+        "last_history_update": 10,
+        "version": "5.2.1"
+      }
+    },
+    "GET /api?mode=fullstatus&skip_dashboard=1": {
+      "status": {
+        "uptime": "2m",
+        "color_scheme": "Auto",
+        "confighelpuri": "https://sabnzbd.org/wiki/configuration/5.2/",
+        "pid": 157,
+        "active_lang": "en",
+        "rtl": false,
+        "my_lcldata": "/config",
+        "my_home": "/config",
+        "webdir": "/app/sabnzbd/interfaces/Glitter/templates",
+        "url_base": "",
+        "windows": false,
+        "macos": false,
+        "power_options": false,
+        "pp_pause_event": false,
+        "new_release": null,
+        "new_rel_url": null,
+        "cache_buster": "5.2.1-e05ee5fccfbd402fff92c941facc3a9fc0bd3a4d",
+        "version": "5.2.1",
+        "paused": false,
+        "pause_int": "0",
+        "paused_all": false,
+        "diskspace1": "294.94",
+        "diskspace2": "294.94",
+        "diskspace1_norm": "294.9 G",
+        "diskspace2_norm": "294.9 G",
+        "diskspacetotal1": "951.28",
+        "diskspacetotal2": "951.28",
+        "speedlimit": "100",
+        "speedlimit_abs": "1000448",
+        "have_warnings": "2",
+        "finishaction": null,
+        "quota": "0 B",
+        "have_quota": false,
+        "left_quota": "0 B",
+        "cache_art": "0",
+        "cache_size": "0 B",
+        "logfile": "/config/logs/sabnzbd.log",
+        "weblogfile": null,
+        "loglevel": "1",
+        "folders": [],
+        "configfn": "/config/sabnzbd.ini",
+        "warnings": [
+          {
+            "type": "WARNING",
+            "text": "API key incorrect, Use the API key from Config->General in your 3rd party program: [::ffff:192.0.2.1]:48150 [curl/8.21.0]",
+            "time": 1798788166,
+            "origin": "interface.py320"
+          },
+          {
+            "type": "WARNING",
+            "text": "API key incorrect, Use the API key from Config->General in your 3rd party program: [::ffff:192.0.2.1]:60408 [Labstead]",
+            "time": 1798788243,
+            "origin": "interface.py320"
+          }
+        ],
+        "delayed_assembler": 0,
+        "loadavg": "18.53 | 44.96 | 57.69 | V=132M R=87M",
+        "pystone": 0,
+        "downloaddir": "/config/Downloads/incomplete",
+        "downloaddirspeed": 0,
+        "completedir": "/config/Downloads/complete",
+        "completedirspeed": 0,
+        "internetbandwidth": 0,
+        "servers": [
+          {
+            "servername": "host-1",
+            "serveractive": true,
+            "serveractiveconn": 0,
+            "servertotalconn": 4,
+            "serverconnections": [],
+            "serverssl": 0,
+            "serversslinfo": "",
+            "serveripaddress": null,
+            "servercanonname": null,
+            "serverwarning": "",
+            "servererror": "",
+            "serverpriority": 0,
+            "serveroptional": 0,
+            "serverbps": "0"
+          }
+        ]
+      }
+    }
+  }
+}

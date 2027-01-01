@@ -1,0 +1,28 @@
+name: Frigate
+what: Records cameras and recognizes people, cars and animals
+group: Home
+link: https://frigate.video
+docs: [https://docs.frigate.video/frigate/installation#docker]
+memory: 2 GB
+processors: [amd64, arm64]
+services:
+  app:
+    image: ghcr.io/blakeblackshear/frigate:0.18.4
+    web: 8971
+    open:
+      streams: { port: 8554, label: Port for RTSP }
+      calls: { port: 8555, protocol: both, label: Port for live view, fixed: true }
+    data: { config: /config }
+    folders: { recordings: /media/frigate }
+    devices: { gpu: /dev/dri }
+    variables: { FRIGATE_RTSP_PASSWORD: "{secret.cameras}" }
+    sharedMemory: 512 MB
+https: true
+secrets: { cameras: { length: 20 } }
+folders:
+  recordings: { label: Folder for recordings, like: videos }
+devices:
+  gpu: { label: Video card, path: /dev/dri, optional: true, what: Reads camera video with the Intel or AMD graphics of the machine }
+notes:
+  - The name is admin. The first password is in the log of the app
+  - Cameras are added in the configuration on its own page

@@ -1,0 +1,1138 @@
+{
+  "about": "Plex, recorded 2027-01-01",
+  "calls": {
+    "GET /identity": {
+      "MediaContainer": {
+        "size": 0,
+        "apiVersion": "1.2.5",
+        "claimed": false,
+        "machineIdentifier": "928a99c79d52246316363072ea41e63debcbbdc2",
+        "version": "1.43.6.11212-fa660d0cd"
+      }
+    },
+    "GET /": {
+      "MediaContainer": {
+        "size": 25,
+        "allowCameraUpload": false,
+        "allowChannelAccess": true,
+        "allowMediaDeletion": true,
+        "allowSharing": true,
+        "allowSync": false,
+        "allowTuners": false,
+        "apiVersion": "1.2.5",
+        "backgroundProcessing": true,
+        "companionProxy": true,
+        "countryCode": "",
+        "diagnostics": "logs,databases,streaminglogs",
+        "eventStream": true,
+        "friendlyName": "Alex",
+        "hubSearch": true,
+        "itemClusters": true,
+        "livetv": 7,
+        "machineIdentifier": "928a99c79d52246316363072ea41e63debcbbdc2",
+        "mediaProviders": true,
+        "multiuser": true,
+        "musicAnalysis": 2,
+        "myPlex": true,
+        "myPlexMappingState": "unknown",
+        "myPlexSigninState": "none",
+        "myPlexSubscription": false,
+        "platform": "Linux",
+        "platformVersion": "7.3.11-300.fc45.x86_64",
+        "pluginHost": true,
+        "pushNotifications": false,
+        "readOnlyLibraries": false,
+        "streamingBrainVersion": 2,
+        "sync": true,
+        "transcoderActiveVideoSessions": 0,
+        "transcoderAudio": true,
+        "transcoderLyrics": true,
+        "transcoderPhoto": true,
+        "transcoderSubtitles": true,
+        "transcoderVideo": true,
+        "transcoderVideoBitrates": "64,96,208,320,720,1500,2000,3000,4000,8000,10000,12000,20000",
+        "transcoderVideoQualities": "0,1,2,3,4,5,6,7,8,9,10,11,12",
+        "transcoderVideoResolutions": "128,128,160,240,320,480,768,720,720,1080,1080,1080,1080",
+        "updatedAt": 1798788209,
+        "updater": true,
+        "version": "1.43.6.11212-fa660d0cd",
+        "voiceSearch": true
+      }
+    },
+    "GET /status/sessions": {
+      "MediaContainer": {
+        "size": 2,
+        "Metadata": [
+          {
+            "addedAt": 1798787836,
+            "duration": 600006,
+            "guid": "local://2",
+            "key": "/library/metadata/2",
+            "lastViewedAt": 1798788523,
+            "librarySectionID": "1",
+            "librarySectionKey": "/library/sections/1",
+            "librarySectionTitle": "Movies",
+            "ratingKey": "2",
+            "sessionKey": "11",
+            "title": "Sintel",
+            "type": "movie",
+            "viewOffset": 64071,
+            "year": 2010,
+            "Media": [
+              {
+                "aspectRatio": "1.78",
+                "audioChannels": 6,
+                "audioCodec": "ac3",
+                "bitrate": 933,
+                "container": "mkv",
+                "duration": 600006,
+                "height": 2160,
+                "id": "2",
+                "videoCodec": "hevc",
+                "videoResolution": "4k",
+                "width": 3840,
+                "Part": [
+                  {
+                    "container": "mkv",
+                    "duration": 600006,
+                    "file": "/media/movies/Sintel (2010)/Sintel (2010).mkv",
+                    "id": "2",
+                    "key": "/library/parts/2/1798787836/file.mkv",
+                    "size": 69977540,
+                    "Stream": [
+                      {
+                        "bitrate": 485,
+                        "codec": "hevc",
+                        "colorRange": "tv",
+                        "displayTitle": "4K (HEVC)",
+                        "extendedDisplayTitle": "4K (HEVC)",
+                        "frameRate": 10.0,
+                        "height": 2160,
+                        "id": "3",
+                        "index": 0,
+                        "language": "English",
+                        "languageCode": "eng",
+                        "languageTag": "en",
+                        "refFrames": 1,
+                        "scanType": "progressive",
+                        "streamType": 1,
+                        "width": 3840
+                      },
+                      {
+                        "audioChannelLayout": "5.1(side)",
+                        "bitrate": 448,
+                        "channels": 6,
+                        "codec": "ac3",
+                        "displayTitle": "English (AC3 5.1)",
+                        "extendedDisplayTitle": "English (AC3 5.1)",
+                        "id": "4",
+                        "index": 1,
+                        "language": "English",
+                        "languageCode": "eng",
+                        "languageTag": "en",
+                        "samplingRate": 44100,
+                        "selected": true,
+                        "streamType": 2
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "User": {},
+            "Player": {
+              "device": "SHIELD",
+              "machineIdentifier": "test-direct",
+              "platform": "Android",
+              "product": "Plex for Android (TV)",
+              "profile": "Android",
+              "state": "playing",
+              "title": "Living room TV",
+              "version": "1.0",
+              "local": true,
+              "relayed": false,
+              "secure": false,
+              "userID": 1
+            }
+          },
+          {
+            "addedAt": 1798787542,
+            "duration": 600000,
+            "guid": "local://3",
+            "key": "/library/metadata/3",
+            "librarySectionID": "1",
+            "librarySectionKey": "/library/sections/1",
+            "librarySectionTitle": "Movies",
+            "ratingKey": "3",
+            "sessionKey": "12",
+            "title": "Spring",
+            "type": "movie",
+            "viewOffset": 60000,
+            "year": 2019,
+            "Media": [
+              {
+                "aspectRatio": "1.78",
+                "audioChannels": 1,
+                "audioCodec": "aac",
+                "bitrate": 1014,
+                "container": "mp4",
+                "duration": 600000,
+                "has64bitOffsets": false,
+                "height": 720,
+                "id": "3",
+                "optimizedForStreaming": false,
+                "videoCodec": "h264",
+                "videoProfile": "constrained baseline",
+                "videoResolution": "720",
+                "width": 1280,
+                "Part": [
+                  {
+                    "container": "mp4",
+                    "duration": 600000,
+                    "file": "/media/movies/Spring (2019)/Spring (2019).mp4",
+                    "has64bitOffsets": false,
+                    "id": "3",
+                    "key": "/library/parts/3/1798787542/file.mp4",
+                    "optimizedForStreaming": false,
+                    "size": 76019201,
+                    "videoProfile": "constrained baseline",
+                    "Stream": [
+                      {
+                        "bitrate": 941,
+                        "codec": "h264",
+                        "codedHeight": 720,
+                        "codedWidth": 1280,
+                        "default": true,
+                        "displayTitle": "720p (H.264 Constrained Baseline)",
+                        "extendedDisplayTitle": "720p (H.264 Constrained Baseline)",
+                        "frameRate": 10.0,
+                        "hasScalingMatrix": false,
+                        "height": 720,
+                        "id": "5",
+                        "index": 0,
+                        "level": 31,
+                        "profile": "constrained baseline",
+                        "refFrames": 1,
+                        "scanType": "progressive",
+                        "streamIdentifier": "1",
+                        "streamType": 1,
+                        "width": 1280
+                      },
+                      {
+                        "bitrate": 69,
+                        "channels": 1,
+                        "codec": "aac",
+                        "default": true,
+                        "displayTitle": "Unknown (AAC Mono)",
+                        "extendedDisplayTitle": "Unknown (AAC Mono)",
+                        "id": "6",
+                        "index": 1,
+                        "samplingRate": 44100,
+                        "selected": true,
+                        "streamIdentifier": "2",
+                        "streamType": 2
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "User": {},
+            "Player": {
+              "device": "iPhone",
+              "machineIdentifier": "test-pause",
+              "platform": "iOS",
+              "product": "Plex for iOS",
+              "profile": "iOS",
+              "state": "paused",
+              "title": "Phone",
+              "version": "1.0",
+              "local": true,
+              "relayed": false,
+              "secure": false,
+              "userID": 1
+            }
+          }
+        ]
+      }
+    },
+    "GET /library/sections": {
+      "MediaContainer": {
+        "size": 3,
+        "allowSync": false,
+        "title1": "Plex Library",
+        "Directory": [
+          {
+            "allowSync": false,
+            "filters": true,
+            "refreshing": false,
+            "key": "1",
+            "type": "movie",
+            "title": "Movies",
+            "agent": "tv.plex.agents.movie",
+            "scanner": "Plex Movie",
+            "language": "en-US",
+            "metadataAgentProviderGroupId": 1,
+            "uuid": "dd9e196d-5165-4d85-b495-8302d479c709",
+            "updatedAt": 1798788209,
+            "createdAt": 1798788209,
+            "scannedAt": 1798788299,
+            "content": true,
+            "directory": true,
+            "contentChangedAt": 10,
+            "hidden": 0,
+            "Location": [
+              {
+                "id": 1,
+                "path": "/media/movies"
+              }
+            ]
+          },
+          {
+            "allowSync": false,
+            "filters": true,
+            "refreshing": false,
+            "key": "2",
+            "type": "show",
+            "title": "Series",
+            "agent": "tv.plex.agents.series",
+            "scanner": "Plex TV Series",
+            "language": "en-US",
+            "metadataAgentProviderGroupId": 2,
+            "uuid": "c5522b7f-9b04-4706-9740-2878ae610240",
+            "updatedAt": 1798788209,
+            "createdAt": 1798788209,
+            "scannedAt": 1798788330,
+            "content": true,
+            "directory": true,
+            "contentChangedAt": 51,
+            "hidden": 0,
+            "Location": [
+              {
+                "id": 2,
+                "path": "/media/series"
+              }
+            ]
+          },
+          {
+            "allowSync": false,
+            "filters": true,
+            "refreshing": false,
+            "key": "3",
+            "type": "artist",
+            "title": "Music",
+            "agent": "tv.plex.agents.music",
+            "scanner": "Plex Music",
+            "language": "en-US",
+            "metadataAgentProviderGroupId": 3,
+            "uuid": "7049af01-44e5-40b1-b855-db98c6951a6e",
+            "updatedAt": 1798788209,
+            "createdAt": 1798788209,
+            "scannedAt": 1798788383,
+            "content": true,
+            "directory": true,
+            "contentChangedAt": 79,
+            "hidden": 0,
+            "Location": [
+              {
+                "id": 3,
+                "path": "/media/music"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "GET /:/prefs": {
+      "MediaContainer": {
+        "size": 152,
+        "Setting": [
+          {
+            "id": "ScheduledLibraryUpdatesEnabled",
+            "label": "Scan my library periodically",
+            "type": "bool",
+            "default": false,
+            "value": false,
+            "hidden": false,
+            "advanced": false,
+            "group": "library"
+          },
+          {
+            "id": "ScheduledLibraryUpdateInterval",
+            "label": "Library scan interval",
+            "type": "int",
+            "default": 3600,
+            "value": 3600,
+            "hidden": false,
+            "advanced": false,
+            "group": "library",
+            "enumValues": "900:every 15 minutes|1800:every 30 minutes|3600:hourly|7200:every 2 hours|21600:every 6 hours|43200:every 12 hours|86400:daily"
+          }
+        ]
+      }
+    },
+    "GET /library/recentlyAdded?X-Plex-Container-Size=40&X-Plex-Container-Start=0": {
+      "MediaContainer": {
+        "size": 6,
+        "totalSize": 6,
+        "offset": 0,
+        "allowSync": false,
+        "identifier": "com.plexapp.plugins.library",
+        "mixedParents": true,
+        "Metadata": [
+          {
+            "allowSync": true,
+            "librarySectionID": 3,
+            "librarySectionTitle": "Music",
+            "librarySectionUUID": "2363fd32-66e5-14b5-f746-cd90b7244d8d",
+            "ratingKey": "13",
+            "key": "/library/metadata/13/children",
+            "parentRatingKey": "12",
+            "guid": "local://13",
+            "parentGuid": "local://12",
+            "type": "album",
+            "title": "Slow Weather",
+            "parentKey": "/library/metadata/12",
+            "parentTitle": "Vervain",
+            "index": 1,
+            "leafCount": 3,
+            "viewedLeafCount": 0,
+            "addedAt": 1798788383
+          },
+          {
+            "allowSync": true,
+            "librarySectionID": 3,
+            "librarySectionTitle": "Music",
+            "librarySectionUUID": "2363fd32-66e5-14b5-f746-cd90b7244d8d",
+            "ratingKey": "10",
+            "key": "/library/metadata/10/children",
+            "parentRatingKey": "9",
+            "guid": "local://10",
+            "parentGuid": "local://9",
+            "type": "album",
+            "title": "Moss",
+            "parentKey": "/library/metadata/9",
+            "parentTitle": "Aune",
+            "index": 1,
+            "leafCount": 1,
+            "viewedLeafCount": 0,
+            "addedAt": 1798788359
+          },
+          {
+            "allowSync": true,
+            "librarySectionID": 1,
+            "librarySectionTitle": "Movies",
+            "librarySectionUUID": "ff6c732e-9101-0e45-b436-0623b438b784",
+            "ratingKey": "2",
+            "key": "/library/metadata/2",
+            "guid": "local://2",
+            "type": "movie",
+            "title": "Sintel",
+            "viewOffset": 60001,
+            "lastViewedAt": 1798788443,
+            "year": 2010,
+            "duration": 600006,
+            "addedAt": 1798787836,
+            "Media": [
+              {
+                "id": 2,
+                "duration": 600006,
+                "bitrate": 933,
+                "width": 3840,
+                "height": 2160,
+                "aspectRatio": 1.78,
+                "audioChannels": 6,
+                "audioCodec": "ac3",
+                "videoCodec": "hevc",
+                "videoResolution": "4k",
+                "container": "mkv",
+                "Part": [
+                  {
+                    "id": 2,
+                    "key": "/library/parts/2/1798787836/file.mkv",
+                    "duration": 600006,
+                    "file": "/media/movies/Sintel (2010)/Sintel (2010).mkv",
+                    "size": 69977540,
+                    "container": "mkv"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "allowSync": true,
+            "librarySectionID": 1,
+            "librarySectionTitle": "Movies",
+            "librarySectionUUID": "ff6c732e-9101-0e45-b436-0623b438b784",
+            "ratingKey": "3",
+            "key": "/library/metadata/3",
+            "guid": "local://3",
+            "type": "movie",
+            "title": "Spring",
+            "year": 2019,
+            "duration": 600000,
+            "addedAt": 1798787542,
+            "Media": [
+              {
+                "id": 3,
+                "duration": 600000,
+                "bitrate": 1014,
+                "width": 1280,
+                "height": 720,
+                "aspectRatio": 1.78,
+                "audioChannels": 1,
+                "audioCodec": "aac",
+                "videoCodec": "h264",
+                "videoResolution": "720",
+                "container": "mp4",
+                "optimizedForStreaming": 0,
+                "has64bitOffsets": false,
+                "videoProfile": "constrained baseline",
+                "Part": [
+                  {
+                    "id": 3,
+                    "key": "/library/parts/3/1798787542/file.mp4",
+                    "duration": 600000,
+                    "file": "/media/movies/Spring (2019)/Spring (2019).mp4",
+                    "size": 76019201,
+                    "container": "mp4",
+                    "has64bitOffsets": false,
+                    "optimizedForStreaming": false,
+                    "videoProfile": "constrained baseline"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "allowSync": true,
+            "librarySectionID": 1,
+            "librarySectionTitle": "Movies",
+            "librarySectionUUID": "ff6c732e-9101-0e45-b436-0623b438b784",
+            "ratingKey": "1",
+            "key": "/library/metadata/1",
+            "guid": "local://1",
+            "type": "movie",
+            "title": "Charge",
+            "year": 2022,
+            "duration": 400000,
+            "addedAt": 1798787539,
+            "Media": [
+              {
+                "id": 1,
+                "duration": 400000,
+                "bitrate": 1997,
+                "width": 1920,
+                "height": 1080,
+                "aspectRatio": 1.78,
+                "audioChannels": 1,
+                "audioCodec": "aac",
+                "videoCodec": "h264",
+                "videoResolution": "1080",
+                "container": "mp4",
+                "optimizedForStreaming": 0,
+                "has64bitOffsets": false,
+                "videoProfile": "constrained baseline",
+                "Part": [
+                  {
+                    "id": 1,
+                    "key": "/library/parts/1/1798787539/file.mp4",
+                    "duration": 400000,
+                    "file": "/media/movies/Charge (2022)/Charge (2022).mp4",
+                    "size": 99851064,
+                    "container": "mp4",
+                    "has64bitOffsets": false,
+                    "optimizedForStreaming": false,
+                    "videoProfile": "constrained baseline"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "allowSync": true,
+            "librarySectionID": 2,
+            "librarySectionTitle": "Series",
+            "librarySectionUUID": "d6557a1b-1f97-5868-0313-5630ad475877",
+            "ratingKey": "5",
+            "key": "/library/metadata/5/children",
+            "parentRatingKey": "4",
+            "guid": "local://5",
+            "parentGuid": "local://4",
+            "type": "season",
+            "title": "Season 1",
+            "parentKey": "/library/metadata/4",
+            "parentTitle": "Pioneer One",
+            "index": 1,
+            "parentIndex": 1,
+            "parentYear": 2010,
+            "leafCount": 3,
+            "viewedLeafCount": 0,
+            "addedAt": 1798787500
+          }
+        ]
+      }
+    },
+    "GET /updater/status": {
+      "MediaContainer": {
+        "size": 0,
+        "canInstall": false,
+        "checkedAt": -1,
+        "status": 0
+      }
+    },
+    "GET /library/sections/1/all?type=1&X-Plex-Container-Size=0&X-Plex-Container-Start=0": {
+      "MediaContainer": {
+        "size": 0,
+        "totalSize": 3,
+        "offset": 0,
+        "allowSync": true,
+        "identifier": "com.plexapp.plugins.library",
+        "librarySectionID": 1,
+        "librarySectionTitle": "Movies",
+        "librarySectionUUID": "ff6c732e-9101-0e45-b436-0623b438b784",
+        "title1": "Movies",
+        "title2": "All Movies",
+        "viewGroup": "movie",
+        "viewMode": 65592
+      }
+    },
+    "GET /status/sessions/history/all": {
+      "MediaContainer": {
+        "size": 0,
+        "totalSize": 0,
+        "offset": 0
+      }
+    },
+    "GET /library/sections/2/all?type=2&X-Plex-Container-Size=0&X-Plex-Container-Start=0": {
+      "MediaContainer": {
+        "size": 0,
+        "totalSize": 1,
+        "offset": 0,
+        "allowSync": true,
+        "identifier": "com.plexapp.plugins.library",
+        "librarySectionID": 2,
+        "librarySectionTitle": "Series",
+        "librarySectionUUID": "d6557a1b-1f97-5868-0313-5630ad475877",
+        "nocache": true,
+        "title1": "Series",
+        "title2": "All Shows",
+        "viewGroup": "show",
+        "viewMode": 65592
+      }
+    },
+    "GET /library/sections/1/all?sort=addedAt:asc&type=1&X-Plex-Container-Size=200&X-Plex-Container-Start=0": {
+      "MediaContainer": {
+        "size": 3,
+        "totalSize": 3,
+        "offset": 0,
+        "allowSync": true,
+        "identifier": "com.plexapp.plugins.library",
+        "librarySectionID": 1,
+        "librarySectionTitle": "Movies",
+        "librarySectionUUID": "ff6c732e-9101-0e45-b436-0623b438b784",
+        "title1": "Movies",
+        "title2": "All Movies",
+        "viewGroup": "movie",
+        "viewMode": 65592,
+        "Metadata": [
+          {
+            "ratingKey": "1",
+            "key": "/library/metadata/1",
+            "guid": "local://1",
+            "type": "movie",
+            "title": "Charge",
+            "year": 2022,
+            "duration": 400000,
+            "addedAt": 1798787539,
+            "Media": [
+              {
+                "id": 1,
+                "duration": 400000,
+                "bitrate": 1997,
+                "width": 1920,
+                "height": 1080,
+                "aspectRatio": 1.78,
+                "audioChannels": 1,
+                "audioCodec": "aac",
+                "videoCodec": "h264",
+                "videoResolution": "1080",
+                "container": "mp4",
+                "optimizedForStreaming": 0,
+                "has64bitOffsets": false,
+                "videoProfile": "constrained baseline",
+                "Part": [
+                  {
+                    "id": 1,
+                    "key": "/library/parts/1/1798787539/file.mp4",
+                    "duration": 400000,
+                    "file": "/media/movies/Charge (2022)/Charge (2022).mp4",
+                    "size": 99851064,
+                    "container": "mp4",
+                    "has64bitOffsets": false,
+                    "optimizedForStreaming": false,
+                    "videoProfile": "constrained baseline"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "ratingKey": "3",
+            "key": "/library/metadata/3",
+            "guid": "local://3",
+            "type": "movie",
+            "title": "Spring",
+            "year": 2019,
+            "duration": 600000,
+            "addedAt": 1798787542,
+            "Media": [
+              {
+                "id": 3,
+                "duration": 600000,
+                "bitrate": 1014,
+                "width": 1280,
+                "height": 720,
+                "aspectRatio": 1.78,
+                "audioChannels": 1,
+                "audioCodec": "aac",
+                "videoCodec": "h264",
+                "videoResolution": "720",
+                "container": "mp4",
+                "optimizedForStreaming": 0,
+                "has64bitOffsets": false,
+                "videoProfile": "constrained baseline",
+                "Part": [
+                  {
+                    "id": 3,
+                    "key": "/library/parts/3/1798787542/file.mp4",
+                    "duration": 600000,
+                    "file": "/media/movies/Spring (2019)/Spring (2019).mp4",
+                    "size": 76019201,
+                    "container": "mp4",
+                    "has64bitOffsets": false,
+                    "optimizedForStreaming": false,
+                    "videoProfile": "constrained baseline"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "ratingKey": "2",
+            "key": "/library/metadata/2",
+            "guid": "local://2",
+            "type": "movie",
+            "title": "Sintel",
+            "viewOffset": 60001,
+            "lastViewedAt": 1798788443,
+            "year": 2010,
+            "duration": 600006,
+            "addedAt": 1798787836,
+            "Media": [
+              {
+                "id": 2,
+                "duration": 600006,
+                "bitrate": 933,
+                "width": 3840,
+                "height": 2160,
+                "aspectRatio": 1.78,
+                "audioChannels": 6,
+                "audioCodec": "ac3",
+                "videoCodec": "hevc",
+                "videoResolution": "4k",
+                "container": "mkv",
+                "Part": [
+                  {
+                    "id": 2,
+                    "key": "/library/parts/2/1798787836/file.mkv",
+                    "duration": 600006,
+                    "file": "/media/movies/Sintel (2010)/Sintel (2010).mkv",
+                    "size": 69977540,
+                    "container": "mkv"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "GET /library/sections/2/all?type=4&X-Plex-Container-Size=0&X-Plex-Container-Start=0": {
+      "MediaContainer": {
+        "size": 0,
+        "totalSize": 3,
+        "offset": 0,
+        "allowSync": true,
+        "identifier": "com.plexapp.plugins.library",
+        "librarySectionID": 2,
+        "librarySectionTitle": "Series",
+        "librarySectionUUID": "d6557a1b-1f97-5868-0313-5630ad475877",
+        "nocache": true,
+        "title1": "Series",
+        "title2": "All Shows",
+        "viewGroup": "show",
+        "viewMode": 65592
+      }
+    },
+    "GET /library/sections/2/all?sort=addedAt:asc&type=4&X-Plex-Container-Size=200&X-Plex-Container-Start=0": {
+      "MediaContainer": {
+        "size": 3,
+        "totalSize": 3,
+        "offset": 0,
+        "allowSync": true,
+        "identifier": "com.plexapp.plugins.library",
+        "librarySectionID": 2,
+        "librarySectionTitle": "Series",
+        "librarySectionUUID": "d6557a1b-1f97-5868-0313-5630ad475877",
+        "nocache": true,
+        "title1": "Series",
+        "title2": "All Shows",
+        "viewGroup": "show",
+        "viewMode": 65592,
+        "Metadata": [
+          {
+            "ratingKey": "6",
+            "key": "/library/metadata/6",
+            "parentRatingKey": "5",
+            "grandparentRatingKey": "4",
+            "guid": "local://6",
+            "parentGuid": "local://5",
+            "grandparentGuid": "local://4",
+            "type": "episode",
+            "title": "Episode 1",
+            "grandparentKey": "/library/metadata/4",
+            "parentKey": "/library/metadata/5",
+            "grandparentTitle": "Pioneer One",
+            "parentTitle": "Season 1",
+            "index": 1,
+            "parentIndex": 1,
+            "year": 2010,
+            "duration": 300000,
+            "addedAt": 1798787500,
+            "Media": [
+              {
+                "id": 4,
+                "duration": 300000,
+                "bitrate": 263,
+                "width": 640,
+                "height": 360,
+                "aspectRatio": 1.78,
+                "audioChannels": 1,
+                "audioCodec": "aac",
+                "videoCodec": "h264",
+                "videoResolution": "sd",
+                "container": "mp4",
+                "optimizedForStreaming": 0,
+                "has64bitOffsets": false,
+                "videoProfile": "constrained baseline",
+                "Part": [
+                  {
+                    "id": 4,
+                    "key": "/library/parts/4/1798787500/file.mp4",
+                    "duration": 300000,
+                    "file": "/media/series/Pioneer One (2010)/Season 01/Pioneer One (2010) - S01E01.mp4",
+                    "size": 9852456,
+                    "container": "mp4",
+                    "has64bitOffsets": false,
+                    "optimizedForStreaming": false,
+                    "videoProfile": "constrained baseline"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "ratingKey": "7",
+            "key": "/library/metadata/7",
+            "parentRatingKey": "5",
+            "grandparentRatingKey": "4",
+            "guid": "local://7",
+            "parentGuid": "local://5",
+            "grandparentGuid": "local://4",
+            "type": "episode",
+            "title": "Episode 2",
+            "grandparentKey": "/library/metadata/4",
+            "parentKey": "/library/metadata/5",
+            "grandparentTitle": "Pioneer One",
+            "parentTitle": "Season 1",
+            "index": 2,
+            "parentIndex": 1,
+            "year": 2010,
+            "duration": 300000,
+            "addedAt": 1798787513,
+            "Media": [
+              {
+                "id": 5,
+                "duration": 300000,
+                "bitrate": 263,
+                "width": 640,
+                "height": 360,
+                "aspectRatio": 1.78,
+                "audioChannels": 1,
+                "audioCodec": "aac",
+                "videoCodec": "h264",
+                "videoResolution": "sd",
+                "container": "mp4",
+                "optimizedForStreaming": 0,
+                "has64bitOffsets": false,
+                "videoProfile": "constrained baseline",
+                "Part": [
+                  {
+                    "id": 5,
+                    "key": "/library/parts/5/1798787513/file.mp4",
+                    "duration": 300000,
+                    "file": "/media/series/Pioneer One (2010)/Season 01/Pioneer One (2010) - S01E02.mp4",
+                    "size": 9852456,
+                    "container": "mp4",
+                    "has64bitOffsets": false,
+                    "optimizedForStreaming": false,
+                    "videoProfile": "constrained baseline"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "ratingKey": "8",
+            "key": "/library/metadata/8",
+            "parentRatingKey": "5",
+            "grandparentRatingKey": "4",
+            "guid": "local://8",
+            "parentGuid": "local://5",
+            "grandparentGuid": "local://4",
+            "type": "episode",
+            "title": "Episode 3",
+            "grandparentKey": "/library/metadata/4",
+            "parentKey": "/library/metadata/5",
+            "grandparentTitle": "Pioneer One",
+            "parentTitle": "Season 1",
+            "index": 3,
+            "parentIndex": 1,
+            "year": 2010,
+            "addedAt": 1798787527,
+            "Media": [
+              {
+                "id": 6,
+                "Part": [
+                  {
+                    "id": 6,
+                    "key": "/library/parts/6/1798787527/file.mp4",
+                    "file": "/media/series/Pioneer One (2010)/Season 01/Pioneer One (2010) - S01E03.mp4",
+                    "size": 9852456
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "GET /library/sections/3/all?type=9&X-Plex-Container-Size=0&X-Plex-Container-Start=0": {
+      "MediaContainer": {
+        "size": 0,
+        "totalSize": 2,
+        "offset": 0,
+        "allowSync": true,
+        "identifier": "com.plexapp.plugins.library",
+        "librarySectionID": 3,
+        "librarySectionTitle": "Music",
+        "librarySectionUUID": "2363fd32-66e5-14b5-f746-cd90b7244d8d",
+        "nocache": true,
+        "title1": "Music",
+        "title2": "All Artists",
+        "viewGroup": "artist",
+        "viewMode": 65592
+      }
+    },
+    "GET /library/sections/3/all?type=10&X-Plex-Container-Size=0&X-Plex-Container-Start=0": {
+      "MediaContainer": {
+        "size": 0,
+        "totalSize": 4,
+        "offset": 0,
+        "allowSync": true,
+        "identifier": "com.plexapp.plugins.library",
+        "librarySectionID": 3,
+        "librarySectionTitle": "Music",
+        "librarySectionUUID": "2363fd32-66e5-14b5-f746-cd90b7244d8d",
+        "nocache": true,
+        "title1": "Music",
+        "title2": "All Artists",
+        "viewGroup": "artist",
+        "viewMode": 65592
+      }
+    },
+    "GET /library/sections/3/all?sort=addedAt:asc&type=10&X-Plex-Container-Size=200&X-Plex-Container-Start=0": {
+      "MediaContainer": {
+        "size": 4,
+        "totalSize": 4,
+        "offset": 0,
+        "allowSync": true,
+        "identifier": "com.plexapp.plugins.library",
+        "librarySectionID": 3,
+        "librarySectionTitle": "Music",
+        "librarySectionUUID": "2363fd32-66e5-14b5-f746-cd90b7244d8d",
+        "nocache": true,
+        "title1": "Music",
+        "title2": "All Artists",
+        "viewGroup": "artist",
+        "viewMode": 65592,
+        "Metadata": [
+          {
+            "ratingKey": "14",
+            "key": "/library/metadata/14",
+            "parentRatingKey": "13",
+            "grandparentRatingKey": "12",
+            "guid": "local://14",
+            "parentGuid": "local://13",
+            "grandparentGuid": "local://12",
+            "type": "track",
+            "title": "Track 1",
+            "grandparentKey": "/library/metadata/12",
+            "parentKey": "/library/metadata/13",
+            "grandparentTitle": "Vervain",
+            "parentTitle": "Slow Weather",
+            "index": 1,
+            "parentIndex": 1,
+            "duration": 240000,
+            "addedAt": 1798787529,
+            "Media": [
+              {
+                "id": 8,
+                "duration": 240000,
+                "audioChannels": 1,
+                "audioCodec": "flac",
+                "container": "flac",
+                "Part": [
+                  {
+                    "id": 8,
+                    "key": "/library/parts/8/1798787529/file.flac",
+                    "duration": 240000,
+                    "file": "/media/music/Vervain/Slow Weather/01.flac",
+                    "size": 3654300,
+                    "container": "flac"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "ratingKey": "15",
+            "key": "/library/metadata/15",
+            "parentRatingKey": "13",
+            "grandparentRatingKey": "12",
+            "guid": "local://15",
+            "parentGuid": "local://13",
+            "grandparentGuid": "local://12",
+            "type": "track",
+            "title": "Track 2",
+            "grandparentKey": "/library/metadata/12",
+            "parentKey": "/library/metadata/13",
+            "grandparentTitle": "Vervain",
+            "parentTitle": "Slow Weather",
+            "index": 2,
+            "parentIndex": 1,
+            "duration": 240000,
+            "addedAt": 1798787532,
+            "Media": [
+              {
+                "id": 9,
+                "duration": 240000,
+                "audioChannels": 1,
+                "audioCodec": "flac",
+                "container": "flac",
+                "Part": [
+                  {
+                    "id": 9,
+                    "key": "/library/parts/9/1798787532/file.flac",
+                    "duration": 240000,
+                    "file": "/media/music/Vervain/Slow Weather/02.flac",
+                    "size": 3721798,
+                    "container": "flac"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "ratingKey": "16",
+            "key": "/library/metadata/16",
+            "parentRatingKey": "13",
+            "grandparentRatingKey": "12",
+            "guid": "local://16",
+            "parentGuid": "local://13",
+            "grandparentGuid": "local://12",
+            "type": "track",
+            "title": "Track 3",
+            "grandparentKey": "/library/metadata/12",
+            "parentKey": "/library/metadata/13",
+            "grandparentTitle": "Vervain",
+            "parentTitle": "Slow Weather",
+            "index": 3,
+            "parentIndex": 1,
+            "duration": 240000,
+            "addedAt": 1798787535,
+            "Media": [
+              {
+                "id": 10,
+                "duration": 240000,
+                "audioChannels": 1,
+                "audioCodec": "flac",
+                "container": "flac",
+                "Part": [
+                  {
+                    "id": 10,
+                    "key": "/library/parts/10/1798787535/file.flac",
+                    "duration": 240000,
+                    "file": "/media/music/Vervain/Slow Weather/03.flac",
+                    "size": 3753390,
+                    "container": "flac"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "ratingKey": "11",
+            "key": "/library/metadata/11",
+            "parentRatingKey": "10",
+            "grandparentRatingKey": "9",
+            "guid": "local://11",
+            "parentGuid": "local://10",
+            "grandparentGuid": "local://9",
+            "type": "track",
+            "title": "Moss",
+            "grandparentKey": "/library/metadata/9",
+            "parentKey": "/library/metadata/10",
+            "grandparentTitle": "Aune",
+            "parentTitle": "Moss",
+            "index": 1,
+            "parentIndex": 1,
+            "duration": 200046,
+            "addedAt": 1798787539,
+            "Media": [
+              {
+                "id": 7,
+                "duration": 200046,
+                "bitrate": 192,
+                "audioChannels": 1,
+                "audioCodec": "mp3",
+                "container": "mp3",
+                "Part": [
+                  {
+                    "id": 7,
+                    "key": "/library/parts/7/1798787539/file.mp3",
+                    "duration": 200046,
+                    "file": "/media/music/Aune/Moss/01.mp3",
+                    "size": 4801844,
+                    "container": "mp3"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

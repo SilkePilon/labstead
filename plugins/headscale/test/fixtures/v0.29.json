@@ -1,0 +1,129 @@
+{
+  "about": "Headscale, recorded 2027-01-01",
+  "calls": {
+    "GET /version": {
+      "version": "v0.29.9",
+      "commit": "22e4ee9a40b2d2a2ed2c189c10465fbf2b197323",
+      "buildTime": "2026-12-22T08:27:27Z",
+      "go": {
+        "version": "go1.27.5",
+        "os": "linux",
+        "arch": "amd64"
+      },
+      "dirty": false
+    },
+    "GET /api/v1/node": {
+      "nodes": [
+        {
+          "id": "1",
+          "machineKey": "mkey:e9b6ef8f1e6c477046de698b7cd67550e3c08b275003f1f1279c278b2d821774",
+          "nodeKey": "nodekey:73f31854d7803c1af90bdff7b5cb17f25945dccff5573da17abea92b7d12c230",
+          "discoKey": "discokey:2ea2d97e848c7c4e853bcfe178b89160dd25645030c1268879147f505c66f430",
+          "ipAddresses": [
+            "192.0.2.1",
+            "2001:db8::1"
+          ],
+          "name": "laptop",
+          "user": {
+            "id": "1",
+            "name": "alex",
+            "createdAt": "2027-01-01T07:20:36.429375266Z",
+            "displayName": "",
+            "email": "",
+            "providerId": "",
+            "provider": "",
+            "profilePicUrl": ""
+          },
+          "lastSeen": "2027-01-01T07:24:41.926187234Z",
+          "expiry": null,
+          "preAuthKey": {
+            "user": {
+              "id": "1",
+              "name": "alex",
+              "createdAt": "2027-01-01T07:20:36.429375266Z",
+              "displayName": "",
+              "email": "",
+              "providerId": "",
+              "provider": "",
+              "profilePicUrl": ""
+            },
+            "id": "1",
+            "key": "hskey-auth-2leFYOo7X8iU-***",
+            "reusable": true,
+            "ephemeral": false,
+            "used": false,
+            "expiration": "2027-01-02T07:21:10.285209262Z",
+            "createdAt": "2027-01-01T07:21:10.285781251Z",
+            "aclTags": []
+          },
+          "createdAt": "2027-01-01T07:21:12.051405750Z",
+          "registerMethod": "REGISTER_METHOD_AUTH_KEY",
+          "givenName": "laptop",
+          "online": true,
+          "approvedRoutes": [],
+          "availableRoutes": [],
+          "subnetRoutes": [],
+          "tags": []
+        },
+        {
+          "id": "2",
+          "machineKey": "mkey:2a1d5737b64aadb37cab756390f38328f618a215f58ac504c1e592d2cc4ad955",
+          "nodeKey": "nodekey:ca4116eb9edce2967a874dc5fe993b33eec4cc87b7dfa41abab24954799f4455",
+          "discoKey": "discokey:7e8313bb02c967bf7a1023f20039c0a7450c03b8701425aa7b1d50cab9d6a02d",
+          "ipAddresses": [
+            "192.0.2.2",
+            "2001:db8::2"
+          ],
+          "name": "nas",
+          "user": {
+            "id": "2147455555",
+            "name": "tagged-devices",
+            "createdAt": "0001-01-01T00:00:00Z",
+            "displayName": "Alex",
+            "email": "",
+            "providerId": "",
+            "provider": "",
+            "profilePicUrl": ""
+          },
+          "lastSeen": "2027-01-01T07:24:54.444433879Z",
+          "expiry": null,
+          "preAuthKey": {
+            "user": null,
+            "id": "4",
+            "key": "hskey-auth-dLYpVRWlaDXy-***",
+            "reusable": false,
+            "ephemeral": false,
+            "used": true,
+            "expiration": "2027-01-02T07:23:24.186949344Z",
+            "createdAt": "2027-01-01T07:23:24.188294662Z",
+            "aclTags": [
+              "tag:server"
+            ]
+          },
+          "createdAt": "2027-01-01T07:23:25.420445860Z",
+          "registerMethod": "REGISTER_METHOD_AUTH_KEY",
+          "givenName": "nas",
+          "online": true,
+          "approvedRoutes": [
+            "0.0.0.0/0",
+            "192.0.2.0/24",
+            "::/0"
+          ],
+          "availableRoutes": [
+            "0.0.0.0/0",
+            "192.0.2.0/24",
+            "::/0"
+          ],
+          "subnetRoutes": [
+            "192.0.2.0/24",
+            "0.0.0.0/0",
+            "::/0"
+          ],
+          "tags": [
+            "tag:server"
+          ]
+        }
+      ]
+    }
+  }
+}

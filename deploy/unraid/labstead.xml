@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>Labstead</Name>
+  <Repository>ghcr.io/silkepilon/labstead:latest</Repository>
+  <Registry>https://github.com/SilkePilon/labstead/pkgs/container/labstead</Registry>
+  <Network>bridge</Network>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/SilkePilon/labstead/issues</Support>
+  <Project>https://github.com/SilkePilon/labstead</Project>
+  <Overview>One site to see and control a whole homelab.</Overview>
+  <Category>Tools: Status:Beta</Category>
+  <WebUI>http://[IP]:[PORT:7456]</WebUI>
+  <ExtraParams>--read-only --tmpfs /tmp --restart unless-stopped</ExtraParams>
+  <Config Name="Port" Target="7456" Default="7456" Mode="tcp" Type="Port" Display="always" Required="true">7456</Config>
+  <Config Name="Data" Target="/data" Default="/mnt/user/appdata/labstead" Mode="rw" Type="Path" Display="always" Required="true">/mnt/user/appdata/labstead</Config>
+  <Config Name="Docker" Target="/var/run/docker.sock" Default="/var/run/docker.sock" Mode="rw" Type="Path" Display="always" Required="true" Description="Full access to Docker, which equals root on this machine">/var/run/docker.sock</Config>
+  <Config Name="User" Target="PUID" Default="99" Type="Variable" Display="advanced" Required="false">99</Config>
+  <Config Name="Group" Target="PGID" Default="100" Type="Variable" Display="advanced" Required="false">100</Config>
+</Container>

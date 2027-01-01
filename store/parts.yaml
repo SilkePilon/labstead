@@ -1,0 +1,29 @@
+postgres:
+  image: public.ecr.aws/docker/library/postgres:18.7-alpine
+  inner: [5432]
+  data: { data: /var/lib/postgresql }
+  variables:
+    POSTGRES_USER: app
+    POSTGRES_DB: app
+    POSTGRES_PASSWORD: "{secret.database}"
+  health: { command: pg_isready -U app -d app }
+mariadb:
+  image: public.ecr.aws/docker/library/mariadb:12.3.4
+  inner: [3306]
+  data: { data: /var/lib/mysql }
+  variables:
+    MARIADB_USER: app
+    MARIADB_DATABASE: app
+    MARIADB_PASSWORD: "{secret.database}"
+    MARIADB_RANDOM_ROOT_PASSWORD: "1"
+  health: { command: healthcheck.sh --connect --innodb_initialized }
+valkey:
+  image: ghcr.io/valkey-io/valkey:9.2.2-alpine
+  inner: [6379]
+  data: { data: /data }
+  health: { command: valkey-cli ping | grep -q PONG }
+linuxserver:
+  variables:
+    PUID: "{user}"
+    PGID: "{group}"
+    TZ: "{zone}"

@@ -1,0 +1,26 @@
+name: Healthchecks
+what: Warns when a planned job did not run
+group: Metrics
+link: https://healthchecks.io
+docs: [https://github.com/linuxserver/docker-healthchecks]
+memory: 256 MB
+processors: [amd64, arm64]
+services:
+  app:
+    use: linuxserver
+    image: lscr.io/linuxserver/healthchecks:5.1.20261221
+    web: 8000
+    data: { config: /config }
+    variables:
+      SECRET_KEY: "{secret.sessions}"
+      SITE_ROOT: "{address}"
+      SITE_NAME: Healthchecks
+      SUPERUSER_EMAIL: "{ask.email}"
+      SUPERUSER_PASSWORD: "{secret.admin}"
+      ALLOWED_HOSTS: "*"
+    health: { path: /api/v3/status/ }
+ask:
+  email: { label: Email, what: The name to sign in with }
+secrets:
+  admin: { label: Password, length: 20 }
+  sessions: { length: 50 }

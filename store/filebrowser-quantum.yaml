@@ -1,0 +1,22 @@
+name: FileBrowser Quantum
+what: Files of the machine in the browser
+group: Files
+link: https://filebrowserquantum.com
+docs: [https://filebrowserquantum.com/en/docs/getting-started/docker/]
+memory: 256 MB
+processors: [amd64, arm64]
+port: 8083
+also: [docker.io/gtstef/filebrowser]
+services:
+  app:
+    image: ghcr.io/gtsteffaniak/filebrowser:2.1.1-stable
+    web: 80
+    data: { data: /home/filebrowser/data }
+    owner: "1000:1000"
+    folders: { files: /srv }
+    variables: { FILEBROWSER_CONFIG: /home/filebrowser/config.yaml, FILEBROWSER_ADMIN_PASSWORD: "{secret.admin}", TZ: "{zone}" }
+    health: { path: /health }
+secrets:
+  admin: { label: Password, length: 20, what: The name to sign in with is admin }
+folders:
+  files: { label: Folder to show, like: files }

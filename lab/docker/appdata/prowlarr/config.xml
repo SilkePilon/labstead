@@ -1,0 +1,8 @@
+<Config>
+  <Port>9696</Port>
+  <ApiKey>@PROWLARR_API_KEY@</ApiKey>
+  <AuthenticationMethod>Forms</AuthenticationMethod>
+  <AuthenticationRequired>Enabled</AuthenticationRequired>
+  <AnalyticsEnabled>False</AnalyticsEnabled>
+  <LogLevel>info</LogLevel>
+</Config>

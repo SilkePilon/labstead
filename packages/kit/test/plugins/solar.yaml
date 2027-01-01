@@ -1,0 +1,73 @@
+id: solar
+name: Solar panels
+what: Power and panels
+about: Shows the power of every panel and switches the inverter.
+group: Home
+icon: sun
+
+connect:
+  fields:
+    address: { type: address, example: "http://192.0.2.30" }
+    key: { type: secret, label: API key }
+  headers: { Authorization: "Bearer {key}" }
+  guide:
+    get: Create API key
+    steps:
+      - Open *Settings*, then *API*
+      - Select *New key* and copy it
+    access: Read only
+    docs: https://docs.example.com/api
+  test:
+    get: /api/info
+    version: .firmware | before '-'
+
+settings:
+  days: { type: count, label: Days, default: 7 }
+
+kinds:
+  panel:
+    name: Panel
+    plural: Panels
+    what: One solar panel
+    icon: sun
+    group: Home
+    facts: [power]
+    fields:
+      power: { type: power, history: true }
+      roof: { type: text, optional: true }
+
+collect:
+  panels:
+    every: 1m
+    get:
+      now: /api/now
+      list: /api/panels?days={$settings.days}
+    items:
+      panel:
+        from: .list.panels
+        where: [.enabled, .watts >= 0]
+        id: .serial
+        name: Panel {.number}
+        power: .watts
+        roof: .side | map s=South w=West else=Other
+      powerMeter:
+        id: total
+        name: Solar panels
+        power: .now.kilowatts | times 1000
+        energy: .now.today | default 0
+        measures: other
+
+actions:
+  limit:
+    name: Limit power
+    on: panel
+    permission: devices
+    input:
+      watts: { type: power, label: Power, min: 0, max: 400 }
+    put: /api/panels/{$item.id}/limit
+    json:
+      watts: $input.watts
+      reason: Limit of {.name}
+
+widgets:
+  - { id: panels, what: Power of every panel, title: Panels, reads: panel.power, shows: [list], size: medium }

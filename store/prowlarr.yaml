@@ -1,0 +1,15 @@
+name: Prowlarr
+what: Manages the indexers of Sonarr, Radarr and Lidarr
+group: Media
+link: https://prowlarr.com
+docs: [https://github.com/linuxserver/docker-prowlarr]
+memory: 512 MB
+processors: [amd64, arm64]
+services:
+  app:
+    use: linuxserver
+    image: lscr.io/linuxserver/prowlarr:3.2.1
+    web: 9696
+    data: { config: /config }
+    health: { path: /ping }
+offers: [indexer-manager]

@@ -1,0 +1,474 @@
+{
+ "about": "Prometheus, recorded 2027-01-01",
+ "calls": {
+  "GET /api/v1/status/buildinfo": {
+   "status": "success",
+   "data": {
+    "version": "3.17.0"
+   }
+  },
+  "GET /api/v1/query?query=vector(1)": {
+   "status": "success",
+   "data": {
+    "resultType": "vector",
+    "result": [
+     {
+      "metric": {},
+      "value": [
+       1798805001.607,
+       "1"
+      ]
+     }
+    ]
+   }
+  },
+  "GET /api/v1/query?query=last_over_time(node_uname_info[1d])": {
+   "status": "success",
+   "data": {
+    "resultType": "vector",
+    "result": [
+     {
+      "metric": {
+       "__name__": "node_uname_info",
+       "instance": "nas.home.example:9100",
+       "job": "node",
+       "machine": "x86_64",
+       "nodename": "nas",
+       "release": "6.12.63",
+       "sysname": "Linux"
+      },
+      "value": [
+       1798805001.609,
+       "1"
+      ]
+     }
+    ]
+   }
+  },
+  "GET /api/v1/query?query=up": {
+   "status": "success",
+   "data": {
+    "resultType": "vector",
+    "result": [
+     {
+      "metric": {
+       "__name__": "up",
+       "instance": "localhost:9090",
+       "job": "prometheus"
+      },
+      "value": [
+       1798805001.611,
+       "1"
+      ]
+     },
+     {
+      "metric": {
+       "__name__": "up",
+       "instance": "gone.home.example:9100",
+       "job": "node"
+      },
+      "value": [
+       1798805001.611,
+       "0"
+      ]
+     },
+     {
+      "metric": {
+       "__name__": "up",
+       "instance": "gone.home.example:8081",
+       "job": "shop"
+      },
+      "value": [
+       1798805001.611,
+       "0"
+      ]
+     },
+     {
+      "metric": {
+       "__name__": "up",
+       "instance": "nas.home.example:9100",
+       "job": "node"
+      },
+      "value": [
+       1798805001.611,
+       "1"
+      ]
+     },
+     {
+      "metric": {
+       "__name__": "up",
+       "instance": "gone.home.example:8080",
+       "job": "shop"
+      },
+      "value": [
+       1798805001.611,
+       "0"
+      ]
+     }
+    ]
+   }
+  },
+  "GET /api/v1/query?query=count by (job) (up)": {
+   "status": "success",
+   "data": {
+    "resultType": "vector",
+    "result": [
+     {
+      "metric": {
+       "job": "prometheus"
+      },
+      "value": [
+       1798805001.611,
+       "1"
+      ]
+     },
+     {
+      "metric": {
+       "job": "node"
+      },
+      "value": [
+       1798805001.611,
+       "2"
+      ]
+     },
+     {
+      "metric": {
+       "job": "shop"
+      },
+      "value": [
+       1798805001.611,
+       "2"
+      ]
+     }
+    ]
+   }
+  },
+  "GET /api/v1/query?query=sum((": {
+   "$status": 400,
+   "$body": "{\"status\":\"error\",\"errorType\":\"bad_data\",\"error\":\"invalid parameter \\\"query\\\": 1:6: parse error: unclosed left parenthesis\"}"
+  },
+  "GET /api/v1/query?query={__name__=~\"node_boot_time_seconds|node_os_info|node_dmi_info\"}": {
+   "status": "success",
+   "data": {
+    "resultType": "vector",
+    "result": [
+     {
+      "metric": {
+       "__name__": "node_boot_time_seconds",
+       "instance": "nas.home.example:9100",
+       "job": "node"
+      },
+      "value": [
+       1798805001.612,
+       "1798714936"
+      ]
+     },
+     {
+      "metric": {
+       "__name__": "node_dmi_info",
+       "instance": "nas.home.example:9100",
+       "job": "node",
+       "product_name": "Mini PC"
+      },
+      "value": [
+       1798805001.612,
+       "1"
+      ]
+     }
+    ]
+   }
+  },
+  "GET /api/v1/query?query=count by (job, instance) (node_cpu_seconds_total{mode=\"idle\"})": {
+   "status": "success",
+   "data": {
+    "resultType": "vector",
+    "result": [
+     {
+      "metric": {
+       "instance": "nas.home.example:9100",
+       "job": "node"
+      },
+      "value": [
+       1798805001.615,
+       "32"
+      ]
+     }
+    ]
+   }
+  },
+  "GET /api/v1/query?query={__name__=~\"node_filesystem_(size|avail)_bytes\",fstype!~\"tmpfs|ramfs|overlay|squashfs|devtmpfs|nfs.*|cifs|smb.*|fuse.*|9p|iso9660|autofs|ceph\"}": {
+   "status": "success",
+   "data": {
+    "resultType": "vector",
+    "result": [
+     {
+      "metric": {
+       "__name__": "node_filesystem_avail_bytes",
+       "device": "/dev/nvme0n1p3",
+       "fstype": "btrfs",
+       "instance": "nas.home.example:9100",
+       "job": "node",
+       "mountpoint": "/etc/hostname"
+      },
+      "value": [
+       1798805001.614,
+       "249304453120"
+      ]
+     },
+     {
+      "metric": {
+       "__name__": "node_filesystem_avail_bytes",
+       "device": "/dev/nvme0n1p3",
+       "fstype": "btrfs",
+       "instance": "nas.home.example:9100",
+       "job": "node",
+       "mountpoint": "/etc/hosts"
+      },
+      "value": [
+       1798805001.614,
+       "249304453120"
+      ]
+     },
+     {
+      "metric": {
+       "__name__": "node_filesystem_avail_bytes",
+       "device": "/dev/nvme0n1p3",
+       "fstype": "btrfs",
+       "instance": "nas.home.example:9100",
+       "job": "node",
+       "mountpoint": "/etc/resolv.conf"
+      },
+      "value": [
+       1798805001.614,
+       "249304453120"
+      ]
+     },
+     {
+      "metric": {
+       "__name__": "node_filesystem_size_bytes",
+       "device": "/dev/nvme0n1p3",
+       "fstype": "btrfs",
+       "instance": "nas.home.example:9100",
+       "job": "node",
+       "mountpoint": "/etc/hostname"
+      },
+      "value": [
+       1798805001.614,
+       "1021431513088"
+      ]
+     },
+     {
+      "metric": {
+       "__name__": "node_filesystem_size_bytes",
+       "device": "/dev/nvme0n1p3",
+       "fstype": "btrfs",
+       "instance": "nas.home.example:9100",
+       "job": "node",
+       "mountpoint": "/etc/hosts"
+      },
+      "value": [
+       1798805001.614,
+       "1021431513088"
+      ]
+     },
+     {
+      "metric": {
+       "__name__": "node_filesystem_size_bytes",
+       "device": "/dev/nvme0n1p3",
+       "fstype": "btrfs",
+       "instance": "nas.home.example:9100",
+       "job": "node",
+       "mountpoint": "/etc/resolv.conf"
+      },
+      "value": [
+       1798805001.614,
+       "1021431513088"
+      ]
+     }
+    ]
+   }
+  },
+  "GET /api/v1/targets?state=active": {
+   "status": "success",
+   "data": {
+    "activeTargets": [
+     {
+      "labels": {
+       "instance": "gone.home.example:9100",
+       "job": "node"
+      },
+      "health": "down",
+      "lastError": "Get \"http://gone.home.example:9100/metrics\": dial tcp: lookup gone.home.example on 127.0.0.11:53: server misbehaving"
+     },
+     {
+      "labels": {
+       "instance": "nas.home.example:9100",
+       "job": "node"
+      },
+      "health": "up",
+      "lastError": ""
+     },
+     {
+      "labels": {
+       "instance": "localhost:9090",
+       "job": "prometheus"
+      },
+      "health": "up",
+      "lastError": ""
+     },
+     {
+      "labels": {
+       "instance": "gone.home.example:8081",
+       "job": "shop"
+      },
+      "health": "down",
+      "lastError": "Get \"http://gone.home.example:8081/metrics\": dial tcp: lookup gone.home.example on 127.0.0.11:53: server misbehaving"
+     },
+     {
+      "labels": {
+       "instance": "gone.home.example:8080",
+       "job": "shop"
+      },
+      "health": "down",
+      "lastError": "Get \"http://gone.home.example:8080/metrics\": dial tcp: lookup gone.home.example on 127.0.0.11:53: server misbehaving"
+     }
+    ]
+   }
+  },
+  "GET /api/v1/query?query={__name__=~\"node_load1|node_memory_(MemTotal|MemAvailable|SwapTotal|SwapFree)_bytes\"}": {
+   "status": "success",
+   "data": {
+    "resultType": "vector",
+    "result": [
+     {
+      "metric": {
+       "__name__": "node_load1",
+       "instance": "nas.home.example:9100",
+       "job": "node"
+      },
+      "value": [
+       1798805001.624,
+       "25.11"
+      ]
+     },
+     {
+      "metric": {
+       "__name__": "node_memory_MemAvailable_bytes",
+       "instance": "nas.home.example:9100",
+       "job": "node"
+      },
+      "value": [
+       1798805001.624,
+       "8670543872"
+      ]
+     },
+     {
+      "metric": {
+       "__name__": "node_memory_MemTotal_bytes",
+       "instance": "nas.home.example:9100",
+       "job": "node"
+      },
+      "value": [
+       1798805001.624,
+       "34359738368"
+      ]
+     },
+     {
+      "metric": {
+       "__name__": "node_memory_SwapFree_bytes",
+       "instance": "nas.home.example:9100",
+       "job": "node"
+      },
+      "value": [
+       1798805001.624,
+       "4664422400"
+      ]
+     },
+     {
+      "metric": {
+       "__name__": "node_memory_SwapTotal_bytes",
+       "instance": "nas.home.example:9100",
+       "job": "node"
+      },
+      "value": [
+       1798805001.624,
+       "19327348736"
+      ]
+     }
+    ]
+   }
+  },
+  "GET /api/v1/query?query=100 * (1 - sum by (job, instance) (rate(node_cpu_seconds_total{mode=~\"idle|iowait\"}[2m])) / count by (job, instance) (node_cpu_seconds_total{mode=\"idle\"}))": {
+   "status": "success",
+   "data": {
+    "resultType": "vector",
+    "result": [
+     {
+      "metric": {
+       "instance": "nas.home.example:9100",
+       "job": "node"
+      },
+      "value": [
+       1798805001.622,
+       "56.12840909090813"
+      ]
+     }
+    ]
+   }
+  },
+  "GET /api/v1/query?query=sum by (job, instance) (rate(node_network_receive_bytes_total{device!~\"lo|veth.*|br-.*|docker.*|cni.*|flannel.*|cali.*|cilium.*|lxc.*|virbr.*|tap.*|fw.*|tun.*|wg.*|tailscale.*|podman.*\"}[2m]))": {
+   "status": "success",
+   "data": {
+    "resultType": "vector",
+    "result": [
+     {
+      "metric": {
+       "instance": "nas.home.example:9100",
+       "job": "node"
+      },
+      "value": [
+       1798805001.62,
+       "86.17272727272727"
+      ]
+     }
+    ]
+   }
+  },
+  "GET /api/v1/query?query=sum by (job, instance) (rate(node_network_transmit_bytes_total{device!~\"lo|veth.*|br-.*|docker.*|cni.*|flannel.*|cali.*|cilium.*|lxc.*|virbr.*|tap.*|fw.*|tun.*|wg.*|tailscale.*|podman.*\"}[2m]))": {
+   "status": "success",
+   "data": {
+    "resultType": "vector",
+    "result": [
+     {
+      "metric": {
+       "instance": "nas.home.example:9100",
+       "job": "node"
+      },
+      "value": [
+       1798805001.628,
+       "2117.772727272727"
+      ]
+     }
+    ]
+   }
+  },
+  "GET /api/v1/query?query=max by (job, instance) (node_hwmon_temp_celsius{} * on (job, instance, chip) group_left (chip_name) node_hwmon_chip_names{chip_name=~\"coretemp|k10temp|zenpower|cpu_thermal|cpu-thermal|soc_thermal|scpi_sensors\"})": {
+   "status": "success",
+   "data": {
+    "resultType": "vector",
+    "result": [
+     {
+      "metric": {
+       "instance": "nas.home.example:9100",
+       "job": "node"
+      },
+      "value": [
+       1798805001.619,
+       "87"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,26 @@
+name: Pi-hole
+what: Blocks ads and trackers for the whole network
+group: Network
+logo: pi-hole
+link: https://pi-hole.net
+docs: [https://github.com/pi-hole/docker-pi-hole]
+memory: 256 MB
+processors: [amd64, arm64, arm]
+port: 8053
+also: [docker.io/pihole/pihole]
+services:
+  app:
+    image: ghcr.io/pi-hole/pihole:2026.12.0
+    web: 80
+    open: { dns: { port: 53, protocol: both, label: DNS, fixed: true } }
+    data: { config: /etc/pihole }
+    variables: { TZ: "{zone}", FTLCONF_webserver_api_password: "{secret.admin}", FTLCONF_dns_listeningMode: ALL }
+    capabilities: [NET_ADMIN, SYS_TIME, SYS_NICE]
+secrets:
+  admin: { label: Password, length: 20 }
+connect:
+  pihole: { password: "{secret.admin}" }
+offers: [dns]
+notes:
+  - Enter the address of the machine as DNS server in the router
+  - The page is at /admin

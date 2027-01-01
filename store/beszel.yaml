@@ -1,0 +1,18 @@
+name: Beszel
+what: Light monitoring of several machines
+group: Metrics
+link: https://beszel.dev
+docs: [https://beszel.dev/guide/hub-installation]
+memory: 128 MB
+processors: [amd64, arm64, arm]
+also: [docker.io/henrygd/beszel]
+services:
+  app:
+    image: ghcr.io/henrygd/beszel/beszel:0.22.0
+    web: 8090
+    data: { data: /beszel_data }
+    variables: { APP_URL: "{address}" }
+    health: { path: /api/health }
+notes:
+  - The first page makes the administrator account
+  - Each machine needs the agent, which Beszel explains when a system is added

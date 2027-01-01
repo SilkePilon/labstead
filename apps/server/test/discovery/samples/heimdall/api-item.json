@@ -1,0 +1,35 @@
+[
+  {
+    "title": "Jellyfin",
+    "colour": "#161b1f",
+    "url": "https:\/\/jellyfin.home.example",
+    "description": "{\"enabled\":\"1\",\"override_url\":\"http:\\\/\\\/jellyfin:8096\",\"password\":\"demo000000000000000000000jellyfin\",\"availablestats\":[\"MovieCount\",\"SeriesCount\"]}",
+    "appid": "3e0a7f109bd760b9474c78cb652e8c3e82669226",
+    "appdescription": "Demo app",
+    "pinned": 1,
+    "pinned_order": 0,
+    "tags": ["Media"]
+  },
+  {
+    "title": "Sonarr",
+    "colour": "#161b1f",
+    "url": "https:\/\/sonarr.home.example",
+    "description": "{\"enabled\":\"1\",\"override_url\":null,\"apikey\":\"demo0000000000000000000000sonarr\"}",
+    "appid": "6e2a525ceb737f9ed8badcef5eb20d1502e39656",
+    "appdescription": "Demo app",
+    "pinned": 1,
+    "pinned_order": 1,
+    "tags": ["Media"]
+  },
+  {
+    "title": "Router",
+    "colour": "#161b1f",
+    "url": "http:\/\/192.0.2.1",
+    "description": null,
+    "appid": null,
+    "appdescription": "Demo app",
+    "pinned": 1,
+    "pinned_order": 2,
+    "tags": []
+  }
+]

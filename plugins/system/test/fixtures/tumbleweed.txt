@@ -1,0 +1,122 @@
+@facts
+user 0
+host mini
+kernel 7.3.11-300.fc45.x86_64
+NAME "openSUSE Tumbleweed"
+ID "opensuse-tumbleweed"
+VERSION_ID "20261227"
+PRETTY_NAME "openSUSE Tumbleweed"
+container yes
+@driver zypper
+=touched
+1782141924
+
+=planned
+<?xml version='1.0'?>
+<stream>
+<message type="info">Loading repository data...</message>
+<message type="info">Reading installed packages...</message>
+<message type="warning">You are about to do a distribution upgrade with all enabled repositories. Make sure these repositories are compatible before you continue. See &apos;man zypper&apos; for more information about this command.</message>
+<message type="info">Computing distribution upgrade...</message>
+<install-summary download-size="13103866" space-usage-diff="2271549" space-usage-installed="35959859" space-usage-removed="33688310" packages-to-change="11" need-restart="0" need-reboot="0">
+<to-upgrade>
+<solvable type="package" name="git-core" edition="2.98.0-1.1" arch="x86_64" repository="repo-oss" edition-old="2.56.1-1.1" arch-old="x86_64" summary="Core git tools">
+<description>Git is a fast, scalable, distributed revision control system with an
+unusually rich command set that provides both high-level operations and
+full access to internals.
+
+These are the core tools with minimal dependencies.</description></solvable>
+<solvable type="package" name="openSUSE-release" edition="20261229-4483.1" arch="x86_64" repository="repo-oss" edition-old="20261227-4479.1" arch-old="x86_64" summary="openSUSE Tumbleweed">
+<description>openSUSE Tumbleweed is the rolling distribution by the openSUSE.org project.</description></solvable>
+<solvable type="package" name="openSUSE-release-appliance-docker" edition="20261229-4483.1" arch="x86_64" repository="repo-oss" edition-old="20261227-4479.1" arch-old="x86_64" summary="openSUSE Tumbleweed">
+<description>openSUSE Tumbleweed is the rolling distribution by the openSUSE.org project.</description></solvable>
+<solvable type="package" name="vim-data-common" edition="9.2.1439-2.1" arch="noarch" repository="repo-oss" edition-old="9.2.1439-1.1" arch-old="noarch" summary="Common Data files for vim &amp; gvim">
+<description>This package contains basic runtime &amp; syntax files for vim.</description></solvable>
+<solvable type="package" name="vim-small" edition="9.2.1439-2.1" arch="x86_64" repository="repo-oss" edition-old="9.2.1439-1.1" arch-old="x86_64" summary="Vim with reduced features">
+<description>Vim compiled with a reduced feature set such as no script
+interpreters built in.</description></solvable>
+<solvable type="product" name="openSUSE" edition="20261229-0" arch="x86_64" repository="repo-oss" edition-old="20261227-0" arch-old="x86_64" summary="openSUSE Tumbleweed">
+<description>openSUSE Tumbleweed is the rolling distribution by the openSUSE.org project.</description></solvable>
+</to-upgrade>
+<to-install>
+<solvable type="package" name="libbrotlicommon1" edition="1.2.1-1.2" arch="x86_64" repository="repo-oss" summary="Common Library for Brotli Compression">
+<description>Common library for the Brotli general purpose lossless data
+compression algorithm.</description></solvable>
+<solvable type="package" name="libbrotlidec1" edition="1.2.1-1.2" arch="x86_64" repository="repo-oss" summary="Library for Brotli Decompression">
+<description>Decompression library for the Brotli general purpose lossless data
+compression algorithm.
+
+The specification of the Brotli Compressed Data Format is defined in
+RFC 7932.</description></solvable>
+<solvable type="package" name="libcurl4" edition="8.23.0-3.2" arch="x86_64" repository="repo-oss" summary="Library for transferring data from URLs">
+<description>The cURL shared library for accessing data using different
+network protocols.</description></solvable>
+<solvable type="package" name="libssh-config" edition="0.12.2-1.1" arch="noarch" repository="repo-oss" summary="SSH library configuration files">
+<description>Configuration files for the SSH library.</description></solvable>
+<solvable type="package" name="libssh4" edition="0.12.2-1.1" arch="x86_64" repository="repo-oss" summary="SSH library">
+<description>An SSH implementation in the form of a library. With libssh, you can remotely
+execute programs, transfer files, use a secure and transparent tunnel for your
+remote programs. It supports SFTP as well.
+
+This package provides libssh from https://www.libssh.org that should not be
+confused with libssh2 available from https://www.libssh2.org (libssh2 package)</description></solvable>
+</to-install>
+<to-remove>
+<solvable type="package" name="libcurl-mini4" edition="8.23.0-3.1" arch="x86_64" repository="@System" summary="Library for transferring data from URLs">
+<description>The cURL shared library for accessing data using different
+network protocols.</description></solvable>
+</to-remove>
+</install-summary>
+<prompt id="0">
+<text>Backend:  classic_rpmtrans --dry-run
+Continue?</text>
+<option default="1" value="y" desc="Yes, accept the summary and proceed with installation/removal of packages."/>
+<option value="n" desc="No, cancel the operation."/>
+<option value="v" desc="Toggle display of package versions."/>
+<option value="a" desc="Toggle display of package architectures."/>
+<option value="r" desc="Toggle display of repositories from which the packages will be installed."/>
+<option value="m" desc="Toggle display of package vendor names."/>
+<option value="d" desc="Toggle between showing all details and as few details as possible."/>
+<option value="g" desc="View the summary in pager."/>
+</prompt>
+<progress id="fileconflict-check" name="Checking for file conflicts:"/>
+<progress id="fileconflict-check" name="Checking for file conflicts:" value="0"/>
+<progress id="fileconflict-check" name="Checking for file conflicts: (1 skipped)" value="0"/>
+<progress id="fileconflict-check" name="Checking for file conflicts: (1 skipped)" done="1"/>
+<fileconflict-summary><message type="warning">10 packages had to be excluded from file conflicts check because they are not yet downloaded.</message>
+<message type="info">    Note: Checking for file conflicts requires not installed packages to be downloaded in advance in
+    order to access their file lists. See option &apos;--download-in-advance / --dry-run --download-only&apos;
+    in the zypper manual page for details.</message>
+</fileconflict-summary></stream>
+=updates
+<?xml version='1.0'?>
+<stream>
+<message type="info">Loading repository data...</message>
+<message type="info">Reading installed packages...</message>
+<update-status version="0.6">
+<update-list>
+<update kind="package" name="git-core" edition="2.98.0-1.1" arch="x86_64" edition-old="2.56.1-1.1"><summary>Core git tools</summary><description>Git is a fast, scalable, distributed revision control system with an
+unusually rich command set that provides both high-level operations and
+full access to internals.
+
+These are the core tools with minimal dependencies.</description><license/><source url="http://download.opensuse.org/tumbleweed/repo/oss/" alias="repo-oss"/></update><update kind="package" name="openSUSE-release" edition="20261229-4483.1" arch="x86_64" edition-old="20261227-4479.1"><summary>openSUSE Tumbleweed</summary><description>openSUSE Tumbleweed is the rolling distribution by the openSUSE.org project.</description><license/><source url="http://download.opensuse.org/tumbleweed/repo/oss/" alias="repo-oss"/></update><update kind="package" name="openSUSE-release-appliance-docker" edition="20261229-4483.1" arch="x86_64" edition-old="20261227-4479.1"><summary>openSUSE Tumbleweed</summary><description>openSUSE Tumbleweed is the rolling distribution by the openSUSE.org project.</description><license/><source url="http://download.opensuse.org/tumbleweed/repo/oss/" alias="repo-oss"/></update><update kind="package" name="vim-data-common" edition="9.2.1439-2.1" arch="noarch" edition-old="9.2.1439-1.1"><summary>Common Data files for vim &amp; gvim</summary><description>This package contains basic runtime &amp; syntax files for vim.</description><license/><source url="http://download.opensuse.org/tumbleweed/repo/oss/" alias="repo-oss"/></update><update kind="package" name="vim-small" edition="9.2.1439-2.1" arch="x86_64" edition-old="9.2.1439-1.1"><summary>Vim with reduced features</summary><description>Vim compiled with a reduced feature set such as no script
+interpreters built in.</description><license/><source url="http://download.opensuse.org/tumbleweed/repo/oss/" alias="repo-oss"/></update></update-list>
+</update-status>
+</stream>
+=security
+<?xml version='1.0'?>
+<stream>
+<message type="info">Loading repository data...</message>
+<message type="info">Reading installed packages...</message>
+<update-status version="0.6">
+<update-list>
+</update-list>
+</update-status>
+</stream>
+=held
+
+There are no package locks defined.
+
+=end
+@stamp 50200772 465
+@done

@@ -1,0 +1,26 @@
+{
+  "name": "@labstead/sdk",
+  "version": "0.1.0",
+  "description": "Write plugins for Labstead",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./kinds": "./src/kinds/index.ts",
+    "./manifest": "./src/manifest.ts",
+    "./check": "./src/check.ts",
+    "./icons": "./src/icons.ts",
+    "./runtime": "./src/runtime/index.ts",
+    "./recipe": "./src/recipe-entry.ts",
+    "./box": {
+      "types": "./box.d.ts"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2"
+  }
+}

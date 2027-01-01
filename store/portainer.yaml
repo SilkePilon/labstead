@@ -1,0 +1,16 @@
+name: Portainer
+what: Manages containers and Compose projects
+group: Cluster
+link: https://www.portainer.io
+docs: [https://docs.portainer.io/start/install-ce/server/docker/linux]
+memory: 256 MB
+processors: [amd64, arm64]
+https: true
+services:
+  app:
+    image: docker.io/portainer/portainer-ce:2.45.5-alpine
+    web: 9443
+    data: { data: /data }
+    socket: true
+notes:
+  - The first page makes the administrator account. It closes after a few minutes, and a restart opens it again

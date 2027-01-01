@@ -1,0 +1,19 @@
+name: code-server
+what: VS Code in the browser
+group: Code
+link: https://coder.com/docs/code-server
+docs: [https://github.com/linuxserver/docker-code-server]
+memory: 1 GB
+processors: [amd64, arm64]
+port: 8444
+also: [ghcr.io/coder/code-server, docker.io/codercom/code-server]
+services:
+  app:
+    use: linuxserver
+    image: lscr.io/linuxserver/code-server:4.151.0
+    web: 8443
+    data: { config: { path: /config, size: 20 GB } }
+    variables: { PASSWORD: "{secret.admin}", DEFAULT_WORKSPACE: /config/workspace }
+    health: { path: /healthz }
+secrets:
+  admin: { label: Password, length: 20 }

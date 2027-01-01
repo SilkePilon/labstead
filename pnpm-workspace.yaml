@@ -1,0 +1,10 @@
+packages:
+  - apps/*
+  - packages/*
+  - plugins
+  - e2e
+
+allowBuilds:
+  cpu-features: false
+  esbuild: true
+  ssh2: false

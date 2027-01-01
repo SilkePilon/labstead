@@ -1,0 +1,20 @@
+name: Gitea
+what: Git server with pull requests and builds
+group: Code
+link: https://about.gitea.com
+docs: [https://docs.gitea.com/installation/install-with-docker]
+memory: 512 MB
+processors: [amd64, arm64]
+port: 3007
+also: [docker.gitea.com/gitea, docker.io/gitea/gitea]
+services:
+  app:
+    image: ghcr.io/go-gitea/gitea:29.0.0
+    web: 3000
+    open: { ssh: { port: 22, label: Port for Git over SSH } }
+    data: { data: { path: /data, size: 20 GB } }
+    variables: { USER_UID: "{user}", USER_GID: "{group}", GITEA__server__ROOT_URL: "{address}/", TZ: "{zone}" }
+    health: { path: /api/healthz }
+offers: [git-server]
+notes:
+  - The first page sets up the server. SQLite is enough for a household. The first account is the administrator

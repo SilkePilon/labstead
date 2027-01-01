@@ -1,0 +1,16 @@
+name: Grocy
+what: Groceries, chores and expiry dates of the household
+group: Home
+link: https://grocy.info
+docs: [https://github.com/linuxserver/docker-grocy]
+memory: 128 MB
+processors: [amd64, arm64]
+port: 9283
+services:
+  app:
+    use: linuxserver
+    image: lscr.io/linuxserver/grocy:4.8.0
+    web: 80
+    data: { config: /config }
+notes:
+  - Sign in with admin and admin, and change the password right away

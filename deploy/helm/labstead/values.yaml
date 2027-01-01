@@ -1,0 +1,149 @@
+image:
+  repository: ghcr.io/silkepilon/labstead
+  # Empty: the version of the chart.
+  tag: ""
+  # Set a digest (sha256:...) to pin the image.
+  digest: ""
+  pullPolicy: IfNotPresent
+imagePullSecrets: []
+
+nameOverride: ""
+fullnameOverride: ""
+
+# What Labstead may do in the cluster. Reading is always on, without secrets.
+permissions:
+  # Read disk, network and volume use from the nodes. Kubernetes has no separate
+  # right for this: it goes through nodes/proxy, which can also run commands in
+  # containers.
+  usage: true
+  # Restart, scale, change and update apps that already run. Whoever can change
+  # an app can also run their own image in it.
+  control: true
+  # Open a terminal in a container, and start a container with a shell beside one
+  # that has none.
+  terminal: false
+  # Delete volumes that are not in use, with the data in them.
+  storage: false
+  # Read and change secrets. Needed to find Helm releases, and to read the key
+  # of an app that keeps it in a secret.
+  secrets: false
+  # Create and delete anything, in every namespace. This makes Labstead an
+  # administrator of the cluster. Needed for installing apps and for updates of
+  # charts that bring their own roles.
+  install: false
+  # Open connections to apps through the Kubernetes API (port-forward). Only
+  # needed when a site outside of the cluster uses this service account. It
+  # reaches every port of every pod.
+  forward: false
+  # Drain, restart and shut down nodes, and copy a database to a new version.
+  # Needs to create pods, and a pod can be privileged.
+  nodes: false
+
+# A small privileged container on every node. Gives temperatures, disk health,
+# system updates and restarts of the nodes. Whoever can use it is root on every
+# node, so it is off by default.
+helper:
+  enabled: false
+  image:
+    repository: public.ecr.aws/docker/library/alpine
+    tag: "3.25"
+    digest: sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e
+    pullPolicy: IfNotPresent
+  resources:
+    requests:
+      cpu: 1m
+      memory: 4Mi
+    limits:
+      memory: 256Mi
+  nodeSelector:
+    kubernetes.io/os: linux
+  tolerations:
+    - operator: Exists
+  affinity: {}
+
+serviceAccount:
+  create: true
+  name: ""
+  annotations: {}
+rbac:
+  create: true
+
+persistence:
+  enabled: true
+  size: 2Gi
+  # Empty: the default storage class.
+  storageClass: ""
+  accessMode: ReadWriteOnce
+  existingClaim: ""
+  annotations: {}
+  # Keep the volume when the release is removed.
+  keep: true
+
+# Use the network of the node. Finds devices that announce themselves and can
+# wake machines. Port 7456 then opens on the node too.
+hostNetwork: false
+
+service:
+  type: ClusterIP
+  port: 80
+  nodePort: null
+  annotations: {}
+  loadBalancerClass: ""
+
+ingress:
+  enabled: false
+  className: ""
+  annotations: {}
+  host: labstead.home.example
+  # Name of a secret with a certificate. Empty: no TLS in this ingress.
+  tlsSecret: ""
+
+gateway:
+  enabled: false
+  host: labstead.home.example
+  annotations: {}
+  parentRefs:
+    - name: gateway
+      namespace: default
+
+# The address people open, for example https://labstead.home.example.
+url: ""
+timezone: Etc/UTC
+# Secret with the key that protects saved passwords. Empty: a key file in the
+# volume.
+existingSecret:
+  name: ""
+  key: secret
+env: []
+envFrom: []
+
+resources:
+  requests:
+    cpu: 50m
+    memory: 192Mi
+  limits:
+    memory: 512Mi
+
+podAnnotations: {}
+podLabels: {}
+podSecurityContext:
+  runAsNonRoot: true
+  runAsUser: 1000
+  runAsGroup: 1000
+  fsGroup: 1000
+  fsGroupChangePolicy: OnRootMismatch
+  seccompProfile:
+    type: RuntimeDefault
+securityContext:
+  allowPrivilegeEscalation: false
+  readOnlyRootFilesystem: true
+  capabilities:
+    drop:
+      - ALL
+
+nodeSelector: {}
+tolerations: []
+affinity: {}
+priorityClassName: ""
+extraVolumes: []
+extraVolumeMounts: []

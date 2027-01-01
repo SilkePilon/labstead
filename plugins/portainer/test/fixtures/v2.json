@@ -1,0 +1,916 @@
+{
+ "about": "Portainer, recorded 2027-01-01",
+ "calls": {
+  "GET /api/system/status": {
+   "Version": "2.45.6",
+   "InstanceID": "2a2028ea-eee0-4a10-bfbe-fbd6845171af"
+  },
+  "GET /api/endpoints?excludeSnapshots=true": [
+   {
+    "Id": 1,
+    "Type": 1,
+    "Status": 1,
+    "PublicURL": "",
+    "Name": "primary",
+    "URL": "tcp://192.0.2.20:2375"
+   }
+  ],
+  "GET /api/stacks": [
+   {
+    "Id": 1,
+    "Name": "shop",
+    "Type": 2,
+    "EndpointId": 1,
+    "SwarmId": "",
+    "EntryPoint": "docker-compose.yml",
+    "Env": [
+     {
+      "name": "MODE",
+      "value": "test"
+     }
+    ],
+    "ResourceControl": {
+     "Id": 1,
+     "ResourceId": "1_shop",
+     "SubResourceIds": [],
+     "Type": 6,
+     "UserAccesses": [],
+     "TeamAccesses": [],
+     "Public": false,
+     "AdministratorsOnly": true,
+     "System": false
+    },
+    "Status": 4,
+    "DeploymentStartStatus": 1,
+    "ProjectPath": "/data/compose/1",
+    "CreationDate": 1798804446,
+    "CreatedBy": "alex",
+    "UpdateDate": 1798804583,
+    "UpdatedBy": "alex",
+    "AdditionalFiles": null,
+    "AutoUpdate": null,
+    "Option": {
+     "Prune": false,
+     "HelmAtomic": false
+    },
+    "GitConfig": null,
+    "FromAppTemplate": false,
+    "Namespace": "",
+    "DeploymentStatus": [
+     {
+      "Status": 3,
+      "Time": 1798804583
+     },
+     {
+      "Status": 4,
+      "Time": 1798804589,
+      "Message": "failed to pull images of the stack: compose pull operation failed: Error response from daemon: failed to resolve reference \"mirror.gcr.io/library/caddy:2-alpine\": failed to do request: Head \"https://mirror.gcr.io/v2/library/caddy/manifests/2-alpine\": dial tcp: lookup mirror.gcr.io on 127.0.0.11:53: server misbehaving"
+     }
+    ]
+   },
+   {
+    "Id": 2,
+    "Name": "local",
+    "Type": 2,
+    "EndpointId": 1,
+    "SwarmId": "",
+    "EntryPoint": "docker-compose.yml",
+    "Env": [],
+    "ResourceControl": {
+     "Id": 2,
+     "ResourceId": "1_local",
+     "SubResourceIds": [],
+     "Type": 6,
+     "UserAccesses": [],
+     "TeamAccesses": [],
+     "Public": false,
+     "AdministratorsOnly": true,
+     "System": false
+    },
+    "Status": 1,
+    "DeploymentStartStatus": 1,
+    "ProjectPath": "/data/compose/2",
+    "CreationDate": 1798804573,
+    "CreatedBy": "alex",
+    "UpdateDate": 1798804583,
+    "UpdatedBy": "alex",
+    "AdditionalFiles": null,
+    "AutoUpdate": null,
+    "Option": {
+     "Prune": false,
+     "HelmAtomic": false
+    },
+    "GitConfig": null,
+    "FromAppTemplate": false,
+    "Namespace": "",
+    "DeploymentStatus": [
+     {
+      "Status": 3,
+      "Time": 1798804583
+     },
+     {
+      "Status": 1,
+      "Time": 1798804589
+     }
+    ]
+   }
+  ],
+  "GET /api/endpoints/1/docker/info": {
+   "ID": "engine-1",
+   "Name": "nas",
+   "ServerVersion": "29.10.2",
+   "OperatingSystem": "Debian GNU/Linux 13 (trixie)",
+   "OSVersion": "13",
+   "KernelVersion": "6.12.63",
+   "Architecture": "x86_64",
+   "NCPU": 4,
+   "MemTotal": 16777216000
+  },
+  "GET /api/endpoints/1/docker/containers/json?all=true": [
+   {
+    "Command": "caddy run --config /etc/caddy/Caddyfile --adapter caddyfile",
+    "Created": 1798804587,
+    "Health": {
+     "FailingStreak": 0,
+     "Status": "none"
+    },
+    "HostConfig": {
+     "NetworkMode": "local_default"
+    },
+    "Id": "ea96cd7dbbf80f835c75fde17080b3a428359d50af3d25e60e8e93c98095894d",
+    "Image": "labstead-hgt-reg:5000/web:1",
+    "ImageID": "sha256:6bf66067d2eaa89d8c0664469fb45618d56338eed6ca10a44bc14033f4dbb331",
+    "ImageManifestDescriptor": {
+     "digest": "sha256:94ac374fdb10819543d3a9699f789aaef97fcf34adcf692e201a7c37d4508d6a",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "amd64",
+      "os": "linux"
+     },
+     "size": 1242
+    },
+    "Labels": {
+     "com.docker.compose.config-hash": "fa5c47c4b8aff24352bd02bd523e251b9328607d5bdb075dd6ca350fceb31042",
+     "com.docker.compose.container-number": "1",
+     "com.docker.compose.depends_on": "cache:service_started:false",
+     "com.docker.compose.image": "sha256:6bf66067d2eaa89d8c0664469fb45618d56338eed6ca10a44bc14033f4dbb331",
+     "com.docker.compose.oneoff": "False",
+     "com.docker.compose.project": "local",
+     "com.docker.compose.project.config_files": "/data/compose/2/docker-compose.yml",
+     "com.docker.compose.project.working_dir": "/data/compose/2",
+     "com.docker.compose.replace": "web-1",
+     "com.docker.compose.service": "web",
+     "com.docker.compose.version": "",
+     "lab": "new",
+     "org.opencontainers.image.description": "a powerful, enterprise-ready, open source web server with automatic HTTPS written in Go",
+     "org.opencontainers.image.documentation": "https://caddyserver.com/docs",
+     "org.opencontainers.image.licenses": "secret",
+     "org.opencontainers.image.source": "https://github.com/caddyserver/caddy-docker",
+     "org.opencontainers.image.title": "Caddy",
+     "org.opencontainers.image.url": "https://caddyserver.com",
+     "org.opencontainers.image.vendor": "Light Code Labs",
+     "org.opencontainers.image.version": "v2.11.9"
+    },
+    "Mounts": [],
+    "Names": [
+     "/local-web-1"
+    ],
+    "NetworkSettings": {
+     "Networks": {
+      "local_default": {
+       "Aliases": null,
+       "DNSNames": null,
+       "DriverOpts": null,
+       "EndpointID": "53475ba186a3d8dad01c9336104a4da4e6bd698a6550c51cfa16b49040b3dabc",
+       "Gateway": "192.0.2.1",
+       "GlobalIPv6Address": "",
+       "GlobalIPv6PrefixLen": 0,
+       "GwPriority": 0,
+       "IPAMConfig": null,
+       "IPAddress": "192.0.2.2",
+       "IPPrefixLen": 16,
+       "IPv6Gateway": "",
+       "Links": null,
+       "MacAddress": "02:00:00:00:00:00",
+       "NetworkID": "6f5742925e690120ef5808ef9ee7ee8f424966e1f38cf2626a654e77718a6814"
+      }
+     }
+    },
+    "Portainer": {
+     "ResourceControl": {
+      "Id": 2,
+      "ResourceId": "1_local",
+      "SubResourceIds": [],
+      "Type": 6,
+      "UserAccesses": [],
+      "TeamAccesses": [],
+      "Public": false,
+      "AdministratorsOnly": true,
+      "System": false
+     }
+    },
+    "Ports": [
+     {
+      "IP": "",
+      "PrivatePort": 2019,
+      "Type": "tcp"
+     },
+     {
+      "IP": "",
+      "PrivatePort": 443,
+      "Type": "tcp"
+     },
+     {
+      "IP": "",
+      "PrivatePort": 443,
+      "Type": "udp"
+     },
+     {
+      "IP": "0.0.0.0",
+      "PrivatePort": 80,
+      "PublicPort": 8089,
+      "Type": "tcp"
+     },
+     {
+      "IP": "::",
+      "PrivatePort": 80,
+      "PublicPort": 8089,
+      "Type": "tcp"
+     }
+    ],
+    "State": "running",
+    "Status": "Up 12 seconds"
+   },
+   {
+    "Command": "docker-entrypoint.sh redis-server",
+    "Created": 1798804586,
+    "Health": {
+     "FailingStreak": 0,
+     "Status": "none"
+    },
+    "HostConfig": {
+     "NetworkMode": "local_default"
+    },
+    "Id": "54083467b749576efa990807954f0e964d2a28a311f5beac6a1310e04d926161",
+    "Image": "labstead-hgt-reg:5000/cache:1",
+    "ImageID": "sha256:784c64a831a6005c2f37c2a3442beb9713360aa91f4c8c89e85af2a0e8428c1d",
+    "ImageManifestDescriptor": {
+     "digest": "sha256:784c64a831a6005c2f37c2a3442beb9713360aa91f4c8c89e85af2a0e8428c1d",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "amd64",
+      "os": "linux"
+     },
+     "size": 2288
+    },
+    "Labels": {
+     "com.docker.compose.config-hash": "f8c80af5bc90728f23ecbe3db7493b1efe27bc868c51675587197d7efb2a39c2",
+     "com.docker.compose.container-number": "1",
+     "com.docker.compose.depends_on": "",
+     "com.docker.compose.image": "sha256:784c64a831a6005c2f37c2a3442beb9713360aa91f4c8c89e85af2a0e8428c1d",
+     "com.docker.compose.oneoff": "False",
+     "com.docker.compose.project": "local",
+     "com.docker.compose.project.config_files": "/data/compose/2/docker-compose.yml",
+     "com.docker.compose.project.working_dir": "/data/compose/2",
+     "com.docker.compose.replace": "cache-1",
+     "com.docker.compose.service": "cache",
+     "com.docker.compose.version": ""
+    },
+    "Mounts": [],
+    "Names": [
+     "/local-cache-1"
+    ],
+    "NetworkSettings": {
+     "Networks": {
+      "local_default": {
+       "Aliases": null,
+       "DNSNames": null,
+       "DriverOpts": null,
+       "EndpointID": "d4c1c09b02d242709d689b551c36896005725c5047dcc14ce060d8bdf12e8f35",
+       "Gateway": "192.0.2.1",
+       "GlobalIPv6Address": "",
+       "GlobalIPv6PrefixLen": 0,
+       "GwPriority": 0,
+       "IPAMConfig": null,
+       "IPAddress": "192.0.2.3",
+       "IPPrefixLen": 16,
+       "IPv6Gateway": "",
+       "Links": null,
+       "MacAddress": "02:00:00:00:00:01",
+       "NetworkID": "6f5742925e690120ef5808ef9ee7ee8f424966e1f38cf2626a654e77718a6814"
+      }
+     }
+    },
+    "Portainer": {
+     "ResourceControl": {
+      "Id": 2,
+      "ResourceId": "1_local",
+      "SubResourceIds": [],
+      "Type": 6,
+      "UserAccesses": [],
+      "TeamAccesses": [],
+      "Public": false,
+      "AdministratorsOnly": true,
+      "System": false
+     }
+    },
+    "Ports": [
+     {
+      "IP": "",
+      "PrivatePort": 6379,
+      "Type": "tcp"
+     }
+    ],
+    "State": "running",
+    "Status": "Up 12 seconds"
+   },
+   {
+    "Command": "caddy run --config /etc/caddy/Caddyfile --adapter caddyfile",
+    "Created": 1798804447,
+    "Health": {
+     "FailingStreak": 0,
+     "Status": "none"
+    },
+    "HostConfig": {
+     "NetworkMode": "shop_default"
+    },
+    "Id": "a3cdfd4427f8c66c3da2a56af376d0f90ae505819af8aac3279f219cc25d6f87",
+    "Image": "mirror.gcr.io/library/caddy:2-alpine",
+    "ImageID": "sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0",
+    "ImageManifestDescriptor": {
+     "annotations": {
+      "com.docker.official-images.bashbrew.arch": "amd64",
+      "org.opencontainers.image.base.digest": "sha256:0f49f331d9212aff11b932863be4eb01cdf962969aa86dab7d1ee21ac6f5f52b",
+      "org.opencontainers.image.base.name": "alpine:3.24",
+      "org.opencontainers.image.created": "2026-11-05T19:37:03Z",
+      "org.opencontainers.image.revision": "d322e6686bbce5622d98a04c84fadd43b5eb8c58",
+      "org.opencontainers.image.source": "https://github.com/caddyserver/caddy-docker.git#d322e6686bbce5622d98a04c84fadd43b5eb8c58:2.11/alpine",
+      "org.opencontainers.image.url": "https://hub.docker.com/_/caddy",
+      "org.opencontainers.image.version": "2.11.9-alpine"
+     },
+     "digest": "sha256:fc9cbc100585871d18d4e451cca7021785c90a7006087427ae5ceb3e4efe6424",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "amd64",
+      "os": "linux"
+     },
+     "size": 1917
+    },
+    "Labels": {
+     "com.docker.compose.config-hash": "787dc18b126d443557cd87b6ab30c9f614df4d9cb2e66968b51f76c5e5af5075",
+     "com.docker.compose.container-number": "1",
+     "com.docker.compose.depends_on": "cache:service_started:false",
+     "com.docker.compose.image": "sha256:003a97808e781aa9f7e75cc2f43d34d461099031faf5e20faefb9f61126836f0",
+     "com.docker.compose.oneoff": "False",
+     "com.docker.compose.project": "shop",
+     "com.docker.compose.project.config_files": "/data/compose/1/docker-compose.yml",
+     "com.docker.compose.project.working_dir": "/data/compose/1",
+     "com.docker.compose.service": "web",
+     "com.docker.compose.version": "",
+     "org.opencontainers.image.description": "a powerful, enterprise-ready, open source web server with automatic HTTPS written in Go",
+     "org.opencontainers.image.documentation": "https://caddyserver.com/docs",
+     "org.opencontainers.image.licenses": "secret",
+     "org.opencontainers.image.source": "https://github.com/caddyserver/caddy-docker",
+     "org.opencontainers.image.title": "Caddy",
+     "org.opencontainers.image.url": "https://caddyserver.com",
+     "org.opencontainers.image.vendor": "Light Code Labs",
+     "org.opencontainers.image.version": "v2.11.9"
+    },
+    "Mounts": [],
+    "Names": [
+     "/shop-web-1"
+    ],
+    "NetworkSettings": {
+     "Networks": {
+      "shop_default": {
+       "Aliases": null,
+       "DNSNames": null,
+       "DriverOpts": null,
+       "EndpointID": "dcada9c247c0c2dc6df9b6c471f72ab863d0ba553dbeed48a482ce0f8a8f37c9",
+       "Gateway": "192.0.2.4",
+       "GlobalIPv6Address": "",
+       "GlobalIPv6PrefixLen": 0,
+       "GwPriority": 0,
+       "IPAMConfig": null,
+       "IPAddress": "192.0.2.5",
+       "IPPrefixLen": 16,
+       "IPv6Gateway": "",
+       "Links": null,
+       "MacAddress": "02:00:00:00:00:02",
+       "NetworkID": "4165faac133c0e045d69de2b83c22253f85954941ca9e74232d9638953c40c33"
+      }
+     }
+    },
+    "Portainer": {
+     "ResourceControl": {
+      "Id": 1,
+      "ResourceId": "1_shop",
+      "SubResourceIds": [],
+      "Type": 6,
+      "UserAccesses": [],
+      "TeamAccesses": [],
+      "Public": false,
+      "AdministratorsOnly": true,
+      "System": false
+     }
+    },
+    "Ports": [
+     {
+      "IP": "",
+      "PrivatePort": 443,
+      "Type": "tcp"
+     },
+     {
+      "IP": "",
+      "PrivatePort": 443,
+      "Type": "udp"
+     },
+     {
+      "IP": "0.0.0.0",
+      "PrivatePort": 80,
+      "PublicPort": 8088,
+      "Type": "tcp"
+     },
+     {
+      "IP": "::",
+      "PrivatePort": 80,
+      "PublicPort": 8088,
+      "Type": "tcp"
+     },
+     {
+      "IP": "",
+      "PrivatePort": 2019,
+      "Type": "tcp"
+     }
+    ],
+    "State": "running",
+    "Status": "Up 2 minutes"
+   },
+   {
+    "Command": "docker-entrypoint.sh redis-server",
+    "Created": 1798804446,
+    "Health": {
+     "FailingStreak": 0,
+     "Status": "none"
+    },
+    "HostConfig": {
+     "NetworkMode": "shop_default"
+    },
+    "Id": "37d2f1188171b9a9dd3d74be8eabdfe5ba69a84774690951e2694c5c34128bfc",
+    "Image": "public.ecr.aws/docker/library/redis:8-alpine",
+    "ImageID": "sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2",
+    "ImageManifestDescriptor": {
+     "annotations": {
+      "com.docker.official-images.bashbrew.arch": "amd64",
+      "org.opencontainers.image.base.digest": "sha256:644c1ad8fc45cc581ab1b5ea7ec1bebc9b037fd4801ad697ca124deb3f9c9332",
+      "org.opencontainers.image.base.name": "alpine:3.23",
+      "org.opencontainers.image.created": "2026-12-08T18:11:03Z",
+      "org.opencontainers.image.revision": "ae96fe2ac06329a341cbb410ee722c05b4061566",
+      "org.opencontainers.image.source": "https://github.com/redis/docker-library-redis.git#ae96fe2ac06329a341cbb410ee722c05b4061566:alpine",
+      "org.opencontainers.image.url": "https://hub.docker.com/_/redis",
+      "org.opencontainers.image.version": "8.12.2-alpine"
+     },
+     "digest": "sha256:784c64a831a6005c2f37c2a3442beb9713360aa91f4c8c89e85af2a0e8428c1d",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "amd64",
+      "os": "linux"
+     },
+     "size": 2288
+    },
+    "Labels": {
+     "com.docker.compose.config-hash": "3e09f145a07680a12513d7c5cb3706e2e926db2579e1946fa08d3865d4793dc7",
+     "com.docker.compose.container-number": "1",
+     "com.docker.compose.depends_on": "",
+     "com.docker.compose.image": "sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2",
+     "com.docker.compose.oneoff": "False",
+     "com.docker.compose.project": "shop",
+     "com.docker.compose.project.config_files": "/data/compose/1/docker-compose.yml",
+     "com.docker.compose.project.working_dir": "/data/compose/1",
+     "com.docker.compose.service": "cache",
+     "com.docker.compose.version": ""
+    },
+    "Mounts": [],
+    "Names": [
+     "/shop-cache-1"
+    ],
+    "NetworkSettings": {
+     "Networks": {
+      "shop_default": {
+       "Aliases": null,
+       "DNSNames": null,
+       "DriverOpts": null,
+       "EndpointID": "bd4d16806baab6ba63cdc85f75d64072267258ca824c41e4ebdf3fb8dcb963b6",
+       "Gateway": "192.0.2.4",
+       "GlobalIPv6Address": "",
+       "GlobalIPv6PrefixLen": 0,
+       "GwPriority": 0,
+       "IPAMConfig": null,
+       "IPAddress": "192.0.2.6",
+       "IPPrefixLen": 16,
+       "IPv6Gateway": "",
+       "Links": null,
+       "MacAddress": "02:00:00:00:00:03",
+       "NetworkID": "4165faac133c0e045d69de2b83c22253f85954941ca9e74232d9638953c40c33"
+      }
+     }
+    },
+    "Portainer": {
+     "ResourceControl": {
+      "Id": 1,
+      "ResourceId": "1_shop",
+      "SubResourceIds": [],
+      "Type": 6,
+      "UserAccesses": [],
+      "TeamAccesses": [],
+      "Public": false,
+      "AdministratorsOnly": true,
+      "System": false
+     }
+    },
+    "Ports": [
+     {
+      "IP": "",
+      "PrivatePort": 6379,
+      "Type": "tcp"
+     }
+    ],
+    "State": "running",
+    "Status": "Up 2 minutes"
+   },
+   {
+    "Command": "docker-entrypoint.sh sh -c 'exit 3'",
+    "Created": 1798804428,
+    "Health": {
+     "FailingStreak": 0,
+     "Status": "none"
+    },
+    "HostConfig": {
+     "NetworkMode": "bridge"
+    },
+    "Id": "fe13ebccb6b3d8abb7310b993f7550c095a0ab533bba4523b8767b959d70f042",
+    "Image": "public.ecr.aws/docker/library/redis:8-alpine",
+    "ImageID": "sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2",
+    "ImageManifestDescriptor": {
+     "annotations": {
+      "com.docker.official-images.bashbrew.arch": "amd64",
+      "org.opencontainers.image.base.digest": "sha256:644c1ad8fc45cc581ab1b5ea7ec1bebc9b037fd4801ad697ca124deb3f9c9332",
+      "org.opencontainers.image.base.name": "alpine:3.23",
+      "org.opencontainers.image.created": "2026-12-08T18:11:03Z",
+      "org.opencontainers.image.revision": "ae96fe2ac06329a341cbb410ee722c05b4061566",
+      "org.opencontainers.image.source": "https://github.com/redis/docker-library-redis.git#ae96fe2ac06329a341cbb410ee722c05b4061566:alpine",
+      "org.opencontainers.image.url": "https://hub.docker.com/_/redis",
+      "org.opencontainers.image.version": "8.12.2-alpine"
+     },
+     "digest": "sha256:784c64a831a6005c2f37c2a3442beb9713360aa91f4c8c89e85af2a0e8428c1d",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "amd64",
+      "os": "linux"
+     },
+     "size": 2288
+    },
+    "Labels": {},
+    "Mounts": [],
+    "Names": [
+     "/broken"
+    ],
+    "NetworkSettings": {
+     "Networks": {
+      "bridge": {
+       "Aliases": null,
+       "DNSNames": null,
+       "DriverOpts": null,
+       "EndpointID": "",
+       "Gateway": "",
+       "GlobalIPv6Address": "",
+       "GlobalIPv6PrefixLen": 0,
+       "GwPriority": 0,
+       "IPAMConfig": null,
+       "IPAddress": "",
+       "IPPrefixLen": 0,
+       "IPv6Gateway": "",
+       "Links": null,
+       "MacAddress": "",
+       "NetworkID": "2c0e48fe41a2da240323f6ee25dabffeaa35c67a8ad7813af3946a666bec9017"
+      }
+     }
+    },
+    "Ports": [],
+    "State": "exited",
+    "Status": "Exited (3) 2 minutes ago"
+   }
+  ],
+  "GET /api/endpoints/1/docker/containers/fe13ebccb6b3d8abb7310b993f7550c095a0ab533bba4523b8767b959d70f042/json": {
+   "Id": "fe13ebccb6b3d8abb7310b993f7550c095a0ab533bba4523b8767b959d70f042",
+   "Name": "/broken",
+   "Created": "2027-01-01T11:53:48.213443314Z",
+   "State": {
+    "Dead": false,
+    "Error": "",
+    "ExitCode": 3,
+    "FinishedAt": "2027-01-01T11:53:49.288050503Z",
+    "OOMKilled": false,
+    "Paused": false,
+    "Pid": 0,
+    "Restarting": false,
+    "Running": false,
+    "StartedAt": "2027-01-01T11:53:48.896015541Z",
+    "Status": "exited"
+   },
+   "RestartCount": 0,
+   "Config": {
+    "Image": "public.ecr.aws/docker/library/redis:8-alpine",
+    "Env": [],
+    "Tty": false
+   },
+   "HostConfig": {
+    "RestartPolicy": {
+     "MaximumRetryCount": 0,
+     "Name": "no"
+    },
+    "NetworkMode": "bridge"
+   },
+   "Mounts": [],
+   "NetworkSettings": {
+    "Networks": {}
+   }
+  },
+  "GET /api/endpoints/1/docker/containers/ea96cd7dbbf80f835c75fde17080b3a428359d50af3d25e60e8e93c98095894d/stats?stream=false": {
+   "read": "2027-01-01T11:56:43.530070117Z",
+   "preread": "2027-01-01T11:56:42.525446311Z",
+   "cpu_stats": {
+    "cpu_usage": {
+     "total_usage": 97461000,
+     "usage_in_kernelmode": 25988000,
+     "usage_in_usermode": 71472000
+    },
+    "system_cpu_usage": 2825605900000000,
+    "online_cpus": 32,
+    "throttling_data": {
+     "periods": 0,
+     "throttled_periods": 0,
+     "throttled_time": 0
+    }
+   },
+   "precpu_stats": {
+    "cpu_usage": {
+     "total_usage": 97461000,
+     "usage_in_kernelmode": 25988000,
+     "usage_in_usermode": 71472000
+    },
+    "system_cpu_usage": 2825574050000000,
+    "online_cpus": 32,
+    "throttling_data": {
+     "periods": 0,
+     "throttled_periods": 0,
+     "throttled_time": 0
+    }
+   },
+   "memory_stats": {
+    "usage": 22347776,
+    "stats": {
+     "active_anon": 11288576,
+     "active_file": 0,
+     "anon": 11292672,
+     "anon_thp": 0,
+     "file": 9961472,
+     "file_dirty": 0,
+     "file_mapped": 6541312,
+     "file_writeback": 0,
+     "inactive_anon": 0,
+     "inactive_file": 9965568,
+     "kernel_stack": 278528,
+     "pgactivate": 0,
+     "pgdeactivate": 0,
+     "pgfault": 4955,
+     "pglazyfree": 0,
+     "pglazyfreed": 0,
+     "pgmajfault": 12,
+     "pgrefill": 0,
+     "pgscan": 0,
+     "pgsteal": 0,
+     "shmem": 0,
+     "slab": 547768,
+     "slab_reclaimable": 157240,
+     "slab_unreclaimable": 390528,
+     "sock": 0,
+     "thp_collapse_alloc": 0,
+     "thp_fault_alloc": 0,
+     "unevictable": 0,
+     "workingset_activate": 0,
+     "workingset_nodereclaim": 0,
+     "workingset_refault": 0
+    },
+    "limit": 16777216000
+   }
+  },
+  "GET /api/endpoints/1/docker/containers/54083467b749576efa990807954f0e964d2a28a311f5beac6a1310e04d926161/stats?stream=false": {
+   "read": "2027-01-01T11:56:43.528881211Z",
+   "preread": "2027-01-01T11:56:42.523691333Z",
+   "cpu_stats": {
+    "cpu_usage": {
+     "total_usage": 81434000,
+     "usage_in_kernelmode": 23938000,
+     "usage_in_usermode": 57496000
+    },
+    "system_cpu_usage": 2825605860000000,
+    "online_cpus": 32,
+    "throttling_data": {
+     "periods": 0,
+     "throttled_periods": 0,
+     "throttled_time": 0
+    }
+   },
+   "precpu_stats": {
+    "cpu_usage": {
+     "total_usage": 79535000,
+     "usage_in_kernelmode": 22769000,
+     "usage_in_usermode": 56766000
+    },
+    "system_cpu_usage": 2825573980000000,
+    "online_cpus": 32,
+    "throttling_data": {
+     "periods": 0,
+     "throttled_periods": 0,
+     "throttled_time": 0
+    }
+   },
+   "memory_stats": {
+    "usage": 7692288,
+    "stats": {
+     "active_anon": 5533696,
+     "active_file": 0,
+     "anon": 5533696,
+     "anon_thp": 0,
+     "file": 864256,
+     "file_dirty": 0,
+     "file_mapped": 28672,
+     "file_writeback": 0,
+     "inactive_anon": 0,
+     "inactive_file": 864256,
+     "kernel_stack": 98304,
+     "pgactivate": 0,
+     "pgdeactivate": 0,
+     "pgfault": 4259,
+     "pglazyfree": 0,
+     "pglazyfreed": 0,
+     "pgmajfault": 5,
+     "pgrefill": 1,
+     "pgscan": 116,
+     "pgsteal": 116,
+     "shmem": 0,
+     "slab": 450328,
+     "slab_reclaimable": 172584,
+     "slab_unreclaimable": 277744,
+     "sock": 0,
+     "thp_collapse_alloc": 0,
+     "thp_fault_alloc": 0,
+     "unevictable": 0,
+     "workingset_activate": 0,
+     "workingset_nodereclaim": 0,
+     "workingset_refault": 0
+    },
+    "limit": 16777216000
+   }
+  },
+  "GET /api/endpoints/1/docker/containers/a3cdfd4427f8c66c3da2a56af376d0f90ae505819af8aac3279f219cc25d6f87/stats?stream=false": {
+   "read": "2027-01-01T11:56:43.530712949Z",
+   "preread": "2027-01-01T11:56:42.526944263Z",
+   "cpu_stats": {
+    "cpu_usage": {
+     "total_usage": 137398000,
+     "usage_in_kernelmode": 53926000,
+     "usage_in_usermode": 83472000
+    },
+    "system_cpu_usage": 2825605900000000,
+    "online_cpus": 32,
+    "throttling_data": {
+     "periods": 0,
+     "throttled_periods": 0,
+     "throttled_time": 0
+    }
+   },
+   "precpu_stats": {
+    "cpu_usage": {
+     "total_usage": 137398000,
+     "usage_in_kernelmode": 53926000,
+     "usage_in_usermode": 83472000
+    },
+    "system_cpu_usage": 2825574080000000,
+    "online_cpus": 32,
+    "throttling_data": {
+     "periods": 0,
+     "throttled_periods": 0,
+     "throttled_time": 0
+    }
+   },
+   "memory_stats": {
+    "usage": 25649152,
+    "stats": {
+     "active_anon": 3436544,
+     "active_file": 13561856,
+     "anon": 11034624,
+     "anon_thp": 0,
+     "file": 13561856,
+     "file_dirty": 0,
+     "file_mapped": 13500416,
+     "file_writeback": 0,
+     "inactive_anon": 7598080,
+     "inactive_file": 0,
+     "kernel_stack": 245760,
+     "pgactivate": 1983,
+     "pgdeactivate": 0,
+     "pgfault": 4920,
+     "pglazyfree": 0,
+     "pglazyfreed": 0,
+     "pgmajfault": 35,
+     "pgrefill": 3600,
+     "pgscan": 5413,
+     "pgsteal": 4163,
+     "shmem": 0,
+     "slab": 531320,
+     "slab_reclaimable": 165296,
+     "slab_unreclaimable": 366024,
+     "sock": 0,
+     "thp_collapse_alloc": 0,
+     "thp_fault_alloc": 0,
+     "unevictable": 0,
+     "workingset_activate": 0,
+     "workingset_nodereclaim": 0,
+     "workingset_refault": 0
+    },
+    "limit": 16777216000
+   }
+  },
+  "GET /api/endpoints/1/docker/containers/37d2f1188171b9a9dd3d74be8eabdfe5ba69a84774690951e2694c5c34128bfc/stats?stream=false": {
+   "read": "2027-01-01T11:56:43.531340496Z",
+   "preread": "2027-01-01T11:56:42.527783404Z",
+   "cpu_stats": {
+    "cpu_usage": {
+     "total_usage": 366008000,
+     "usage_in_kernelmode": 105420000,
+     "usage_in_usermode": 260588000
+    },
+    "system_cpu_usage": 2825605940000000,
+    "online_cpus": 32,
+    "throttling_data": {
+     "periods": 0,
+     "throttled_periods": 0,
+     "throttled_time": 0
+    }
+   },
+   "precpu_stats": {
+    "cpu_usage": {
+     "total_usage": 364489000,
+     "usage_in_kernelmode": 105284000,
+     "usage_in_usermode": 259204000
+    },
+    "system_cpu_usage": 2825574110000000,
+    "online_cpus": 32,
+    "throttling_data": {
+     "periods": 0,
+     "throttled_periods": 0,
+     "throttled_time": 0
+    }
+   },
+   "memory_stats": {
+    "usage": 6385664,
+    "stats": {
+     "active_anon": 2101248,
+     "active_file": 65536,
+     "anon": 5537792,
+     "anon_thp": 0,
+     "file": 65536,
+     "file_dirty": 0,
+     "file_mapped": 69632,
+     "file_writeback": 0,
+     "inactive_anon": 3436544,
+     "inactive_file": 0,
+     "kernel_stack": 98304,
+     "pgactivate": 0,
+     "pgdeactivate": 0,
+     "pgfault": 4244,
+     "pglazyfree": 0,
+     "pglazyfreed": 0,
+     "pgmajfault": 1,
+     "pgrefill": 355,
+     "pgscan": 259,
+     "pgsteal": 259,
+     "shmem": 0,
+     "slab": 466296,
+     "slab_reclaimable": 190984,
+     "slab_unreclaimable": 275312,
+     "sock": 0,
+     "thp_collapse_alloc": 0,
+     "thp_fault_alloc": 0,
+     "unevictable": 0,
+     "workingset_activate": 0,
+     "workingset_nodereclaim": 0,
+     "workingset_refault": 0
+    },
+    "limit": 16777216000
+   }
+  }
+ }
+}

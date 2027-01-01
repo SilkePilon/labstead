@@ -1,0 +1,78 @@
+{
+  "about": "Whisparr, recorded 2027-01-01",
+  "calls": {
+    "GET /api/v3/system/status": {
+      "appName": "Whisparr",
+      "instanceName": "Whisparr",
+      "version": "2.0.0.2130",
+      "buildTime": "2026-01-17T01:05:10Z",
+      "isDebug": false,
+      "isProduction": true,
+      "isAdmin": false,
+      "isUserInteractive": true,
+      "startupPath": "/app/bin",
+      "appData": "/config",
+      "osName": "alpine",
+      "osVersion": "3.22.2",
+      "isNetCore": true,
+      "isLinux": true,
+      "isOsx": false,
+      "isWindows": false,
+      "isDocker": true,
+      "mode": "console",
+      "branch": "nightly",
+      "authentication": "none",
+      "migrationVersion": 15,
+      "urlBase": "",
+      "runtimeVersion": "6.0.35",
+      "runtimeName": ".NET",
+      "startTime": "2027-01-01T07:33:33Z",
+      "packageVersion": "nightly-48b62e8",
+      "packageAuthor": "[hotio](https://github.com/hotio)",
+      "packageUpdateMechanism": "docker",
+      "databaseVersion": "3.49.2",
+      "databaseType": "sqLite"
+    },
+    "GET /api/v3/queue": {
+      "page": 1,
+      "pageSize": 200,
+      "sortKey": "timeleft",
+      "sortDirection": "descending",
+      "totalRecords": 0,
+      "records": []
+    },
+    "GET /api/v3/calendar": [],
+    "GET /api/v3/series": {
+      "$status": 200,
+      "$headers": {
+        "content-type": "application/json; charset=utf-8"
+      },
+      "$body": []
+    },
+    "GET /api/v3/health": [],
+    "GET /api/v3/history": {
+      "page": 1,
+      "pageSize": 50,
+      "sortKey": "date",
+      "sortDirection": "descending",
+      "totalRecords": 0,
+      "records": []
+    },
+    "GET /api/v3/wanted/missing": {
+      "page": 1,
+      "pageSize": 50,
+      "sortKey": "Episodes.Id",
+      "sortDirection": "descending",
+      "totalRecords": 0,
+      "records": []
+    },
+    "GET /api/v3/wanted/cutoff": {
+      "page": 1,
+      "pageSize": 50,
+      "sortKey": "Episodes.Id",
+      "sortDirection": "descending",
+      "totalRecords": 0,
+      "records": []
+    }
+  }
+}

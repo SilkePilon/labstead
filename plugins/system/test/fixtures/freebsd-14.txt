@@ -1,0 +1,62 @@
+@facts
+user 0
+host mini
+kernel 14.4-RELEASE-p14
+@driver pkg
+=touched
+1798785634
+pkg: Repository FreeBSD has a wrong packagesite, need to re-create database
+
+=updates
+Checking for upgrades (10 candidates): .......... done
+Processing candidates (10 candidates): .......... done
+Checking integrity... done (0 conflicting)
+The following 11 package(s) will be affected (of 0 checked):
+
+New packages to be INSTALLED:
+	liblz4: 1.11.1_1,1 [FreeBSD] (required by zstd)
+
+Installed packages to be UPGRADED:
+	brotli: 1.2.0,1 -> 1.2.1_2,1 [FreeBSD]
+	curl: 8.17.0 -> 8.24.0 [FreeBSD]
+	jq: 1.8.1 -> 1.8.2_1 [FreeBSD]
+	libnghttp2: 1.68.0 -> 1.72.0 [FreeBSD]
+	libpsl: 0.21.5_2 -> 0.23.3 [FreeBSD]
+	libssh2: 1.11.1,3 -> 1.11.1_2,3 [FreeBSD]
+	libunistring: 1.4.1 -> 1.5 [FreeBSD]
+	oniguruma: 6.9.10 -> 6.9.10_1 [FreeBSD]
+	tree: 2.2.1 -> 2.3.2 [FreeBSD]
+	zstd: 1.5.7_1 -> 1.6.0_1 [FreeBSD]
+
+Number of packages to be installed: 1
+Number of packages to be upgraded: 10
+
+The process will require 1 MiB more space.
+=held
+=end
+@driver freebsd-update
+
+=have
+14.4-RELEASE
+=ready
+yes
+=told
+src component not installed, skipped
+Looking up update.FreeBSD.org mirrors... 3 mirrors found.
+Fetching metadata signature for 14.4-RELEASE from update1.freebsd.org... done.
+Fetching metadata index... done.
+Inspecting system... done.
+Preparing to download files... done.
+The following files will be removed as part of updating to
+14.4-RELEASE-p14:
+The following files will be added as part of updating to
+14.4-RELEASE-p14:
+The following files will be updated as part of updating to
+14.4-RELEASE-p14:
+
+WARNING: FreeBSD 14.4-RELEASE-p14 HAS PASSED ITS END-OF-LIFE DATE.
+Any security issues discovered after Fri Jan  1 00:00:00 UTC 2027
+will not have been corrected.
+=end
+@stamp 348868388 169
+@done
