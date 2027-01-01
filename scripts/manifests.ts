@@ -9,13 +9,18 @@ const space = 'labstead';
 const namespace = `apiVersion: v1\nkind: Namespace\nmetadata:\n  name: ${space}\n`;
 
 const rendered = await run('helm', ['template', space, inRoot('deploy/helm/labstead'), '--namespace', space]);
-const text =
-  namespace +
-  rendered
-    .split('\n')
-    .filter((row) => !/^# Source: |helm\.sh\/(chart|resource-policy): |app\.kubernetes\.io\/managed-by: /.test(row))
-    .join('\n')
-    .replace(/\n {2}annotations:(?=\n(?:spec|\S))/g, '');
+const bodies = rendered
+  .split(/^---\s*$/m)
+  .map((body) =>
+    body
+      .split('\n')
+      .filter((row) => !/^# Source: |helm\.sh\/(chart|resource-policy): |app\.kubernetes\.io\/managed-by: /.test(row))
+      .join('\n')
+      .replace(/\n {2}annotations:(?=\n(?:spec|\S)|\s*$)/g, '')
+      .trim(),
+  )
+  .filter(Boolean);
+const text = `${[namespace.trim(), ...bodies].join('\n---\n')}\n`;
 
 if (process.argv.includes('--check')) {
   const kept = (await readFile(file, 'utf8').catch(() => '')).split('\n');
