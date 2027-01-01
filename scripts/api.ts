@@ -54,7 +54,9 @@ const table = (rows: Row[]) =>
 
 const folder = inRoot('packages/protocol/src');
 const outputs = new Map(
-  readdirSync(folder).flatMap((name) => [...outputsIn(readFileSync(`${folder}/${name}`, 'utf8'))]),
+  readdirSync(folder)
+    .filter((name) => name.endsWith('.ts'))
+    .flatMap((name) => [...outputsIn(readFileSync(`${folder}/${name}`, 'utf8'))]),
 );
 
 const describe = ([name, call]: [string, Call]) => {

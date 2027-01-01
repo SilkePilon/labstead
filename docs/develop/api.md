@@ -908,7 +908,7 @@ Tests an address and key without saving them.
 
 - **Permission:** `plugins`
 - **Access token:** No
-- **Returns:** `{ ok: boolean; fault?: string; about?: string; version?: string; same?: string }`
+- **Returns:** `{ ok: boolean; fault?: string; code?: string; about?: string; version?: string; same?: string }`
 
 | Input | Type | Required | Notes |
 |---|---|---|---|
