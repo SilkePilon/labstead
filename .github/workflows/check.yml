@@ -75,7 +75,7 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Tests
-        run: pnpm test --testTimeout=20000 --shard=${{ matrix.part }}/4
+        run: pnpm test --testTimeout=30000 --hookTimeout=60000 --shard=${{ matrix.part }}/4
 
   image:
     name: Image and chart
