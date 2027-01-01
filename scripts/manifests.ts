@@ -18,8 +18,14 @@ const text =
     .replace(/\n {2}annotations:(?=\n(?:spec|\S))/g, '');
 
 if (process.argv.includes('--check')) {
-  if ((await readFile(file, 'utf8').catch(() => '')) !== text) {
+  const kept = (await readFile(file, 'utf8').catch(() => '')).split('\n');
+  const made = text.split('\n');
+  const at = made.findIndex((row, index) => row !== kept[index]);
+  if (at !== -1 || kept.length !== made.length) {
+    const first = at === -1 ? made.length : at;
     line('deploy/kubernetes/labstead.yaml is old. Run "node scripts/manifests.ts".');
+    line(`The first difference is in line ${first + 1}:\n- ${kept[first] ?? ''}\n+ ${made[first] ?? ''}`);
+    line(`Made with Helm ${(await run('helm', ['version', '--short'])).trim()}`);
     process.exit(1);
   }
 } else {
