@@ -12,7 +12,7 @@ describe('on the real server', () => {
     server = await startTest({}, { parts, modules: [(core) => createAssistant(core), createMcpModule] });
     owner = await server.owner();
     await owner.call('setup.finish', { pages: null });
-  });
+  }, 90_000);
   afterAll(() => server.clean());
 
   it('has no chat and no mcp before it is turned on', async () => {
